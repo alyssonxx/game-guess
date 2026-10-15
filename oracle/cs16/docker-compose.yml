@@ -1,0 +1,34 @@
+# PROVA DE CONCEITO — imagem i386 no ARM com QEMU (desempenho NÃO garantido).
+# Somente testar se os arquivos do jogo puderem ser usados/distribuídos legalmente.
+services:
+  cs16:
+    image: ghcr.io/balintsoos/cs16-web-server:latest
+    platform: linux/386
+    restart: unless-stopped
+    command: ["+map de_dust2", "+maxplayers 10"]
+    environment:
+      IP: ${PUBLIC_IP:?Defina PUBLIC_IP no arquivo .env}
+      PORT: "27018"
+    expose:
+      - "27016"
+    ports:
+      - "27018:27018/udp"
+      - "27018:27018/tcp"
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      - cs16
+    environment:
+      CS_HOST: ${CS_HOST:?Defina CS_HOST no arquivo .env}
+    ports:
+      - "80:80/tcp"
+      - "443:443/tcp"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+volumes:
+  caddy_data:
+  caddy_config:

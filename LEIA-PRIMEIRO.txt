@@ -1,0 +1,6 @@
+PATCH PILOTO CS 1.6 PARA GAME GUESS v19.11.1
+
+Leia CS16-ORACLE-SETUP.md ANTES de ativar o card.
+Este ZIP contem apenas alterações e arquivos novos. NÃO inclui jogos/ROMs.
+Você precisa de uma máquina Oracle rodando e de um endereço HTTPS válido.
+O pacote NÃO garante que CS 1.6 funcione bem no ARM com QEMU.

@@ -412,6 +412,18 @@
             <button type="button" class="arcade-mode-card online" data-arcade-game="xmvsfur1" data-arcade-mode="online"><b>🌐 ONLINE X1</b><small>Sala privada por código</small></button>
           </div>
         </article>
+        <!-- CS 1.6 pilot: só aparece quando CS16_ENABLED=true e o servidor HTTPS estiver configurado. -->
+        <article class="arcade-v2-card" id="cs16ArcadeCard" style="display:none" aria-label="Counter-Strike 1.6 no navegador">
+          <div class="arcade-v2-card-head">
+            <div class="arcade-v2-icon">🎯</div>
+            <div><span class="arcade-v2-system">FPS • ORACLE CLOUD • TESTE</span><h3>Counter-Strike 1.6</h3><p>Servidor compartilhado para até 10 amigos, via navegador</p></div>
+          </div>
+          <div class="arcade-v2-modes">
+            <button class="arcade-mode-card online" id="cs16JoinButton" type="button"><b>🌐 ENTRAR NO SERVIDOR</b><small>Abre a página do CS em outra aba</small></button>
+            <button class="arcade-mode-card" id="cs16CopyButton" type="button"><b>📋 COPIAR CONVITE</b><small>Compartilhe com os amigos</small></button>
+          </div>
+          <p id="cs16PilotStatus" aria-live="polite" style="font-size:0.85rem;opacity:0.8;margin:8px 0 0">Em teste: salas individuais por código e ranking ainda não estão integrados.</p>
+        </article>
       </div>
 
       <div class="arcade-v2-status" id="arcadeActionStatus" role="status" aria-live="polite">
@@ -1063,6 +1075,7 @@
   <script src="/kof-catalog.js?v=19.10.4" defer></script>
   <script src="/kof-catalog-ui.js?v=19.10.4" defer></script>
   <script src="/arcade-x1.js?v=3.6.0" defer></script>
+  <script src="/cs16-arcade.js?v=1.0.0" defer></script>
   <script src="/arcade-competitive.js?v=3.6.0" defer></script>
   <script src="/avatar-3d.js?v=3.0.0" defer></script>
   <script src="/arcade-meta.js?v=3.6.0" defer></script>
