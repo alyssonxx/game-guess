@@ -1345,6 +1345,8 @@
     if (d.type === 'arcade-replay-stop') stopReplayRecording(d.meta || {});
   });
   addEventListener('pagehide', () => { stopReplayRecording({ reason:'pagehide' }); releaseAll(); stopNetplayTimers(); clearTopbarTimer(); cancelAnimationFrame(padFrame); });
+  addEventListener('gamepadconnected', () => { if (started) { cancelAnimationFrame(padFrame); padLoop(); } });
+  addEventListener('gamepaddisconnected', () => { if (started) { cancelAnimationFrame(padFrame); padLoop(); } });
   addEventListener('unhandledrejection', e => {
     if (!started && e?.reason) {
       console.error('[GameGuess Arcade] unhandledrejection', e.reason);

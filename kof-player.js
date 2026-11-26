@@ -996,6 +996,7 @@
           setTimeout(() => setNetplayToastVisible(false), 1300);
         }
         if (firstConnectedGamepad()) startGamepadLoop();
+        startGamepadPolling();
         post('kof-player-ready', `KOF iniciado • EmulatorJS ${EJS_VERSION} • FBNeo • Game ID ${gameId}`, {
           gameId, version: EJS_VERSION, patch: PATCH_VERSION, online, role, room, rtcRoomName, layout: 'full-non-merged', controls: 'single-direct-input-layer'
         });
@@ -1658,6 +1659,19 @@
     releaseGamepadInputs();
   }
 
+  let gamepadPollTimer = 0;
+  function startGamepadPolling() {
+    if (gamepadPollTimer) return;
+    gamepadPollTimer = setInterval(() => {
+      if (!gameplayStarted) return;
+      const pad = firstConnectedGamepad();
+      if (pad && !gamepadLoopActive) {
+        startGamepadLoop();
+        setNetplayState(`🎮 Controle detectado: ${pad.id || 'Gamepad genérico'}`, 'info');
+      }
+    }, 1500);
+  }
+
   function keyboardAction(code) {
     for (const [action, codes] of Object.entries(KEYBOARD_MAPPING)) {
       if (codes.includes(code)) return action;
@@ -1831,8 +1845,8 @@
   document.addEventListener('fullscreenchange', () => { updateFullscreenUi(); setTimeout(() => { showOwnMobileControls(); applyTouchPositions(); }, 180); });
   document.addEventListener('webkitfullscreenchange', updateFullscreenUi);
   window.addEventListener('orientationchange', () => { syncPortraitLayoutVars(); scheduleEmulatorResize(360); setTimeout(() => { showOwnMobileControls(); applyTouchPositions(); syncLayoutSizeUi(); renderQuickGuide(); syncSpecialButtonVisibility(); syncSpecialFacingUi(); }, 520); }, { passive: true });
-  window.addEventListener('gamepadconnected', e => { activeGamepadIndex = e.gamepad?.index ?? activeGamepadIndex; lastGamepadIdentity = ''; if (gameplayStarted || (padModal && !padModal.hidden)) startGamepadLoop(); });
-  window.addEventListener('gamepaddisconnected', () => { lastGamepadIdentity = ''; if (firstConnectedGamepad()) startGamepadLoop(); else stopGamepadLoop(); });
+  window.addEventListener('gamepadconnected', e => { activeGamepadIndex = e.gamepad?.index ?? activeGamepadIndex; lastGamepadIdentity = ''; if (gameplayStarted || (padModal && !padModal.hidden)) { startGamepadLoop(); setNetplayState(`🎮 Controle conectado: ${e.gamepad?.id || 'Gamepad genérico'}`, 'info'); } });
+  window.addEventListener('gamepaddisconnected', () => { lastGamepadIdentity = ''; if (firstConnectedGamepad()) startGamepadLoop(); else { stopGamepadLoop(); if (gameplayStarted) setNetplayState('⚠️ Controle desconectado.', 'error'); } });
   window.addEventListener('keydown', onKeyboardDown, { passive:false, capture:true });
   window.addEventListener('keyup', onKeyboardUp, { passive:false, capture:true });
   window.addEventListener('blur', releaseAllPhysicalInputs);

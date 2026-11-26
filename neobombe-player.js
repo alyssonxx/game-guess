@@ -229,4 +229,6 @@
   document.addEventListener('fullscreenchange',()=>{fullscreenButton.textContent=document.fullscreenElement?'↙ SAIR':'⛶ CHEIA';});
   addEventListener('unhandledrejection',e=>{ if(!started && e?.reason) fail(e.reason?.message || String(e.reason)); });
   addEventListener('pagehide',()=>{releaseAll();cancelAnimationFrame(padFrame);});
+  addEventListener('gamepadconnected',()=>{ if (started) { cancelAnimationFrame(padFrame); padLoop(); } });
+  addEventListener('gamepaddisconnected',()=>{ if (started) { cancelAnimationFrame(padFrame); padLoop(); } });
 })();
