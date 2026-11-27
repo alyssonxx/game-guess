@@ -1,0 +1,27 @@
+CORRECAO DO LIMITE DE SERVERLESS FUNCTIONS (VERCEL HOBBY)
+
+APLICAR NA RAIZ DO PROJETO (mesma pasta de package.json):
+1. Copie api/[...path].js para a pasta api/ do projeto.
+2. Copie toda a pasta api-handlers/ para a raiz do projeto.
+3. Dentro de api/, APAGUE estes 13 arquivos antigos (mantenha apenas [...path].js):
+   - api/asset.js
+   - api/cs16-config.js
+   - api/geoguess-config.js
+   - api/geoguess-map.js
+   - api/geoguess.js
+   - api/igdb.js
+   - api/image.js
+   - api/kof-config.js
+   - api/kof-health.js
+   - api/kof-netplay-rooms.js
+   - api/quiz.js
+   - api/universe.js
+   - api/word.js
+
+IMPORTANTE: apenas adicionar o dispatcher NAO resolve. Os 13 arquivos antigos precisam ser removidos de api/, pois cada arquivo nessa pasta gera uma Function separada. Os handlers foram preservados em api-handlers/ e sao chamados pelo dispatcher.
+
+NAO apague os arquivos da pasta server-data/ que ja existe no projeto; alguns handlers dependem deles. Nao e necessario alterar package.json nem vercel.json para esta correcao.
+
+Depois de aplicar, confira que api/ contem somente: [...path].js
+
+Entao faca commit e push para a branch main. O novo deploy deve mostrar um commit novo, diferente de c2ec5c8.
