@@ -1,25 +1,14 @@
-# Deploy V10
+# Deploy Game Guess — V19.11.2
 
-1. Substitua os arquivos antigos pelos arquivos desta pasta.
-2. Configure `firebase-config.js` seguindo `FIREBASE-SETUP.md`.
-3. No Firebase, ative Authentication Email/Password.
-4. Crie o Realtime Database e publique `database.rules.json` na aba Rules.
-5. Se quiser Google Login, habilite Google e autorize o domínio do site.
-6. Preserve as variáveis IGDB já existentes na Vercel.
-7. Faça o push:
+## Vercel Hobby
 
-```bash
-git add .
-git commit -m "Game Guess V10 Termo Multi"
-git push origin main
-```
+O projeto usa um único Serverless Function em `api/[...path].js`. Os handlers individuais ficam em `api-handlers/`, fora da pasta monitorada pelo roteador de funções da Vercel. Os endereços existentes continuam iguais, por exemplo `/api/quiz`, `/api/igdb`, `/api/kof-config` e `/api/asset`.
 
-8. Depois do deploy, teste:
-   - registro/login e ranking;
-   - Fácil/Normal: erros gastam tentativas, sem vidas;
-   - Difícil/Insano: erro enviado reduz uma das 3 vidas;
-   - Termo Uma Palavra: 6 tentativas;
-   - Termo Dueto: 2 palavras e 7 tentativas compartilhadas;
-   - Termo Quarteto: 4 palavras e 9 tentativas compartilhadas;
-   - palavra inexistente no Termo não consome tentativa;
-   - duelo em duas contas/navegadores diferentes, testando Normal e Difícil.
+1. Mantenha a raiz do projeto como Root Directory na Vercel.
+2. Preserve as variáveis de ambiente já configuradas no projeto (IGDB e outras integrações habilitadas).
+3. Faça commit e push da pasta completa.
+4. Na Vercel, aguarde o deploy de produção e valide `/api/cs16-config` (deve responder JSON) e os fluxos do site.
+
+## Jogos Arcade
+
+Samurai Shodown V Special, Marvel vs. Capcom e X-Men vs. Street Fighter iniciam o carregamento do EmulatorJS automaticamente ao abrir o player. KOF e Neo Bomberman mantêm o fluxo próprio já existente. A ROM e os dados do EmulatorJS são carregados no navegador; não é necessário aumentar o plano da Vercel para isso.

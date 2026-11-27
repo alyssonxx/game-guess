@@ -4,7 +4,7 @@
   const $ = id => document.getElementById(id);
   const CORE = () => window.GameGuessCore;
   const FB = () => window.GameGuessFirebase;
-  const VERSION = '3.6.0';
+  const VERSION = '3.6.1';
 
   const GAMES = {
     kf2k2mp2: {

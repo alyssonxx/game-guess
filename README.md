@@ -1,3 +1,7 @@
+# Game Guess V19.11.2
+
+Correção do deploy Hobby do Vercel com dispatcher único para `/api/*` e inicialização automática do Samurai Shodown V Special, Marvel vs. Capcom e X-Men vs. Street Fighter.
+
 # Game Guess V19.11.1
 
 Versão atual: auditoria completa dos especiais do **KOF 2002 Magic Plus II** — DM, SDM/MAX e HSDM/MAX2 dos 44 personagens, com atalhos simplificados do hack somente quando confirmados.

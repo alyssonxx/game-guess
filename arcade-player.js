@@ -41,6 +41,9 @@
   };
 
   const game = GAMES[gameKey];
+  // Estes três jogos usam o player Arcade genérico e agora iniciam o emulador
+  // automaticamente ao abrir a tela. KOF e Neo Bomberman mantêm o fluxo atual.
+  const AUTO_START_GAMES = new Set(['samsh5spho', 'mvsc', 'xmvsfur1']);
   const profile = game ? PROFILES[game.profile] : null;
   const isKof = gameKey === 'kf2k2mp2';
   const MACRO_INPUT = { DODGE: -101, MAX: -102 };
@@ -436,7 +439,9 @@
     $('gameTitle').textContent = game.title;
     $('gameIcon').textContent = game.icon;
     $('gameBadge').textContent = `${game.icon} ${game.title.toUpperCase()} • ${online ? 'ONLINE X1' : `${localPlayers}P LOCAL`}`;
-    startButton.textContent = online ? '▶ CARREGAR PARTIDA ONLINE' : `▶ INICIAR ${localPlayers} PLAYER${localPlayers > 1 ? 'S' : ''}`;
+    startButton.textContent = AUTO_START_GAMES.has(gameKey)
+      ? 'CARREGANDO AUTOMATICAMENTE…'
+      : (online ? '▶ CARREGAR PARTIDA ONLINE' : `▶ INICIAR ${localPlayers} PLAYER${localPlayers > 1 ? 'S' : ''}`);
     const p1Text = profile.p1Text + (isKof ? ' • Q esquiva • E MAX' : '');
     const p2Text = profile.p2Text + (isKof ? ' • [ esquiva • ] MAX' : '');
     const cards = [`<div><b>🟡 PLAYER 1</b><small>${p1Text}</small></div>`];
@@ -1180,7 +1185,7 @@
       await saveReplayRecord({
         id, game:gameKey, title:game.title, online, role, room:online?room:'LOCAL', players:online?2:localPlayers,
         createdAt, startedAt, durationMs, size:videoBlob?.size||0, mimeType:videoBlob?.type||finalMime,
-        audio:replayAudio, version:'3.1.0', ejsVersion:EJS_VERSION, core:game.core, romSha256:game.sha256||'', meta,
+        audio:replayAudio, version:'3.2.0', ejsVersion:EJS_VERSION, core:game.core, romSha256:game.sha256||'', meta,
         blob:videoBlob&&videoBlob.size>1024?videoBlob:null, inputTraceBlob:input.traceBlob, inputStateBlob:input.stateBlob, inputReplay:input.traceMeta
       });
       post('arcade-replay-saved','Replay salvo neste dispositivo.',{state:'saved',replayId:id,size:videoBlob?.size||0,durationMs,room:online?room:'LOCAL',audio:replayAudio,inputReplay:Boolean(input.traceBlob),stateReplay:Boolean(input.stateBlob),inputEvents:input.traceMeta?.eventCount||0,role});
@@ -1306,7 +1311,7 @@
   }
 
   window.GG_ARCADE_INPUT_DIAG = () => ({
-    version: '3.1.0', inputEngine: '2.5.7-stable', online, role, room, rtcRoomName, started, directReady,
+    version: '3.2.0', inputEngine: '2.5.7-stable', online, role, room, rtcRoomName, started, directReady,
     pvpReady: online ? onlineInputReady() : true,
     player: online ? actualOnlinePlayer() + 1 : 1,
     held: [...held.entries()].map(([key, sources]) => ({ key, sources: [...sources] })),
@@ -1315,8 +1320,13 @@
   });
 
   setupUi(); bindKeyboard();
-  if (online) console.info('[GameGuess Arcade] papel do netplay', { role, expectedInputPort: onlineInputPort, expectedPlayer: onlineInputPort + 1, room, rtcRoomName, inputVersion: '2.5.7-stable', playerVersion: '3.1.0' });
+  if (online) console.info('[GameGuess Arcade] papel do netplay', { role, expectedInputPort: onlineInputPort, expectedPlayer: onlineInputPort + 1, room, rtcRoomName, inputVersion: '2.5.7-stable', playerVersion: '3.2.0' });
   startButton?.addEventListener('click', bootGame);
+  if (AUTO_START_GAMES.has(gameKey)) {
+    // O clique no card abre o iframe; não deve ser necessário clicar novamente
+    // no botão interno do player para buscar a ROM e iniciar o EmulatorJS.
+    requestAnimationFrame(() => bootGame());
+  }
   helpButton?.addEventListener('click', () => { showTopbar(0); renderHelp(); });
   customizeButton?.addEventListener('click', () => { showTopbar(0); renderCustomize('layout'); });
   topHotspot?.addEventListener('pointerdown', e => { e.preventDefault(); showTopbar(8000); }, { passive: false });
