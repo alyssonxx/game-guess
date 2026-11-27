@@ -16,8 +16,8 @@
     kf2k2mp2: { title: 'KOF 2002 Magic Plus II', icon: '🥊', system: 'Neo Geo', core: 'fbneo', url: '/roms/v178/kf2k2mp2.zip', size: 86694745, sha256: '2cb16b649819f8168701f01ddd4642dc3678283c112cd89e79103ed45f4a1a4d', profile: 'neo4', localId: 20020202 },
     neobombe: { title: 'Neo Bomberman', icon: '💣', system: 'Neo Geo', core: 'fbneo', url: '/roms/neogeo/neobombe.zip', size: 7431142, sha256: 'fdd57fb79b7ef80a3d2dcd0651303825c8846ff7593d9a896bfc76adc9c5f1f2', profile: 'neo4', localId: 19970501 },
     samsh5spho: { title: 'Samurai Shodown V Special', icon: '⚔️', system: 'Neo Geo', core: 'fbneo', url: '/roms/arcade/samsh5spho.zip', size: 83295234, sha256: 'f9e6f921db8d8806617a0e94af38425244d9edf89f526e011fcc0a6ed837f94a', profile: 'neo4', localId: 20040422 },
-    mvsc: { title: 'Marvel vs. Capcom', icon: '🦸', system: 'CPS-2', core: 'fbalpha2012_cps2', url: '/roms/arcade/mvsc.zip', size: 21493122, sha256: '58c1b7c015fe66f74cb286036ccd160d08572507f4fd72ee447817c06287cdb3', profile: 'cps6', localId: 19980123 },
-    xmvsfur1: { title: 'X-Men vs. Street Fighter', icon: '✖️', system: 'CPS-2', core: 'fbalpha2012_cps2', url: '/roms/arcade/xmvsfur1.zip', size: 18468916, sha256: '8fbef73f82697512b116d2928094cb11b0309aa5524264edc5d44269b2ea02ea', profile: 'cps6', localId: 19961004 }
+    mvsc: { title: 'Marvel vs. Capcom', icon: '🦸', system: 'CPS-2', core: 'fbneo', url: '/roms/arcade/mvsc.zip', size: 21493122, sha256: '58c1b7c015fe66f74cb286036ccd160d08572507f4fd72ee447817c06287cdb3', profile: 'cps6', localId: 19980123 },
+    xmvsfur1: { title: 'X-Men vs. Street Fighter', icon: '✖️', system: 'CPS-2', core: 'fbneo', url: '/roms/arcade/xmvsfur1.zip', size: 18468916, sha256: '8fbef73f82697512b116d2928094cb11b0309aa5524264edc5d44269b2ea02ea', profile: 'cps6', localId: 19961004 }
   };
 
   const INPUT = { SELECT: 2, START: 3, UP: 4, DOWN: 5, LEFT: 6, RIGHT: 7 };

@@ -20,11 +20,11 @@
       url: '/roms/arcade/samsh5spho.zip', size: 83295234
     },
     mvsc: {
-      title: 'Marvel vs. Capcom', icon: '🦸', system: 'CPS-2', core: 'fbalpha2012_cps2',
+      title: 'Marvel vs. Capcom', icon: '🦸', system: 'CPS-2', core: 'fbneo',
       url: '/roms/arcade/mvsc.zip', size: 21493122
     },
     xmvsfur1: {
-      title: 'X-Men vs. Street Fighter', icon: '✖️', system: 'CPS-2', core: 'fbalpha2012_cps2',
+      title: 'X-Men vs. Street Fighter', icon: '✖️', system: 'CPS-2', core: 'fbneo',
       url: '/roms/arcade/xmvsfur1.zip', size: 18468916
     }
   };

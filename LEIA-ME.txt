@@ -1,0 +1,18 @@
+CORREÇÃO DOS JOGOS CPS-2 — GAME GUESS
+
+Arquivos incluídos (substituir na raiz do projeto):
+- arcade-player.js: troca o núcleo de Marvel vs. Capcom e X-Men vs. Street Fighter para FBNeo no player principal.
+- arcade-x1.js: mantém a configuração/metadata consistente no Arcade X1.
+- arcade-replay-player.js: usa FBNeo como núcleo padrão desses jogos nos novos replays.
+
+Por que esta correção:
+A captura mostra o núcleo FB Alpha 2012 CPS-2 aberto no menu do RetroArch, sem carregar o conteúdo. O projeto usa esse núcleo antigo apenas nesses dois jogos; os jogos que já funcionam usam FBNeo. O EmulatorJS documenta FBNeo como um dos núcleos disponíveis para Arcade, junto com fbalpha2012_cps1 e fbalpha2012_cps2.
+
+Como aplicar:
+1. Faça backup dos três arquivos atuais.
+2. Copie os três arquivos deste pacote para a raiz do projeto, substituindo os existentes.
+3. Faça commit e push para a branch main.
+4. Na Vercel, aguarde o deploy e teste Marvel vs. Capcom e X-Men vs. Street Fighter em 1 Player Local.
+
+Observação:
+A alteração de núcleo é a correção de configuração indicada pela tela. O teste final de carregamento real precisa ser feito no deploy publicado, pois não foi possível executar o navegador da Vercel nesta sessão.
