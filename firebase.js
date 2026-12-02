@@ -12,7 +12,7 @@ import {
 } from 'https://www.gstatic.com/firebasejs/12.17.1/firebase-storage.js';
 
 const CONFIG = window.GAME_GUESS_FIREBASE_CONFIG || {};
-const APP_VERSION = '18.6.0';
+const APP_VERSION = '20.0.0';
 const PROTOCOL_VERSION = 13;
 const WAITING_TTL_MS = 30 * 60 * 1000;
 const PLAYING_TTL_MS = 4 * 60 * 60 * 1000;
@@ -301,7 +301,7 @@ function compactProfile(p={}){
     kofPlayed:num(p.kofPlayed), kofWins:num(p.kofWins), kofLosses:num(p.kofLosses), kofBestStreak:num(p.kofBestStreak), kofCurrentStreak:num(p.kofCurrentStreak), kofRating:Math.max(1000,Number(p.kofRating)||1000),
     arcadePlayed:Math.max(num(p.arcadePlayed),num(p.kofPlayed)), arcadeWins:Math.max(num(p.arcadeWins),num(p.kofWins)), arcadeLosses:Math.max(num(p.arcadeLosses),num(p.kofLosses)), arcadeBestStreak:Math.max(num(p.arcadeBestStreak),num(p.kofBestStreak)), arcadeCurrentStreak:num(p.arcadeCurrentStreak), arcadeRating:arcadeRating(Math.max(num(p.arcadeWins),num(p.kofWins)),Math.max(num(p.arcadeLosses),num(p.kofLosses))), arcadeGames:normalizeArcadeGames(p.arcadeGames), arcadeCompetitive:normalizeArcadeCompetitive(p.arcadeCompetitive), arcadeRewards:normalizeArcadeRewards(p.arcadeRewards),
     geoPlayed:num(p.geoPlayed), geoWins:num(p.geoWins), geoBestScore:num(p.geoBestScore), nickname:String(p.nickname||''), bio:String(p.bio||''), favoriteGame:String(p.favoriteGame||''), avatar:p.avatar&&typeof p.avatar==='object'?p.avatar:{}, avatarOwned:Array.isArray(p.avatarOwned)?p.avatarOwned.slice(0,1000):[], avatarSpent:num(p.avatarSpent),
-    rankedStats:normalizeRankedStats(p.rankedStats)
+    rankedStats:normalizeRankedStats(p.rankedStats), ggGlobalXP:num(p.ggGlobalXP), gameGuessPlayed:num(p.gameGuessPlayed), gameGuessWins:num(p.gameGuessWins), ggDailyBest:num(p.ggDailyBest), termoX1Wins:num(p.termoX1Wins), termoX1BestGuesses:num(p.termoX1BestGuesses)
   };
 }
 
@@ -322,7 +322,7 @@ function mergeProfiles(local={},remote={}){
     kofPlayed:Math.max(l.kofPlayed,r.kofPlayed),kofWins:Math.max(l.kofWins,r.kofWins),kofLosses:Math.max(l.kofLosses,r.kofLosses),kofBestStreak:Math.max(l.kofBestStreak,r.kofBestStreak),kofCurrentStreak:Math.max(l.kofCurrentStreak,r.kofCurrentStreak),kofRating:Math.max(l.kofRating,r.kofRating,1000),
     arcadePlayed:Math.max(l.arcadePlayed,r.arcadePlayed,l.kofPlayed,r.kofPlayed),arcadeWins:Math.max(l.arcadeWins,r.arcadeWins,l.kofWins,r.kofWins),arcadeLosses:Math.max(l.arcadeLosses,r.arcadeLosses,l.kofLosses,r.kofLosses),arcadeBestStreak:Math.max(l.arcadeBestStreak,r.arcadeBestStreak,l.kofBestStreak,r.kofBestStreak),arcadeCurrentStreak:Math.max(l.arcadeCurrentStreak,r.arcadeCurrentStreak),arcadeRating:arcadeRating(Math.max(l.arcadeWins,r.arcadeWins,l.kofWins,r.kofWins),Math.max(l.arcadeLosses,r.arcadeLosses,l.kofLosses,r.kofLosses)),arcadeGames:mergeArcadeGames(l.arcadeGames,r.arcadeGames),arcadeCompetitive:mergeArcadeCompetitive(l.arcadeCompetitive,r.arcadeCompetitive),arcadeRewards:mergeArcadeRewards(l.arcadeRewards,r.arcadeRewards),
     geoPlayed:Math.max(l.geoPlayed,r.geoPlayed),geoWins:Math.max(l.geoWins,r.geoWins),geoBestScore:Math.max(l.geoBestScore,r.geoBestScore),nickname:l.nickname||r.nickname,bio:l.bio||r.bio,favoriteGame:l.favoriteGame||r.favoriteGame,avatar:Object.keys(l.avatar||{}).length?l.avatar:r.avatar,avatarOwned:[...new Set([...(l.avatarOwned||[]),...(r.avatarOwned||[])])],avatarSpent:Math.max(l.avatarSpent,r.avatarSpent),
-    rankedStats:mergeRankedStats(l.rankedStats,r.rankedStats)
+    rankedStats:mergeRankedStats(l.rankedStats,r.rankedStats), ggGlobalXP:Math.max(l.ggGlobalXP,r.ggGlobalXP), gameGuessPlayed:Math.max(l.gameGuessPlayed,r.gameGuessPlayed), gameGuessWins:Math.max(l.gameGuessWins,r.gameGuessWins), ggDailyBest:Math.max(l.ggDailyBest,r.ggDailyBest), termoX1Wins:Math.max(l.termoX1Wins,r.termoX1Wins), termoX1BestGuesses:([l.termoX1BestGuesses,r.termoX1BestGuesses].filter(n=>n>0).sort((a,b)=>a-b)[0]||0)
   };
 }
 
@@ -1683,6 +1683,86 @@ async function acceptArcadeFriendChallenge(fromUid){if(!currentUser||!db)throw n
 async function declineArcadeFriendChallenge(fromUid){if(!currentUser||!db)return;await remove(ref(db,`gameInvites/${currentUser.uid}/${String(fromUid||'')}`));}
 async function getArcadeChallengeInbox(){if(!currentUser||!db)return[];const data=await getSocialData();return (data.invites||[]).filter(i=>['arcade-challenge','arcade-rematch'].includes(i.type)).map(i=>({...i,expired:Number(i.expiresAt||0)<=serverNow()}));}
 
+
+// ===== Party Room V1: salas casuais de 2 a 8 jogadores (sem RP/ranking) =====
+const PARTY_ROOM_PROTOCOL_VERSION=1;
+const PARTY_ROOM_TTL_MS=90*60*1000;
+function partyRoomCode(){const chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let out='';for(let i=0;i<6;i++)out+=chars[Math.floor(Math.random()*chars.length)];return out;}
+function partyPublicName(){const p=localProfile();return cleanName(p.nickname||currentUser?.displayName||currentUser?.email?.split('@')[0]||'Jogador');}
+async function createPartyRoom({game='guess'}={}){
+  if(!currentUser)throw new Error('Faça login para criar uma Party Room.');
+  if(!db||!configured)throw new Error('Configure o Firebase para usar salas online.');
+  if(!await waitFirebaseOnline())throw new Error('Firebase offline. Verifique sua conexão.');
+  game=['guess','drawing','termo'].includes(String(game))?String(game):'guess';
+  for(let attempt=0;attempt<10;attempt++){
+    const code=partyRoomCode(),rr=ref(db,`partyRooms/${code}`);
+    if((await get(rr)).exists())continue;
+    const now=serverNow();
+    const room={code,protocolVersion:PARTY_ROOM_PROTOCOL_VERSION,game,hostUid:currentUser.uid,status:'waiting',createdAt:now,updatedAt:now,expiresAt:now+PARTY_ROOM_TTL_MS,maxPlayers:8,players:{[currentUser.uid]:{uid:currentUser.uid,name:partyPublicName(),joinedAt:now,score:0}},round:{number:0,status:'waiting',startedAt:0,deadlineAt:0},guesses:{},drawings:{}};
+    await set(rr,room);
+    return code;
+  }
+  throw new Error('Não foi possível gerar um código de sala. Tente novamente.');
+}
+async function joinPartyRoom(code){
+  if(!currentUser)throw new Error('Faça login para entrar em uma Party Room.');
+  if(!db||!configured)throw new Error('Configure o Firebase para usar salas online.');
+  if(!await waitFirebaseOnline())throw new Error('Firebase offline. Verifique sua conexão.');
+  code=String(code||'').trim().toUpperCase();if(!/^[A-HJ-NP-Z2-9]{6}$/.test(code))throw new Error('Código inválido.');
+  const rr=ref(db,`partyRooms/${code}`),snap=await get(rr);if(!snap.exists())throw new Error('Party Room não encontrada.');
+  const room=snap.val();if(Number(room.protocolVersion)!==PARTY_ROOM_PROTOCOL_VERSION)throw new Error('Esta sala usa outra versão. Atualize a página.');
+  if(Number(room.expiresAt||0)<=serverNow())throw new Error('Esta sala expirou. Crie outra.');
+  if(room.status!=='waiting'&&!room.players?.[currentUser.uid])throw new Error('A partida já começou.');
+  if(!room.players?.[currentUser.uid]&&Object.keys(room.players||{}).length>=8)throw new Error('Esta sala já está cheia (8/8).');
+  if(!room.players?.[currentUser.uid])await set(ref(db,`partyRooms/${code}/players/${currentUser.uid}`),{uid:currentUser.uid,name:partyPublicName(),joinedAt:serverNow(),score:0});
+  return code;
+}
+function watchPartyRoom(code,cb){if(!db)return()=>{};return onValue(ref(db,`partyRooms/${String(code||'').toUpperCase()}`),s=>cb(s.val()),e=>cb(null,e));}
+async function setPartyRoomRound(code,round={}){
+  if(!currentUser||!db)throw new Error('Entre na sua conta para controlar a sala.');
+  code=String(code||'').toUpperCase();const rr=ref(db,`partyRooms/${code}`),room=(await get(rr)).val();
+  if(!room||room.hostUid!==currentUser.uid)throw new Error('Somente o criador da sala pode iniciar a rodada.');
+  const safeRound={number:Math.max(1,Math.min(99,Number(round.number)||1)),status:['waiting','playing','finished'].includes(round.status)?round.status:'playing',prompt:String(round.prompt||'').slice(0,120),hint:String(round.hint||'').slice(0,180),image:String(round.image||'').slice(0,700),startedAt:serverNow(),deadlineAt:serverNow()+Math.max(15000,Math.min(180000,Number(round.duration)||60000)),winnerUid:'',updatedAt:serverNow()};
+  const game=['guess','drawing','termo'].includes(String(round.game||room.game))?String(round.game||room.game):'guess';
+  await update(ref(db,`partyRooms/${code}`),{game,status:'playing',updatedAt:serverNow(),expiresAt:serverNow()+PARTY_ROOM_TTL_MS,round:safeRound,guesses:{},drawings:{}});
+  return safeRound;
+}
+async function submitPartyRoomGuess(code,textValue){
+  if(!currentUser||!db)throw new Error('Entre na sua conta para enviar uma resposta.');
+  code=String(code||'').toUpperCase();const rr=ref(db,`partyRooms/${code}`),room=(await get(rr)).val();
+  if(!room?.players?.[currentUser.uid])throw new Error('Você não está nesta sala.');
+  if(room.status!=='playing')throw new Error('Não há uma rodada ativa.');
+  const value=String(textValue||'').trim().slice(0,100);if(!value)throw new Error('Digite uma resposta.');
+  await set(ref(db,`partyRooms/${code}/guesses/${currentUser.uid}`),{uid:currentUser.uid,name:partyPublicName(),text:value,at:serverNow(),round:Number(room.round?.number||0)});
+}
+async function submitPartyRoomDrawing(code,strokes=[]){
+  if(!currentUser||!db)throw new Error('Entre na sua conta para desenhar na sala.');
+  code=String(code||'').toUpperCase();const room=(await get(ref(db,`partyRooms/${code}`))).val();
+  if(!room?.players?.[currentUser.uid])throw new Error('Você não está nesta sala.');
+  const safe=(Array.isArray(strokes)?strokes:[]).slice(-120).map(line=>({color:String(line?.color||'#111827').slice(0,16),size:Math.max(1,Math.min(18,Number(line?.size)||4)),points:(Array.isArray(line?.points)?line.points:[]).slice(0,80).map(p=>({x:Math.max(0,Math.min(1,Number(p?.x)||0)),y:Math.max(0,Math.min(1,Number(p?.y)||0))}))}));
+  await set(ref(db,`partyRooms/${code}/drawings/${currentUser.uid}`),{strokes:safe,updatedAt:serverNow()});
+}
+async function finishPartyRoomRound(code,{winnerUid='',answer=''}={}){
+  if(!currentUser||!db)throw new Error('Entre na sua conta para finalizar a rodada.');code=String(code||'').toUpperCase();
+  const rr=ref(db,`partyRooms/${code}`),room=(await get(rr)).val();if(!room||room.hostUid!==currentUser.uid)throw new Error('Somente o criador pode finalizar a rodada.');
+  const round={...(room.round||{}),status:'finished',winnerUid:String(winnerUid||''),revealedAnswer:String(answer||'').slice(0,100),finishedAt:serverNow()};
+  const patch={round,updatedAt:serverNow()};
+  if(winnerUid&&room.players?.[winnerUid])patch[`players/${winnerUid}/score`]=Math.max(0,Number(room.players[winnerUid].score||0))+100;
+  await update(rr,patch);return true;
+}
+async function updatePartyRoomPlayer(code,patch={}){
+  if(!currentUser||!db)return false;code=String(code||'').toUpperCase();
+  const room=(await get(ref(db,`partyRooms/${code}`))).val();if(!room?.players?.[currentUser.uid])return false;
+  const safe={};if(patch.score!==undefined)safe.score=Math.max(0,Math.min(999999,Number(patch.score)||0));if(patch.ready!==undefined)safe.ready=Boolean(patch.ready);
+  if(Object.keys(safe).length)await update(ref(db,`partyRooms/${code}/players/${currentUser.uid}`),safe);return true;
+}
+async function leavePartyRoom(code){
+  if(!currentUser||!db)return;code=String(code||'').toUpperCase();const rr=ref(db,`partyRooms/${code}`),room=(await get(rr)).val();if(!room?.players?.[currentUser.uid])return;
+  if(room.hostUid===currentUser.uid){await update(rr,{status:'finished',updatedAt:serverNow(),expiresAt:serverNow()+5*60*1000});}
+  else await remove(ref(db,`partyRooms/${code}/players/${currentUser.uid}`));
+}
+async function getPartyRoom(code){if(!db)return null;return (await get(ref(db,`partyRooms/${String(code||'').toUpperCase()}`))).val();}
+
 window.GameGuessRanked={record:recordRankedResult};
 window.GameGuessFirebase={
   configured, appVersion:APP_VERSION, protocolVersion:PROTOCOL_VERSION, sessionId:CLIENT_SESSION_ID,
@@ -1695,6 +1775,7 @@ window.GameGuessFirebase={
   arcadeTournamentProtocolVersion:ARCADE_TOURNAMENT_PROTOCOL_VERSION, createArcadeTournament, joinArcadeTournament, watchArcadeTournament, startArcadeTournament, linkArcadeTournamentFightRoom, recordArcadeTournamentFightResult, getArcadeTournamentHistory, getArcadeTournament:async code=>configured?(await get(arcadeTournamentRef(code))).val():null, listArcadePublicTournaments, listenToArcadeRanking, listenArcadeGameRanking,
   avatar3dVersion:ARCADE_AVATAR_VERSION, saveArcadeAvatar3D, getArcadeAvatar3D, watchArcadeAvatar3D, getArcadeIdentity, getArcadeSeasonHistory, getArcadeMatchHistory, getArcadeRivalries, getArcadeCompetitiveProfile, getCompetitiveMatch, getCompetitiveMatchHistory, getArcadeChallengeBoard, claimArcadeChallenge, archiveSeasonForCurrentUser,
   arcadeReplayCloudVersion:ARCADE_REPLAY_CLOUD_VERSION, replayCloudReady:()=>Boolean(storage), uploadArcadeReplay, listArcadeCloudReplays, getArcadeCloudReplay, resolveArcadeReplayAssets, setArcadeReplayVisibility, deleteArcadeCloudReplay,
+  partyRoomProtocolVersion:PARTY_ROOM_PROTOCOL_VERSION, createPartyRoom, joinPartyRoom, watchPartyRoom, setPartyRoomRound, submitPartyRoomGuess, submitPartyRoomDrawing, finishPartyRoomRound, updatePartyRoomPlayer, leavePartyRoom, getPartyRoom,
   geoProtocolVersion:GEO_PROTOCOL_VERSION, createGeoRoom, joinGeoRoom, watchGeoRoom, startGeoRoom, mutateGeoRoom, ensureGeoHost, leaveGeoRoom, attachGeoPresence, detachGeoPresence, cleanupExpiredGeoRoom, getGeoRoom:async code=>configured?(await get(ref(db,'geoRooms/'+String(code||'').toUpperCase()))).val():null,
   syncPublicProfile, searchPlayers, sendFriendRequest, respondFriendRequest, removeFriend, getSocialData, sendGameInvite, dismissGameInvite, watchSocialInbox, createArcadeFriendChallenge, acceptArcadeFriendChallenge, declineArcadeFriendChallenge, getArcadeChallengeInbox, listenToRanking
 };

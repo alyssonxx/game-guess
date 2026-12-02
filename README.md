@@ -1,3 +1,13 @@
+# Game Guess V20.0.0
+
+Atualização integrada das quatro fases: experiência inicial renovada, novos minijogos, Party Room para até 8 jogadores e progressão geral com XP, níveis, conquistas e cartões compartilháveis.
+
+Leia primeiro `LEIA-PRIMEIRO.txt`, `NOVOS-JOGOS-V20.md` e `DEPLOY.md`. A Party Room exige autenticação Firebase e as regras atualizadas de `database.rules.json`. Os resultados da Party Room são casuais e não concedem RP competitivo.
+
+Nenhuma ROM comercial adicional foi incluída. A lista de jogos Arcade existente foi preservada.
+
+---
+
 # Game Guess V19.11.2
 
 Correção do deploy Hobby do Vercel com dispatcher único para `/api/*` e inicialização automática do Samurai Shodown V Special, Marvel vs. Capcom e X-Men vs. Street Fighter.

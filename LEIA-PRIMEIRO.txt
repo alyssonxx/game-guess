@@ -1,6 +1,16 @@
-PATCH PILOTO CS 1.6 PARA GAME GUESS v19.11.1
+GAME GUESS V20.0.0
 
-Leia CS16-ORACLE-SETUP.md ANTES de ativar o card.
-Este ZIP contem apenas alterações e arquivos novos. NÃO inclui jogos/ROMs.
-Você precisa de uma máquina Oracle rodando e de um endereço HTTPS válido.
-O pacote NÃO garante que CS 1.6 funcione bem no ARM com QEMU.
+Esta é a atualização completa com as quatro fases:
+1. Consolidação da experiência e destaque para desafios.
+2. Adivinhe o Jogo, Desenho Relâmpago e Termo X1.
+3. Party Room para até 8 jogadores, com código, espectadores e rodadas sincronizadas.
+4. XP global, níveis, conquistas secretas, resultados compartilháveis e integração com o ecossistema competitivo existente.
+
+ANTES DE PUBLICAR:
+- Leia NOVOS-JOGOS-V20.md para conhecer funcionalidades e limitações.
+- Leia DEPLOY.md para publicar na Vercel e aplicar as regras do Firebase.
+- Preserve as variáveis de ambiente e a configuração Firebase que já pertencem ao seu projeto.
+- Publique o database.rules.json atualizado no Firebase Realtime Database.
+
+A Party Room exige login e conexão com Firebase. Ela é casual e não afeta RP do Arcade Ranked.
+Nenhuma ROM comercial adicional foi incluída.
