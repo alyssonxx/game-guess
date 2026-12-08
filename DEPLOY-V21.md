@@ -1,52 +1,48 @@
-# Game Guess V21.0.0 — publicação
+# Game Guess V21.1.0 — atualização visual das mesas
 
-## O que entrou nesta versão
+## O que mudou
 
-- **Paciência (Klondike):** jogo solo com compra de cartas, descarte, quatro fundações, movimentos entre colunas, desfazer, cronômetro e novo jogo.
-- **Blackjack Online:** salas privadas para 2 a 4 jogadores, dealer, cartas privadas por participante, ações em tempo real e pontuação casual. Não há apostas nem dinheiro real.
-- **Dominó Online:** salas privadas para 2 a 4 jogadores, conjunto duplo-seis, mãos privadas, compra do monte, encaixe à esquerda/direita, passagem e encerramento por batida ou bloqueio.
-- Correção na regra `fightRooms/$code/winnerUid`: salas KOF podem ser criadas com `winnerUid` vazio enquanto ainda não estão finalizadas.
-- Novas regras segregadas em `cardRooms`, `cardRoomSecrets` e `cardRoomPrivate`. O conteúdo secreto do baralho/mãos não fica no nó público da sala.
+- **Paciência:** corrigido o bloqueio que impedia o desenho das cartas. O JavaScript procurava `#ggSolBoard`, elemento que não existe; agora renderiza usando os elementos reais `#ggSolStock`, `#ggSolWaste`, `#ggSolFoundations` e `#ggSolTableau`.
+- Cartas de Paciência redesenhadas com face branca, naipes, valores, cartas de figuras, verso trabalhado, seleção e pilhas com espaçamento correto.
+- Mesa de Paciência com feltro verde, moldura de madeira, áreas identificadas para monte, descarte, fundações e colunas.
+- **Blackjack:** mesa oval de feltro, moldura, dealer, assentos com identificação dos jogadores, cartas com verso e face, área da mão do usuário e painel de ações.
+- **Dominó:** mesa de feltro com moldura de madeira, suporte de peças, assentos, sequência central e peças de marfim com pontos (em vez de números simples).
+- Ajustes responsivos para desktop e celular.
+- Cache-busting dos arquivos `classic-games.css` e `classic-games.js` para `v=21.1.0`.
 
-Os modos de cartas são casuais e não enviam resultados ao Arcade Ranked. O navegador do anfitrião processa as ações; ele precisa permanecer conectado durante a partida. Se ele fechar a mesa pelo botão de saída, a sala é encerrada. Se perder a conexão ou fechar a aba sem sair, as jogadas dos demais ficam pausadas até o anfitrião voltar; se ele não retornar, será necessário criar outra sala. Não use este modo para competições ranqueadas ou prêmios de valor.
+## O que permanece igual
 
-## Deploy no Vercel
+- Regras de Klondike, Blackjack e Dominó preservadas.
+- Salas online para até quatro jogadores continuam usando Firebase Realtime Database.
+- Dados privados de cartas e peças continuam em seus nós privados; não houve alteração nas regras de acesso do Firebase nesta atualização visual.
+- A correção de criação de salas KOF e as regras publicadas na V21.0.0 não foram modificadas.
+- O dispatcher único `api/[...path].js` permanece sem novas Serverless Functions.
 
-1. Faça backup da versão publicada.
-2. Substitua os arquivos do repositório pelos arquivos completos desta pasta.
-3. Preserve as variáveis de ambiente existentes, especialmente `IGDB_CLIENT_ID` e `IGDB_CLIENT_SECRET`.
-4. Faça commit e push para a branch ligada à Vercel.
-5. Aguarde o deploy concluir e abra o site em uma janela anônima ou limpe o cache.
+## Como publicar
 
-A estrutura continua usando o dispatcher único `api/[...path].js`; esta atualização não acrescenta novas Serverless Functions.
+1. Faça backup da versão atual.
+2. Substitua os arquivos do repositório pelo conteúdo completo deste ZIP.
+3. Faça commit e push para a branch conectada à Vercel.
+4. Aguarde o deploy e teste em janela anônima ou limpe o cache do navegador.
 
-## Publicar as regras do Firebase — obrigatório
+### Firebase
 
-O arquivo atualizado é `database.rules.json`.
+Esta V21.1.0 altera somente a apresentação e o renderizador dos jogos. O arquivo `database.rules.json` foi mantido igual ao da V21.0.0. **Não é necessário republicar as regras se as regras V21.0.0 já foram publicadas no Realtime Database.** Se você ainda não publicou as regras V21.0.0, publique o arquivo `database.rules.json` incluído no projeto.
 
-1. Abra o **Firebase Console** do mesmo projeto usado pelo Game Guess.
-2. Entre em **Realtime Database → Rules** (não é a seção Storage Rules).
-3. Abra o arquivo local `database.rules.json` desta V21.0.0.
-4. Copie o JSON inteiro e substitua o conteúdo atual da aba Rules.
-5. Clique em **Publish / Publicar**.
-6. Confirme que as regras publicadas incluem os nós `cardRooms`, `cardRoomSecrets` e `cardRoomPrivate`.
+## Testes executados
 
-A correção KOF é parte das regras de `fightRooms/$code/winnerUid`: uma sala nova pode iniciar com `winnerUid: ""` enquanto o estado não for `finished`. A validação anterior recusava esse valor vazio e impedia o `set()` inicial da sala. Se o arquivo novo não for publicado, o erro de permissão continuará na versão online mesmo que o código Vercel esteja atualizado.
+- `node --check classic-games.js`
+- `node --check app.js`
+- `node tests/classic-games-logic.cjs` — inclui teste de renderização do monte e das cartas abertas de Paciência.
+- `node tests/card-room-rules.cjs`
+- Validação JSON de `database.rules.json`.
+- Parse CSS de `classic-games.css` com `tinycss2`.
 
-## Testes estáticos incluídos
+Esses testes verificam sintaxe, regras de jogo e geração de HTML; não substituem teste visual em todos os navegadores nem uma partida multiplayer real com duas a quatro contas conectadas.
 
-Antes do pacote, foram executados `node --check` nos arquivos JavaScript, os testes existentes de GeoGuess, `tests/card-room-rules.cjs` e `tests/classic-games-logic.cjs`; o JSON das regras também foi validado. Isso não substitui o teste de integração com o seu projeto Firebase.
+## Teste manual recomendado
 
-## Teste recomendado após publicação
-
-Use duas, três e quatro contas autenticadas em navegadores ou dispositivos diferentes:
-
-- **KOF:** criar sala como HOST; confirmar que o código é gerado sem erro; entrar como GUEST; testar presença e início da luta.
-- **Blackjack:** criar mesa, entrar com outra conta, iniciar, comprar/parar, concluir a rodada e iniciar outra.
-- **Dominó:** criar mesa, entrar com outras contas; testar jogada para esquerda/direita, compra, passagem, batida e bloqueio.
-- **Paciência:** novo jogo, comprar/recolocar cartas, mover sequências, enviar Ás/Rei às fundações e desfazer.
-- **Regressão:** login, perfil, amigos, Party Room V20, rankings, torneios, KOF e jogos Arcade.
-
-## Observação técnica sobre as mesas online
-
-As salas usam o Realtime Database. Cada jogador só pode ler o próprio nó `cardRoomPrivate/$code/$uid`; o segredo usado pelo anfitrião fica em `cardRoomSecrets/$code`, acessível apenas ao anfitrião. O nó público `cardRooms/$code` contém presença/estado da mesa e as ações, não as mãos privadas. O navegador do anfitrião é responsável por validar e aplicar as jogadas; portanto, ele precisa permanecer online durante o jogo. As partidas não concedem RP.
+- **Paciência:** abrir o jogo, confirmar que as 28 cartas iniciais aparecem no tabuleiro, comprar cartas, reciclar o descarte, mover sequências e desfazer.
+- **Blackjack:** criar mesa com duas contas, iniciar rodada, confirmar as cartas privadas e testar comprar/parar.
+- **Dominó:** criar mesa com duas a quatro contas, confirmar que as peças aparecem com pontos, selecionar peça, encaixar nas pontas e testar compra/passagem.
+- Conferir a interface em desktop e celular.

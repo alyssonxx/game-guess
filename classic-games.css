@@ -50,3 +50,146 @@
 .gg-domino-message{padding:11px 13px;border-radius:12px;background:rgba(255,255,255,.045);font-weight:800;color:#c6d3e8}.gg-domino-hand-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;min-height:58px}.gg-domino-hand{padding:5px;border:1px solid rgba(255,255,255,.14);border-radius:10px;background:rgba(255,255,255,.045);cursor:pointer}.gg-domino-hand:disabled{opacity:.45;cursor:not-allowed}.gg-domino-hand.legal{border-color:rgba(105,235,180,.35)}.gg-domino-hand.selected{border:2px solid #73edb2;background:rgba(101,235,177,.12);transform:translateY(-3px)}
 @media(max-width:800px){.gg-card-lobby{grid-template-columns:1fr}.gg-card-lobby-grid{grid-template-columns:1fr}.gg-sol-top-row{grid-template-columns:66px 66px minmax(8px,1fr);gap:7px}.gg-sol-stack,.gg-sol-foundation{width:62px;height:88px}.gg-sol-founds{grid-column:1/-1;justify-content:flex-end;gap:7px}.gg-sol-founds .gg-sol-foundation{width:62px;height:88px}.gg-playing-card{width:62px;height:88px}.gg-sol-tableau{grid-template-columns:repeat(7,minmax(58px,1fr));gap:6px}.gg-sol-column{min-height:255px}.gg-sol-stacked-card{width:62px}.gg-sol-column .gg-playing-card{height:88px}.gg-card-screen{padding:14px 12px 110px}}
 @media(max-width:500px){.gg-sol-toolbar{align-items:flex-start}.gg-sol-toolbar>div{width:100%}.gg-sol-toolbar button{flex:1;padding:9px 7px;font-size:.72rem}.gg-bj-card{width:58px;height:82px}.gg-domino-tile{width:66px;height:38px}.gg-card-actions button{flex:1;min-width:0}.gg-card-room-controls button{flex:1;min-width:0}.gg-table-player{padding:9px}.gg-card-screen .gg-screen-head{align-items:flex-start}.gg-card-screen .gg-game-panel{padding:12px}}
+
+/* ================================================================
+   V21.1 — mesas físicas para Paciência, Blackjack e Dominó
+   ================================================================ */
+.gg-card-screen{--table-ink:#f5f2e8;--table-muted:#b7c5b4;color:var(--table-ink)}
+.gg-card-screen .gg-game-panel{border:1px solid rgba(255,255,255,.09);background:linear-gradient(145deg,#1d241f,#141a16);box-shadow:0 20px 55px rgba(0,0,0,.24);border-radius:22px}
+.gg-card-screen .gg-screen-head{margin-bottom:18px}
+.gg-card-screen .gg-screen-head h2{letter-spacing:-.04em}
+.gg-card-screen .gg-card-note{color:#aab6a6;opacity:1}
+
+/* Paciência — feltro, cartas físicas e pilhas reais */
+.gg-solitaire-panel{padding:clamp(14px,2vw,24px);overflow:visible;background:linear-gradient(145deg,#222a23,#171d18)!important}
+.gg-sol-toolbar{align-items:center;margin:0 0 16px;padding:0 2px 14px;border-bottom:1px solid rgba(255,255,255,.09)}
+.gg-sol-stats,.gg-sol-tool-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.gg-sol-stats .gg-game-chip{display:grid;gap:2px;padding:8px 13px;border:1px solid rgba(255,255,255,.09);background:#0d1711;border-radius:12px}
+.gg-sol-stats .gg-game-chip small{font-size:9px;letter-spacing:.13em;color:#91a392;font-weight:900}
+.gg-sol-stats .gg-game-chip b{font-size:12px;color:#e8f0e5}
+.gg-sol-tool-actions button{min-height:40px;padding:9px 13px;font-size:10px}
+.gg-sol-table-surface{position:relative;overflow-x:auto;overflow-y:hidden;padding:19px 17px 23px;border:9px solid #5a3925;border-radius:19px;background:radial-gradient(ellipse at 50% 30%,rgba(48,125,82,.34),transparent 58%),linear-gradient(135deg,#0f5135,#0b402b 56%,#0a3525);box-shadow:inset 0 0 0 2px rgba(224,185,116,.32),inset 0 0 42px rgba(0,0,0,.4),0 15px 30px rgba(0,0,0,.25)}
+.gg-sol-table-surface:before{content:"";position:absolute;inset:8px;border:1px solid rgba(226,199,145,.12);border-radius:8px;pointer-events:none}
+.gg-sol-top-row{position:relative;z-index:1;display:flex;align-items:flex-end;gap:13px;margin:0 0 22px;min-width:650px}
+.gg-sol-pile-group,.gg-sol-foundation-group{display:grid;gap:7px;align-content:start}
+.gg-sol-pile-caption{font-size:8px;letter-spacing:.18em;font-weight:900;color:rgba(238,246,230,.64);text-align:center}
+.gg-sol-stack,.gg-sol-foundation{width:78px;height:108px;position:relative;border:1px dashed rgba(238,246,230,.28);border-radius:9px;box-sizing:border-box;background:rgba(0,0,0,.12);overflow:visible}
+.gg-sol-founds{display:flex;gap:9px}
+.gg-sol-spacer{flex:1;min-width:10px}
+.gg-card-slot{width:100%;height:100%;display:flex;flex-direction:column;gap:3px;align-items:center;justify-content:center;color:rgba(255,255,255,.36);font-size:16px;font-weight:900}
+.gg-card-slot small{font-size:7px;letter-spacing:.08em;color:rgba(255,255,255,.38)}
+.gg-card-slot.foundation-slot{border-radius:8px}
+.gg-card-slot.foundation-slot.red{color:rgba(255,143,143,.56)}
+.gg-card-slot.foundation-slot.black{color:rgba(255,255,255,.48)}
+.gg-sol-tableau-heading{display:flex;justify-content:space-between;gap:12px;align-items:center;min-width:650px;margin:0 0 9px;color:rgba(240,247,234,.78);font-size:9px;font-weight:900;letter-spacing:.16em}
+.gg-sol-tableau-heading small{font-size:9px;letter-spacing:0;font-weight:600;color:rgba(240,247,234,.48)}
+.gg-sol-tableau{position:relative;z-index:1;display:grid;grid-template-columns:repeat(7,minmax(74px,1fr));gap:10px;align-items:start;overflow:visible;min-width:650px;min-height:300px;padding:2px 0 12px}
+.gg-sol-column{position:relative;min-height:292px;min-width:74px;border-radius:9px;background:rgba(0,0,0,.075);border:1px dashed rgba(255,255,255,.14);overflow:visible}
+.gg-sol-column.is-empty{background:rgba(0,0,0,.11)}
+.gg-sol-column>.gg-card-slot{position:absolute;inset:0}
+.gg-sol-column>.gg-card-slot b{font-family:Georgia,serif;font-size:28px}
+.gg-sol-stacked-card{position:absolute;left:0;width:100%;height:108px;overflow:visible}
+.gg-playing-card{appearance:none;-webkit-appearance:none;position:relative;display:block;width:78px;height:108px;min-width:78px;min-height:108px;padding:0;margin:0;border:1px solid #d8d9d4;border-radius:9px;background:linear-gradient(145deg,#fff 0%,#f7f7f3 65%,#e8e8e1 100%);color:#17201b;box-sizing:border-box;cursor:pointer;box-shadow:0 5px 12px rgba(0,0,0,.26),inset 0 0 0 1px rgba(255,255,255,.75);font-family:Georgia,'Times New Roman',serif;flex-shrink:0;overflow:hidden}
+.gg-playing-card.red{color:#c52d3b}.gg-playing-card.black{color:#18221e}
+.gg-playing-card:after{content:"";position:absolute;inset:3px;border:1px solid rgba(40,50,42,.065);border-radius:6px;pointer-events:none}
+.gg-playing-card .gg-card-corner{position:absolute;z-index:2;top:5px;left:7px;display:flex;flex-direction:column;align-items:center;gap:0;line-height:.95;font-weight:900;font-size:14px}
+.gg-playing-card .gg-card-corner i{font-style:normal;font-size:12px}
+.gg-playing-card .gg-card-corner.bottom{top:auto;left:auto;right:7px;bottom:5px;transform:rotate(180deg)}
+.gg-card-face-center{position:absolute;inset:20px 12px;display:grid;place-items:center}
+.gg-card-ace{font-size:47px;line-height:1;text-shadow:0 1px 0 rgba(0,0,0,.06)}
+.gg-card-pips{width:88%;height:88%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);align-items:center;justify-items:center}
+.gg-card-pips i{font-style:normal;font-size:17px;line-height:1}
+.gg-card-pips.ten{width:70%;height:86%;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(5,1fr)}
+.gg-card-pips.ten i{font-size:12px}
+.gg-card-court{width:48px;height:62px;display:flex;align-items:center;justify-content:center;flex-direction:column;border:1px solid currentColor;border-radius:6px;background:linear-gradient(145deg,rgba(231,203,157,.3),rgba(255,255,255,.2));box-shadow:inset 0 0 0 3px rgba(0,0,0,.035)}
+.gg-card-court b{font-size:19px;line-height:1}.gg-card-court i{font-style:normal;font-size:30px;line-height:1}.gg-card-court small{font-size:10px;line-height:1}
+.gg-playing-card.back{border:3px solid #eee6d5;background:linear-gradient(135deg,#173b2d,#0d281e);color:#f4e7c9;box-shadow:0 5px 12px rgba(0,0,0,.3),inset 0 0 0 1px #9bbda0;cursor:pointer}
+.gg-card-back-pattern{position:absolute;inset:5px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;border:1px solid rgba(232,217,181,.7);border-radius:4px;background:repeating-linear-gradient(45deg,rgba(227,222,190,.11) 0 2px,transparent 2px 6px),repeating-linear-gradient(-45deg,rgba(227,222,190,.08) 0 2px,transparent 2px 6px);font-family:var(--font-ui,Arial,sans-serif);font-size:8px;letter-spacing:.22em;font-weight:900;color:#e8d9b4}
+.gg-card-back-pattern b{font-family:Georgia,serif;font-size:30px;color:#e8d9b4;line-height:1}
+.gg-card-back-pattern i{font-style:normal}
+.gg-playing-card.empty{display:grid;place-items:center;background:rgba(0,0,0,.13);border:1px dashed rgba(255,255,255,.28);color:#e5d9b7;font-family:Arial,sans-serif;font-size:30px;box-shadow:none}
+.gg-playing-card.selected{outline:3px solid #d8ef9c;outline-offset:2px;transform:translateY(-5px);z-index:20;box-shadow:0 9px 18px rgba(0,0,0,.34)}
+.gg-sol-stacked-card .gg-playing-card{width:100%;height:108px}
+.gg-sol-stacked-card.is-back .gg-playing-card{box-shadow:0 3px 7px rgba(0,0,0,.19)}
+.gg-sol-stacked-card .gg-playing-card:disabled{opacity:1;cursor:default}
+.gg-sol-column .gg-playing-card.selected{transform:translateY(-4px)}
+.gg-sol-bottom-bar{display:grid;gap:5px;margin-top:14px}
+.gg-sol-bottom-bar .gg-feedback{padding:10px 13px;border:1px solid rgba(164,216,158,.17);border-radius:12px;background:rgba(86,151,105,.08);color:#dcebd6;font-size:12px}
+.gg-sol-bottom-bar .gg-card-note{margin:0 2px;font-size:10px}
+
+/* Blackjack — mesa oval verde, dealer, assentos e cartas com relevo */
+.gg-bj-board{display:grid;gap:15px}
+.gg-bj-table-shell{position:relative;overflow:hidden;padding:22px clamp(14px,3vw,34px) 18px;border:13px solid #56351f;border-radius:48% / 13%;background:radial-gradient(ellipse at 50% 36%,#1b7750 0%,#10563b 48%,#083b2a 100%);box-shadow:inset 0 0 0 2px rgba(222,184,119,.45),inset 0 0 40px rgba(0,0,0,.48),0 15px 30px rgba(0,0,0,.22)}
+.gg-bj-table-shell:before{content:"";position:absolute;inset:9px;border:1px solid rgba(229,206,156,.22);border-radius:48% / 13%;pointer-events:none}
+.gg-bj-table-brand{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 auto 17px;color:#d8c99e;text-align:center}
+.gg-bj-table-brand>span{font-size:9px;font-weight:900;letter-spacing:.25em;opacity:.78}.gg-bj-table-brand>b{font-family:Georgia,serif;font-size:clamp(18px,3vw,25px);letter-spacing:.15em;color:#f3e4bb;text-shadow:0 2px 5px #0008}.gg-bj-table-brand>small{font-size:8px;letter-spacing:.14em;color:#c3d4bd}
+.gg-bj-seats{position:relative;z-index:1;display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:0 auto 17px;max-width:850px}
+.gg-bj-seat{display:flex;align-items:center;gap:8px;min-width:145px;padding:8px 11px;border:1px solid rgba(235,222,184,.18);border-radius:14px;background:rgba(3,29,20,.48);box-shadow:0 4px 10px rgba(0,0,0,.13);color:#eaf0dc}
+.gg-bj-seat.is-you{border-color:rgba(211,232,153,.62);background:rgba(44,79,43,.64)}
+.gg-bj-seat.is-turn{box-shadow:0 0 0 2px rgba(227,242,167,.4),0 0 22px rgba(216,240,161,.16)}
+.gg-bj-seat-avatar{width:31px;height:31px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#e2ca92,#a78b53);color:#2b2115;font-weight:1000;font-size:10px;flex-shrink:0}
+.gg-bj-seat-copy{display:grid;gap:1px;min-width:0;flex:1}.gg-bj-seat-copy b{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.gg-bj-seat-copy small{font-size:9px;color:#b9cbb5;text-transform:capitalize}
+.gg-bj-seat-score{display:grid;text-align:right;gap:0}.gg-bj-seat-score b{font-size:13px;color:#f0dca7}.gg-bj-seat-score small{font-size:8px;color:#b9cbb5}
+.gg-bj-dealer-zone{position:relative;z-index:1;display:grid;justify-items:center;gap:8px;padding:12px 10px 16px;border-top:1px solid rgba(228,214,174,.17);border-bottom:1px solid rgba(228,214,174,.17)}
+.gg-bj-dealer-plaque{display:flex;align-items:center;gap:9px;padding:6px 15px;border:1px solid rgba(224,203,151,.26);border-radius:50px;background:rgba(2,30,20,.42);color:#f1e5c7}
+.gg-bj-dealer-icon{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#d8c28e,#a48a53);color:#302414;font-size:17px}
+.gg-bj-dealer-plaque>span:last-child{display:grid;gap:0}.gg-bj-dealer-plaque b{font-size:10px;letter-spacing:.17em}.gg-bj-dealer-plaque small{font-size:9px;color:#c4d1b8}
+.gg-bj-cards{display:flex;justify-content:center;align-items:center;gap:9px;flex-wrap:wrap;min-height:112px;margin:0}
+.gg-bj-card{position:relative;display:grid;place-items:center;width:74px;height:104px;border:1px solid #e2dfd6;border-radius:9px;background:linear-gradient(145deg,#fff 0%,#f9f8f3 72%,#e7e5dc 100%);color:#202720;box-shadow:0 7px 14px rgba(0,0,0,.32),inset 0 0 0 1px rgba(255,255,255,.65);font-family:Georgia,'Times New Roman',serif;flex-shrink:0;overflow:hidden;transform:rotate(var(--tilt,0deg))}
+.gg-bj-card.red{color:#c82d3c}.gg-bj-card.black{color:#1c2922}
+.gg-bj-card strong{font-size:37px;line-height:1}
+.gg-bj-corner{position:absolute;top:6px;left:7px;display:flex;flex-direction:column;align-items:center;gap:0;line-height:.95}.gg-bj-corner b{font-size:14px}.gg-bj-corner i{font-style:normal;font-size:12px}.gg-bj-corner.bottom{top:auto;left:auto;right:7px;bottom:6px;transform:rotate(180deg)}
+.gg-bj-card.back{border:3px solid #efe4ca;background:linear-gradient(135deg,#173d2f,#0b2b20);color:#e9d8ad;box-shadow:0 7px 14px rgba(0,0,0,.32),inset 0 0 0 1px #a6bca2}
+.gg-bj-back-mark{position:absolute;inset:5px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;border:1px solid rgba(235,218,174,.6);border-radius:4px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.1) 0 2px,transparent 2px 7px);font:900 8px var(--font-ui,Arial,sans-serif);letter-spacing:.22em}.gg-bj-back-mark span{font:normal 28px Georgia,serif;color:#e9d8ad}
+.gg-bj-card.empty-card{width:150px;border:1px dashed rgba(255,255,255,.32);background:rgba(0,0,0,.12);color:#d4dfca;font:700 10px var(--font-ui,Arial,sans-serif);box-shadow:none}
+.gg-bj-table-message{position:relative;z-index:1;display:flex;justify-content:center;align-items:center;gap:8px;padding:12px 10px;color:#f1e8cc;text-align:center;font-size:11px;font-weight:700}
+.gg-bj-led,.gg-bj-turn-light{width:7px;height:7px;border-radius:50%;background:#a0ac8e;box-shadow:0 0 0 4px rgba(160,172,142,.12);flex-shrink:0}.gg-bj-turn-light.active,.gg-bj-led{background:#d7ed91;box-shadow:0 0 0 4px rgba(215,237,145,.13),0 0 12px #d7ed91}
+.gg-bj-your-zone{position:relative;z-index:1;display:grid;justify-items:center;gap:8px;padding:13px 10px 4px}
+.gg-bj-your-label{width:min(100%,440px);display:flex;justify-content:space-between;align-items:center;gap:12px;color:#f2e7c9;font-size:9px;font-weight:900;letter-spacing:.15em}.gg-bj-your-label i{font-style:normal;color:#efc3a6;font-size:13px}.gg-bj-your-label>b{color:#e6d5a7}
+.gg-bj-your-zone .your-cards{min-height:111px}.gg-bj-your-status{min-height:15px;color:#e0d3a9;font-size:10px;font-weight:800;text-transform:capitalize}
+.gg-bj-table-footer{position:relative;z-index:1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:12px;padding-top:10px;border-top:1px solid rgba(228,214,174,.14);color:rgba(232,230,205,.66);font-size:8px;letter-spacing:.07em}
+.gg-bj-control-dock{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:13px 15px;border:1px solid rgba(255,255,255,.09);border-radius:16px;background:linear-gradient(145deg,#202922,#151c17)}
+.gg-bj-round-result{display:flex;align-items:center;gap:9px;color:#dce8d6;font-size:12px;font-weight:800}.gg-bj-control-dock .gg-card-actions{margin:0}.gg-bj-control-dock .gg-card-actions button{min-width:155px}.gg-bj-hit span{font-size:18px;line-height:0;vertical-align:-1px;margin-right:5px}.gg-bj-stand{background:#ffffff09!important}
+
+/* Dominó — mesa de madeira, feltro, peças de marfim e pontos */
+.gg-domino-board{display:grid;gap:14px}
+.gg-domino-header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:3px 2px}
+.gg-domino-overline{font-size:8px;letter-spacing:.2em;color:#a9b7a5;font-weight:900}.gg-domino-header h3{margin:3px 0 0;font-size:22px;letter-spacing:.11em;color:#f0e9d8}.gg-domino-header h3 small{font-size:9px;letter-spacing:.2em;color:#a9b7a5;margin-left:5px}
+.gg-domino-table-meta{display:flex;gap:8px;flex-wrap:wrap}.gg-domino-table-meta span{padding:7px 10px;border:1px solid rgba(255,255,255,.1);border-radius:9px;background:rgba(255,255,255,.04);font-size:8px;font-weight:900;letter-spacing:.1em;color:#bdcbb8}
+.gg-domino-felt{position:relative;overflow:hidden;padding:18px;border:11px solid #603d25;border-radius:22px;background:radial-gradient(ellipse at 50% 42%,#237452 0%,#155d3d 53%,#0b3b2a 100%);box-shadow:inset 0 0 0 2px rgba(225,187,122,.35),inset 0 0 35px rgba(0,0,0,.45),0 14px 28px rgba(0,0,0,.22)}
+.gg-domino-felt:before{content:"";position:absolute;inset:8px;border:1px solid rgba(230,204,153,.2);border-radius:12px;pointer-events:none}
+.gg-domino-seats{position:relative;z-index:1;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:0 auto 15px}
+.gg-domino-player{display:flex;align-items:center;gap:8px;min-width:140px;padding:8px 10px;border:1px solid rgba(230,219,186,.18);border-radius:12px;background:rgba(2,29,20,.48);color:#e8efdd}.gg-domino-player.is-you{border-color:rgba(215,237,160,.57);background:rgba(50,86,47,.65)}.gg-domino-player.active{box-shadow:0 0 0 2px rgba(220,239,157,.35),0 0 20px rgba(220,239,157,.1)}
+.gg-domino-avatar{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#dec58e,#9e814b);color:#2c2416;font-size:9px;font-weight:1000;flex-shrink:0}.gg-domino-player-copy{display:grid;gap:1px;min-width:0;flex:1}.gg-domino-player-copy b{font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.gg-domino-player-copy small{font-size:8px;color:#bbceb6}.gg-domino-player strong{font-size:11px;color:#f1dca7;white-space:nowrap}.gg-domino-player strong small{font-size:8px;color:#bed0b9;font-weight:600}
+.gg-domino-playfield{position:relative;z-index:1;padding:13px 12px 16px;border:1px solid rgba(233,218,183,.2);border-radius:15px;background:rgba(2,35,24,.28);box-shadow:inset 0 3px 20px rgba(0,0,0,.13)}
+.gg-domino-board-caption{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 9px;color:#c3d1bc;font-size:8px;font-weight:900;letter-spacing:.13em}
+.gg-domino-chain{display:flex;align-items:center;gap:6px;min-height:96px;padding:11px 4px;overflow-x:auto;overflow-y:hidden;border-radius:10px;background:rgba(0,0,0,.1);scrollbar-color:#b99b68 rgba(0,0,0,.12);scroll-snap-type:x proximity}
+.gg-domino-endcap{display:grid;place-items:center;min-width:26px;height:44px;border:1px solid rgba(231,207,158,.27);border-radius:8px;background:rgba(4,25,18,.38);color:#e2d3a9;font-family:Georgia,serif;font-size:18px;font-weight:900;flex-shrink:0}.gg-domino-endcap.left{margin-right:3px}.gg-domino-endcap.right{margin-left:3px}
+.gg-domino-empty{margin:auto;color:#bed0ba;font-size:11px;font-style:italic}
+.gg-domino-tile{position:relative;display:inline-flex;align-items:center;justify-content:center;width:82px;height:44px;gap:0;padding:3px;border:1px solid #b8ac91;border-radius:7px;background:linear-gradient(145deg,#fffdf4 0%,#eee7d5 54%,#d8d0bb 100%);box-shadow:0 4px 8px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.9);box-sizing:border-box;flex-shrink:0;scroll-snap-align:center}
+.gg-domino-half{position:relative;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);align-items:center;justify-items:center;width:50%;height:100%;padding:3px;box-sizing:border-box}
+.gg-domino-pip{width:5px;height:5px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#465047,#101a14 70%);box-shadow:0 1px 1px rgba(0,0,0,.3)}
+.gg-domino-divider{width:1px;height:85%;background:linear-gradient(180deg,transparent,#8b806a 18% 82%,transparent);box-shadow:1px 0 rgba(255,255,255,.7);flex-shrink:0}
+.gg-domino-tile.is-double{background:linear-gradient(145deg,#fffef8,#e6ddc8)}
+.gg-domino-table-message{position:relative;z-index:1;display:flex;justify-content:center;align-items:center;gap:8px;margin-top:13px;padding:9px 12px;border:1px solid rgba(232,216,177,.15);border-radius:10px;background:rgba(1,29,20,.35);color:#eee5c9;text-align:center;font-size:10px;font-weight:800}.gg-domino-led{width:7px;height:7px;border-radius:50%;background:#d9ec9b;box-shadow:0 0 10px #d9ec9b;flex-shrink:0}
+.gg-domino-rack{padding:14px 15px;border:1px solid rgba(255,255,255,.1);border-radius:16px;background:linear-gradient(145deg,#272e28,#171e19)}
+.gg-domino-rack-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}.gg-domino-rack-head>div{display:flex;align-items:center;gap:9px}.gg-domino-rack-head span{font-size:9px;font-weight:900;letter-spacing:.17em;color:#a9b8a5}.gg-domino-rack-head b{font-size:10px;color:#e5d5ad}.gg-domino-rack-head small{font-size:9px;color:#aebbaa}
+.gg-domino-hand-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;min-height:58px;padding:12px;border:1px solid rgba(255,255,255,.08);border-radius:12px;background:rgba(0,0,0,.16)}
+.gg-domino-hand{display:inline-flex;align-items:center;justify-content:center;padding:4px;border:1px solid transparent;border-radius:9px;background:transparent;cursor:pointer;transition:transform .16s,border-color .16s,background .16s}.gg-domino-hand .gg-domino-tile{width:78px;height:43px}.gg-domino-hand:disabled{opacity:.53;cursor:not-allowed}.gg-domino-hand.legal{border-color:rgba(164,222,157,.25);background:rgba(145,209,141,.05)}.gg-domino-hand.selected{border:2px solid #d8ed9e;background:rgba(145,209,141,.12);transform:translateY(-6px);box-shadow:0 8px 15px rgba(0,0,0,.2)}
+.gg-domino-hint{margin:0 0 8px;color:#b8c7b4;font-size:10px}.gg-domino-actions{display:grid;gap:3px}.gg-domino-actions .gg-card-actions{margin-top:8px}.gg-domino-actions .gg-card-actions button{min-width:155px}
+
+@media(max-width:760px){
+  .gg-solitaire-panel{padding:12px}.gg-sol-toolbar{align-items:flex-start}.gg-sol-stats{width:100%}.gg-sol-tool-actions{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.gg-sol-tool-actions button{padding:9px 5px;font-size:9px}
+  .gg-sol-table-surface{padding:14px 12px 18px;border-width:7px;border-radius:14px}
+  .gg-bj-table-shell{padding:17px 12px 14px;border-width:8px;border-radius:25px}.gg-bj-table-shell:before{border-radius:16px}.gg-bj-table-brand{margin-bottom:12px}.gg-bj-seats{gap:6px}.gg-bj-seat{min-width:min(145px,calc(50% - 4px));flex:1;padding:7px}.gg-bj-card{width:65px;height:92px}.gg-bj-cards{min-height:98px;gap:7px}.gg-bj-control-dock{align-items:stretch}.gg-bj-round-result{width:100%}.gg-bj-control-dock .gg-card-actions{width:100%;display:grid;grid-template-columns:1fr 1fr}.gg-bj-control-dock .gg-card-actions button{min-width:0}
+  .gg-domino-felt{padding:12px 10px;border-width:7px;border-radius:15px}.gg-domino-player{min-width:calc(50% - 5px);flex:1}.gg-domino-chain{justify-content:flex-start}.gg-domino-tile{width:72px;height:40px}.gg-domino-hand-row{gap:4px;padding:7px}.gg-domino-hand{padding:3px}.gg-domino-hand .gg-domino-tile{width:68px;height:38px}.gg-domino-actions .gg-card-actions{display:grid;grid-template-columns:1fr 1fr}.gg-domino-actions .gg-card-actions button{min-width:0;padding:10px 6px;font-size:9px}
+}
+@media(max-width:430px){
+  .gg-bj-seat{min-width:100%;}.gg-bj-card{width:59px;height:84px}.gg-bj-card strong{font-size:30px}.gg-bj-table-footer{font-size:7px}.gg-domino-header h3{font-size:18px}.gg-domino-table-meta span{font-size:7px;padding:6px 7px}.gg-domino-player{min-width:100%}
+}
+/* Fine tuning after legacy selectors loaded from V21.0.0 */
+.gg-playing-card .gg-card-corner b{font-size:14px;line-height:1;font-weight:900}
+.gg-playing-card .gg-card-corner i{font-size:12px;line-height:1}
+.gg-sol-stacked-card .gg-playing-card{min-width:0}
+.gg-domino-tile .gg-domino-pip{display:block;flex:none;width:5px;height:5px;min-width:5px;min-height:5px;padding:0;border:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#465047,#101a14 70%);color:transparent;font-size:0;font-style:normal;box-shadow:0 1px 1px rgba(0,0,0,.3)}
+@media(max-width:760px){.gg-domino-tile .gg-domino-pip{width:4px;height:4px;min-width:4px;min-height:4px}}

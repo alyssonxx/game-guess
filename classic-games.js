@@ -51,19 +51,59 @@
   }
   function updateSolClock(){const el=$('ggSolTime');if(el&&solStarted){const s=Math.floor((Date.now()-solStarted)/1000);el.textContent=`${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;}}
   function solWin(){return Object.values(sol.foundations).reduce((n,p)=>n+p.length,0)===52;}
+  function cardBackHTML(){
+    return '<span class="gg-card-back-pattern"><i>GG</i><b>✦</b><i>GG</i></span>';
+  }
+  function solitairePips(rank,suit){
+    const positions={
+      '2':[3,7],'3':[3,5,7],'4':[1,3,7,9],'5':[1,3,5,7,9],
+      '6':[1,3,4,6,7,9],'7':[1,3,4,5,6,7,9],
+      '8':[1,2,3,4,6,7,8,9],'9':[1,2,3,4,5,6,7,8,9]
+    };
+    if(rank==='A')return `<span class="gg-card-ace">${esc(suit)}</span>`;
+    if(['J','Q','K'].includes(rank)){
+      const portrait=rank==='J'?'♞':rank==='Q'?'♛':'♚';
+      return `<span class="gg-card-court"><b>${esc(rank)}</b><i>${portrait}</i><small>${esc(suit)}</small></span>`;
+    }
+    if(rank==='10')return `<span class="gg-card-pips ten">${Array.from({length:10},()=>`<i>${esc(suit)}</i>`).join('')}</span>`;
+    return `<span class="gg-card-pips">${(positions[rank]||[5]).map(pos=>`<i style="grid-area:${Math.ceil(pos/3)}/${(pos-1)%3+1}">${esc(suit)}</i>`).join('')}</span>`;
+  }
   function solCardHTML(card,opts={}){
     const hidden=!card.faceUp;
-    return `<button type="button" class="gg-playing-card ${hidden?'back':'face'} ${card.color||''} ${opts.selected?'selected':''}" data-sol-card="${esc(card.id)}" data-sol-source="${esc(opts.source||'')}" data-sol-index="${Number(opts.index||0)}" aria-label="${hidden?'Carta fechada':esc(card.rank+' de '+card.suit)}" ${hidden?'disabled':''}>${hidden?'<span class="gg-card-back-pattern">GG</span>':`<span class="gg-card-corner">${esc(card.rank)}<i>${esc(card.suit)}</i></span><b>${esc(card.suit)}</b><span class="gg-card-corner bottom">${esc(card.rank)}<i>${esc(card.suit)}</i></span>`}</button>`;
+    const source=esc(opts.source||'');
+    const common=`data-sol-card="${esc(card.id)}" data-sol-source="${source}" data-sol-index="${Number(opts.index||0)}" aria-label="${hidden?'Carta fechada':esc(card.rank+' de '+card.suit)}"`;
+    if(hidden)return `<button type="button" class="gg-playing-card back ${opts.selected?'selected':''}" ${common} disabled>${cardBackHTML()}</button>`;
+    return `<button type="button" class="gg-playing-card face ${card.color||''} ${opts.selected?'selected':''}" ${common}>
+      <span class="gg-card-corner top"><b>${esc(card.rank)}</b><i>${esc(card.suit)}</i></span>
+      <span class="gg-card-face-center">${solitairePips(card.rank,card.suit)}</span>
+      <span class="gg-card-corner bottom"><b>${esc(card.rank)}</b><i>${esc(card.suit)}</i></span>
+    </button>`;
   }
   function renderSolitaire(){
-    if(!sol||!$('ggSolBoard'))return;
-    $('ggSolMoves').textContent=`${solMoves} movimentos`;
-    $('ggSolStock').innerHTML=sol.stock.length?`<button class="gg-playing-card back" id="ggSolDraw" aria-label="Comprar carta"><span class="gg-card-back-pattern">GG</span></button>`:`<button class="gg-playing-card empty" id="ggSolRecycle" aria-label="Recolocar descarte">↻</button>`;
-    const waste=sol.waste.at(-1);$('ggSolWaste').innerHTML=waste?solCardHTML(waste,{source:'waste',index:sol.waste.length-1,selected:solSelected?.source==='waste'}):'<div class="gg-card-slot">Descarte</div>';
-    $('ggSolFoundations').innerHTML=SUITS.map(s=>{const pile=sol.foundations[s],top=pile.at(-1);return `<div class="gg-sol-foundation" data-sol-foundation="${esc(s)}">${top?solCardHTML(top,{source:'foundation:'+s,index:pile.length-1,selected:solSelected?.source==='foundation:'+s}):`<div class="gg-card-slot">${s}</div>`}</div>`;}).join('');
-    $('ggSolTableau').innerHTML=sol.tableau.map((pile,i)=>`<div class="gg-sol-column" data-sol-pile="${i}">${pile.length?pile.map((c,j)=>`<div class="gg-sol-stacked-card" style="top:${j*25}px">${solCardHTML(c,{source:'tableau:'+i,index:j,selected:solSelected?.source==='tableau:'+i&&j>=solSelected.index})}</div>`).join(''):'<div class="gg-card-slot king-slot">K</div>'}</div>`).join('');
-    $('ggSolStatus').textContent=solWin()?'🏆 Vitória! Você organizou as 52 cartas.':solSelected?'Carta selecionada. Escolha uma coluna ou fundação.':'Selecione uma carta aberta para movê-la.';
-    $('ggSolUndo').disabled=!solHistory.length;
+    // O antigo código verificava um ID inexistente (#ggSolBoard). O tabuleiro real é #ggSolTableau.
+    const stockEl=$('ggSolStock'),wasteEl=$('ggSolWaste'),foundationsEl=$('ggSolFoundations'),tableauEl=$('ggSolTableau');
+    if(!sol||!stockEl||!wasteEl||!foundationsEl||!tableauEl)return;
+    const movesEl=$('ggSolMoves'),statusEl=$('ggSolStatus'),undoEl=$('ggSolUndo');
+    if(movesEl)movesEl.textContent=`${solMoves} movimentos`;
+    stockEl.innerHTML=sol.stock.length?`<button type="button" class="gg-playing-card back" id="ggSolDraw" aria-label="Comprar carta">${cardBackHTML()}</button>`:`<button type="button" class="gg-playing-card empty" id="ggSolRecycle" aria-label="Recolocar descarte"><span>↻</span></button>`;
+    const waste=sol.waste.at(-1);
+    wasteEl.innerHTML=waste?solCardHTML(waste,{source:'waste',index:sol.waste.length-1,selected:solSelected?.source==='waste'}):'<div class="gg-card-slot"><b>◇</b><small>Descarte</small></div>';
+    foundationsEl.innerHTML=SUITS.map(s=>{
+      const pile=sol.foundations[s],top=pile.at(-1);
+      return `<div class="gg-sol-foundation" data-sol-foundation="${esc(s)}" aria-label="Fundação ${esc(s)}">${top?solCardHTML(top,{source:'foundation:'+s,index:pile.length-1,selected:solSelected?.source==='foundation:'+s}):`<div class="gg-card-slot foundation-slot ${cardColor(s)}"><b>${s}</b><small>ÁS → REI</small></div>`}</div>`;
+    }).join('');
+    tableauEl.innerHTML=sol.tableau.map((pile,i)=>{
+      let y=0;
+      const cards=pile.map((c,j)=>{
+        const top=y;
+        y+=c.faceUp?29:20;
+        return `<div class="gg-sol-stacked-card ${c.faceUp?'is-face':'is-back'}" style="top:${top}px;z-index:${j+1}">${solCardHTML(c,{source:'tableau:'+i,index:j,selected:solSelected?.source==='tableau:'+i&&j>=solSelected.index})}</div>`;
+      }).join('');
+      const height=Math.max(292,y+108);
+      return `<div class="gg-sol-column ${pile.length?'has-cards':'is-empty'}" data-sol-pile="${i}" style="min-height:${height}px" aria-label="Coluna ${i+1}">${pile.length?cards:'<div class="gg-card-slot king-slot"><b>K</b><small>REI</small></div>'}</div>`;
+    }).join('');
+    if(statusEl)statusEl.textContent=solWin()?'🏆 Vitória! Você organizou as 52 cartas.':solSelected?'Carta selecionada. Escolha uma coluna ou fundação.':'Compre cartas do monte e organize sequências alternando vermelho e preto.';
+    if(undoEl)undoEl.disabled=!solHistory.length;
   }
   function solSource(source){if(source==='waste')return sol.waste;if(source.startsWith('foundation:'))return sol.foundations[source.split(':')[1]];if(source.startsWith('tableau:'))return sol.tableau[Number(source.split(':')[1])];return null;}
   function solSelect(source,index){
@@ -320,39 +360,79 @@
     if(room.status==='waiting'){$('ggCardActive').innerHTML=`<div class="gg-table-waiting"><span class="gg-card-game-symbol">${game==='blackjack'?'🃏':'🁣'}</span><h3>Preparando a mesa</h3><p>Quando pelo menos dois jogadores entrarem, o anfitrião poderá começar.</p></div>`;return;}
     if(game==='blackjack')renderBlackjack(room);else renderDomino(room);
   }
-  function playingCardHTML(c){return `<span class="gg-bj-card ${cardColor(c.suit)}"><small>${esc(c.rank)}${esc(c.suit)}</small><b>${esc(c.suit)}</b><small class="bottom">${esc(c.rank)}${esc(c.suit)}</small></span>`;}
+  function playingCardHTML(c){
+    return `<span class="gg-bj-card face ${cardColor(c.suit)}"><span class="gg-bj-corner top"><b>${esc(c.rank)}</b><i>${esc(c.suit)}</i></span><strong>${esc(c.suit)}</strong><span class="gg-bj-corner bottom"><b>${esc(c.rank)}</b><i>${esc(c.suit)}</i></span></span>`;
+  }
+  function blackjackBackHTML(){return '<span class="gg-bj-back-mark">GG<span>✦</span>GG</span>';}
   function renderBlackjack(room){
     const state=room.state||{},mine=privateHand||{cards:[],status:'waiting'},myTurn=state.currentUid===uid()&&state.phase==='playing',dealer=state.dealer||{};
-    const otherRows=publicPlayers(room).filter(p=>p.uid!==uid()).map(p=>{const s=state.players?.[p.uid]||{};return `<div class="gg-bj-opponent"><b>${esc(p.name)}</b><span>${esc(s.status||'aguardando')}</span><strong>${s.total??'—'}</strong></div>`;}).join('');
-    const dealerCards=(dealer.cards||[]).map(playingCardHTML).join('')+(dealer.hiddenCount?'<span class="gg-bj-card back"><b>?</b></span>':'');
+    const seats=publicPlayers(room).map((p,index)=>{
+      const row=state.players?.[p.uid]||{},isMe=p.uid===uid(),isTurn=p.uid===state.currentUid;
+      const name=isMe?'Você':p.name||'Jogador';
+      const initials=String(name).trim().split(/\s+/).slice(0,2).map(x=>x[0]||'').join('').toUpperCase()||'GG';
+      return `<div class="gg-bj-seat ${isMe?'is-you':''} ${isTurn?'is-turn':''}"><span class="gg-bj-seat-avatar">${esc(initials)}</span><span class="gg-bj-seat-copy"><b>${esc(name)}</b><small>${esc(row.status||'aguardando')}</small></span><span class="gg-bj-seat-score"><b>${row.total??'—'}</b><small>${row.total!==undefined?'pontos':`${row.handCount||0} cartas`}</small></span></div>`;
+    }).join('');
+    const dealerCards=(dealer.cards||[]).map(playingCardHTML).join('')+(dealer.hiddenCount?`<span class="gg-bj-card back">${blackjackBackHTML()}</span>`:'');
     const myCards=(mine.cards||[]).map(playingCardHTML).join('');
-    const total=totalBJ(mine.cards||[]);
-    const result=state.results?.[uid()];
+    const total=totalBJ(mine.cards||[]),result=state.results?.[uid()];
     $('ggCardActive').innerHTML=`<div class="gg-bj-board">
-      <div class="gg-bj-dealer"><div class="gg-bj-label">DEALER <small>${dealer.total!==undefined?dealer.total+' pontos':'carta aberta'}</small></div><div class="gg-bj-cards">${dealerCards||'<span class="gg-bj-card back">?</span>'}</div></div>
-      <div class="gg-bj-center"><span class="gg-card-chip">RODADA ${Number(state.round||1)}</span><b>${esc(state.message||'')}</b></div>
-      <div class="gg-bj-you"><div class="gg-bj-label">SUA MÃO <small>${mine.cards?.length?total+' pontos':'aguardando'}</small></div><div class="gg-bj-cards">${myCards||'<span class="gg-bj-card back">?</span>'}</div><p class="gg-card-status">${esc(mine.status||'')}</p></div>
-      <div class="gg-bj-opponents"><h4>OUTROS JOGADORES</h4>${otherRows||'<small>Você está sozinho na mesa.</small>'}</div>
-      <div class="gg-card-actions">${state.phase==='playing'?`<button class="primary-btn" id="ggBJHit" ${myTurn?'':'disabled'}>COMPRAR CARTA</button><button class="secondary-btn" id="ggBJStand" ${myTurn?'':'disabled'}>PARAR</button>`:`<div class="gg-card-result">${result?`Resultado: <b>${esc(result.result)}</b> • +${Number(result.points||0)} pontos`:esc(state.message||'Rodada encerrada.')}</div>${currentIsHost(room)?'<button class="primary-btn" id="ggCardNextRound">NOVA RODADA</button>':''}`}</div>
-      <p class="gg-card-note">Partida casual. Pontos são apenas placar interno, sem apostas ou dinheiro real.</p>
+      <div class="gg-bj-table-shell">
+        <div class="gg-bj-table-brand"><span>GAME GUESS</span><b>BLACKJACK</b><small>MESA PRIVADA • RODADA ${Number(state.round||1)}</small></div>
+        <div class="gg-bj-seats">${seats}</div>
+        <div class="gg-bj-dealer-zone">
+          <div class="gg-bj-dealer-plaque"><span class="gg-bj-dealer-icon">♛</span><span><b>DEALER</b><small>${dealer.total!==undefined?dealer.total+' pontos':'aguardando revelar'}</small></span></div>
+          <div class="gg-bj-cards dealer-cards">${dealerCards||`<span class="gg-bj-card back">${blackjackBackHTML()}</span>`}</div>
+        </div>
+        <div class="gg-bj-table-message"><span class="gg-bj-led"></span>${esc(state.message||'A mesa está pronta.')}</div>
+        <div class="gg-bj-your-zone">
+          <div class="gg-bj-your-label"><span><i>♠</i> SUA MÃO</span><b>${mine.cards?.length?total+' PONTOS':'AGUARDANDO'}</b></div>
+          <div class="gg-bj-cards your-cards">${myCards||'<span class="gg-bj-card empty-card">Sua mão aparecerá aqui</span>'}</div>
+          <div class="gg-bj-your-status">${esc(mine.status||'')}</div>
+        </div>
+        <div class="gg-bj-table-footer"><span>♣ 21 vence • Ás vale 1 ou 11</span><span>Partida casual • sem apostas</span></div>
+      </div>
+      <div class="gg-bj-control-dock">
+        <div class="gg-bj-round-result">${state.phase==='playing'?`<span class="gg-bj-turn-light ${myTurn?'active':''}"></span>${myTurn?'Sua vez de jogar':'Aguardando a jogada da mesa'}`:result?`<b>${esc(result.result)}</b> • ${Number(result.points||0)} pontos ganhos`:esc(state.message||'Rodada encerrada.')}</div>
+        <div class="gg-card-actions">${state.phase==='playing'?`<button class="primary-btn gg-bj-hit" id="ggBJHit" ${myTurn?'':'disabled'}><span>＋</span> COMPRAR CARTA</button><button class="secondary-btn gg-bj-stand" id="ggBJStand" ${myTurn?'':'disabled'}>PARAR</button>`:`${currentIsHost(room)?'<button class="primary-btn" id="ggCardNextRound">NOVA RODADA</button>':''}`}</div>
+      </div>
     </div>`;
-    $('ggCardNextRound')?.addEventListener('click',()=>beginBlackjack(room).catch(e=>showTableError(e.message))); 
+    $('ggCardNextRound')?.addEventListener('click',()=>beginBlackjack(room).catch(e=>showTableError(e.message)));
   }
-  function dominoTileHTML(tile,extra=''){return `<span class="gg-domino-tile ${extra}"><i>${tile.a}</i><b></b><i>${tile.b}</i></span>`;}
+  function dominoHalfHTML(value){
+    const points={0:[],1:[5],2:[3,7],3:[3,5,7],4:[1,3,7,9],5:[1,3,5,7,9],6:[1,3,4,6,7,9]};
+    return `<span class="gg-domino-half" aria-label="${value}">${(points[value]||[]).map(pos=>`<i class="gg-domino-pip" style="grid-row:${Math.ceil(pos/3)};grid-column:${(pos-1)%3+1}"></i>`).join('')}</span>`;
+  }
+  function dominoTileHTML(tile,extra=''){
+    return `<span class="gg-domino-tile ${extra} ${tile.a===tile.b?'is-double':''}">${dominoHalfHTML(tile.a)}<span class="gg-domino-divider"></span>${dominoHalfHTML(tile.b)}</span>`;
+  }
   function canPlayDominoTile(tile,state){return state.chain?.length===0||tile.a===state.leftEnd||tile.b===state.leftEnd||tile.a===state.rightEnd||tile.b===state.rightEnd;}
   function renderDomino(room){
     const state=room.state||{},mine=privateHand||{tiles:[]},myTurn=state.currentUid===uid()&&state.phase==='playing',chain=state.chain||[];
-    const line=chain.map(t=>dominoTileHTML(t)).join('');
-    const others=publicPlayers(room).map(p=>{const row=state.players?.[p.uid]||{};return `<div class="gg-domino-player ${p.uid===state.currentUid?'active':''}"><b>${p.uid===uid()?'Você':esc(p.name)}</b><span>${row.handCount??'—'} peças</span><strong>${Number(p.score||0)} pts</strong></div>`;}).join('');
-    const hand=(mine.tiles||[]).map(t=>`<button class="gg-domino-hand ${selectedDomino===t.id?'selected':''} ${canPlayDominoTile(t,state)?'legal':''}" data-domino-tile="${esc(t.id)}" ${myTurn?'':'disabled'}>${dominoTileHTML(t)}</button>`).join('');
+    const line=chain.map(t=>dominoTileHTML(t,'on-table')).join('');
+    const players=publicPlayers(room).map((p,index)=>{
+      const row=state.players?.[p.uid]||{},isMe=p.uid===uid(),isTurn=p.uid===state.currentUid;
+      const name=isMe?'Você':p.name||'Jogador';
+      const initials=String(name).trim().split(/\s+/).slice(0,2).map(x=>x[0]||'').join('').toUpperCase()||'GG';
+      return `<div class="gg-domino-player ${isMe?'is-you':''} ${isTurn?'active':''}"><span class="gg-domino-avatar">${esc(initials)}</span><span class="gg-domino-player-copy"><b>${esc(name)}</b><small>${isTurn?'É a vez':esc(row.status||'na mesa')}</small></span><strong>${row.handCount??'—'} <small>peças</small></strong></div>`;
+    }).join('');
+    const hand=(mine.tiles||[]).map(t=>`<button type="button" class="gg-domino-hand ${selectedDomino===t.id?'selected':''} ${canPlayDominoTile(t,state)?'legal':''}" data-domino-tile="${esc(t.id)}" ${myTurn?'':'disabled'} aria-label="Peça ${t.a} por ${t.b}">${dominoTileHTML(t)}</button>`).join('');
     const selected=(mine.tiles||[]).find(t=>t.id===selectedDomino),leftOk=selected&&((selected.a===state.leftEnd)||(selected.b===state.leftEnd)),rightOk=selected&&((selected.a===state.rightEnd)||(selected.b===state.rightEnd)),hasLegalMove=(mine.tiles||[]).some(t=>canPlayDominoTile(t,state));
     $('ggCardActive').innerHTML=`<div class="gg-domino-board">
-      <div class="gg-domino-top"><span class="gg-card-chip">RODADA ${Number(state.round||1)}</span><span class="gg-card-chip">🂠 ${Number(state.stockCount||0)} peças no monte</span><span class="gg-card-chip">EXTREMIDADES ${state.leftEnd??'—'} | ${state.rightEnd??'—'}</span></div>
-      <div class="gg-domino-chain"><div class="gg-domino-end">${state.leftEnd??'·'}</div>${line||'<span>Primeira peça ainda não colocada</span>'}<div class="gg-domino-end">${state.rightEnd??'·'}</div></div>
-      <div class="gg-domino-players">${others}</div><div class="gg-domino-message">${esc(state.message||'')}</div>
-      <h4>SUA MÃO • ${mine.tiles?.length||0} PEÇAS</h4><div class="gg-domino-hand-row">${hand||'<span class="gg-card-note">Nenhuma peça na mão.</span>'}</div>
-      <div class="gg-card-actions">${myTurn&&state.phase==='playing'?`<button class="primary-btn" id="ggDominoLeft" ${selected&&leftOk?'':'disabled'}>COLOCAR À ESQUERDA</button><button class="primary-btn" id="ggDominoRight" ${selected&&rightOk?'':'disabled'}>COLOCAR À DIREITA</button><button class="secondary-btn" id="ggDominoDraw" ${Number(state.stockCount||0)>0&&!hasLegalMove?'':'disabled'}>COMPRAR PEÇA</button><button class="secondary-btn" id="ggDominoPass" ${Number(state.stockCount||0)===0&&!hasLegalMove?'':'disabled'}>PASSAR</button>`:`<div class="gg-card-result">${state.phase==='finished'?`Resultado: <b>${state.results?.[uid()]?.result||'fim da partida'}</b> • +${Number(state.results?.[uid()]?.points||0)} pontos`: 'Aguardando sua vez...'}</div>${state.phase==='finished'&&currentIsHost(room)?'<button class="primary-btn" id="ggCardNextRound">NOVA RODADA</button>':''}`}</div>
-      <p class="gg-card-note">Dominó duplo-seis • 2 a 4 jogadores • regras clássicas de encaixe. Se o jogo bloquear, vence quem tiver menos pontos nas peças restantes.</p>
+      <div class="gg-domino-header"><div><span class="gg-domino-overline">GAME GUESS • MESA PRIVADA</span><h3>DOMINÓ <small>DUPLO-SEIS</small></h3></div><div class="gg-domino-table-meta"><span>RODADA ${Number(state.round||1)}</span><span>${Number(state.stockCount||0)} PEÇAS NO MONTE</span></div></div>
+      <div class="gg-domino-felt">
+        <div class="gg-domino-seats">${players}</div>
+        <div class="gg-domino-playfield">
+          <div class="gg-domino-board-caption"><span>SEQUÊNCIA DA MESA</span><span>EXTREMIDADES ${state.leftEnd??'—'} / ${state.rightEnd??'—'}</span></div>
+          <div class="gg-domino-chain"><span class="gg-domino-endcap left">${state.leftEnd??'·'}</span>${line||'<span class="gg-domino-empty">A primeira peça será colocada aqui</span>'}<span class="gg-domino-endcap right">${state.rightEnd??'·'}</span></div>
+        </div>
+        <div class="gg-domino-table-message"><span class="gg-domino-led"></span>${esc(state.message||'Aguardando os jogadores.')}</div>
+      </div>
+      <div class="gg-domino-rack">
+        <div class="gg-domino-rack-head"><div><span>SEU SUPORTE</span><b>${mine.tiles?.length||0} PEÇAS</b></div><small>${myTurn?'Escolha uma peça para jogar':'Aguarde sua vez'}</small></div>
+        <div class="gg-domino-hand-row">${hand||'<span class="gg-card-note">Nenhuma peça na mão.</span>'}</div>
+      </div>
+      <div class="gg-domino-actions">${myTurn&&state.phase==='playing'?`<div class="gg-domino-hint">${selected?'Peça selecionada. Escolha em qual ponta encaixar.':'Selecione uma peça do seu suporte.'}</div><div class="gg-card-actions"><button class="primary-btn" id="ggDominoLeft" ${selected&&leftOk?'':'disabled'}>↶ ENCAIXAR À ESQUERDA</button><button class="primary-btn" id="ggDominoRight" ${selected&&rightOk?'':'disabled'}>ENCAIXAR À DIREITA ↷</button><button class="secondary-btn" id="ggDominoDraw" ${Number(state.stockCount||0)>0&&!hasLegalMove?'':'disabled'}>COMPRAR PEÇA</button><button class="secondary-btn" id="ggDominoPass" ${Number(state.stockCount||0)===0&&!hasLegalMove?'':'disabled'}>PASSAR</button></div>`:`<div class="gg-card-result">${state.phase==='finished'?`Resultado: <b>${state.results?.[uid()]?.result||'fim da partida'}</b> • +${Number(state.results?.[uid()]?.points||0)} pontos`: 'Aguardando sua vez...'}</div>${state.phase==='finished'&&currentIsHost(room)?'<button class="primary-btn" id="ggCardNextRound">NOVA RODADA</button>':''}`}</div>
+      <p class="gg-card-note">Dominó clássico duplo-seis • 2 a 4 jogadores • encaixe pelas extremidades • vitória por batida ou menor pontuação em caso de bloqueio.</p>
     </div>`;
     $('ggDominoLeft')?.addEventListener('click',()=>sendTableAction('play',{tileId:selectedDomino,side:'left'}));$('ggDominoRight')?.addEventListener('click',()=>sendTableAction('play',{tileId:selectedDomino,side:'right'}));$('ggDominoDraw')?.addEventListener('click',()=>sendTableAction('draw'));$('ggDominoPass')?.addEventListener('click',()=>sendTableAction('pass'));$('ggCardNextRound')?.addEventListener('click',()=>beginDomino(room).catch(e=>showTableError(e.message)));
     $('ggCardActive').querySelectorAll('[data-domino-tile]').forEach(btn=>btn.addEventListener('click',()=>{selectedDomino=selectedDomino===btn.dataset.dominoTile?'':btn.dataset.dominoTile;renderCardTable();}));
@@ -381,8 +461,10 @@
     }
     const solitaire=document.createElement('section');solitaire.className='screen gg-card-screen';solitaire.id='ggSolitaireScreen';solitaire.innerHTML=`
       <div class="gg-screen-head"><button class="back-link" type="button" data-card-home>← Início</button><div><span class="gg-tag">JOGO SOLO • KLONDIKE</span><h2>🃏 Paciência</h2><p>Organize as quatro fundações do Ás ao Rei, alternando cores no tabuleiro.</p></div></div>
-      <div class="gg-game-panel gg-solitaire-panel"><div class="gg-sol-toolbar"><span class="gg-game-chip" id="ggSolMoves">0 movimentos</span><span class="gg-game-chip" id="ggSolTime">00:00</span><div><button class="secondary-btn" id="ggSolUndo">DESFAZER</button><button class="secondary-btn" id="ggSolAuto">AUTO</button><button class="primary-btn" id="ggSolNew">NOVO JOGO</button></div></div>
-      <div class="gg-sol-top-row"><div class="gg-sol-stack" id="ggSolStock"></div><div class="gg-sol-stack" id="ggSolWaste"></div><div class="gg-sol-spacer"></div><div class="gg-sol-founds" id="ggSolFoundations"></div></div><div class="gg-sol-tableau" id="ggSolTableau"></div><div class="gg-feedback" id="ggSolStatus" aria-live="polite">Selecione uma carta aberta para movê-la.</div><p class="gg-card-note">Dica: clique em uma carta e depois na coluna de destino. Você também pode mover a carta superior para a fundação correspondente.</p></div>`;
+      <div class="gg-game-panel gg-solitaire-panel"><div class="gg-sol-toolbar"><div class="gg-sol-stats"><span class="gg-game-chip"><small>MOVIMENTOS</small><b id="ggSolMoves">0 movimentos</b></span><span class="gg-game-chip"><small>TEMPO</small><b id="ggSolTime">00:00</b></span></div><div class="gg-sol-tool-actions"><button class="secondary-btn" id="ggSolUndo">↶ DESFAZER</button><button class="secondary-btn" id="ggSolAuto">AUTO</button><button class="primary-btn" id="ggSolNew">NOVO JOGO</button></div></div>
+      <div class="gg-sol-table-surface"><div class="gg-sol-top-row"><div class="gg-sol-pile-group"><span class="gg-sol-pile-caption">MONTE</span><div class="gg-sol-stack" id="ggSolStock"></div></div><div class="gg-sol-pile-group"><span class="gg-sol-pile-caption">DESCARTE</span><div class="gg-sol-stack" id="ggSolWaste"></div></div><div class="gg-sol-spacer"></div><div class="gg-sol-foundation-group"><span class="gg-sol-pile-caption">FUNDAÇÕES</span><div class="gg-sol-founds" id="ggSolFoundations"></div></div></div>
+      <div class="gg-sol-tableau-heading"><span>COLUNAS DO JOGO</span><small>Vermelho alternado com preto</small></div><div class="gg-sol-tableau" id="ggSolTableau"></div></div>
+      <div class="gg-sol-bottom-bar"><div class="gg-feedback" id="ggSolStatus" aria-live="polite">Compre cartas do monte e organize sequências alternando vermelho e preto.</div><p class="gg-card-note">Clique no monte para comprar. Selecione uma carta aberta e depois a coluna de destino ou a fundação correspondente.</p></div></div>`;
     const table=document.createElement('section');table.className='screen gg-card-screen';table.id='ggCardRoomScreen';table.innerHTML=`
       <div class="gg-screen-head"><button class="back-link" type="button" data-card-home>← Início</button><div><span class="gg-tag">MESA ONLINE • ATÉ 4 JOGADORES</span><h2 id="ggCardRoomTitle">Jogo Online</h2><p id="ggCardRoomSubtitle"></p></div></div>
       <div id="ggCardLobby" class="gg-card-lobby"><div class="gg-game-panel"><div class="gg-card-lobby-grid"><div class="gg-party-option"><span class="gg-new-icon">👑</span><h3>Criar mesa privada</h3><p>Você será o anfitrião. Compartilhe o código para seus amigos entrarem.</p><button class="primary-btn" id="ggCardCreate">CRIAR MESA</button></div><div class="gg-party-option"><span class="gg-new-icon">🔑</span><h3>Entrar com código</h3><p>Digite o código de seis caracteres da mesa.</p><div class="gg-party-form"><input id="ggCardCodeInput" maxlength="6" placeholder="ABC123" autocomplete="off"><button class="secondary-btn" id="ggCardJoin">ENTRAR</button></div></div></div><div class="gg-card-error gg-hidden" id="ggCardRoomError" role="alert"></div></div><aside class="gg-game-panel"><h3>Como funciona</h3><p>1. Crie a mesa e envie o código aos seus amigos.</p><p>2. Cada participante entra com sua própria conta.</p><p>3. O anfitrião inicia com pelo menos dois jogadores.</p><p>4. As partidas são casuais e não alteram o RP.</p><p class="gg-card-note">O anfitrião precisa permanecer conectado durante a partida para processar as jogadas em tempo real.</p></aside></div>

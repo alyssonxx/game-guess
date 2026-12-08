@@ -7,11 +7,12 @@ const source = fs.readFileSync(path.join(__dirname, '../classic-games.js'), 'utf
 const marker = "  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();";
 assert.ok(source.includes(marker), 'classic-games bootstrap marker should exist');
 const instrumented = source.replace(marker, `
-  window.__classicTests = { createDeck, canSolMoveToTableau, canSolMoveToFoundation, totalBJ, createDominoSet, dominoLegal, dominoPlace, applyBlackjackAction, applyDominoAction, playerPublicRows, setSol(value) { sol = value; } };
+  window.__classicTests = { createDeck, canSolMoveToTableau, canSolMoveToFoundation, totalBJ, createDominoSet, dominoLegal, dominoPlace, applyBlackjackAction, applyDominoAction, playerPublicRows, renderSolitaire, setSol(value) { sol = value; } };
 `);
+const elements = new Map();
 const sandbox = {
   window: {},
-  document: { readyState: 'loading', addEventListener() {}, getElementById() { return null; } },
+  document: { readyState: 'loading', addEventListener() {}, getElementById(id) { return elements.get(id) || null; } },
   console,
   Date,
   Math,
@@ -38,6 +39,22 @@ assert.equal(api.canSolMoveToTableau([{ rank: 'Q', color: 'red' }], []), false);
 api.setSol({ foundations: { '♠': [], '♥': [], '♦': [], '♣': [] } });
 assert.equal(api.canSolMoveToFoundation({ rank: 'A', suit: '♠' }, '♠'), true);
 assert.equal(api.canSolMoveToFoundation({ rank: '2', suit: '♠' }, '♠'), false);
+
+// Render test: the old #ggSolBoard guard prevented every card from appearing.
+for (const id of ['ggSolMoves','ggSolStock','ggSolWaste','ggSolFoundations','ggSolTableau','ggSolStatus','ggSolUndo']) {
+  elements.set(id, { innerHTML: '', textContent: '', disabled: false });
+}
+api.setSol({
+  stock: [{ id: '♠A', suit: '♠', rank: 'A', color: 'black', faceUp: false }],
+  waste: [],
+  foundations: { '♠': [], '♥': [], '♦': [], '♣': [] },
+  tableau: [[{ id: '♥7', suit: '♥', rank: '7', color: 'red', faceUp: true }]]
+});
+api.renderSolitaire();
+assert.match(elements.get('ggSolStock').innerHTML, /gg-card-back-pattern/);
+assert.match(elements.get('ggSolTableau').innerHTML, /data-sol-card=\"♥7\"/);
+assert.match(elements.get('ggSolTableau').innerHTML, /gg-card-pips/);
+assert.match(elements.get('ggSolTableau').innerHTML, /♥/);
 
 // Blackjack ace handling and turn/leave flow.
 assert.equal(api.totalBJ([{ rank: 'A' }, { rank: '9' }]), 20);

@@ -1,12 +1,12 @@
-GAME GUESS V21.0.0
+GAME GUESS V21.1.0 — MESAS REALISTAS
 
-1. Publique o conteúdo completo do projeto na Vercel.
-2. No Firebase Console, abra Realtime Database > Rules.
-3. Substitua TODAS as regras atuais pelo conteúdo de database.rules.json desta versão e clique em Publicar.
-4. Teste a criação de uma sala KOF.
-5. Teste Blackjack e Dominó com pelo menos duas contas autenticadas. As salas comportam até quatro jogadores.
-6. Paciência funciona sozinho e não precisa de Firebase.
+1. Substitua os arquivos do repositório pelo conteúdo completo deste pacote.
+2. Faça commit e push para a branch conectada à Vercel.
+3. Abra o site em janela anônima ou limpe o cache do navegador.
+4. Teste Paciência: as cartas agora devem aparecer no monte, descarte, fundações e sete colunas.
+5. Teste Blackjack e Dominó com pelo menos duas contas autenticadas; as mesas online continuam aceitando até quatro jogadores.
 
-IMPORTANTE: atualizar apenas a Vercel não atualiza as regras do Firebase. Sem publicar database.rules.json, a correção do KOF e as mesas online serão recusadas pelas regras antigas.
+FIREBASE:
+Esta atualização é visual e não altera database.rules.json. Se você já publicou as regras da V21.0.0, não precisa republicá-las. Se ainda não publicou, use o database.rules.json incluído no pacote, seguindo DEPLOY-V21.md.
 
-Veja DEPLOY-V21.md para os testes completos e detalhes de funcionamento.
+Consulte DEPLOY-V21.md para detalhes, testes e checklist de validação.

@@ -35,6 +35,10 @@ assert.match(games, /Blackjack Online/);
 assert.match(games, /Dominó Online/);
 assert.match(games, /function beginBlackjack/);
 assert.match(games, /function beginDomino/);
-assert.match(index, /classic-games\.js\?v=21\.0\.0/);
+assert.match(index, /classic-games\.js\?v=21\.1\.0/);
+assert.match(games, /const stockEl=\$\('ggSolStock'\).*tableauEl=\$\('ggSolTableau'\)/);
+assert.doesNotMatch(games, /!\$\('ggSolBoard'\)/);
+assert.match(games, /function dominoHalfHTML/);
+assert.match(games, /gg-bj-table-shell/);
 
 console.log('PASS: regras KOF para winnerUid vazio, salas blackjack/domino, limite de quatro jogadores, privacidade das mãos/baralho e inclusão dos três jogos.');
