@@ -1,0 +1,52 @@
+/* Game Guess V21 — classic card games */
+.gg-card-screen{width:min(1240px,100%);margin:0 auto;padding:20px 18px 110px;box-sizing:border-box}
+.gg-card-feature{--accent:rgba(100,190,255,.2)}
+.gg-solitaire-panel{overflow:hidden}
+.gg-sol-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.gg-sol-toolbar>div{display:flex;gap:7px;flex-wrap:wrap}
+.gg-sol-top-row{display:grid;grid-template-columns:78px 78px minmax(20px,1fr) auto;gap:12px;align-items:start;margin-bottom:18px}
+.gg-sol-stack,.gg-sol-foundation{width:72px;height:102px;position:relative;border:1px dashed rgba(255,255,255,.2);border-radius:10px;box-sizing:border-box}
+.gg-sol-founds{display:flex;gap:9px}
+.gg-card-slot{height:100%;display:grid;place-items:center;color:rgba(255,255,255,.35);font-weight:900;font-size:1.2rem}
+.gg-playing-card{position:relative;width:72px;height:102px;border-radius:9px;border:1px solid #d5dbe4;background:#fff;color:#152033;display:flex;align-items:center;justify-content:center;box-sizing:border-box;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.24);font-family:Arial,sans-serif;flex-shrink:0;padding:0}
+.gg-playing-card.red{color:#d3314a}.gg-playing-card.black{color:#1c2738}
+.gg-playing-card b{font-size:2.05rem;font-weight:900}.gg-playing-card .gg-card-corner{position:absolute;top:5px;left:6px;display:grid;line-height:1;font-size:.9rem;font-weight:900;text-align:center}.gg-playing-card .gg-card-corner i{font-style:normal;font-size:.86rem}.gg-playing-card .gg-card-corner.bottom{top:auto;left:auto;right:6px;bottom:5px;transform:rotate(180deg)}
+.gg-playing-card.back{background:repeating-linear-gradient(45deg,#1e4263 0 5px,#274f76 5px 10px);border:3px solid #e8eff8;color:#eaf6ff;cursor:pointer}.gg-card-back-pattern{border:1px solid rgba(255,255,255,.6);border-radius:4px;width:80%;height:85%;display:grid;place-items:center;font-weight:900;letter-spacing:.12em;font-size:.75rem}
+.gg-playing-card.empty{background:transparent;border:1px dashed rgba(255,255,255,.3);color:#8ba0ba;font-size:2rem;box-shadow:none}
+.gg-playing-card.selected{outline:3px solid #67e9b0;transform:translateY(-3px);z-index:3}
+.gg-sol-tableau{display:grid;grid-template-columns:repeat(7,minmax(58px,1fr));gap:10px;align-items:start;overflow-x:auto;padding:4px 3px 16px;min-height:280px}
+.gg-sol-column{position:relative;min-height:255px;min-width:58px;border-radius:10px;background:rgba(255,255,255,.025);border:1px dashed rgba(255,255,255,.08)}
+.gg-sol-column>.gg-card-slot{height:102px}.gg-sol-stacked-card{position:absolute;left:0;width:72px;height:102px}.gg-sol-stacked-card .gg-playing-card{position:absolute;left:0;top:0}
+.gg-sol-column .gg-playing-card{width:100%;height:102px;max-width:72px}
+.gg-sol-column .gg-playing-card:disabled{opacity:1;cursor:default}
+.gg-sol-column .gg-playing-card.back{background:repeating-linear-gradient(45deg,#172e49 0 5px,#31577e 5px 10px);border:3px solid #dfe8f2}
+.gg-sol-column .gg-playing-card.selected{transform:translateY(-2px)}
+.gg-card-lobby{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(250px,.65fr);gap:14px}
+.gg-card-lobby-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gg-card-error{margin-top:12px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,95,120,.42);background:rgba(255,75,105,.1);color:#ffb2bd;font-weight:700}
+.gg-card-player-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:9px;margin:14px 0}
+.gg-table-player{display:flex;align-items:center;gap:10px;padding:11px;border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.035);border-radius:14px;min-width:0}
+.gg-table-player.me{border-color:rgba(102,237,184,.4);background:rgba(102,237,184,.07)}
+.gg-table-player>div{min-width:0;flex:1}.gg-table-player b,.gg-table-player small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.gg-table-player small{font-size:.72rem;opacity:.65;margin-top:3px}.gg-table-player strong{font-size:.8rem;color:#78edb5;white-space:nowrap}
+.gg-table-seat{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:rgba(255,255,255,.08);font-weight:900}
+.gg-card-room-controls{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.gg-card-room-controls button{min-width:160px}
+.gg-card-active{margin-top:14px}
+.gg-table-waiting{text-align:center;padding:35px 14px}.gg-card-game-symbol{font-size:3.4rem}.gg-table-waiting h3{font-size:1.45rem;margin:10px 0 5px}.gg-table-waiting p{opacity:.7}
+.gg-card-chip{display:inline-flex;padding:7px 10px;border-radius:99px;background:rgba(255,255,255,.07);font-size:.75rem;font-weight:800;color:#dce7f7}
+.gg-card-note{font-size:.78rem;line-height:1.5;opacity:.63;margin:12px 0 0}
+.gg-bj-board{display:grid;gap:14px}.gg-bj-dealer,.gg-bj-you{padding:15px;border:1px solid rgba(255,255,255,.09);border-radius:18px;background:rgba(255,255,255,.025)}
+.gg-bj-label{display:flex;justify-content:space-between;gap:12px;font-size:.78rem;font-weight:900;letter-spacing:.1em}.gg-bj-label small{opacity:.65;letter-spacing:0}
+.gg-bj-cards{display:flex;gap:8px;flex-wrap:wrap;min-height:105px;align-items:center;margin-top:11px}
+.gg-bj-card{position:relative;width:68px;height:96px;border-radius:9px;background:#fff;color:#152033;box-shadow:0 5px 14px rgba(0,0,0,.2);display:grid;place-items:center;font-family:Arial,sans-serif;font-weight:900}.gg-bj-card.red{color:#d3314a}.gg-bj-card.black{color:#19283a}.gg-bj-card b{font-size:2rem}.gg-bj-card small{position:absolute;top:5px;left:6px;font-size:.75rem}.gg-bj-card small.bottom{top:auto;left:auto;right:6px;bottom:5px;transform:rotate(180deg)}.gg-bj-card.back{background:repeating-linear-gradient(45deg,#254967 0 5px,#37678e 5px 10px);border:3px solid #f4f6fa;color:white}
+.gg-bj-center{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.gg-bj-center>b{font-size:.9rem;color:#a8b8d0}
+.gg-bj-opponents{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.gg-bj-opponents h4{width:100%;margin:0 0 2px;font-size:.72rem;letter-spacing:.1em;opacity:.65}.gg-bj-opponent{display:grid;gap:3px;min-width:100px;padding:9px 11px;border-radius:12px;background:rgba(255,255,255,.045)}.gg-bj-opponent span{font-size:.7rem;opacity:.65}.gg-bj-opponent strong{color:#7bebba}
+.gg-card-status{font-weight:800;color:#73edb2;margin:8px 0 0}.gg-card-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px;align-items:center}.gg-card-actions button{min-width:150px}.gg-card-result{padding:11px 13px;border-radius:12px;background:rgba(100,237,181,.07);border:1px solid rgba(100,237,181,.2);color:#c8f7e3}
+.gg-domino-board{display:grid;gap:13px}.gg-domino-top{display:flex;gap:8px;flex-wrap:wrap}.gg-domino-chain{display:flex;align-items:center;gap:7px;min-height:132px;padding:13px;overflow-x:auto;border-radius:16px;border:1px solid rgba(255,255,255,.1);background:radial-gradient(circle at 50% 40%,rgba(39,120,87,.35),transparent 65%),#0d352c}
+.gg-domino-end{min-width:30px;height:46px;display:grid;place-items:center;border-radius:8px;background:rgba(255,255,255,.1);color:#baffdc;font-size:1.2rem;font-weight:900}
+.gg-domino-tile{display:inline-flex;width:76px;height:42px;padding:3px;gap:3px;box-sizing:border-box;border-radius:6px;background:#f2eee2;border:2px solid #d1c9b7;box-shadow:0 2px 5px rgba(0,0,0,.25);flex-shrink:0}
+.gg-domino-tile i{flex:1;display:grid;place-items:center;border-radius:3px;background:#fff;color:#1c2738;font-size:1.1rem;font-style:normal;font-weight:900}.gg-domino-tile b{width:2px;background:#8d897f;align-self:stretch}
+.gg-domino-players{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}.gg-domino-player{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:10px;border-radius:12px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.035)}.gg-domino-player.active{border-color:rgba(103,233,176,.5);background:rgba(103,233,176,.08)}.gg-domino-player b{font-size:.8rem}.gg-domino-player span{font-size:.7rem;opacity:.68}.gg-domino-player strong{font-size:.72rem;color:#78edb5;white-space:nowrap}
+.gg-domino-message{padding:11px 13px;border-radius:12px;background:rgba(255,255,255,.045);font-weight:800;color:#c6d3e8}.gg-domino-hand-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;min-height:58px}.gg-domino-hand{padding:5px;border:1px solid rgba(255,255,255,.14);border-radius:10px;background:rgba(255,255,255,.045);cursor:pointer}.gg-domino-hand:disabled{opacity:.45;cursor:not-allowed}.gg-domino-hand.legal{border-color:rgba(105,235,180,.35)}.gg-domino-hand.selected{border:2px solid #73edb2;background:rgba(101,235,177,.12);transform:translateY(-3px)}
+@media(max-width:800px){.gg-card-lobby{grid-template-columns:1fr}.gg-card-lobby-grid{grid-template-columns:1fr}.gg-sol-top-row{grid-template-columns:66px 66px minmax(8px,1fr);gap:7px}.gg-sol-stack,.gg-sol-foundation{width:62px;height:88px}.gg-sol-founds{grid-column:1/-1;justify-content:flex-end;gap:7px}.gg-sol-founds .gg-sol-foundation{width:62px;height:88px}.gg-playing-card{width:62px;height:88px}.gg-sol-tableau{grid-template-columns:repeat(7,minmax(58px,1fr));gap:6px}.gg-sol-column{min-height:255px}.gg-sol-stacked-card{width:62px}.gg-sol-column .gg-playing-card{height:88px}.gg-card-screen{padding:14px 12px 110px}}
+@media(max-width:500px){.gg-sol-toolbar{align-items:flex-start}.gg-sol-toolbar>div{width:100%}.gg-sol-toolbar button{flex:1;padding:9px 7px;font-size:.72rem}.gg-bj-card{width:58px;height:82px}.gg-domino-tile{width:66px;height:38px}.gg-card-actions button{flex:1;min-width:0}.gg-card-room-controls button{flex:1;min-width:0}.gg-table-player{padding:9px}.gg-card-screen .gg-screen-head{align-items:flex-start}.gg-card-screen .gg-game-panel{padding:12px}}

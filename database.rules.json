@@ -195,7 +195,7 @@
           }
         },
         "winnerUid": {
-          ".validate": "!newData.exists() || (newData.isString() && newData.parent().child('players').child(newData.val()).exists() && ((newData.parent().child('resultVotes').child(newData.parent().child('hostUid').val()).val() === newData.val() && newData.parent().child('guestUid').isString() && newData.parent().child('resultVotes').child(newData.parent().child('guestUid').val()).val() === newData.val()) || (newData.parent().child('finishReason').val() === 'forfeit' && newData.parent().child('forfeitUid').isString() && newData.parent().child('forfeitUid').val() !== newData.val() && newData.parent().child('players').child(newData.parent().child('forfeitUid').val()).exists()) || (newData.parent().child('finishReason').val() === 'disconnect' && newData.parent().child('disconnectLoserUid').isString() && newData.parent().child('disconnectLoserUid').val() !== newData.val() && newData.parent().child('players').child(newData.parent().child('disconnectLoserUid').val()).exists())))"
+          ".validate": "!newData.exists() || (newData.isString() && ((newData.val() === '' && newData.parent().child('status').val() !== 'finished') || (newData.val() !== '' && newData.parent().child('players').child(newData.val()).exists() && ((newData.parent().child('resultVotes').child(newData.parent().child('hostUid').val()).val() === newData.val() && newData.parent().child('guestUid').isString() && newData.parent().child('resultVotes').child(newData.parent().child('guestUid').val()).val() === newData.val()) || (newData.parent().child('finishReason').val() === 'forfeit' && newData.parent().child('forfeitUid').isString() && newData.parent().child('forfeitUid').val() !== newData.val() && newData.parent().child('players').child(newData.parent().child('forfeitUid').val()).exists()) || (newData.parent().child('finishReason').val() === 'disconnect' && newData.parent().child('disconnectLoserUid').isString() && newData.parent().child('disconnectLoserUid').val() !== newData.val() && newData.parent().child('players').child(newData.parent().child('disconnectLoserUid').val()).exists())))))"
         },
         "rankedSeasonId": {
           ".validate": "!newData.exists() || newData.isString()"
@@ -354,6 +354,47 @@
         "$code": {
           ".write": "auth != null && root.child('arcadeTournaments').child($code).child('participants').child(auth.uid).exists() && root.child('arcadeTournaments').child($code).child('status').val() === 'finished'",
           ".validate": "!newData.exists() || (newData.child('code').val() === $code && newData.child('championUid').val() === root.child('arcadeTournaments').child($code).child('championUid').val() && newData.child('game').isString())"
+        }
+      }
+    },
+    "cardRooms": {
+      "$code": {
+        ".read": "auth != null",
+        ".write": "auth != null && ((!data.exists() && newData.child('hostUid').val() === auth.uid) || data.child('hostUid').val() === auth.uid)",
+        ".validate": "!newData.exists() || (newData.hasChildren(['code','protocolVersion','game','hostUid','status','createdAt','updatedAt','expiresAt','maxPlayers','seats','players','state']) && newData.child('code').val() === $code && newData.child('protocolVersion').val() === 1 && newData.child('hostUid').isString() && (newData.child('game').val() === 'blackjack' || newData.child('game').val() === 'domino') && (newData.child('status').val() === 'waiting' || newData.child('status').val() === 'playing' || newData.child('status').val() === 'finished') && newData.child('createdAt').isNumber() && newData.child('updatedAt').isNumber() && newData.child('expiresAt').isNumber() && newData.child('maxPlayers').val() === 4 && newData.child('players').child(newData.child('hostUid').val()).exists() && newData.child('seats').child('1').val() === newData.child('hostUid').val())",
+        "seats": {
+          "$seat": {
+            ".write": "auth != null && root.child('cardRooms').child($code).child('status').val() === 'waiting' && (( !data.exists() && newData.val() === auth.uid) || (data.val() === auth.uid && (!newData.exists() || newData.val() === auth.uid)))",
+            ".validate": "!newData.exists() || (newData.isString() && newData.val() === auth.uid && ($seat === '1' || $seat === '2' || $seat === '3' || $seat === '4'))"
+          }
+        },
+        "players": {
+          "$uid": {
+            ".write": "auth != null && ((auth.uid === $uid && root.child('cardRooms').child($code).child('status').val() === 'waiting' && ((!data.exists() && newData.child('uid').val() === auth.uid) || (data.child('uid').val() === auth.uid && !newData.exists()))) || root.child('cardRooms').child($code).child('hostUid').val() === auth.uid)",
+            ".validate": "!newData.exists() || (newData.child('uid').val() === $uid && newData.child('name').isString() && newData.child('name').val().length <= 20 && newData.child('seat').isNumber() && newData.child('seat').val() >= 1 && newData.child('seat').val() <= 4 && newData.child('joinedAt').isNumber() && (!newData.child('score').exists() || (newData.child('score').isNumber() && newData.child('score').val() >= 0)))"
+          }
+        },
+        "actions": {
+          "$uid": {
+            "$actionId": {
+              ".write": "auth != null && auth.uid === $uid && root.child('cardRooms').child($code).child('players').child($uid).exists() && root.child('cardRooms').child($code).child('status').val() === 'playing'",
+              ".validate": "!newData.exists() || (newData.hasChildren(['type','at']) && newData.child('at').isNumber() && (newData.child('type').val() === 'hit' || newData.child('type').val() === 'stand' || newData.child('type').val() === 'play' || newData.child('type').val() === 'draw' || newData.child('type').val() === 'pass' || newData.child('type').val() === 'leave') && (!newData.child('tileId').exists() || newData.child('tileId').isString()) && (!newData.child('side').exists() || newData.child('side').val() === 'left' || newData.child('side').val() === 'right'))"
+            }
+          }
+        }
+      }
+    },
+    "cardRoomSecrets": {
+      "$code": {
+        ".read": "auth != null && root.child('cardRooms').child($code).child('hostUid').val() === auth.uid",
+        ".write": "auth != null && root.child('cardRooms').child($code).child('hostUid').val() === auth.uid"
+      }
+    },
+    "cardRoomPrivate": {
+      "$code": {
+        "$uid": {
+          ".read": "auth != null && auth.uid === $uid",
+          ".write": "auth != null && root.child('cardRooms').child($code).child('hostUid').val() === auth.uid"
         }
       }
     }

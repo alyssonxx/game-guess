@@ -1,16 +1,12 @@
-GAME GUESS V20.0.0
+GAME GUESS V21.0.0
 
-Esta é a atualização completa com as quatro fases:
-1. Consolidação da experiência e destaque para desafios.
-2. Adivinhe o Jogo, Desenho Relâmpago e Termo X1.
-3. Party Room para até 8 jogadores, com código, espectadores e rodadas sincronizadas.
-4. XP global, níveis, conquistas secretas, resultados compartilháveis e integração com o ecossistema competitivo existente.
+1. Publique o conteúdo completo do projeto na Vercel.
+2. No Firebase Console, abra Realtime Database > Rules.
+3. Substitua TODAS as regras atuais pelo conteúdo de database.rules.json desta versão e clique em Publicar.
+4. Teste a criação de uma sala KOF.
+5. Teste Blackjack e Dominó com pelo menos duas contas autenticadas. As salas comportam até quatro jogadores.
+6. Paciência funciona sozinho e não precisa de Firebase.
 
-ANTES DE PUBLICAR:
-- Leia NOVOS-JOGOS-V20.md para conhecer funcionalidades e limitações.
-- Leia DEPLOY.md para publicar na Vercel e aplicar as regras do Firebase.
-- Preserve as variáveis de ambiente e a configuração Firebase que já pertencem ao seu projeto.
-- Publique o database.rules.json atualizado no Firebase Realtime Database.
+IMPORTANTE: atualizar apenas a Vercel não atualiza as regras do Firebase. Sem publicar database.rules.json, a correção do KOF e as mesas online serão recusadas pelas regras antigas.
 
-A Party Room exige login e conexão com Firebase. Ela é casual e não afeta RP do Arcade Ranked.
-Nenhuma ROM comercial adicional foi incluída.
+Veja DEPLOY-V21.md para os testes completos e detalhes de funcionamento.

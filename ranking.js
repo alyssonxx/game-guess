@@ -13,7 +13,7 @@
       <div class="section-heading">
         <button class="back-link" id="rankingBackV20">← Voltar</button>
         <div>
-          <p class="eyebrow">🏆 RANKING GLOBAL • V20.0</p>
+          <p class="eyebrow">🏆 RANKING GLOBAL • V21.0</p>
           <h2>Melhores Jogadores</h2>
           <p>Compete globalmente e veja seu progresso no ranking unificado com estatísticas por modo.</p>
         </div>
