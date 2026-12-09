@@ -1,66 +1,25 @@
-# Publicação — Game Guess V22.0.0
+# Publicação — Game Guess V22.0.1
 
-## 1. Substituir o projeto
+Esta atualização corrige o Stop/Adedonha e o isolamento visual e funcional das salas.
 
-1. Faça backup do repositório atual e da configuração de produção.
-2. Extraia o ZIP `Game-Guess-V22.0.0-Premium-Table-Games.zip`.
-3. Substitua os arquivos do projeto pelos arquivos da V22, preservando seus valores reais de configuração Firebase e outras chaves privadas. Não envie `.env` nem credenciais ao GitHub.
-4. Confirme que `index.html`, `firebase.js`, `classic-games.js`, `classic-games.css`, `table-games.js`, `table-games.css` e `database.rules.json` estão na raiz esperada.
+## Instalação
+1. Faça backup do repositório atual.
+2. Substitua os arquivos do projeto pelos arquivos deste pacote.
+3. Preserve suas configurações reais do Firebase (`firebase-config.js` e variáveis de ambiente).
+4. Faça commit e push para o GitHub.
+5. Aguarde o deploy da Vercel e teste em janela anônima ou limpe o cache do navegador.
 
-## 2. Atualizar o Firebase (etapa obrigatória)
+## Firebase
+**Não é necessário publicar regras novas para esta correção**, pois não houve alteração no `database.rules.json`. Mantenha as regras V22.0.0 já publicadas.
 
-A V22 altera as regras do Realtime Database. A cópia completa das regras está em `database.rules.json` e também em `database.rules.V22.0.0.json`.
+## O que validar
+- Criar uma sala de Dominó, copiar o código e entrar por outro aparelho. A sala deve mostrar somente o tabuleiro/espera de Dominó, nunca o painel de Stop anterior.
+- Repetir a criação e entrada com Truco, Buraco, Blackjack, Stop, Gartic, Batalha Naval e Damas. O jogo é determinado pelo registro real associado ao código, não pela tela que estava aberta antes.
+- Em Stop, aguardar o cronômetro zerar. A rodada deve mudar para resultado automaticamente.
+- Testar respostas válidas, inválidas e repetidas: 10 pontos para válida única, 5 para válida repetida e 0 para inválida/em branco.
 
-1. Abra o Firebase Console do projeto usado pelo Game Guess.
-2. Entre em **Realtime Database → Rules**.
-3. Salve uma cópia das regras atuais como backup.
-4. Abra `database.rules.json` no VS Code, copie o arquivo inteiro e substitua o conteúdo atual da aba Rules.
-5. Clique em **Publish**.
+## Limite da validação do Stop
+A validação semântica usa um dicionário embarcado por categoria, para não depender de serviços externos durante a rodada. Ele cobre um conjunto de respostas comuns, mas não é uma enciclopédia completa; respostas legítimas ausentes do dicionário podem ser marcadas como “não reconhecida”. O dicionário pode ser ampliado com listas revisadas.
 
-**Importante:** publique em **Realtime Database → Rules**, não em Storage Rules. O arquivo contém a árvore completa das regras existentes do projeto, incluindo KOF, Arcade, jogos de cartas, GeoGuess e as novas mesas. Não cole apenas o trecho `tableRooms` e não apague o restante das regras.
-
-A regra V22 remove a leitura de enumeração em `tableRooms` e cria `tableRoomPublic` como diretório separado para as salas públicas. Salas privadas continuam acessíveis pelo código de convite. As mãos e frotas são gravadas em `tableRoomPrivate` / `tableRoomInputs`, com leitura limitada ao jogador correspondente e ao anfitrião quando necessário.
-
-## 3. Testar e publicar na Vercel
-
-No projeto local, execute:
-
-```bash
-npm test
-node --check app.js
-node --check firebase.js
-node --check classic-games.js
-node --check table-games.js
-python -m json.tool database.rules.json > /dev/null
-```
-
-Depois faça commit e push para a branch ligada à Vercel. O projeto mantém o dispatcher único `api/[...path].js`; a V22 não adiciona novas Serverless Functions.
-
-Após o deploy, abra o site em janela anônima ou faça hard refresh (Ctrl+F5) para evitar arquivos JS/CSS em cache.
-
-## 4. Roteiro de teste manual
-
-Use contas diferentes em navegadores/perfis separados:
-
-- Criar uma mesa privada e entrar com código.
-- Criar uma mesa pública e conferir se aparece no diretório; confirmar que salas privadas não aparecem nessa lista.
-- Enviar mensagens no chat e acompanhar como espectador.
-- Atualizar a página durante uma partida e conferir a restauração da sessão.
-- **Dominó tradicional:** testar ponta esquerda/direita por arrastar, seleção + botão alternativo e sequência longa com curvas.
-- **Dominó Duplas:** quatro contas, parceiros nos assentos 1 e 3 contra 2 e 4; conferir placar da dupla.
-- **Burrinho/Pescaria:** quatro contas (ou duas), três peças iniciais, compra unitária quando não houver jogada e passagem somente com monte vazio.
-- **Truco:** quatro contas, duas duplas, manilha, aceitar/correr/aumentar e placar até 12.
-- **Buraco:** duas contas individual e quatro contas em duplas.
-- **Stop:** duas ou mais contas, enviar respostas e conferir validação de letra/duplicatas.
-- **Desenho & Adivinhação:** conferir que somente o desenhista recebe a palavra, enquanto os demais veem o desenho e podem palpitar.
-- **Batalha Naval:** duas contas, posicionar frotas, confirmar privacidade e jogar tiros.
-- **Damas:** duas contas, testar movimento, captura obrigatória e múltiplas capturas.
-- **Blackjack:** duas ou mais contas, cartas privadas, dealer, comprar/parar e dealer natural.
-- **Paciência:** conferir compra, reciclagem, arrastar cartas para colunas/fundações, seleção por clique e desfazer.
-
-## 5. Limitações que precisam ser consideradas
-
-- O anfitrião permanece como processador da partida em seu navegador. Se ele fechar o navegador ou perder conexão por tempo prolongado, os turnos e temporizadores podem parar até a sessão ser restaurada. Não é uma arquitetura antitrapaça de servidor.
-- Salas V21 antigas usam o protocolo anterior. A V22 não as converte automaticamente; crie novas salas após publicar a atualização.
-- Buraco é uma modalidade casual inicial e precisa de validação com jogadores que usem as regras locais antes de ser divulgado como versão oficial de torneio.
-- As salas são casuais, sem RP e sem dinheiro/apostas.
+## Arquitetura de salas
+A V22 continua usando o anfitrião conectado como processador das ações e do cronômetro. Se o navegador do anfitrião fechar ou perder conexão antes de concluir a apuração, o progresso automático pode pausar até a reconexão do anfitrião. Para independência total do anfitrião, será necessária uma função backend autoritativa/Cloud Functions.

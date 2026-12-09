@@ -1,1 +1,1 @@
-Game Guess V21.1.0 — Mesa Realista
+Game Guess V22.0.1 — Correção do Stop e isolamento das mesas

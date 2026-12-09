@@ -29,8 +29,8 @@ for (const game of ['blackjack','domino','domino-duos','domino-burrinho','truco'
   assert.ok(roomValidation.includes(`=== '${game}'`), `${game} must be accepted by Firebase rules`);
 }
 assert.match(firebase, /tableRoomProtocolVersion:TABLE_ROOM_PROTOCOL_VERSION/);
-assert.match(index, /firebase\.js\?v=39\.0\.0/);
-assert.match(index, /table-games\.js\?v=22\.0\.0/);
+assert.match(index, /firebase\.js\?v=39\.0\.1/);
+assert.match(index, /table-games\.js\?v=22\.0\.1/);
 assert.match(firebase, /function watchPublicTableRooms\(cb\).*tableRoomPublic/);
 
 // The domino experience has pointer drag/drop and a no-drag click fallback.

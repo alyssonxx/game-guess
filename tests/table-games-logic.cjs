@@ -68,6 +68,27 @@ assert.equal(engine.validMeld([{ rank: '4', suit: '♠' }, { rank: '5', suit: '�
 const stop = engine.startGame('stop', makeRoom('stop', 2, { duration: 60, categories: ['Nome', 'Animal', 'Cidade', 'País'] }));
 assert.equal(stop.state.categories.length, 4);
 assert.ok(stop.privates.p1.answers);
+// Stop: semantic validation, first-letter check, duplicate scoring and timeout finalization.
+const stopCheck = engine.validateStopAnswer;
+assert.equal(stopCheck('Animal', 'Ganso', 'G').valid, true);
+assert.equal(stopCheck('Animal', 'Ganço', 'G').valid, false, 'typo/unknown animal must not score');
+assert.equal(stopCheck('País', 'Grécia', 'G').valid, true);
+assert.equal(stopCheck('Profissão', 'Goleiro', 'G').valid, true);
+assert.equal(stopCheck('Filme', 'Grécia antiga', 'G').valid, false, 'answer must belong to the category');
+const scoringRoom = makeRoom('stop', 2, {}, { scores: {} });
+const scoringState = { phase: 'playing', letter: 'G', categories: ['Animal','País','Profissão'], scores: {}, submitted: {} };
+const scoringSecret = { submissions: {
+  p1: { Animal: 'Ganso', País: 'Grécia', Profissão: 'Goleiro' },
+  p2: { Animal: 'Ganso', País: 'Gabão', Profissão: 'Goleiro' }
+} };
+engine.finishStop(scoringSecret, scoringState, scoringRoom);
+assert.equal(scoringState.results.p1.score, 20, 'duplicate animal/profession are 5 each and unique country is 10');
+assert.equal(scoringState.results.p2.score, 20);
+assert.equal(scoringState.results.p1.detail.Animal.points, 5);
+assert.equal(scoringState.results.p1.detail.País.points, 10);
+const timeoutState = { phase: 'playing', deadlineAt: Date.now() - 1000, letter: 'G', categories: ['Animal'], scores: {} };
+engine.tick('stop', { submissions: {} }, timeoutState, makeRoom('stop', 2));
+assert.equal(timeoutState.phase, 'finished', 'Stop must finish when timer expires even with zero submissions');
 
 // Gartic: only the drawer receives the secret word.
 const gartic = engine.startGame('gartic', makeRoom('gartic', 3, { duration: 80 }));
@@ -104,3 +125,5 @@ console.log('PASS: mesas V22 — Blackjack, Dominó (tradicional/duplas/Burrinho
 
 // UI regression: lobby history target must exist in dynamically-built markup.
 assert.match(source, /id=\"ggTGHistory\"/);
+assert.match(source, /if\(room\.status==='waiting'\)\{el\.innerHTML=.*gg-tg-waiting/s, 'waiting room must clear previous game board');
+assert.match(source, /target=await FB\(\)\.getTableRoom\(code\).*activeGame=target\.game/s, 'joining by code must resolve the actual game from the room');

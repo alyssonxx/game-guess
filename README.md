@@ -1,4 +1,7 @@
-# Game Guess V22.0.0 — Premium Table Games
+# Game Guess V22.0.1 — Stop & Room Isolation Hotfix
+
+Correção do encerramento e apuração do Stop, validação semântica por categoria, prevenção de respostas após o prazo, limpeza do tabuleiro ao entrar em uma nova sala e identificação automática do jogo pelo código.
+
 
 Atualização V22 sobre a base V21.1.0. Mantém os jogos, o Arcade, o Quiz, o sistema competitivo existente e as integrações já presentes. A atualização amplia a área de mesas e desafios com novos jogos online, visual premium e uma infraestrutura compartilhada de salas.
 
@@ -41,6 +44,7 @@ Execute `npm test`. O comando roda a lógica das mesas V22, verificações das r
 
 ## Histórico
 
+- **V22.0.1:** correção do timer/apuração Stop, validação de categorias, pontuação 10/5/0, limpeza de tabuleiro entre salas e associação do código ao jogo real.
 - **V22.0.0:** Premium Table Games, Truco Paulista, Buraco Aberto, Stop, desenho/adivinhação, Batalha Naval, Damas; Dominó tradicional/duplas/Burrinho; salas públicas/privadas, chat, histórico, espectadores, reconexão e privacidade de mãos/frotas; drag-and-drop de Paciência e Dominó.
 - **V21.1.0:** mesas visuais para Paciência, Blackjack e Dominó; correção do renderizador de cartas de Paciência.
 - **V21.0.0:** Paciência, Blackjack e Dominó; primeira infraestrutura de mesas; correção da criação de salas KOF.
