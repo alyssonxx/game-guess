@@ -28,6 +28,10 @@
   let solMoves = 0;
   let solStarted = 0;
   let solClock = null;
+  let solPointer = null;
+  let solIsDragging = false;
+  let solSuppressClick = false;
+  let solDragBound = false;
 
   function deepClone(v){ return JSON.parse(JSON.stringify(v)); }
   function shuffle(arr){ const out=[...arr]; for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];} return out; }
@@ -140,7 +144,15 @@
     for(const [source,pile] of sources){const c=pile.at(-1);if(!c)continue;if(canSolMoveToFoundation(c,c.suit)){solSelected={source,index:pile.length-1};solMoveToFoundation(c.suit);return true;}}
     return false;
   }
+  function bindSolitaireDrag(){
+    if(solDragBound||typeof document==='undefined')return;solDragBound=true;
+    document.addEventListener('pointerdown',ev=>{const card=ev.target.closest?.('[data-sol-card]');if(!card||card.disabled||ev.button!==0)return;solPointer={source:card.dataset.solSource,index:Number(card.dataset.solIndex),x:ev.clientX,y:ev.clientY,element:card};solIsDragging=false;});
+    document.addEventListener('pointermove',ev=>{if(!solPointer)return;if(Math.hypot(ev.clientX-solPointer.x,ev.clientY-solPointer.y)>8){solIsDragging=true;solPointer.element?.classList.add('gg-sol-dragging');ev.preventDefault?.();}},{passive:false});
+    document.addEventListener('pointerup',ev=>{if(!solPointer)return;const drag=solPointer,wasDragging=solIsDragging;solPointer=null;solIsDragging=false;drag.element?.classList.remove('gg-sol-dragging');if(!wasDragging)return;solSuppressClick=true;setTimeout(()=>{solSuppressClick=false;},250);const target=document.elementFromPoint?.(ev.clientX,ev.clientY);const foundation=target?.closest?.('[data-sol-foundation]'),pile=target?.closest?.('[data-sol-pile]');if(!foundation&&!pile)return;if(!solSelect(drag.source,drag.index))return;if(foundation)solMoveToFoundation(foundation.dataset.solFoundation);else if(pile)solMoveToPile(Number(pile.dataset.solPile));},{passive:true});
+    document.addEventListener('pointercancel',()=>{solPointer=null;solIsDragging=false;document.querySelectorAll('.gg-playing-card.gg-sol-dragging').forEach(el=>el.classList.remove('gg-sol-dragging'));});
+  }
   function handleSolClick(ev){
+    if(solSuppressClick){solSuppressClick=false;return;}
     const draw=ev.target.closest('#ggSolDraw');if(draw){solDraw();return;}
     const recycle=ev.target.closest('#ggSolRecycle');if(recycle){solDraw();return;}
     const card=ev.target.closest('[data-sol-card]');
@@ -464,7 +476,7 @@
       <div class="gg-game-panel gg-solitaire-panel"><div class="gg-sol-toolbar"><div class="gg-sol-stats"><span class="gg-game-chip"><small>MOVIMENTOS</small><b id="ggSolMoves">0 movimentos</b></span><span class="gg-game-chip"><small>TEMPO</small><b id="ggSolTime">00:00</b></span></div><div class="gg-sol-tool-actions"><button class="secondary-btn" id="ggSolUndo">↶ DESFAZER</button><button class="secondary-btn" id="ggSolAuto">AUTO</button><button class="primary-btn" id="ggSolNew">NOVO JOGO</button></div></div>
       <div class="gg-sol-table-surface"><div class="gg-sol-top-row"><div class="gg-sol-pile-group"><span class="gg-sol-pile-caption">MONTE</span><div class="gg-sol-stack" id="ggSolStock"></div></div><div class="gg-sol-pile-group"><span class="gg-sol-pile-caption">DESCARTE</span><div class="gg-sol-stack" id="ggSolWaste"></div></div><div class="gg-sol-spacer"></div><div class="gg-sol-foundation-group"><span class="gg-sol-pile-caption">FUNDAÇÕES</span><div class="gg-sol-founds" id="ggSolFoundations"></div></div></div>
       <div class="gg-sol-tableau-heading"><span>COLUNAS DO JOGO</span><small>Vermelho alternado com preto</small></div><div class="gg-sol-tableau" id="ggSolTableau"></div></div>
-      <div class="gg-sol-bottom-bar"><div class="gg-feedback" id="ggSolStatus" aria-live="polite">Compre cartas do monte e organize sequências alternando vermelho e preto.</div><p class="gg-card-note">Clique no monte para comprar. Selecione uma carta aberta e depois a coluna de destino ou a fundação correspondente.</p></div></div>`;
+      <div class="gg-sol-bottom-bar"><div class="gg-feedback" id="ggSolStatus" aria-live="polite">Compre cartas do monte e organize sequências alternando vermelho e preto.</div><p class="gg-card-note">Clique no monte para comprar. Arraste uma carta aberta para outra coluna ou fundação, ou clique para selecionar e depois escolher o destino.</p></div></div>`;
     const table=document.createElement('section');table.className='screen gg-card-screen';table.id='ggCardRoomScreen';table.innerHTML=`
       <div class="gg-screen-head"><button class="back-link" type="button" data-card-home>← Início</button><div><span class="gg-tag">MESA ONLINE • ATÉ 4 JOGADORES</span><h2 id="ggCardRoomTitle">Jogo Online</h2><p id="ggCardRoomSubtitle"></p></div></div>
       <div id="ggCardLobby" class="gg-card-lobby"><div class="gg-game-panel"><div class="gg-card-lobby-grid"><div class="gg-party-option"><span class="gg-new-icon">👑</span><h3>Criar mesa privada</h3><p>Você será o anfitrião. Compartilhe o código para seus amigos entrarem.</p><button class="primary-btn" id="ggCardCreate">CRIAR MESA</button></div><div class="gg-party-option"><span class="gg-new-icon">🔑</span><h3>Entrar com código</h3><p>Digite o código de seis caracteres da mesa.</p><div class="gg-party-form"><input id="ggCardCodeInput" maxlength="6" placeholder="ABC123" autocomplete="off"><button class="secondary-btn" id="ggCardJoin">ENTRAR</button></div></div></div><div class="gg-card-error gg-hidden" id="ggCardRoomError" role="alert"></div></div><aside class="gg-game-panel"><h3>Como funciona</h3><p>1. Crie a mesa e envie o código aos seus amigos.</p><p>2. Cada participante entra com sua própria conta.</p><p>3. O anfitrião inicia com pelo menos dois jogadores.</p><p>4. As partidas são casuais e não alteram o RP.</p><p class="gg-card-note">O anfitrião precisa permanecer conectado durante a partida para processar as jogadas em tempo real.</p></aside></div>
@@ -472,7 +484,7 @@
     $('ggPartyScreen')?.insertAdjacentElement('afterend',solitaire);solitaire.insertAdjacentElement('afterend',table);
     $('ggOpenSolitaire').onclick=()=>{showScreen('ggSolitaireScreen');newSolitaire();};
     $('ggOpenBlackjack').onclick=()=>openOnlineGame('blackjack');$('ggOpenDomino').onclick=()=>openOnlineGame('domino');
-    solitaire.addEventListener('click',handleSolClick);
+    solitaire.addEventListener('click',handleSolClick);bindSolitaireDrag();
     $('ggSolNew').onclick=newSolitaire;$('ggSolUndo').onclick=solUndo;$('ggSolAuto').onclick=()=>{if(!solAutoMove())$('ggSolStatus').textContent='Nenhuma carta pode ir para a fundação agora.';};
     table.querySelectorAll('[data-card-home]').forEach(b=>b.onclick=()=>leaveTable());
     $('ggCardCreate').onclick=()=>createOrJoin('create');$('ggCardJoin').onclick=()=>createOrJoin('join');$('ggCardStart').onclick=startCurrentCardGame;$('ggCardLeave').onclick=leaveTable;

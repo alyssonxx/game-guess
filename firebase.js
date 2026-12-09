@@ -4,7 +4,7 @@ import {
   signOut, onAuthStateChanged, updateProfile, GoogleAuthProvider, signInWithPopup
 } from 'https://www.gstatic.com/firebasejs/12.17.1/firebase-auth.js';
 import {
-  getDatabase, ref, set, get, update, onValue, query, orderByChild, orderByValue,
+  getDatabase, ref, set, get, update, onValue, query, orderByChild, orderByValue, equalTo,
   limitToLast, runTransaction, remove, onDisconnect, serverTimestamp
 } from 'https://www.gstatic.com/firebasejs/12.17.1/firebase-database.js';
 import {
@@ -12,7 +12,7 @@ import {
 } from 'https://www.gstatic.com/firebasejs/12.17.1/firebase-storage.js';
 
 const CONFIG = window.GAME_GUESS_FIREBASE_CONFIG || {};
-const APP_VERSION = '21.0.0';
+const APP_VERSION = '22.0.0';
 const PROTOCOL_VERSION = 13;
 const WAITING_TTL_MS = 30 * 60 * 1000;
 const PLAYING_TTL_MS = 4 * 60 * 60 * 1000;
@@ -619,7 +619,7 @@ async function createFightRoom(options={}){
     const tournamentCode=/^[A-Z2-9]{6}$/.test(String(options?.tournamentCode||'').toUpperCase())?String(options.tournamentCode).toUpperCase():'';
     const tournamentMatchId=String(options?.tournamentMatchId||'').replace(/[^a-zA-Z0-9_-]/g,'').slice(0,40);
     const room={code,protocolVersion:FIGHT_PROTOCOL_VERSION,game:'kf2k2mp2',arcadeGame,gameId:fightGameId(code),hostUid:currentUser.uid,guestUid:'',hostSessionId:CLIENT_SESSION_ID,guestSessionId:'',rtcRoomName:'',status:'waiting',launchState:'waiting',launchAt:0,createdAt:now,updatedAt:now,expiresAt:now+WAITING_TTL_MS,ranked:options?.ranked!==false,rankedSeasonId:currentSeasonId(),rankedSystemVersion:ARCADE_RANK_VERSION,tournamentCode,tournamentMatchId,players:{[currentUser.uid]:{uid:currentUser.uid,name,role:'host',joinedAt:now,lastSeen:now}},resultVotes:{},winnerUid:''};
-    try{await set(rr,room);}catch(e){if(String(e?.code||e?.message||'').toLowerCase().includes('permission')){console.error('KOF room write rejected by Realtime Database rules:',e);throw new Error('O Firebase recusou a criação da sala KOF. Publique o database.rules.json da V21.0.0 no Realtime Database (não no Storage) e tente novamente.');}throw e;}
+    try{await set(rr,room);}catch(e){if(String(e?.code||e?.message||'').toLowerCase().includes('permission')){console.error('KOF room write rejected by Realtime Database rules:',e);throw new Error('O Firebase recusou a criação da sala KOF. Publique o database.rules.json da V22.0.0 no Realtime Database (não no Storage) e tente novamente.');}throw e;}
     try{await attachFightPresence(code);}catch(e){
       console.warn('KOF presence host:',e);
       await remove(rr).catch(()=>{});
@@ -1701,7 +1701,7 @@ async function createCardRoom({game='blackjack'}={}){
     const code=cardRoomCode(),rr=ref(db,`cardRooms/${code}`);if((await get(rr)).exists())continue;
     const now=serverNow(),uid=currentUser.uid;
     const room={code,protocolVersion:CARD_ROOM_PROTOCOL_VERSION,game,hostUid:uid,status:'waiting',createdAt:now,updatedAt:now,expiresAt:now+CARD_ROOM_TTL_MS,maxPlayers:4,seats:{1:uid},players:{[uid]:{uid,name:cardRoomName(),seat:1,joinedAt:now,score:0}},actions:{},state:{phase:'waiting',round:0,order:[],turnUid:'',message:'Aguardando jogadores.',chain:[],leftEnd:null,rightEnd:null,stockCount:0,players:{},dealer:{cards:[],count:0},results:{},winnerUid:''}};
-    try{await set(rr,room);return code;}catch(e){if(String(e?.code||'').includes('permission'))throw new Error('O Firebase recusou a criação da mesa. Publique o database.rules.json da V21.0.0.');throw e;}
+    try{await set(rr,room);return code;}catch(e){if(String(e?.code||'').includes('permission'))throw new Error('O Firebase recusou a criação da mesa. Publique o database.rules.json da V22.0.0.');throw e;}
   }
   throw new Error('Não foi possível gerar o código da mesa. Tente novamente.');
 }
@@ -1725,7 +1725,7 @@ async function joinCardRoom(code,expectedGame=''){
   }
   if(!seat)throw new Error('Esta mesa já está cheia (4/4).');
   try{await set(ref(db,`cardRooms/${code}/players/${currentUser.uid}`),{uid:currentUser.uid,name:cardRoomName(),seat,joinedAt:serverNow(),score:0});}
-  catch(e){await remove(ref(db,`cardRooms/${code}/seats/${seat}`)).catch(()=>{});if(String(e?.code||'').includes('permission'))throw new Error('O Firebase recusou sua entrada. Publique as regras da V21.0.0.');throw e;}
+  catch(e){await remove(ref(db,`cardRooms/${code}/seats/${seat}`)).catch(()=>{});if(String(e?.code||'').includes('permission'))throw new Error('O Firebase recusou sua entrada. Publique as regras da V22.0.0.');throw e;}
   return code;
 }
 function watchCardRoom(code,cb){if(!db)return()=>{};return onValue(ref(db,`cardRooms/${String(code||'').toUpperCase()}`),s=>cb(s.val()),e=>cb(null,e));}
@@ -1744,7 +1744,7 @@ function watchCardRoomPrivate(code,cb){if(!currentUser||!db)return()=>{};return 
 async function setCardRoomPrivate(code,uid,privateState){if(!currentUser||!db)throw new Error('Entre na sua conta.');code=String(code||'').toUpperCase();const room=(await get(ref(db,`cardRooms/${code}`))).val();if(!room||room.hostUid!==currentUser.uid||!room.players?.[uid])throw new Error('Somente o anfitrião pode distribuir as mãos aos participantes da mesa.');await set(ref(db,`cardRoomPrivate/${code}/${uid}`),privateState);return true;}
 async function submitCardRoomAction(code,action={}){
   if(!currentUser||!db)throw new Error('Faça login para jogar.');code=String(code||'').toUpperCase();
-  const room=(await get(ref(db,`cardRooms/${code}`))).val();if(!room||!room.players?.[currentUser.uid])throw new Error('Você não participa desta mesa.');if(room.status!=='playing'||room.state?.phase!=='playing')throw new Error('Esta partida não está ativa.');
+  const room=(await get(ref(db,`cardRooms/${code}`))).val();if(!room||!room.players?.[currentUser.uid])throw new Error('Você não participa desta mesa.');const setupLeave=String(type)==='leave'&&room.game==='battleship'&&room.state?.phase==='setup';if(room.status!=='playing'||(room.state?.phase!=='playing'&&!setupLeave))throw new Error('Esta partida não está ativa.');
   const type=String(action.type||'');if(!['hit','stand','play','draw','pass','leave'].includes(type))throw new Error('Ação de jogo inválida.');
   const safe={type,at:serverNow()};if(action.tileId!==undefined)safe.tileId=String(action.tileId).slice(0,12);if(action.side==='left'||action.side==='right')safe.side=action.side;
   const actionId=`${serverNow()}_${Math.random().toString(36).slice(2,9)}`;
@@ -1757,6 +1757,101 @@ async function leaveCardRoom(code){
   else await submitCardRoomAction(code,{type:'leave'}).catch(()=>{});
   return true;
 }
+
+// ===== Table Rooms V2: mesas premium multijogos =====
+const TABLE_ROOM_PROTOCOL_VERSION=2;
+const TABLE_ROOM_TTL_MS=4*60*60*1000;
+const TABLE_ROOM_GAMES=new Set(['blackjack','domino','domino-duos','domino-burrinho','truco','buraco','stop','gartic','battleship','checkers']);
+function tableRoomCode(){const chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let out='';for(let i=0;i<6;i++)out+=chars[Math.floor(Math.random()*chars.length)];return out;}
+function tableRoomPlayerName(){const p=localProfile();return cleanName(p.nickname||currentUser?.displayName||currentUser?.email?.split('@')[0]||'Jogador');}
+function tableGameMaxPlayers(game){return ({'blackjack':4,'domino':4,'domino-duos':4,'domino-burrinho':4,'truco':4,'buraco':4,'stop':8,'gartic':8,'battleship':2,'checkers':2})[game]||4;}
+function tableGameMinPlayers(game){return game==='domino-duos'||game==='truco'?4:2;}
+async function createTableRoom({game='domino',visibility='private',settings={}}={}){
+  if(!currentUser)throw new Error('Faça login para criar uma mesa.');
+  if(!db||!configured)throw new Error('Configure o Firebase para usar mesas online.');
+  if(!await waitFirebaseOnline())throw new Error('Firebase offline. Verifique sua conexão.');
+  game=String(game||'').toLowerCase();if(!TABLE_ROOM_GAMES.has(game))throw new Error('Jogo de mesa inválido.');
+  visibility=visibility==='public'?'public':'private';
+  const maxPlayers=tableGameMaxPlayers(game);
+  const safeSettings={};
+  if(game==='domino-duos')safeSettings.targetScore=[50,100].includes(Number(settings.targetScore))?Number(settings.targetScore):50;
+  if(game==='truco')safeSettings.variant='paulista';
+  if(game==='buraco'){safeSettings.variant='aberto';safeSettings.teamMode=settings.teamMode==='duos'?'duos':'individual';}
+  if(game==='stop'){safeSettings.duration=Math.max(45,Math.min(120,Number(settings.duration)||60));const allowed=['Nome','Animal','Cidade','País','Fruta','Profissão','Objeto','Marca','Cor','Filme','Série','Comida'];const picks=Array.isArray(settings.categories)?[...new Set(settings.categories.map(x=>String(x)))].filter(x=>allowed.includes(x)).slice(0,12):[];safeSettings.categories=picks.length>=4?picks:allowed.slice(0,8);}
+  if(game==='gartic')safeSettings.duration=Math.max(60,Math.min(120,Number(settings.duration)||80));
+  for(let attempt=0;attempt<12;attempt++){
+    const code=tableRoomCode(),rr=ref(db,`tableRooms/${code}`);if((await get(rr)).exists())continue;
+    const now=serverNow(),uid=currentUser.uid;
+    const room={code,protocolVersion:TABLE_ROOM_PROTOCOL_VERSION,game,hostUid:uid,status:'waiting',visibility,createdAt:now,updatedAt:now,expiresAt:now+TABLE_ROOM_TTL_MS,maxPlayers,seats:{1:uid},players:{[uid]:{uid,name:tableRoomPlayerName(),seat:1,joinedAt:now,score:0,ready:true}},settings:safeSettings,actions:{},state:{phase:'waiting',round:0,turnUid:'',message:'Aguardando jogadores.',players:{},results:{},winnerUid:''}};
+    try{await set(rr,room);if(visibility==='public')await set(ref(db,`tableRoomPublic/${code}`),{code,game,status:'waiting',visibility:'public',playersCount:1,maxPlayers,updatedAt:now});return code;}catch(e){await remove(rr).catch(()=>{});if(String(e?.code||'').includes('permission'))throw new Error('O Firebase recusou a criação da mesa. Publique as regras V22 do Realtime Database.');throw e;}
+  }
+  throw new Error('Não foi possível gerar um código de mesa. Tente novamente.');
+}
+async function joinTableRoom(code,expectedGame=''){
+  if(!currentUser)throw new Error('Faça login para entrar em uma mesa.');
+  if(!db||!configured)throw new Error('Configure o Firebase para usar mesas online.');
+  if(!await waitFirebaseOnline())throw new Error('Firebase offline. Verifique sua conexão.');
+  code=String(code||'').trim().toUpperCase();if(!/^[A-HJ-NP-Z2-9]{6}$/.test(code))throw new Error('Código da mesa inválido.');
+  const rr=ref(db,`tableRooms/${code}`),snap=await get(rr);if(!snap.exists())throw new Error('Mesa não encontrada.');
+  const room=snap.val();if(Number(room.protocolVersion)!==TABLE_ROOM_PROTOCOL_VERSION)throw new Error('Esta mesa usa outra versão. Atualize a página.');
+  if(expectedGame&&room.game!==expectedGame)throw new Error('Este código pertence a outro jogo.');
+  if(Number(room.expiresAt||0)<=serverNow())throw new Error('Esta mesa expirou. Crie outra.');
+  if(room.players?.[currentUser.uid])return code;
+  if(room.status!=='waiting')throw new Error('A partida já começou.');
+  let seat=0;for(let n=1;n<=Number(room.maxPlayers||4);n++){
+    const tx=await runTransaction(ref(db,`tableRooms/${code}/seats/${n}`),current=>current===currentUser.uid?current:(current===null||current===undefined?currentUser.uid:undefined),{applyLocally:false});
+    if(tx.committed&&tx.snapshot?.val()===currentUser.uid){seat=n;break;}
+  }
+  if(!seat)throw new Error(`Esta mesa já está cheia (${Number(room.maxPlayers||4)}/${Number(room.maxPlayers||4)}).`);
+  try{await set(ref(db,`tableRooms/${code}/players/${currentUser.uid}`),{uid:currentUser.uid,name:tableRoomPlayerName(),seat,joinedAt:serverNow(),score:0,ready:true});if(room.visibility==='public'){const listing=await get(ref(db,`tableRoomPublic/${code}`));if(listing.exists())await update(ref(db,`tableRoomPublic/${code}`),{playersCount:Object.keys(room.players||{}).length+1,updatedAt:serverNow()}).catch(e=>console.warn('Não foi possível atualizar a lista pública da mesa:',e));}}
+  catch(e){await remove(ref(db,`tableRooms/${code}/seats/${seat}`)).catch(()=>{});if(String(e?.code||'').includes('permission'))throw new Error('O Firebase recusou sua entrada. Publique as regras V22.');throw e;}
+  return code;
+}
+function watchTableRoom(code,cb){if(!db)return()=>{};return onValue(ref(db,`tableRooms/${String(code||'').toUpperCase()}`),s=>cb(s.val()),e=>cb(null,e));}
+async function getTableRoom(code){if(!db)return null;return (await get(ref(db,`tableRooms/${String(code||'').toUpperCase()}`))).val();}
+async function updateTableRoom(code,state,extra={}){
+  if(!currentUser||!db)throw new Error('Entre na sua conta.');code=String(code||'').toUpperCase();const rr=ref(db,`tableRooms/${code}`),room=(await get(rr)).val();
+  if(!room||room.hostUid!==currentUser.uid)throw new Error('Somente o anfitrião controla a mesa.');
+  const now=serverNow(),patch={state,updatedAt:now,expiresAt:now+TABLE_ROOM_TTL_MS};
+  if(extra&&typeof extra==='object')for(const [k,v] of Object.entries(extra))if(['status','players','actions','visibility'].includes(k))patch[k]=v;
+  await update(rr,patch);
+  if(room.visibility==='public'){
+    const listed=ref(db,`tableRoomPublic/${code}`),entry=(await get(listed)).val();
+    if(entry)await update(listed,{status:patch.status||room.status,playersCount:Object.values(patch.players||room.players||{}).filter(p=>p&&!p.left).length,updatedAt:now});
+  }
+  return true;
+}
+async function getTableRoomSecret(code){if(!currentUser||!db)return null;return (await get(ref(db,`tableRoomSecrets/${String(code||'').toUpperCase()}`))).val();}
+async function setTableRoomSecret(code,secret){if(!currentUser||!db)throw new Error('Entre na sua conta.');code=String(code||'').toUpperCase();const room=(await get(ref(db,`tableRooms/${code}`))).val();if(!room||room.hostUid!==currentUser.uid)throw new Error('Somente o anfitrião pode atualizar o estado privado da mesa.');await set(ref(db,`tableRoomSecrets/${code}`),secret);return true;}
+async function setTableRoomPrivate(code,playerUid,privateState){if(!currentUser||!db)throw new Error('Entre na sua conta.');code=String(code||'').toUpperCase();const room=(await get(ref(db,`tableRooms/${code}`))).val();if(!room||room.hostUid!==currentUser.uid||!room.players?.[playerUid])throw new Error('Somente o anfitrião pode distribuir dados privados aos jogadores.');await set(ref(db,`tableRoomPrivate/${code}/${playerUid}`),privateState);return true;}
+async function getTableRoomPrivate(code){if(!currentUser||!db)return null;return (await get(ref(db,`tableRoomPrivate/${String(code||'').toUpperCase()}/${currentUser.uid}`))).val();}
+function watchTableRoomPrivate(code,cb){if(!currentUser||!db)return()=>{};return onValue(ref(db,`tableRoomPrivate/${String(code||'').toUpperCase()}/${currentUser.uid}`),s=>cb(s.val()),e=>cb(null,e));}
+async function submitTableRoomInput(code,input={}){if(!currentUser||!db)throw new Error('Faça login para enviar suas respostas.');code=String(code||'').toUpperCase();const room=(await get(ref(db,`tableRooms/${code}`))).val();if(!room?.players?.[currentUser.uid]||room.status!=='playing')throw new Error('Você não participa desta rodada.');let safe=JSON.parse(JSON.stringify(input||{}));if(JSON.stringify(safe).length>6000)throw new Error('As respostas ultrapassam o limite permitido.');await set(ref(db,`tableRoomInputs/${code}/${currentUser.uid}`),{uid:currentUser.uid,round:Number(room.state?.round||0),data:safe,at:serverNow()});return true;}
+async function getTableRoomInputs(code){if(!currentUser||!db)return {};return (await get(ref(db,`tableRoomInputs/${String(code||'').toUpperCase()}`))).val()||{};}
+function watchTableRoomInputs(code,cb){if(!currentUser||!db)return()=>{};return onValue(ref(db,`tableRoomInputs/${String(code||'').toUpperCase()}`),s=>cb(s.val()||{}),e=>cb({},e));}
+async function submitTableRoomAction(code,type,payload={}){
+  if(!currentUser||!db)throw new Error('Faça login para jogar.');code=String(code||'').toUpperCase();const room=(await get(ref(db,`tableRooms/${code}`))).val();
+  if(!room||!room.players?.[currentUser.uid])throw new Error('Você não participa desta mesa.');const setupLeave=String(type)==='leave'&&room.game==='battleship'&&room.state?.phase==='setup';if(room.status!=='playing'||(room.state?.phase!=='playing'&&!setupLeave))throw new Error('Esta partida não está ativa.');
+  const allowed=['play','draw','pass','hit','stand','raise','accept','fold','take-stock','take-discard','meld','discard','submit','guess','stroke','shoot','move','ready','leave','next-round'];
+  if(!allowed.includes(String(type)))throw new Error('Ação de jogo inválida.');
+  let safePayload={};try{safePayload=JSON.parse(JSON.stringify(payload||{}));}catch{throw new Error('Dados da jogada inválidos.');}
+  if(JSON.stringify(safePayload).length>12000)throw new Error('A jogada ultrapassa o limite permitido.');
+  const actionId=`${serverNow()}_${Math.random().toString(36).slice(2,10)}`;
+  await set(ref(db,`tableRooms/${code}/actions/${currentUser.uid}/${actionId}`),{type:String(type),payload:safePayload,at:serverNow()});return actionId;
+}
+async function leaveTableRoom(code){if(!currentUser||!db)return false;code=String(code||'').toUpperCase();const rr=ref(db,`tableRooms/${code}`),room=(await get(rr)).val();if(!room?.players?.[currentUser.uid])return false;
+  if(room.hostUid===currentUser.uid){await update(rr,{status:'finished',updatedAt:serverNow(),expiresAt:serverNow()+5*60*1000,'state/phase':'finished','state/message':'O anfitrião encerrou a mesa.'});if(room.visibility==='public')await update(ref(db,`tableRoomPublic/${code}`),{status:'finished',updatedAt:serverNow()}).catch(()=>{});}
+  else if(room.status==='waiting'){const seat=room.players[currentUser.uid].seat;if(room.visibility==='public'){const listing=await get(ref(db,`tableRoomPublic/${code}`));if(listing.exists())await update(ref(db,`tableRoomPublic/${code}`),{playersCount:Math.max(1,Object.keys(room.players||{}).length-1),updatedAt:serverNow()}).catch(()=>{});}await remove(ref(db,`tableRooms/${code}/players/${currentUser.uid}`));await remove(ref(db,`tableRooms/${code}/seats/${seat}`));}
+  else await submitTableRoomAction(code,'leave',{}).catch(()=>{});return true;
+}
+async function sendTableRoomChat(code,message){if(!currentUser||!db)throw new Error('Entre na sua conta para conversar.');code=String(code||'').toUpperCase();const room=(await get(ref(db,`tableRooms/${code}`))).val(),spectator=(await get(ref(db,`tableRoomSpectators/${code}/${currentUser.uid}`))).exists();if(!room?.players?.[currentUser.uid]&&!spectator)throw new Error('Entre na mesa para enviar mensagens.');const text=String(message||'').trim().slice(0,240);if(!text)throw new Error('Digite uma mensagem.');const id=`${serverNow()}_${Math.random().toString(36).slice(2,9)}`;await set(ref(db,`tableRoomChat/${code}/${id}`),{uid:currentUser.uid,name:tableRoomPlayerName(),text,at:serverNow()});return id;}
+function watchTableRoomChat(code,cb){if(!db)return()=>{};return onValue(query(ref(db,`tableRoomChat/${String(code||'').toUpperCase()}`),orderByChild('at'),limitToLast(60)),s=>cb(s.val()||{}),e=>cb({},e));}
+async function joinTableRoomSpectator(code){if(!currentUser||!db)throw new Error('Faça login para assistir.');code=String(code||'').toUpperCase();const room=(await get(ref(db,`tableRooms/${code}`))).val();if(!room)throw new Error('Mesa não encontrada.');if(room.players?.[currentUser.uid])return code;if(room.status!=='playing'&&room.status!=='finished')throw new Error('A partida ainda não começou.');await set(ref(db,`tableRoomSpectators/${code}/${currentUser.uid}`),{uid:currentUser.uid,name:tableRoomPlayerName(),joinedAt:serverNow()});return code;}
+function watchTableRoomSpectators(code,cb){if(!db)return()=>{};return onValue(ref(db,`tableRoomSpectators/${String(code||'').toUpperCase()}`),s=>cb(s.val()||{}),e=>cb({},e));}
+async function leaveTableRoomSpectator(code){if(!currentUser||!db)return false;await remove(ref(db,`tableRoomSpectators/${String(code||'').toUpperCase()}/${currentUser.uid}`));return true;}
+function watchPublicTableRooms(cb){if(!db)return()=>{};return onValue(query(ref(db,'tableRoomPublic'),orderByChild('updatedAt'),limitToLast(50)),s=>cb(s.val()||{}),e=>cb({},e));}
+async function recordTableHistory(entry={}){if(!currentUser||!db)return false;const id=`${Number(entry.finishedAt||serverNow())}_${String(entry.code||'').slice(0,6)}`;const safe={code:String(entry.code||'').slice(0,6),game:String(entry.game||'').slice(0,30),result:String(entry.result||'').slice(0,30),score:Math.max(0,Math.min(999999,Number(entry.score)||0)),finishedAt:Number(entry.finishedAt||serverNow())};await set(ref(db,`tableHistory/${currentUser.uid}/${id}`),safe);return true;}
+function watchTableHistory(cb){if(!currentUser||!db)return()=>{};return onValue(query(ref(db,`tableHistory/${currentUser.uid}`),orderByChild('finishedAt'),limitToLast(40)),s=>cb(s.val()||{}),e=>cb({},e));}
 
 // ===== Party Room V1: salas casuais de 2 a 8 jogadores (sem RP/ranking) =====
 const PARTY_ROOM_PROTOCOL_VERSION=1;
@@ -1851,6 +1946,7 @@ window.GameGuessFirebase={
   arcadeReplayCloudVersion:ARCADE_REPLAY_CLOUD_VERSION, replayCloudReady:()=>Boolean(storage), uploadArcadeReplay, listArcadeCloudReplays, getArcadeCloudReplay, resolveArcadeReplayAssets, setArcadeReplayVisibility, deleteArcadeCloudReplay,
   partyRoomProtocolVersion:PARTY_ROOM_PROTOCOL_VERSION, createPartyRoom, joinPartyRoom, watchPartyRoom, setPartyRoomRound, submitPartyRoomGuess, submitPartyRoomDrawing, finishPartyRoomRound, updatePartyRoomPlayer, leavePartyRoom, getPartyRoom,
   cardRoomProtocolVersion:CARD_ROOM_PROTOCOL_VERSION, createCardRoom, joinCardRoom, watchCardRoom, getCardRoom, updateCardRoomState, getCardRoomSecret, setCardRoomSecret, getCardRoomPrivate, watchCardRoomPrivate, setCardRoomPrivate, submitCardRoomAction, leaveCardRoom,
+  tableRoomProtocolVersion:TABLE_ROOM_PROTOCOL_VERSION, createTableRoom, joinTableRoom, watchTableRoom, getTableRoom, updateTableRoom, getTableRoomSecret, setTableRoomSecret, setTableRoomPrivate, getTableRoomPrivate, watchTableRoomPrivate, submitTableRoomAction, submitTableRoomInput, getTableRoomInputs, watchTableRoomInputs, leaveTableRoom, sendTableRoomChat, watchTableRoomChat, joinTableRoomSpectator, leaveTableRoomSpectator, watchTableRoomSpectators, watchPublicTableRooms, recordTableHistory, watchTableHistory,
   geoProtocolVersion:GEO_PROTOCOL_VERSION, createGeoRoom, joinGeoRoom, watchGeoRoom, startGeoRoom, mutateGeoRoom, ensureGeoHost, leaveGeoRoom, attachGeoPresence, detachGeoPresence, cleanupExpiredGeoRoom, getGeoRoom:async code=>configured?(await get(ref(db,'geoRooms/'+String(code||'').toUpperCase()))).val():null,
   syncPublicProfile, searchPlayers, sendFriendRequest, respondFriendRequest, removeFriend, getSocialData, sendGameInvite, dismissGameInvite, watchSocialInbox, createArcadeFriendChallenge, acceptArcadeFriendChallenge, declineArcadeFriendChallenge, getArcadeChallengeInbox, listenToRanking
 };
