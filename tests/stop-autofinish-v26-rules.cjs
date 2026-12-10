@@ -1,13 +1,25 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const source = fs.readFileSync(path.join(__dirname, '../table-games.js'), 'utf8');
+const root = path.resolve(__dirname, '..');
+const source = fs.readFileSync(path.join(root, 'table-games.js'), 'utf8');
+const firebase = fs.readFileSync(path.join(root, 'firebase.js'), 'utf8');
+const rules = JSON.parse(fs.readFileSync(path.join(root, 'database.rules.json'), 'utf8'));
 
-assert.match(source, /let processing=false,stopProcessing=false/, 'Stop must have a dedicated lock separate from generic action processing.');
-assert.match(source, /async function processStopInputs\(data\)\{\s*if\(stopProcessing\|\|/, 'Stop submissions and timeout processing must not be blocked by the generic action lock.');
-assert.match(source, /if\(reachedEnd&&st\.phase==='playing'\)finishStop\(sec,st,fresh\)/, 'Host must finalize Stop after the timer and settlement window.');
-assert.match(source, /if\(imported\.changed\|\|reachedEnd\)\{[\s\S]*?updateTableRoom\(roomCode,st,\{status:st\.phase==='finished'\?'finished':'playing'\}\)/, 'Host must persist the finished Stop state even when nobody submitted.');
-assert.match(source, /function renderCountdown\(\)[\s\S]*?left===0&&isHost\(room\)&&!stopProcessing\)processStopInputs\(\{\}\)/, 'Zero countdown must explicitly trigger the host finalizer.');
-assert.match(source, /if\(fresh\.game==='stop'\)\{if\(stopProcessing\)return;[\s\S]*?await processStopInputs\(inputs\|\|\{\}\);return;\}/, 'Stop finalization must be serialized and not fall through into the generic timer path.');
-assert.match(source, /if\(value\.game==='stop'\)\{if\(!inputUnsub\)inputUnsub=FB\(\)\.watchTableRoomInputs\(code,data=>processStopInputs\(data\)\);\}else\{processActions\(value\)/, 'Stop must not occupy the generic processActions lock.');
-console.log('Stop V26 auto-finalization: OK');
+assert.match(source, /let processing=false,stopProcessing=false,stopFinalizing=false/, 'Stop must have its own finalization lock.');
+assert.match(source, /async function ensureStopFinalized\(\)[\s\S]*?importStopInputs\(secret,state,fresh,inputs\|\|\{\}\)[\s\S]*?finishStop\(secret,state,fresh\)[\s\S]*?finalizeStopTableRoom\(roomCode,state\)/, 'Any active participant must be able to calculate and save expired Stop results.');
+assert.match(source, /function renderCountdown\(\)[\s\S]*?room\.game==='stop'&&left===0&&room\.status==='playing'&&!stopFinalizing\)ensureStopFinalized\(\)/, 'The zero countdown must trigger finalization without requiring host status.');
+assert.match(source, /if\(isHost\(value\)&&value\.status==='playing'&&value\.game!=='stop'\)/, 'Stop must not rely on the host-only input listener.');
+assert.match(source, /async function hostPulse\(\)[\s\S]*?if\(fresh\.game==='stop'\)\{await ensureStopFinalized\(\);return;\}/, 'The host pulse must use the same all-player finalizer.');
+
+assert.match(firebase, /async function finalizeStopTableRoom\(code,state\)/, 'Firebase must expose a dedicated participant finalization method.');
+assert.match(firebase, /finalizeStopTableRoom, watchTableRoomInputs/, 'Firebase finalizer must be exported to the game UI.');
+
+const room = rules.rules.tableRooms['$code'];
+assert.ok(room.state?.['.write']?.includes("newData.child('phase').val() === 'finished'"), 'Participants may only write a finished Stop state.');
+assert.ok(room.status?.['.write']?.includes("newData.val() === 'finished'"), 'Participants may only switch a timed-out Stop room to finished.');
+assert.ok(room.state['.write'].includes('now >=') && room.status['.write'].includes('now >='), 'Both finalization writes must be blocked until the server deadline plus grace period.');
+const inputsRead = rules.rules.tableRoomInputs['$code']['.read'];
+assert.ok(inputsRead.includes("game').val() === 'stop'") && inputsRead.includes('now >='), 'All players may read Stop inputs only after the deadline and grace period.');
+
+console.log('Stop V27 any-player finalization: OK');
