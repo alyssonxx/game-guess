@@ -97,7 +97,7 @@ importState.letter = 'G';
 importState.deadlineAt = Date.now() - 1000;
 const importResult = engine.importStopInputs(importSecret, importState, importRoom, {
   p1: { round: importState.round, at: importState.deadlineAt - 100, data: { answers: { Nome: 'Gabriel' } } },
-  p2: { round: importState.round, at: importState.deadlineAt + 100, data: { answers: { Nome: 'Gandalf' } } }
+  p2: { round: importState.round, at: importState.deadlineAt + engine.STOP_SUBMISSION_SETTLE_MS + 100, data: { answers: { Nome: 'Gandalf' } } }
 });
 assert.equal(importResult.changed, true);
 assert.equal(importSecret.submissions.p1.Nome, 'Gabriel');
