@@ -1,8 +1,5 @@
 @echo off
-setlocal
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0APLICAR-V23.ps1"
-set "RC=%ERRORLEVEL%"
-echo.
-if not "%RC%"=="0" echo A aplicacao encontrou um erro. Veja a mensagem acima.
+echo Este launcher foi substituido na V24.
+echo Execute APLICAR-V24.bat para aplicar a versao correta.
 pause
-exit /b %RC%
+exit /b 0
