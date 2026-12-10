@@ -33,7 +33,7 @@ jobs:
 
       - name: Build V23 ZIP
         if: github.event_name == 'push'
-        run: git archive --format=zip --prefix=Game-Guess-V23.0.0/ HEAD -o Game-Guess-V23.0.0.zip
+        run: git archive --format=zip HEAD -o Game-Guess-V23.0.0.zip
       - name: Upload V23 ZIP
         if: github.event_name == 'push'
         uses: actions/upload-artifact@v4
