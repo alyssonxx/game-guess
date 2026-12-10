@@ -1,6 +1,6 @@
 {
-  "name": "game-guess-v22",
-  "version": "22.0.1",
+  "name": "game-guess-v23",
+  "version": "23.0.0",
   "private": true,
   "type": "module",
   "dependencies": {
