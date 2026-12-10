@@ -19,6 +19,10 @@ function Run-Command {
 try {
   Set-Location $RepoRoot
 
+  if (-not (Get-Command git -ErrorAction SilentlyContinue)) { throw "Git não está instalado ou não está no PATH." }
+  if (-not (Get-Command node -ErrorAction SilentlyContinue)) { throw "Node.js não está instalado. Instale Node.js 22 LTS e tente novamente." }
+  if (-not (Get-Command npm -ErrorAction SilentlyContinue)) { throw "npm não está disponível. Reinstale Node.js 22 LTS." }
+
   if (-not (Test-Path (Join-Path $RepoRoot ".git"))) {
     throw "Extraia este ZIP na pasta raiz do clone Git do Game Guess (a pasta que contém .git)."
   }
@@ -27,10 +31,6 @@ try {
   if ($LASTEXITCODE -ne 0 -or $origin -notmatch "github\.com[:/]alyssonxx/game-guess(?:\.git)?$") {
     throw "O remote origin não aponta para github.com/alyssonxx/game-guess. Verifique se está na pasta correta."
   }
-
-  if (-not (Get-Command git -ErrorAction SilentlyContinue)) { throw "Git não está instalado ou não está no PATH." }
-  if (-not (Get-Command node -ErrorAction SilentlyContinue)) { throw "Node.js não está instalado. Instale Node.js 22 LTS e tente novamente." }
-  if (-not (Get-Command npm -ErrorAction SilentlyContinue)) { throw "npm não está disponível. Reinstale Node.js 22 LTS." }
 
   Write-Host "Projeto: $RepoRoot" -ForegroundColor Green
   Write-Host "Branch alvo: $Branch" -ForegroundColor Green
