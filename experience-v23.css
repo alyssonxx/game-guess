@@ -1,0 +1,162 @@
+/* Game Guess V23 — visual system and responsive game library */
+:root{
+  --ggv23-bg:#090e0c;
+  --ggv23-surface:#111a16;
+  --ggv23-surface-2:#17231d;
+  --ggv23-line:rgba(152,190,161,.15);
+  --ggv23-text:#f2f5ef;
+  --ggv23-muted:#9aa99d;
+  --ggv23-green:#28c58a;
+  --ggv23-green-bright:#63e6ad;
+  --ggv23-gold:#c8a96b;
+  --ggv23-gold-soft:#e1c994;
+  --ggv23-radius:22px;
+}
+#homeScreen .hero{
+  border:1px solid rgba(99,230,173,.12);
+  border-radius:30px;
+  background:
+    radial-gradient(ellipse at 84% 14%,rgba(40,197,138,.16),transparent 36%),
+    radial-gradient(ellipse at 6% 90%,rgba(200,169,107,.08),transparent 34%),
+    linear-gradient(135deg,rgba(18,30,24,.98),rgba(9,15,12,.98));
+  box-shadow:0 26px 70px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.035);
+  overflow:hidden;
+}
+#homeScreen .hero-copy h1 span,
+#homeScreen .section-copy h2 .brand-dot{color:var(--ggv23-green-bright)}
+#homeScreen .hero .eyebrow,
+#homeScreen .home-section .eyebrow{color:var(--ggv23-gold-soft)}
+#homeScreen .primary-btn{
+  background:linear-gradient(135deg,#2bc38c,#16835f);
+  border-color:rgba(128,245,190,.25);
+  color:#04130c;
+  box-shadow:0 9px 25px rgba(24,165,111,.17);
+}
+#homeScreen .primary-btn:hover{filter:brightness(1.08);transform:translateY(-2px)}
+#homeScreen .secondary-btn{
+  border-color:rgba(200,169,107,.27);
+  background:linear-gradient(145deg,rgba(32,44,36,.94),rgba(16,24,19,.96));
+}
+#homeScreen .home-section{scroll-margin-top:24px}
+#homeScreen .home-feature-grid .feature-card,
+#homeScreen #modeGrid .mode-card,
+#homeScreen #ggNewHub .gg-new-card,
+#homeScreen .arcade-mode-card{
+  border:1px solid var(--ggv23-line);
+  border-radius:var(--ggv23-radius);
+  background:linear-gradient(145deg,rgba(26,39,31,.96),rgba(12,19,15,.98));
+  box-shadow:0 12px 34px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.035);
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease,opacity .18s ease;
+}
+#homeScreen .home-feature-grid .feature-card:hover,
+#homeScreen #modeGrid .mode-card:hover,
+#homeScreen #ggNewHub .gg-new-card:hover,
+#homeScreen .arcade-mode-card:hover{
+  transform:translateY(-4px);
+  border-color:rgba(99,230,173,.38);
+  box-shadow:0 18px 42px rgba(0,0,0,.25),0 0 0 1px rgba(99,230,173,.05);
+}
+#homeScreen .home-feature-grid .feature-icon,
+#homeScreen #ggNewHub .gg-new-icon,
+#homeScreen #modeGrid .mode-icon{filter:drop-shadow(0 7px 16px rgba(40,197,138,.18))}
+#homeScreen .glance-card{
+  border-color:var(--ggv23-line);
+  background:linear-gradient(145deg,rgba(25,38,30,.92),rgba(13,20,16,.96));
+}
+.ggv23-catalog{
+  position:relative;
+  display:grid;
+  gap:16px;
+  margin:26px 0 30px;
+  padding:clamp(18px,3vw,28px);
+  border:1px solid rgba(99,230,173,.17);
+  border-radius:26px;
+  background:
+    radial-gradient(circle at 100% 0,rgba(40,197,138,.11),transparent 34%),
+    linear-gradient(145deg,rgba(19,30,24,.98),rgba(10,16,12,.98));
+  box-shadow:0 18px 50px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.04);
+}
+.ggv23-catalog-head{display:flex;justify-content:space-between;align-items:end;gap:16px}
+.ggv23-catalog-head h2{margin:5px 0 6px;color:var(--ggv23-text);font:800 clamp(1.3rem,2.4vw,2rem)/1.12 'Manrope',sans-serif;letter-spacing:-.045em}
+.ggv23-catalog-head h2 span{color:var(--ggv23-green-bright)}
+.ggv23-catalog-head p{margin:0;color:var(--ggv23-muted);font-size:.92rem}
+.ggv23-eyebrow{color:var(--ggv23-gold-soft);font-size:.68rem;font-weight:900;letter-spacing:.16em}
+.ggv23-count{flex:0 0 auto;color:var(--ggv23-green-bright);font-size:.78rem;font-weight:800;letter-spacing:.04em}
+.ggv23-search{
+  display:flex;align-items:center;gap:12px;min-height:54px;padding:0 16px;
+  border:1px solid rgba(156,201,169,.2);border-radius:15px;
+  background:rgba(3,10,6,.54);color:var(--ggv23-green-bright);
+  box-shadow:inset 0 1px 5px rgba(0,0,0,.2);
+}
+.ggv23-search>span{font-size:1.6rem;line-height:1}
+.ggv23-search input{width:100%;min-width:0;border:0!important;outline:0!important;background:transparent!important;color:var(--ggv23-text)!important;font:600 .92rem 'Manrope',sans-serif!important;box-shadow:none!important}
+.ggv23-search input::placeholder{color:#7f9184}
+.ggv23-search kbd{padding:3px 8px;border:1px solid rgba(255,255,255,.14);border-radius:6px;color:#91a397;font-size:.72rem}
+.ggv23-filters{display:flex;gap:8px;flex-wrap:wrap}
+.ggv23-filter-chip{
+  min-height:37px;padding:8px 15px;border:1px solid rgba(200,169,107,.18);border-radius:999px;
+  background:rgba(255,255,255,.035);color:#b8c4ba;font:800 .72rem 'Manrope',sans-serif;
+  cursor:pointer;transition:background .18s,border-color .18s,color .18s,transform .18s;
+}
+.ggv23-filter-chip:hover{transform:translateY(-1px);border-color:rgba(99,230,173,.4);color:#fff}
+.ggv23-filter-chip.active{border-color:rgba(99,230,173,.45);background:rgba(40,197,138,.14);color:#8af0c0;box-shadow:inset 0 0 18px rgba(40,197,138,.07)}
+.ggv23-card{position:relative!important;overflow:hidden}
+.ggv23-card .ggv23-favorite-marker{
+  position:absolute;z-index:5;top:10px;right:12px;display:grid;place-items:center;
+  width:34px;height:34px;border:1px solid rgba(220,202,160,.28);border-radius:50%;
+  background:rgba(4,13,8,.78);color:#d7c18f;font-size:1.2rem;line-height:1;
+  pointer-events:none;backdrop-filter:blur(8px);
+}
+.ggv23-card.ggv23-is-favorite .ggv23-favorite-marker{color:#ffd77f;border-color:rgba(255,215,127,.42);text-shadow:0 0 14px rgba(255,215,127,.45)}
+.ggv23-card .ggv23-category-tag{
+  position:absolute;z-index:3;left:12px;top:12px;padding:5px 8px;
+  border:1px solid rgba(99,230,173,.18);border-radius:999px;
+  background:rgba(4,13,8,.64);color:#9be8bf;font-size:.57rem;font-weight:900;letter-spacing:.12em;
+  pointer-events:none;backdrop-filter:blur(8px);
+}
+.ggv23-card.ggv23-filtered-out{display:none!important}
+.ggv23-empty{margin:0 0 28px;padding:20px;border:1px dashed rgba(99,230,173,.25);border-radius:16px;color:var(--ggv23-muted);text-align:center}
+.ggv23-empty[hidden]{display:none!important}
+#homeScreen .home-mobile-nav{
+  border:1px solid rgba(99,230,173,.16);
+  background:rgba(8,16,11,.92);
+  backdrop-filter:blur(18px);
+}
+#homeScreen .home-mobile-nav button{color:#a9c7b2}
+#homeScreen .home-mobile-nav button:focus-visible,
+.ggv23-filter-chip:focus-visible,
+.ggv23-search input:focus-visible{
+  outline:2px solid var(--ggv23-green-bright)!important;outline-offset:3px;
+}
+.gg-tg-hub-card.ggv23-card{border-color:rgba(200,169,107,.2)}
+.gg-tg-hub-card.ggv23-card .ggv23-category-tag{color:#e3c78f;border-color:rgba(200,169,107,.3)}
+.gg-tg-stop-results{animation:ggv23-result-in .35s ease both}
+.gg-tg-stop-player-result{border-color:rgba(99,230,173,.12)}
+.gg-tg-stop-player-result header strong{color:var(--ggv23-green-bright)}
+.gg-tg-stop-player-result .valid{color:#7ee5ad}
+.gg-tg-stop-player-result .invalid{color:#d2a08d}
+@keyframes ggv23-result-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){
+  .ggv23-catalog{margin:18px 0 22px;padding:17px;border-radius:20px;gap:13px}
+  .ggv23-catalog-head{align-items:start;flex-direction:column;gap:7px}
+  .ggv23-search{min-height:50px;padding:0 12px}
+  .ggv23-search input{font-size:.84rem!important}
+  .ggv23-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  .ggv23-filter-chip{padding:8px 5px;font-size:.66rem}
+  #homeScreen .home-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #homeScreen #ggNewHub .gg-new-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ggv23-card .ggv23-category-tag{top:9px;left:9px;padding:4px 6px;font-size:.5rem}
+  .ggv23-card .ggv23-favorite-marker{top:7px;right:7px;width:30px;height:30px}
+}
+@media(max-width:480px){
+  #homeScreen .home-feature-grid,
+  #homeScreen #ggNewHub .gg-new-grid{grid-template-columns:minmax(0,1fr)}
+  #homeScreen .home-feature-grid .feature-card{min-height:150px}
+  .ggv23-count{font-size:.7rem}
+  .ggv23-catalog-head p{font-size:.82rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .ggv23-catalog *,#homeScreen .home-feature-grid .feature-card,
+  #homeScreen #modeGrid .mode-card,#homeScreen #ggNewHub .gg-new-card,
+  .gg-tg-stop-results{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
