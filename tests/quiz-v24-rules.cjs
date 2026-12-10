@@ -30,11 +30,7 @@ assert.match(experience, /Ctrl K/);
 assert.match(experience, /function openPalette\(\)/);
 
 
-const installer = fs.readFileSync(path.join(root, 'APLICAR-V24.ps1'), 'utf8');
-const launcher = fs.readFileSync(path.join(root, 'APLICAR-V24.bat'), 'utf8');
-assert.ok(installer.includes('$Branch = "release/game-guess-v24-redesign-quiz"'));
-assert.match(installer, /git stash push -u/);
-assert.match(installer, /npm test/);
-assert.ok(launcher.includes('APLICAR-V24.ps1'));
+// A V24 já foi integrada à main; a validação do Quiz não deve depender
+// de um instalador de branch temporária que foi arquivada após o merge.
 
 console.log('PASS: V24 quiz modes, progress, manual advance, answer review, local history, command palette and visual assets.');
