@@ -273,7 +273,7 @@
   // ---------- UI and shared room lifecycle ----------
   let booted=false, activeGame='domino', variant='domino', roomCode='', room=null, privateData={}, isSpectator=false;
   let roomUnsub=null,privateUnsub=null,chatUnsub=null,spectatorUnsub=null,inputUnsub=null,publicUnsub=null,historyUnsub=null;
-  let processing=false,timer=null,restoreTimer=null,restoreStarted=false,selectedTiles=new Set(),selectedCard='',checkersPick=null,chatMessages={},spectators={},fleetDraft=emptyFleet(),fleetShipIndex=0,fleetHorizontal=true,fleetDraftSubmitted=false,restoreBusy=false,pointerDragTile='',pointerDragStart=null,pointerDragging=false,pointerDragDocBound=false,suppressTileClick=false;
+  let processing=false,stopProcessing=false,timer=null,restoreTimer=null,restoreStarted=false,selectedTiles=new Set(),selectedCard='',checkersPick=null,chatMessages={},spectators={},fleetDraft=emptyFleet(),fleetShipIndex=0,fleetHorizontal=true,fleetDraftSubmitted=false,restoreBusy=false,pointerDragTile='',pointerDragStart=null,pointerDragging=false,pointerDragDocBound=false,suppressTileClick=false;
   const gameIcon = g => GAMES[g]?.icon||'🎲';
   const gameName = g => GAMES[g]?.name||g;
   const currentUid = () => FB()?.getUser?.()?.uid||'';
@@ -283,12 +283,12 @@
   const players = r => orderedPlayers(r);
   const minPlayers = g => GAMES[g]?.min||2;
   const maxPlayers = g => GAMES[g]?.max||4;
-  function err(message){const el=$('ggTGError');if(el){el.textContent=message;el.hidden=false;}else toast('Mesa',message);}
+  function err(message){const el=$('ggTGError');if(el){el.textContent=message;el.hidden=false;}if(room)toast('Mesa',message);else if(!el)toast('Mesa',message);}
   function clearErr(){const el=$('ggTGError');if(el){el.textContent='';el.hidden=true;}}
   function cleanup(){[roomUnsub,privateUnsub,chatUnsub,spectatorUnsub,inputUnsub].forEach(fn=>{try{fn?.();}catch{}});roomUnsub=privateUnsub=chatUnsub=spectatorUnsub=inputUnsub=null;if(timer){clearInterval(timer);timer=null;}processing=false;}
   async function joinWatch(code,spectator=false){cleanup();roomCode=code;isSpectator=spectator;fleetDraft=emptyFleet();fleetShipIndex=0;fleetHorizontal=true;fleetDraftSubmitted=false;try{sessionStorage.setItem('ggV22RoomSession',JSON.stringify({code,spectator,uid:currentUid()}));}catch{}privateData={};chatMessages={};spectators={};
     const board=$('ggTGBoard');if(board)board.innerHTML='<div class="gg-tg-waiting">Conectando à mesa…</div>';
-    roomUnsub=FB().watchTableRoom(code,(value,error)=>{if(error){err(error.message||'Falha na conexão com a mesa.');return;}if(!value){err('A mesa não está mais disponível.');return;}if(!GAMES[value.game]){err('Esta sala pertence a um jogo desconhecido nesta versão.');return;}activeGame=value.game;variant=value.game;room=value;$('ggTGTitle').textContent=GAMES[value.game].name;$('ggTGDescription').textContent=GAMES[value.game].desc;renderRoom();if(isHost(value)&&value.status==='playing'){processActions(value);if((value.game==='stop'||value.game==='battleship')&&!inputUnsub)inputUnsub=FB().watchTableRoomInputs(code,data=>value.game==='stop'?processStopInputs(data):processBattleshipInputs(data));}if(value.status==='finished')recordHistoryOnce(value);});
+    roomUnsub=FB().watchTableRoom(code,(value,error)=>{if(error){err(error.message||'Falha na conexão com a mesa.');return;}if(!value){err('A mesa não está mais disponível.');return;}if(!GAMES[value.game]){err('Esta sala pertence a um jogo desconhecido nesta versão.');return;}activeGame=value.game;variant=value.game;room=value;$('ggTGTitle').textContent=GAMES[value.game].name;$('ggTGDescription').textContent=GAMES[value.game].desc;renderRoom();if(isHost(value)&&value.status==='playing'){if(value.game==='stop'){if(!inputUnsub)inputUnsub=FB().watchTableRoomInputs(code,data=>processStopInputs(data));}else{processActions(value);if(value.game==='battleship'&&!inputUnsub)inputUnsub=FB().watchTableRoomInputs(code,data=>processBattleshipInputs(data));}}if(value.status==='finished')recordHistoryOnce(value);});
     if(!spectator){privateUnsub=FB().watchTableRoomPrivate(code,value=>{privateData=value||{};if(room?.game==='battleship'&&validateFleet(privateData.fleet)){fleetDraft=clone(privateData.fleet);fleetShipIndex=SHIP_LENGTHS.length;fleetDraftSubmitted=true;}renderBoard();});}
     chatUnsub=FB().watchTableRoomChat(code,(value)=>{chatMessages=value||{};renderChat();});
     spectatorUnsub=FB().watchTableRoomSpectators(code,value=>{spectators=value||{};renderSidebar();});
@@ -311,14 +311,14 @@
   async function exitRoom(){try{cleanup();if(roomCode&&!isSpectator)await FB().leaveTableRoom(roomCode);else if(roomCode&&isSpectator)await FB().leaveTableRoomSpectator(roomCode);}catch(e){console.warn(e);}try{sessionStorage.removeItem('ggV22RoomSession');}catch{}roomCode='';room=null;privateData={};isSpectator=false;renderLobby();showScreen('ggTableGameScreen');}
   async function recordHistoryOnce(r){if(!r||!r.state||!r.state.results)return;window.__ggHistoryWritten=window.__ggHistoryWritten||{};const historyKey=`${r.code}-${r.state.round||0}`;if(window.__ggHistoryWritten[historyKey])return;window.__ggHistoryWritten[historyKey]=true;const me=currentUid(),result=r.state.results[me]?.result||(r.state.winnerUid===me?'vitória':'participou'),score=r.state.results[me]?.score??r.state.results[me]?.points??0;FB().recordTableHistory({code:r.code,game:r.game,result,score,finishedAt:now()}).catch(()=>{});}
   async function processStopInputs(data){
-    if(processing||!room||room.game!=='stop'||!isHost(room)||room.status!=='playing'||room.state?.phase!=='playing')return;
-    processing=true;
+    if(stopProcessing||!room||room.game!=='stop'||!isHost(room)||room.status!=='playing'||room.state?.phase!=='playing')return;
+    stopProcessing=true;
     try{
       const fresh=await FB().getTableRoom(roomCode);
       if(!fresh||fresh.hostUid!==currentUid()||fresh.status!=='playing'||fresh.state?.phase!=='playing')return;
       room=fresh;
       const [sec,storedInputs]=await Promise.all([FB().getTableRoomSecret(roomCode),FB().getTableRoomInputs?.(roomCode)]);
-      if(!sec)return;
+      if(!sec)throw new Error('Não foi possível acessar os dados da rodada.');
       const st=clone(fresh.state),merged={};
       for(const source of [storedInputs||{},data||{}])for(const [uid,input] of Object.entries(source)){
         const previous=merged[uid];if(!previous||Number(input?.at||0)>=Number(previous?.at||0))merged[uid]=input;
@@ -326,13 +326,15 @@
       const imported=importStopInputs(sec,st,fresh,merged);
       const reachedEnd=stopNow()>=Number(st.deadlineAt||0)+STOP_SUBMISSION_SETTLE_MS;
       if(reachedEnd&&st.phase==='playing')finishStop(sec,st,fresh);
-      if(imported.secretChanged||reachedEnd&&st.phase==='finished')await FB().setTableRoomSecret(roomCode,sec);
-      if(imported.changed||reachedEnd&&st.phase==='finished'){
+      if(imported.secretChanged||reachedEnd)await FB().setTableRoomSecret(roomCode,sec);
+      if(imported.changed||reachedEnd){
         for(const p of players(fresh))await FB().setTableRoomPrivate(roomCode,p.uid,privateFor('stop',sec,p.uid));
         await FB().updateTableRoom(roomCode,st,{status:st.phase==='finished'?'finished':'playing'});
-        room={...fresh,state:st};
+        room={...fresh,state:st,status:st.phase==='finished'?'finished':'playing'};
+        renderRoom();
+        if(st.phase==='finished')recordHistoryOnce(room);
       }
-    }catch(e){console.warn('Stop private submissions:',e);}finally{processing=false;}
+    }catch(e){console.warn('Stop private submissions:',e);err('Falha ao apurar o Stop: '+(e.message||'erro de conexão.'));}finally{stopProcessing=false;}
   }
   async function processBattleshipInputs(data){
     if(processing||!room||room.game!=='battleship'||!isHost(room)||room.status!=='playing'||room.state?.phase!=='setup')return;
@@ -355,10 +357,10 @@
       if(seenDirty)await FB().setTableRoomSecret(roomCode,sec);
       const latest=await FB().getTableRoom(roomCode);if(latest?.status==='playing'&&latest.state?.phase==='playing'&&latest.game!=='stop'){sec=await FB().getTableRoomSecret(roomCode);tick(latest.game,sec,latest.state,latest);if(latest.state.phase==='finished'){await FB().setTableRoomSecret(roomCode,sec);await FB().updateTableRoom(roomCode,latest.state,{status:'finished'});}}
     }catch(e){console.warn('Table game host processing:',e);err(`Falha ao processar jogada: ${e.message||'conexão'}`);}finally{processing=false;}}
-  async function hostPulse(){if(!room||!isHost(room)||processing)return;try{const fresh=await FB().getTableRoom(roomCode);if(!fresh||fresh.hostUid!==currentUid()||fresh.status!=='playing'||fresh.state?.phase!=='playing')return;room=fresh;if(fresh.game==='stop'){const inputs=await FB().getTableRoomInputs?.(roomCode);await processStopInputs(inputs||{});const latest=await FB().getTableRoom(roomCode);if(!latest||latest.status!=='playing'||latest.state?.phase!=='playing')return;room=latest;}const secret=await FB().getTableRoomSecret(roomCode);if(!secret)return;const state=clone(room.state),before=state.phase;tick(room.game,secret,state,room);if(state.phase!==before){await FB().setTableRoomSecret(roomCode,secret);await FB().updateTableRoom(roomCode,state,{status:state.phase==='finished'?'finished':'playing'});room={...room,state};}}catch(e){console.warn('Table game timer:',e);}}
+  async function hostPulse(){if(!room||!isHost(room)||(room.game!=='stop'&&processing))return;try{const fresh=await FB().getTableRoom(roomCode);if(!fresh||fresh.hostUid!==currentUid()||fresh.status!=='playing'||fresh.state?.phase!=='playing')return;room=fresh;if(fresh.game==='stop'){const inputs=await FB().getTableRoomInputs?.(roomCode);await processStopInputs(inputs||{});const latest=await FB().getTableRoom(roomCode);if(!latest||latest.status!=='playing'||latest.state?.phase!=='playing')return;room=latest;}const secret=await FB().getTableRoomSecret(roomCode);if(!secret)return;const state=clone(room.state),before=state.phase;tick(room.game,secret,state,room);if(state.phase!==before){await FB().setTableRoomSecret(roomCode,secret);await FB().updateTableRoom(roomCode,state,{status:state.phase==='finished'?'finished':'playing'});room={...room,state};}}catch(e){console.warn('Table game timer:',e);}}
   function publicPlayerHTML(r){return players(r).map(p=>`<div class="gg-tg-player ${p.uid===currentUid()?'me':''} ${r.state?.turnUid===p.uid?'turn':''}"><i>${Number(p.seat||0)}</i><div><b>${esc(p.name)}</b><small>${p.uid===r.hostUid?'Anfitrião':`Assento ${p.seat}`}</small></div><strong>${Number(p.score||r.state?.scores?.[p.uid]||0)}</strong></div>`).join('');}
   function renderRoom(){if(!room)return;const r=room;$('ggTGRoom').hidden=false;$('ggTGLobby').hidden=true;$('ggTGCodeLabel').textContent=r.code;$('ggTGPlayers').innerHTML=publicPlayerHTML(r);$('ggTGStart').hidden=!(isHost(r)&&r.status==='waiting');const playerCount=players(r).length,allowedCount=playerCount>=minPlayers(r.game)&&playerCount<=maxPlayers(r.game)&&(r.game!=='buraco'||[2,4].includes(playerCount));$('ggTGStart').disabled=!allowedCount;$('ggTGStart').textContent='INICIAR PARTIDA';$('ggTGRoomStatus').textContent=r.status==='waiting'?`${players(r).length}/${r.maxPlayers} • aguardando jogadores` : r.status==='finished'?'Partida finalizada':isSpectator?'Você está assistindo à partida.':'Partida em andamento';$('ggTGLeave').textContent=isSpectator?'SAIR DO MODO ESPECTADOR':'SAIR DA MESA';$('ggTGRoomTitle').textContent=gameName(r.game);$('ggTGRoomMessage').textContent=r.state?.message||'A mesa está pronta.';renderBoard();renderSidebar();}
-  function renderCountdown(){const el=$('ggTGCountdown');if(!el||!room)return;const deadline=Number(room.state?.deadlineAt||0);if(!deadline){el.textContent='';return;}const clock=room.game==='stop'?stopNow():now();const left=Math.max(0,Math.ceil((deadline-clock)/1000));el.textContent=`${String(Math.floor(left/60)).padStart(2,'0')}:${String(left%60).padStart(2,'0')}`;el.classList.toggle('urgent',left<=10);}
+  function renderCountdown(){const el=$('ggTGCountdown');if(!el||!room)return;const deadline=Number(room.state?.deadlineAt||0);if(!deadline){el.textContent='';return;}const clock=room.game==='stop'?stopNow():now();const left=Math.max(0,Math.ceil((deadline-clock)/1000));el.textContent=`${String(Math.floor(left/60)).padStart(2,'0')}:${String(left%60).padStart(2,'0')}`;el.classList.toggle('urgent',left<=10);if(room.game==='stop'&&left===0&&isHost(room)&&!stopProcessing)processStopInputs({});}
   function renderSidebar(){const el=$('ggTGSpectators');if(el)el.textContent=`${Object.keys(spectators||{}).length} espectadores`;}
   function renderChat(){const el=$('ggTGChatMessages');if(!el)return;const list=Object.values(chatMessages||{}).sort((a,b)=>Number(a.at)-Number(b.at)).slice(-60);el.innerHTML=list.map(m=>`<div class="gg-tg-chat-line"><b>${esc(m.name||'Jogador')}</b><span>${esc(m.text||'')}</span></div>`).join('')||'<p class="gg-tg-muted">A conversa da mesa aparecerá aqui.</p>';el.scrollTop=el.scrollHeight;}
   async function sendChat(){const input=$('ggTGChatInput');try{await FB().sendTableRoomChat(roomCode,input.value);input.value='';}catch(e){err(e.message);}}
