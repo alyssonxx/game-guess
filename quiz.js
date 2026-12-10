@@ -3,7 +3,7 @@
   const $=id=>document.getElementById(id), CORE=()=>window.GameGuessCore, BANK=()=>window.GameGuessQuizBank;
   const PROFILE_KEY='gameGuessArcadeV4';
   const DIFF={easy:{label:'Fácil',icon:'🌱',seconds:25,mult:.9},normal:{label:'Normal',icon:'🎯',seconds:20,mult:1},hard:{label:'Difícil',icon:'🔥',seconds:15,mult:1.25},insane:{label:'Insano',icon:'💀',seconds:12,mult:1.55}};
-  const MODES={classic:{label:'Clássico',icon:'🏁',description:'Tempo e pontuação equilibrados'},practice:{label:'Treino',icon:'📘',description:'Sem cronômetro, aprenda no seu ritmo'},blitz:{label:'Blitz',icon:'⚡',description:'12 segundos por pergunta'}};
+  const MODES={classic:{label:'Clássico',icon:'🏁',description:'Tempo e pontuação equilibrados'},practice:{label:'Treino',icon:'📘',description:'Sem tempo ou ranking, aprenda no seu ritmo'},blitz:{label:'Blitz',icon:'⚡',description:'12 segundos por pergunta'}};
   let config={category:'random',difficulty:'normal',count:10,mode:'classic'};
   let state=null,timer=null,loading=false;
   function readProfile(){try{return CORE()?.getProfile?.()||JSON.parse(localStorage.getItem(PROFILE_KEY)||'{}')}catch{return {}}}
@@ -72,6 +72,7 @@
   }
   function updateClock(){if(!state||!state.deadline)return;const total=questionSeconds(),left=Math.max(0,Math.ceil((state.deadline-Date.now())/1000)),pct=total?Math.max(0,left/total*100):100;if($('quizTimer'))$('quizTimer').textContent=`⏱️ ${left}`;if($('quizV24TimerFill'))$('quizV24TimerFill').style.width=`${pct}%`;const game=$('quizGameScreen');game?.classList.toggle('ggv24-time-critical',left<=5);if(left<=0&&!state.answered)answer(null,true);}
   function points(left){
+    if(config.mode==='practice')return 0;
     const scoreConfig={timeLeft:left,streak:state.streak,formula:'accuracyBased'};
     const pts=window.GameGuessScoring?.calculateScore?.('quiz',scoreConfig);
     return pts||Math.max(100,Math.round((350+left*18+state.streak*25)*(DIFF[config.difficulty]?.mult||1)));
@@ -101,21 +102,21 @@
   }
   function renderReview(){
     const stats=$('quizResultStats');if(!stats||!state)return;
-    stats.querySelector('.ggv24-review')?.remove();
+    if(stats.nextElementSibling?.classList.contains('ggv24-review'))stats.nextElementSibling.remove();
     const missed=state.history.filter(x=>!x.isCorrect);
     const rows=state.history.map((x,i)=>`<article class="ggv24-review-row ${x.isCorrect?'is-correct':'is-wrong'}"><span class="ggv24-review-index">${String(i+1).padStart(2,'0')}</span><div><b>${esc(x.question)}</b><small>Sua resposta: ${esc(x.selected||'Não respondeu')}</small>${x.isCorrect?'':`<small class="ggv24-review-correct">Correta: ${esc(x.correctAnswer)}</small>`}</div><strong>${x.isCorrect?'✓':'×'}</strong></article>`).join('');
     const wrap=document.createElement('details');wrap.className='ggv24-review';wrap.innerHTML=`<summary>Revisar respostas <span>${missed.length} erro(s) • ${state.history.length} questões</span></summary><div class="ggv24-review-list">${rows}</div>`;stats.insertAdjacentElement('afterend',wrap);
   }
   function finish(){
-    clearTimer();if(!state||state.finished)return;state.finished=true;const p=readProfile(),won=state.correct>=Math.ceil(state.questions.length*.6),cat=meta(config.category);
+    clearTimer();if(!state||state.finished)return;state.finished=true;const p=readProfile(),won=config.mode!=='practice'&&state.correct>=Math.ceil(state.questions.length*.6),cat=meta(config.category);
     p.gamesPlayed=Number(p.gamesPlayed||0)+1;if(won)p.gamesWon=Number(p.gamesWon||0)+1;
-    const coinsEarned=window.GameGuessScoring?.pointsToCoinReward?.(state.score,config.difficulty)||Math.max(2,Math.min(10,Math.round(state.correct/2)+(won?2:0)));
+    const coinsEarned=config.mode==='practice'?0:(window.GameGuessScoring?.pointsToCoinReward?.(state.score,config.difficulty)||Math.max(2,Math.min(10,Math.round(state.correct/2)+(won?2:0)));
     p.coins=Number(p.coins||0)+coinsEarned;p.highScore=Math.max(Number(p.highScore||0),state.score);p.bestStreak=Math.max(Number(p.bestStreak||0),state.bestStreak);p.modeWins={...(p.modeWins||{})};if(won)p.modeWins.quiz=Number(p.modeWins.quiz||0)+1;p.multiverseWins={...(p.multiverseWins||{})};if(won)p.multiverseWins.quiz=Number(p.multiverseWins.quiz||0)+1;
-    window.GameGuessRanked?.record?.(p,{kind:'quiz',score:state.score,mode:'quiz',universe:'quiz',challenge:config.category==='random'?'misto':config.category,difficulty:config.difficulty,correct:state.correct,wrong:state.wrong,won});saveProfile(p);
+    if(config.mode!=='practice')window.GameGuessRanked?.record?.(p,{kind:'quiz',score:state.score,mode:'quiz',universe:'quiz',challenge:config.category==='random'?'misto':config.category,difficulty:config.difficulty,correct:state.correct,wrong:state.wrong,won});saveProfile(p);
     saveQuizHistory();
     if(won)CORE()?.spawnConfetti?.();
-    if($('quizResultTitle'))$('quizResultTitle').textContent=won?'Mandou bem!':'Fim do Quiz';
-    if($('quizResultScore'))$('quizResultScore').textContent=`${state.score} pts`;
+    if($('quizResultTitle'))$('quizResultTitle').textContent=config.mode==='practice'?'Treino concluído':won?'Mandou bem!':'Fim do Quiz';
+    if($('quizResultScore'))$('quizResultScore').textContent=config.mode==='practice'?`${state.correct} acertos • treino`:`${state.score} pts`;
     if($('quizResultStats'))$('quizResultStats').innerHTML=`<div><span>✅ Acertos</span><b>${state.correct}/${state.questions.length}</b></div><div><span>🎯 Aproveitamento</span><b>${Math.round(state.correct/state.questions.length*100)}%</b></div><div><span>🔥 Sequência</span><b>${state.bestStreak}</b></div><div><span>📚 Categoria</span><b>${cat.icon} ${esc(cat.title)}</b></div>`;
     renderReview();
     $('quizResultOverlay')?.classList.add('active');$('quizResultOverlay')?.setAttribute('aria-hidden','false');
