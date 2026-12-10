@@ -8,6 +8,8 @@
   const sample = arr => arr[Math.floor(Math.random()*arr.length)];
   const shuffled = arr => { const out=[...arr]; for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];} return out; };
   const now = () => Date.now();
+  const stopNow = () => Number(FB()?.serverNow?.() ?? Date.now());
+  const STOP_SUBMISSION_SETTLE_MS = 2200;
   const SUITS=['♠','♥','♦','♣'], RANKS=['A','2','3','4','5','6','7','8','9','10','J','Q','K'];
   const GAMES={
     blackjack:{name:'Blackjack',icon:'♠',max:4,min:2,group:'Mesas',desc:'21 contra o dealer, com cartas privadas e mesa compartilhada.'},
@@ -121,7 +123,7 @@
     return false;}
 
   // ---------- STOP / ADEDONHA ----------
-  function startStop(room){const ps=orderedPlayers(room),letter=sample(LETTERS),categories=Array.isArray(room.settings?.categories)&&room.settings.categories.length>=4?room.settings.categories.slice(0,12):STOP_CATEGORIES;const secret={game:'stop',submissions:{},seenActions:{}};const duration=Number(room.settings?.duration||60)*1000;const state={phase:'playing',round:Number(room.state?.round||0)+1,letter,categories,deadlineAt:now()+duration,submitted:{},players:playerRows(room,secret,'stop'),scores:clone(room.state?.scores||{}),message:`Letra ${letter}. Preencha as categorias antes do tempo acabar.`,results:{},winnerUid:''};return {state,secret,privates:Object.fromEntries(ps.map(p=>[p.uid,{answers:{}}]))};}
+  function startStop(room){const ps=orderedPlayers(room),letter=sample(LETTERS),categories=Array.isArray(room.settings?.categories)&&room.settings.categories.length>=4?room.settings.categories.slice(0,12):STOP_CATEGORIES;const secret={game:'stop',submissions:{},seenActions:{}};const duration=Number(room.settings?.duration||60)*1000;const state={phase:'playing',round:Number(room.state?.round||0)+1,letter,categories,deadlineAt:stopNow()+duration,submitted:{},players:playerRows(room,secret,'stop'),scores:clone(room.state?.scores||{}),message:`Letra ${letter}. Preencha as categorias antes do tempo acabar.`,results:{},winnerUid:''};return {state,secret,privates:Object.fromEntries(ps.map(p=>[p.uid,{answers:{}}]))};}
   // Dicionário embarcado para validação sem depender de APIs externas durante a rodada.
   // A lista é extensível e evita pontuar palavras que apenas começam com a letra correta.
   const STOP_LEXICON={
@@ -144,7 +146,30 @@
     for(const cat of state.categories){occurrences[cat]={};for(const [uid,a] of Object.entries(answers)){const value=String(a?.[cat]||'').trim(),check=validateStopAnswer(cat,value,state.letter);if(check.valid){const n=normalize(value);occurrences[cat][n]=(occurrences[cat][n]||0)+1;}}}
     const results={};for(const p of orderedPlayers(room)){let score=0;const detail={};for(const cat of state.categories){const value=String(answers[p.uid]?.[cat]||'').trim(),check=validateStopAnswer(cat,value,state.letter),n=normalize(value),points=check.valid?(occurrences[cat][n]>1?5:10):0;score+=points;detail[cat]={value,valid:check.valid,reason:check.reason,points};}results[p.uid]={score,detail};state.scores[p.uid]=Number(state.scores[p.uid]||0)+score;}
     state.results=results;state.phase='finished';state.finishedAt=now();state.message='Rodada encerrada. Respostas verificadas: 10 pontos para resposta válida única, 5 para resposta válida repetida e 0 para inválida.';state.answers=answers;}
-  function applyStop(secret,state,room,uid,action){if(state.phase!=='playing'||now()>=Number(state.deadlineAt||0)||action.type!=='submit'||secret.submissions[uid])return false;const input=action.payload?.answers||{},clean={};for(const c of state.categories)clean[c]=String(input[c]||'').trim().slice(0,50);secret.submissions[uid]=clean;state.submitted[uid]=true;state.message=`${userName(room.players[uid])} enviou as respostas.`;if(Object.keys(secret.submissions).length>=orderedPlayers(room).length)finishStop(secret,state,room);return true;}
+  function applyStop(secret,state,room,uid,action){
+    secret.submissions=secret.submissions||{};
+    const submittedAt=Number(action?.submittedAt??action?.at??stopNow());
+    const deadline=Number(state.deadlineAt||0);
+    if(state.phase!=='playing'||action?.type!=='submit'||secret.submissions[uid]||!deadline||!Number.isFinite(submittedAt)||submittedAt<=0||submittedAt>deadline||!room.players?.[uid]||room.players[uid].left)return false;
+    const input=action.payload?.answers||{},clean={};
+    for(const c of state.categories)clean[c]=String(input[c]||'').trim().slice(0,50);
+    secret.submissions[uid]=clean;state.submitted[uid]=true;
+    state.message=`${userName(room.players[uid])} enviou as respostas.`;
+    if(Object.keys(secret.submissions).length>=orderedPlayers(room).length)finishStop(secret,state,room);
+    return true;
+  }
+  function importStopInputs(secret,state,room,data){
+    secret.seenInputs=secret.seenInputs||{};secret.submissions=secret.submissions||{};
+    const active=new Set(orderedPlayers(room).map(p=>p.uid));let changed=false,secretChanged=false;
+    for(const [uid,input] of Object.entries(data||{})){
+      if(Number(input?.round)!==Number(state.round)||secret.seenInputs[uid]||!active.has(uid)||!input?.data?.answers||typeof input.data.answers!=='object')continue;
+      const submittedAt=Number(input?.at||0);
+      secret.seenInputs[uid]=true;secretChanged=true;
+      if(!Number.isFinite(submittedAt)||submittedAt<=0||submittedAt>Number(state.deadlineAt||0))continue;
+      changed=applyStop(secret,state,room,uid,{type:'submit',submittedAt,payload:{answers:input.data.answers}})||changed;
+    }
+    return {changed,secretChanged};
+  }
 
   // ---------- GARTIC-LIKE: desenho e adivinhação ----------
   function startGarticRound(secret,state,room,roundNum){const ps=orderedPlayers(room),drawer=ps[(roundNum-1)%ps.length],difficulty=roundNum%3===0?'hard':roundNum%3===2?'medium':'easy',word=sample(DRAW_WORDS[difficulty]);secret.word=word;secret.drawerUid=drawer.uid;secret.correct={};secret.seenActions=secret.seenActions||{};const rows=playerRows(room,secret,'gartic');for(const p of ps)rows[p.uid].score=Number(room.state?.players?.[p.uid]?.score??room.players[p.uid].score??0);Object.assign(state,{phase:'playing',round:roundNum,drawerUid:drawer.uid,deadlineAt:now()+Number(room.settings?.duration||80)*1000,strokes:[],guessed:{},revealedWord:'',message:`${userName(drawer)} está desenhando.`,players:rows});return Object.fromEntries(ps.map(p=>[p.uid,{word:p.uid===drawer.uid?word:'',isDrawer:p.uid===drawer.uid}]));}
@@ -240,10 +265,10 @@
     if(game.startsWith('domino'))return applyDomino(game,secret,state,room,uid,action);if(game==='blackjack')return applyBlackjack(secret,state,room,uid,action);if(game==='truco')return applyTruco(secret,state,room,uid,action);if(game==='buraco')return applyBuraco(secret,state,room,uid,action);if(game==='stop')return applyStop(secret,state,room,uid,action);if(game==='gartic')return applyGartic(secret,state,room,uid,action);if(game==='battleship')return applyBattleship(secret,state,room,uid,action);if(game==='checkers')return applyCheckers(secret,state,room,uid,action);return false;}
   function privateFor(game,secret,uid){if(game.startsWith('domino'))return {tiles:secret.hands?.[uid]?.tiles||[],variant:game};if(game==='blackjack')return {cards:secret.hands?.[uid]?.cards||[],status:secret.hands?.[uid]?.status||''};if(game==='truco')return {cards:secret.hands?.[uid]||[]};if(game==='buraco')return {cards:secret.hands?.[uid]?.cards||[],tookDead:Boolean(secret.hands?.[uid]?.tookDead)};if(game==='stop')return {answers:secret.submissions?.[uid]||{}};if(game==='gartic')return {word:uid===secret.drawerUid?secret.word:'',isDrawer:uid===secret.drawerUid};if(game==='battleship')return {fleet:secret.boards?.[uid]||[]};return {};}
   function publicPlayerRows(game,secret,state,room){if(game==='blackjack')return Object.fromEntries(orderedPlayers(room).map(p=>[p.uid,{uid:p.uid,name:p.name,seat:p.seat,handCount:secret.hands[p.uid]?.cards?.length||0,total:bjTotal(secret.hands[p.uid]?.cards||[]),status:secret.hands[p.uid]?.status||'active'}]));return playerRows(room,secret,game);}
-  function tick(game,secret,state,room){if(game==='stop'&&state.phase==='playing'&&now()>=Number(state.deadlineAt||0))finishStop(secret,state,room);if(game==='gartic'&&state.phase==='playing'&&now()>=Number(state.deadlineAt||0))finishGarticRound(secret,state,room);}
+  function tick(game,secret,state,room,nowAt){const clock=Number.isFinite(Number(nowAt))?Number(nowAt):now();const stopClock=Number.isFinite(Number(nowAt))?Number(nowAt):stopNow();if(game==='stop'&&state.phase==='playing'&&stopClock>=Number(state.deadlineAt||0)+STOP_SUBMISSION_SETTLE_MS)finishStop(secret,state,room);if(game==='gartic'&&state.phase==='playing'&&clock>=Number(state.deadlineAt||0))finishGarticRound(secret,state,room);}
 
   // Expose deterministic rules for regression tests.
-  window.GameGuessTableGameEngine={GAMES,dominoSet,dominoCompatible,dominoPlace,pips,startGame,applyAction,privateFor,checkMoves,initialCheckers,validMeld,bjTotal,manilhaRank,trucoPower,finishStop,validateStopAnswer,tick,randomFleet,emptyFleet,validateFleet};
+  window.GameGuessTableGameEngine={GAMES,dominoSet,dominoCompatible,dominoPlace,pips,startGame,applyAction,privateFor,checkMoves,initialCheckers,validMeld,bjTotal,manilhaRank,trucoPower,finishStop,validateStopAnswer,importStopInputs,STOP_SUBMISSION_SETTLE_MS,tick,randomFleet,emptyFleet,validateFleet};
 
   // ---------- UI and shared room lifecycle ----------
   let booted=false, activeGame='domino', variant='domino', roomCode='', room=null, privateData={}, isSpectator=false;
@@ -289,14 +314,24 @@
     if(processing||!room||room.game!=='stop'||!isHost(room)||room.status!=='playing'||room.state?.phase!=='playing')return;
     processing=true;
     try{
-      const sec=await FB().getTableRoomSecret(roomCode);if(!sec)return;
-      sec.seenInputs=sec.seenInputs||{};const st=clone(room.state);let changed=false;
-      if(now()>=Number(st.deadlineAt||0)){finishStop(sec,st,room);changed=true;}
-      else for(const [puid,input] of Object.entries(data||{})){
-        if(Number(input?.round)!==Number(st.round)||sec.seenInputs[puid]||!room.players?.[puid]||!input?.data?.answers)continue;
-        sec.seenInputs[puid]=true;changed=applyStop(sec,st,room,puid,{type:'submit',payload:{answers:input.data.answers}})||changed;
+      const fresh=await FB().getTableRoom(roomCode);
+      if(!fresh||fresh.hostUid!==currentUid()||fresh.status!=='playing'||fresh.state?.phase!=='playing')return;
+      room=fresh;
+      const [sec,storedInputs]=await Promise.all([FB().getTableRoomSecret(roomCode),FB().getTableRoomInputs?.(roomCode)]);
+      if(!sec)return;
+      const st=clone(fresh.state),merged={};
+      for(const source of [storedInputs||{},data||{}])for(const [uid,input] of Object.entries(source)){
+        const previous=merged[uid];if(!previous||Number(input?.at||0)>=Number(previous?.at||0))merged[uid]=input;
       }
-      if(changed){await FB().setTableRoomSecret(roomCode,sec);for(const p of players(room))await FB().setTableRoomPrivate(roomCode,p.uid,privateFor('stop',sec,p.uid));await FB().updateTableRoom(roomCode,st,{status:st.phase==='finished'?'finished':'playing'});room={...room,state:st};}
+      const imported=importStopInputs(sec,st,fresh,merged);
+      const reachedEnd=stopNow()>=Number(st.deadlineAt||0)+STOP_SUBMISSION_SETTLE_MS;
+      if(reachedEnd&&st.phase==='playing')finishStop(sec,st,fresh);
+      if(imported.secretChanged||reachedEnd&&st.phase==='finished')await FB().setTableRoomSecret(roomCode,sec);
+      if(imported.changed||reachedEnd&&st.phase==='finished'){
+        for(const p of players(fresh))await FB().setTableRoomPrivate(roomCode,p.uid,privateFor('stop',sec,p.uid));
+        await FB().updateTableRoom(roomCode,st,{status:st.phase==='finished'?'finished':'playing'});
+        room={...fresh,state:st};
+      }
     }catch(e){console.warn('Stop private submissions:',e);}finally{processing=false;}
   }
   async function processBattleshipInputs(data){
@@ -320,10 +355,10 @@
       if(seenDirty)await FB().setTableRoomSecret(roomCode,sec);
       const latest=await FB().getTableRoom(roomCode);if(latest?.status==='playing'&&latest.state?.phase==='playing'){sec=await FB().getTableRoomSecret(roomCode);tick(latest.game,sec,latest.state,latest);if(latest.state.phase==='finished'){await FB().setTableRoomSecret(roomCode,sec);await FB().updateTableRoom(roomCode,latest.state,{status:'finished'});}}
     }catch(e){console.warn('Table game host processing:',e);err(`Falha ao processar jogada: ${e.message||'conexão'}`);}finally{processing=false;}}
-  async function hostPulse(){if(!room||!isHost(room)||processing)return;try{const fresh=await FB().getTableRoom(roomCode);if(!fresh||fresh.hostUid!==currentUid()||fresh.status!=='playing'||fresh.state?.phase!=='playing')return;room=fresh;if(fresh.game==='stop'){const inputs=await FB().getTableRoomInputs?.(roomCode);if(inputs&&Object.keys(inputs).length)await processStopInputs(inputs);const latest=await FB().getTableRoom(roomCode);if(!latest||latest.status!=='playing'||latest.state?.phase!=='playing')return;room=latest;}const secret=await FB().getTableRoomSecret(roomCode);if(!secret)return;const state=clone(room.state),before=state.phase;tick(room.game,secret,state,room);if(state.phase!==before){await FB().setTableRoomSecret(roomCode,secret);await FB().updateTableRoom(roomCode,state,{status:state.phase==='finished'?'finished':'playing'});room={...room,state};}}catch(e){console.warn('Table game timer:',e);}}
+  async function hostPulse(){if(!room||!isHost(room)||processing)return;try{const fresh=await FB().getTableRoom(roomCode);if(!fresh||fresh.hostUid!==currentUid()||fresh.status!=='playing'||fresh.state?.phase!=='playing')return;room=fresh;if(fresh.game==='stop'){const inputs=await FB().getTableRoomInputs?.(roomCode);await processStopInputs(inputs||{});const latest=await FB().getTableRoom(roomCode);if(!latest||latest.status!=='playing'||latest.state?.phase!=='playing')return;room=latest;}const secret=await FB().getTableRoomSecret(roomCode);if(!secret)return;const state=clone(room.state),before=state.phase;tick(room.game,secret,state,room);if(state.phase!==before){await FB().setTableRoomSecret(roomCode,secret);await FB().updateTableRoom(roomCode,state,{status:state.phase==='finished'?'finished':'playing'});room={...room,state};}}catch(e){console.warn('Table game timer:',e);}}
   function publicPlayerHTML(r){return players(r).map(p=>`<div class="gg-tg-player ${p.uid===currentUid()?'me':''} ${r.state?.turnUid===p.uid?'turn':''}"><i>${Number(p.seat||0)}</i><div><b>${esc(p.name)}</b><small>${p.uid===r.hostUid?'Anfitrião':`Assento ${p.seat}`}</small></div><strong>${Number(p.score||r.state?.scores?.[p.uid]||0)}</strong></div>`).join('');}
   function renderRoom(){if(!room)return;const r=room;$('ggTGRoom').hidden=false;$('ggTGLobby').hidden=true;$('ggTGCodeLabel').textContent=r.code;$('ggTGPlayers').innerHTML=publicPlayerHTML(r);$('ggTGStart').hidden=!(isHost(r)&&r.status==='waiting');const playerCount=players(r).length,allowedCount=playerCount>=minPlayers(r.game)&&playerCount<=maxPlayers(r.game)&&(r.game!=='buraco'||[2,4].includes(playerCount));$('ggTGStart').disabled=!allowedCount;$('ggTGStart').textContent='INICIAR PARTIDA';$('ggTGRoomStatus').textContent=r.status==='waiting'?`${players(r).length}/${r.maxPlayers} • aguardando jogadores` : r.status==='finished'?'Partida finalizada':isSpectator?'Você está assistindo à partida.':'Partida em andamento';$('ggTGLeave').textContent=isSpectator?'SAIR DO MODO ESPECTADOR':'SAIR DA MESA';$('ggTGRoomTitle').textContent=gameName(r.game);$('ggTGRoomMessage').textContent=r.state?.message||'A mesa está pronta.';renderBoard();renderSidebar();}
-  function renderCountdown(){const el=$('ggTGCountdown');if(!el||!room)return;const deadline=Number(room.state?.deadlineAt||0);if(!deadline){el.textContent='';return;}const left=Math.max(0,Math.ceil((deadline-now())/1000));el.textContent=`${String(Math.floor(left/60)).padStart(2,'0')}:${String(left%60).padStart(2,'0')}`;el.classList.toggle('urgent',left<=10);}
+  function renderCountdown(){const el=$('ggTGCountdown');if(!el||!room)return;const deadline=Number(room.state?.deadlineAt||0);if(!deadline){el.textContent='';return;}const clock=room.game==='stop'?stopNow():now();const left=Math.max(0,Math.ceil((deadline-clock)/1000));el.textContent=`${String(Math.floor(left/60)).padStart(2,'0')}:${String(left%60).padStart(2,'0')}`;el.classList.toggle('urgent',left<=10);}
   function renderSidebar(){const el=$('ggTGSpectators');if(el)el.textContent=`${Object.keys(spectators||{}).length} espectadores`;}
   function renderChat(){const el=$('ggTGChatMessages');if(!el)return;const list=Object.values(chatMessages||{}).sort((a,b)=>Number(a.at)-Number(b.at)).slice(-60);el.innerHTML=list.map(m=>`<div class="gg-tg-chat-line"><b>${esc(m.name||'Jogador')}</b><span>${esc(m.text||'')}</span></div>`).join('')||'<p class="gg-tg-muted">A conversa da mesa aparecerá aqui.</p>';el.scrollTop=el.scrollHeight;}
   async function sendChat(){const input=$('ggTGChatInput');try{await FB().sendTableRoomChat(roomCode,input.value);input.value='';}catch(e){err(e.message);}}
