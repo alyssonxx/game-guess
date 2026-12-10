@@ -1,0 +1,44 @@
+name: Game Guess V23 checks
+
+on:
+  push:
+    branches:
+      - release/game-guess-v23-stop-termo-visual
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Run game regression suite
+        run: npm test
+      - name: Check JavaScript syntax
+        run: |
+          node --check table-games.js
+          node --check termo.js
+          node --check firebase.js
+          node --check experience-v23.js
+          node --check api-handlers/word.js
+
+      - name: Build V23 ZIP
+        if: github.event_name == 'push'
+        run: git archive --format=zip HEAD -o Game-Guess-V23.0.0.zip
+      - name: Upload V23 ZIP
+        if: github.event_name == 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: Game-Guess-V23.0.0
+          path: Game-Guess-V23.0.0.zip
+          if-no-files-found: error
+          retention-days: 14

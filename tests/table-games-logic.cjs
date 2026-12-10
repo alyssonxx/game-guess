@@ -74,6 +74,7 @@ assert.equal(stopCheck('Animal', 'Ganso', 'G').valid, true);
 assert.equal(stopCheck('Animal', 'Ganço', 'G').valid, false, 'typo/unknown animal must not score');
 assert.equal(stopCheck('País', 'Grécia', 'G').valid, true);
 assert.equal(stopCheck('Profissão', 'Goleiro', 'G').valid, true);
+assert.equal(stopCheck('Nome', 'Gabriel', 'G').valid, true, 'Gabriel must be accepted as a valid name with G');
 assert.equal(stopCheck('Filme', 'Grécia antiga', 'G').valid, false, 'answer must belong to the category');
 const scoringRoom = makeRoom('stop', 2, {}, { scores: {} });
 const scoringState = { phase: 'playing', letter: 'G', categories: ['Animal','País','Profissão'], scores: {}, submitted: {} };
@@ -86,9 +87,46 @@ assert.equal(scoringState.results.p1.score, 20, 'duplicate animal/profession are
 assert.equal(scoringState.results.p2.score, 20);
 assert.equal(scoringState.results.p1.detail.Animal.points, 5);
 assert.equal(scoringState.results.p1.detail.País.points, 10);
-const timeoutState = { phase: 'playing', deadlineAt: Date.now() - 1000, letter: 'G', categories: ['Animal'], scores: {} };
+// Stop: import timestamped answers before finalizing after the submission window.
+const importRoom = makeRoom('stop', 2);
+const importGame = engine.startGame('stop', importRoom);
+const importState = importGame.state;
+const importSecret = importGame.secret;
+importState.categories = ['Nome'];
+importState.letter = 'G';
+importState.deadlineAt = Date.now() - 1000;
+const importResult = engine.importStopInputs(importSecret, importState, importRoom, {
+  p1: { round: importState.round, at: importState.deadlineAt - 100, data: { answers: { Nome: 'Gabriel' } } },
+  p2: { round: importState.round, at: importState.deadlineAt + 100, data: { answers: { Nome: 'Gandalf' } } }
+});
+assert.equal(importResult.changed, true);
+assert.equal(importSecret.submissions.p1.Nome, 'Gabriel');
+assert.equal(importSecret.submissions.p2, undefined, 'answers posted after the deadline must not count');
+engine.tick('stop', importSecret, importState, importRoom, importState.deadlineAt + engine.STOP_SUBMISSION_SETTLE_MS + 1);
+assert.equal(importState.phase, 'finished');
+assert.equal(importState.results.p1.score, 10, 'valid exclusive Gabriel answer receives 10 points');
+assert.equal(importState.results.p2.score, 0);
+const firstFinalScore = importState.scores.p1;
+engine.finishStop(importSecret, importState, importRoom);
+assert.equal(importState.scores.p1, firstFinalScore, 'finalizing twice must not duplicate points');
+
+// Identical valid answers receive 5 points each, even if the callback arrives after expiry.
+const duplicateRoom = makeRoom('stop', 2);
+const duplicateGame = engine.startGame('stop', duplicateRoom);
+duplicateGame.state.categories = ['Nome'];
+duplicateGame.state.letter = 'G';
+duplicateGame.state.deadlineAt = Date.now() - 1000;
+engine.importStopInputs(duplicateGame.secret, duplicateGame.state, duplicateRoom, {
+  p1: { round: duplicateGame.state.round, at: duplicateGame.state.deadlineAt - 200, data: { answers: { Nome: 'Gabriel' } } },
+  p2: { round: duplicateGame.state.round, at: duplicateGame.state.deadlineAt - 100, data: { answers: { Nome: 'Gabriel' } } }
+});
+assert.equal(duplicateGame.state.phase, 'finished');
+assert.equal(duplicateGame.state.results.p1.detail.Nome.points, 5);
+assert.equal(duplicateGame.state.results.p2.detail.Nome.points, 5);
+
+const timeoutState = { phase: 'playing', deadlineAt: Date.now() - engine.STOP_SUBMISSION_SETTLE_MS - 1000, letter: 'G', categories: ['Animal'], scores: {} };
 engine.tick('stop', { submissions: {} }, timeoutState, makeRoom('stop', 2));
-assert.equal(timeoutState.phase, 'finished', 'Stop must finish when timer expires even with zero submissions');
+assert.equal(timeoutState.phase, 'finished', 'Stop must finish when timer expires even with zero submissions after the settlement window');
 
 // Gartic: only the drawer receives the secret word.
 const gartic = engine.startGame('gartic', makeRoom('gartic', 3, { duration: 80 }));

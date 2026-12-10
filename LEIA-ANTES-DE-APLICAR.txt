@@ -1,0 +1,11 @@
+GAME GUESS V24.0.0
+
+Este pacote corresponde à branch release/game-guess-v24-redesign-quiz.
+Para aplicar, extraia na raiz de um clone Git existente (pasta com .git) e execute APLICAR-V24.bat.
+O instalador V24 baixa a branch correta, preserva alterações locais em git stash, instala dependências e executa npm test.
+
+Preview V24:
+https://game-guess-git-release-game-guess-v2-d71e52-alyssonxxs-projects.vercel.app
+
+Não execute APLICAR-V23.bat ou APLICAR-V23.ps1: esses launchers estão desativados neste pacote.
+O instalador V24 não publica na produção por padrão. Não houve merge para main nem deploy de produção.

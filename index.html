@@ -121,10 +121,12 @@
   </style>
 
   <link rel="stylesheet" href="/arcade-meta.css?v=3.0.0">
+  <link rel="stylesheet" href="/experience-v23.css?v=23.0.0">
 
 <style id="competitive-ecosystem-v360">
 .competitive-challenge-inbox{margin-top:14px;display:grid;gap:8px}.challenge-invite,.arcade-live-challenge{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid rgba(255,255,255,.12);border-radius:14px;background:rgba(10,14,24,.7)}.challenge-invite div,.arcade-live-challenge div{display:grid;gap:3px}.challenge-invite small,.arcade-live-challenge small{opacity:.72}.challenge-invite-actions{display:flex;gap:7px;flex-wrap:wrap}.challenge-invite button,.arcade-challenge-row button{border:0;border-radius:10px;padding:8px 11px;font-weight:800;cursor:pointer}.challenge-invite .accept{background:#b7ff4a;color:#111}.challenge-invite .decline{background:rgba(255,255,255,.1);color:#fff}.arcade-challenge-board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.arcade-challenge-board>div{display:grid;gap:8px}.arcade-challenge-board h4{margin:0;opacity:.8}.arcade-challenge-row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:12px;border:1px solid rgba(255,255,255,.1);border-radius:12px;background:rgba(255,255,255,.035)}.arcade-challenge-row b,.arcade-challenge-row small{display:block}.arcade-challenge-row small{margin-top:4px;opacity:.7}.arcade-challenge-row.done{border-color:rgba(183,255,74,.45)}.arcade-challenge-row.claimed{opacity:.65}.arcade-challenge-row button{background:#b7ff4a;color:#111}.arcade-challenge-row button:disabled{background:rgba(255,255,255,.1);color:rgba(255,255,255,.55)}.third-place-round{margin-top:12px;border-top:1px dashed rgba(255,255,255,.18);padding-top:12px}.competitive-profile-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.competitive-profile-actions button{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;border-radius:10px;padding:8px 12px;font-weight:800;cursor:pointer}@media(max-width:760px){.arcade-challenge-board{grid-template-columns:1fr}.challenge-invite{align-items:flex-start;flex-direction:column}}
 </style>
+  <link rel="stylesheet" href="/experience-v24.css?v=24.0.0">
 </head>
 <body class="redesign">
   <div class="bg-grid"></div>
@@ -1042,7 +1044,7 @@
   <script src="/multiverse.js?v=17.0.0" defer></script>
   <script src="/termo.js?v=17.0.0" defer></script>
   <script src="/quiz-bank.js?v=17.0.0" defer></script>
-  <script src="/quiz.js?v=17.0.0" defer></script>
+  <script src="/quiz.js?v=24.0.0" defer></script>
 
   <script src="/achievements.js?v=20.1.0" defer></script>
   <script src="/seasons.js?v=20.1.0" defer></script>
@@ -1063,7 +1065,7 @@
     <script src="/friends.js?v=3.0.0" defer></script>
   <script src="/new-games.js?v=20.0.0" defer></script>
   <script src="/classic-games.js?v=22.0.0" defer></script>
-  <script src="/table-games.js?v=22.0.1" defer></script>
+  <script src="/table-games.js?v=23.0.0" defer></script>
 
   <script data-portrait-fix-v19>
     (function(){
@@ -1074,6 +1076,8 @@
       document.addEventListener('DOMContentLoaded',()=>{scan();new MutationObserver(ms=>ms.forEach(m=>{m.addedNodes.forEach(n=>{if(n?.nodeType===1){if(n.tagName==='IMG')bind(n);scan(n)}});if(m.type==='attributes'&&m.target?.tagName==='IMG')classify(m.target)})).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['src']})});
     })();
   </script>
+  <script src="/experience-v23.js?v=23.0.0" defer></script>
+  <script src="/experience-v24.js?v=24.0.0" defer></script>
   <script data-home-redesign-v19-11>
     (function(){
       function tryOpenTermo(){

@@ -36,7 +36,7 @@ assert.match(games, /Dominó Online/);
 assert.match(games, /function beginBlackjack/);
 assert.match(games, /function beginDomino/);
 assert.match(index, /classic-games\.js\?v=22\.0\.0/);
-assert.match(index, /table-games\.js\?v=22\.0\.1/);
+assert.match(index, /table-games\.js\?v=23\.0\.0/);
 assert.match(games, /const stockEl=\$\('ggSolStock'\).*tableauEl=\$\('ggSolTableau'\)/);
 assert.doesNotMatch(games, /!\$\('ggSolBoard'\)/);
 assert.match(games, /function dominoHalfHTML/);

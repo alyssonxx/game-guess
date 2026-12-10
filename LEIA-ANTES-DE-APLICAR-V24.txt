@@ -1,0 +1,16 @@
+GAME GUESS V24.0.0
+
+Preview V24:
+https://game-guess-git-release-game-guess-v2-d71e52-alyssonxxs-projects.vercel.app
+
+Para aplicar em uma cópia local:
+1. Faça backup da pasta atual.
+2. Extraia o conteúdo deste ZIP na raiz de um clone Git do repositório (pasta que contém .git).
+3. Execute APLICAR-V24.bat.
+4. O instalador baixa a branch V24, instala dependências e executa os testes.
+
+O instalador guarda alterações locais em git stash antes de trocar de branch.
+Ele NÃO publica em produção por padrão.
+Para deploy pela CLI, execute APLICAR-V24.ps1 -DeployProduction e confirme digitando PUBLICAR.
+
+A V24 ainda está em Preview e seu PR continua aberto. Não foi integrada à main nem publicada em produção.
