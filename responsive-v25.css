@@ -1,0 +1,108 @@
+/* Game Guess V25 — paridade visual desktop/mobile.
+   Mantém os mesmos componentes, ordem e identidade. A rolagem é interna
+   somente nas mesas que não cabem fisicamente na largura do celular. */
+@media (max-width:820px) {
+  .mode-grid,.universe-grid,#homeScreen .home-feature-grid,#homeScreen #modeGrid,.gg-new-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;
+  }
+  .mode-card,.universe-card,.gg-new-card{min-width:0;min-height:160px;padding:14px}
+  .quiz-choice-grid,.quiz-diff-grid,.ggv24-mode-grid,.choice-grid,.choice-grid.four,.select-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+  .quiz-options,.duel-quiz-options{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch;
+  }
+  .quiz-option{min-width:0;min-height:76px!important;padding:13px!important}
+  .quiz-option b{overflow-wrap:anywhere;font-size:.92rem!important}
+  .quiz-game-metrics,.game-metrics,.geo-game-metrics{
+    display:flex!important;flex-wrap:wrap!important;overflow:visible!important;width:100%;gap:7px!important;
+  }
+  .quiz-game-metrics>span,.game-metrics>span,.geo-game-metrics>span{
+    flex:1 1 calc(50% - 7px);min-width:0;text-align:center;
+  }
+  .geo-game-metrics span:nth-child(4){display:inline-flex!important}
+  .quiz-result-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .guess-box{grid-template-columns:minmax(0,1fr) auto auto!important;gap:7px!important}
+  .guess-box .input-wrapper{grid-column:auto!important;min-width:0}
+  .guess-box .primary-btn,.guess-box .skip-btn{width:auto!important;min-width:0;padding-inline:11px;white-space:nowrap}
+  .gg-answer-row{grid-template-columns:minmax(0,1fr) auto auto!important;gap:7px!important}
+  .gg-answer-row input{grid-column:auto!important;min-width:0}
+  .gg-answer-row button{min-width:0;padding-inline:11px}
+  .termo-side-card{order:0!important}
+  .gg-sol-table-surface,.gg-tg-domino-playmat{
+    overflow-x:auto!important;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;
+  }
+  .gg-tg-chain-grid{min-width:700px!important}
+  .gg-tg-stop-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .gg-table-game-screen,.gg-card-screen,.gg-game-screen,.gg-party-screen{min-width:0;max-width:100%}
+}
+@media (max-width:560px) {
+  .mode-grid,.universe-grid,#homeScreen .home-feature-grid,#homeScreen #modeGrid,.gg-new-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important;
+  }
+  .mode-card,.universe-card,.gg-new-card{
+    min-height:150px!important;padding:12px!important;border-radius:17px!important;
+  }
+  .mode-card h3,.universe-card h3,.gg-new-card h3{font-size:.9rem!important;overflow-wrap:anywhere}
+  .mode-card p,.universe-card p,.gg-new-card p{font-size:.8rem!important;line-height:1.35}
+  .quiz-options,.duel-quiz-options,#quizSetupScreen .ggv24-mode-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+  .quiz-option{min-height:76px!important;padding:10px!important;gap:7px;border-radius:14px!important}
+  .quiz-option>span{width:30px!important;height:30px!important;flex:0 0 30px}
+  .quiz-option b{font-size:.82rem!important;line-height:1.3!important}
+  .quiz-question-card{padding:15px!important}
+  .quiz-question-card h2{font-size:clamp(1.2rem,5vw,1.55rem)!important}
+  .quiz-game-metrics{display:flex!important;grid-template-columns:none!important;flex-wrap:wrap!important;overflow:visible!important}
+  .quiz-game-metrics>span{flex:1 1 calc(50% - 7px);font-size:.75rem!important}
+  .quiz-result-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .guess-box,.gg-answer-row{grid-template-columns:minmax(0,1fr) auto auto!important}
+  .guess-input,.gg-answer-row input{min-width:0;padding-inline:10px!important;font-size:.95rem!important}
+  .guess-box .primary-btn,.guess-box .skip-btn,.gg-answer-row button{
+    min-height:44px;padding:9px 8px!important;font-size:.72rem!important;
+  }
+  /* Dueto e Quarteto continuam numa grade; não viram carrossel no celular. */
+  .termo-boards.mode-duet,.termo-boards.mode-quartet{
+    display:grid!important;width:100%!important;max-width:900px!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important;
+    overflow:visible!important;padding:0!important;scroll-snap-type:none!important;
+  }
+  .termo-boards.mode-duet .termo-board-wrap,.termo-boards.mode-quartet .termo-board-wrap{
+    min-width:0!important;width:100%!important;flex:initial!important;
+    padding:7px!important;scroll-snap-align:none!important;
+  }
+  .termo-boards.mode-duet .termo-board,.termo-boards.mode-quartet .termo-board{
+    width:100%!important;max-width:320px!important;gap:4px!important;
+  }
+  .termo-boards.mode-duet .termo-row,.termo-boards.mode-quartet .termo-row{gap:3px!important}
+  .termo-boards.mode-duet .termo-tile,.termo-boards.mode-quartet .termo-tile{
+    min-width:0;border-radius:6px!important;font-size:clamp(.72rem,3.4vw,1rem)!important;
+  }
+  .termo-side-card{order:0!important}
+  /* Mantém tamanho de cartas/peças e move o scroll para dentro da mesa. */
+  .gg-sol-top-row{min-width:700px!important}
+  .gg-sol-tableau{min-width:570px!important}
+  .gg-sol-stack,.gg-sol-foundation{width:78px!important;height:108px!important}
+  .gg-playing-card{width:78px!important;height:108px!important}
+  .gg-sol-column .gg-playing-card{height:108px!important}
+  .gg-sol-stacked-card{width:78px!important}
+  .gg-tg-chain-grid{min-width:700px!important}
+  .gg-tg-domino-tools{font-size:.66rem!important}
+  .gg-tg-domino-tools input{width:100px!important}
+  .gg-tg-controls{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .gg-tg-controls button,.gg-tg-drops button{min-height:44px;font-size:.72rem!important}
+  .gg-sol-tool-actions button,.gg-card-actions button,.gg-card-room-controls button{
+    min-height:42px;font-size:.74rem!important;
+  }
+  .gg-game-panel,.gg-game-screen .gg-game-panel{padding:14px!important}
+}
+@media (max-width:380px) {
+  .mode-card,.universe-card,.gg-new-card{padding:10px!important}
+  .mode-card h3,.universe-card h3,.gg-new-card h3{font-size:.82rem!important}
+  .quiz-option{padding:8px!important}
+  .quiz-option b{font-size:.76rem!important}
+  .termo-boards.mode-duet .termo-board-wrap,.termo-boards.mode-quartet .termo-board-wrap{padding:5px!important}
+}
+@media (prefers-reduced-motion:reduce) {
+  .mode-card,.universe-card,.gg-new-card,.quiz-option{transition:none!important}
+}
