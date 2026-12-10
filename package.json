@@ -1,12 +1,12 @@
 {
-  "name": "game-guess-v23",
-  "version": "23.0.0",
+  "name": "game-guess-v24",
+  "version": "24.0.0",
   "private": true,
   "type": "module",
   "dependencies": {
     "firebase-admin": "14.5.0"
   },
   "scripts": {
-    "test": "node tests/table-games-logic.cjs && node tests/table-room-v22-rules.cjs && node tests/classic-games-logic.cjs && node tests/card-room-rules.cjs && node tests/geoguess-rules.cjs"
+    "test": "node tests/table-games-logic.cjs && node tests/table-room-v22-rules.cjs && node tests/classic-games-logic.cjs && node tests/card-room-rules.cjs && node tests/geoguess-rules.cjs && node tests/quiz-v24-rules.cjs"
   }
 }
