@@ -1,0 +1,1 @@
+Extraia este ZIP na raiz do clone do Game Guess, na mesma pasta que contem .git, index.html e package.json. Execute APLICAR-V23.bat. O instalador baixa a branch release/game-guess-v23-stop-termo-visual, salva alteracoes locais em stash, roda npm ci e npm test. Para publicar na Vercel pela CLI, execute APLICAR-V23.ps1 -DeployProduction e confirme digitando PUBLICAR.
