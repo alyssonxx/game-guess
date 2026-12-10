@@ -30,3 +30,15 @@ jobs:
           node --check firebase.js
           node --check experience-v23.js
           node --check api-handlers/word.js
+
+      - name: Build V23 ZIP
+        if: github.event_name == 'push'
+        run: git archive --format=zip --prefix=Game-Guess-V23.0.0/ HEAD -o Game-Guess-V23.0.0.zip
+      - name: Upload V23 ZIP
+        if: github.event_name == 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: Game-Guess-V23.0.0
+          path: Game-Guess-V23.0.0.zip
+          if-no-files-found: error
+          retention-days: 14
