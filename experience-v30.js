@@ -125,10 +125,10 @@ function flipMemory(index){
  if(a.symbol===b.symbol){
   a.matched=true;b.matched=true;memory.matches++;memory.opened=[];memory.locked=false;
   $('ggV30MemoryFeedback').textContent='✅ Par encontrado! Continue assim.';$('ggV30MemoryFeedback').className='ggv30-feedback is-good';
-  renderMemory();updateMemoryMeta();if(memory.matches===memory.pairs)setTimeout(finishMemory,350);
+  renderMemory();updateMemoryMeta();if(memory.matches===memory.pairs){const completed=memory;setTimeout(()=>{if(memory===completed)finishMemory();},350);}
  }else{
   $('ggV30MemoryFeedback').textContent='Ainda não. Observe as posições e tente novamente.';$('ggV30MemoryFeedback').className='ggv30-feedback is-wrong';
-  setTimeout(()=>{if(!memory||memory.finished)return;memory.cards[memory.opened[0]].open=false;memory.cards[memory.opened[1]].open=false;memory.opened=[];memory.locked=false;renderMemory();updateMemoryMeta();},780);
+  const current=memory;setTimeout(()=>{if(memory!==current||current.finished)return;current.cards[current.opened[0]].open=false;current.cards[current.opened[1]].open=false;current.opened=[];current.locked=false;renderMemory();updateMemoryMeta();},780);
  }
  updateMemoryMeta();
 }
