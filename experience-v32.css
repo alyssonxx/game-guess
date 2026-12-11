@@ -1,0 +1,301 @@
+/* Game Guess V32 — information architecture inspired by Game Guess Redesign */
+:root{
+  --v32-bg:#090914;
+  --v32-bg-soft:#0f0f1f;
+  --v32-panel:#13132a;
+  --v32-panel-raised:#1b1b38;
+  --v32-line:#2c2c54;
+  --v32-text:#f1efff;
+  --v32-muted:#a9a7cc;
+  --v32-cyan:#22e4ff;
+  --v32-pink:#ff2e93;
+  --v32-purple:#8b5cff;
+  --v32-yellow:#ffd23f;
+  --v32-lime:#7cff6b;
+}
+html{scroll-behavior:smooth;background:var(--v32-bg)}
+body.redesign{
+  color:var(--v32-text);
+  background:
+    radial-gradient(ellipse at 12% -5%,rgba(34,228,255,.12),transparent 34%),
+    radial-gradient(ellipse at 88% 14%,rgba(139,92,255,.14),transparent 36%),
+    var(--v32-bg);
+  font-family:Manrope,Inter,system-ui,sans-serif;
+}
+body.redesign .bg-grid{opacity:.16;background-size:46px 46px}
+body.redesign .shell{width:min(1480px,calc(100% - 48px));padding-top:18px}
+body.redesign .topbar{
+  position:sticky;top:10px;z-index:40;display:flex;align-items:center;gap:18px;
+  padding:12px 16px;margin-bottom:20px;border:1px solid var(--v32-line);
+  border-radius:18px;background:rgba(11,11,20,.93);
+  box-shadow:0 14px 42px rgba(0,0,0,.34);backdrop-filter:blur(14px)
+}
+body.redesign .brand{flex:0 0 auto;gap:11px}
+body.redesign .brand-icon{
+  color:#080914;background:linear-gradient(135deg,var(--v32-cyan),var(--v32-purple));
+  border:1px solid rgba(255,255,255,.22);box-shadow:0 0 24px rgba(34,228,255,.18)
+}
+body.redesign .brand b{font-family:"Chakra Petch",Manrope,sans-serif;font-size:1.12rem;letter-spacing:-.035em}
+body.redesign .brand small{color:var(--v32-muted);font-size:.62rem;letter-spacing:.14em}
+body.redesign .brand-dot{color:var(--v32-pink)}
+.v32-nav{display:flex;align-items:center;justify-content:center;gap:4px;margin:0 auto;min-width:0}
+.v32-nav button{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;
+  padding:9px 12px;border:1px solid transparent;border-radius:11px;
+  color:var(--v32-muted);background:transparent;cursor:pointer;white-space:nowrap;
+  font:700 .77rem "Chakra Petch",Manrope,sans-serif;letter-spacing:.045em;
+  transition:color .16s,border-color .16s,background .16s,transform .16s
+}
+.v32-nav button:hover{color:var(--v32-text);background:rgba(34,228,255,.07);border-color:rgba(34,228,255,.18);transform:translateY(-1px)}
+.v32-nav button[aria-current=page]{
+  color:var(--v32-cyan);background:rgba(34,228,255,.1);border-color:rgba(34,228,255,.28);
+  box-shadow:inset 0 0 18px rgba(34,228,255,.045)
+}
+.v32-nav-icon{font-size:1rem;line-height:1}
+body.redesign .top-actions{display:flex;align-items:center;gap:7px;min-width:0}
+body.redesign .top-actions .mini-pill,body.redesign .top-actions .icon-btn{
+  border:1px solid var(--v32-line);border-radius:11px;background:#15152b;color:var(--v32-text)
+}
+body.redesign .top-actions .account-pill{border-color:rgba(255,46,147,.34);color:#ffd8e9}
+body.redesign .status-pill{color:var(--v32-muted)}
+body.redesign .screen.active:not(#kofPlayScreen){animation:v32-screen-in .18s ease-out both}
+@keyframes v32-screen-in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+body.redesign #homeScreen{
+  display:flex!important;flex-direction:column;gap:22px;width:100%;max-width:100%;
+  padding:14px 0 88px;overflow-x:clip
+}
+body.redesign #homeScreen .hero{
+  position:relative;isolation:isolate;overflow:hidden;display:grid!important;
+  grid-template-columns:minmax(0,1.15fr) minmax(270px,.85fr);align-items:center;gap:28px;
+  width:100%;padding:clamp(28px,4vw,54px);border:1px solid rgba(34,228,255,.25);
+  border-radius:26px;
+  background:
+    radial-gradient(ellipse at 85% 12%,rgba(139,92,255,.2),transparent 38%),
+    radial-gradient(ellipse at 5% 100%,rgba(255,46,147,.11),transparent 44%),
+    linear-gradient(130deg,#17132e 0%,#111126 55%,#0e1627 100%);
+  box-shadow:0 28px 80px rgba(0,0,0,.4)
+}
+body.redesign #homeScreen .hero:after{
+  content:"";position:absolute;z-index:-1;right:-115px;top:-190px;width:410px;height:410px;
+  border:1px solid rgba(34,228,255,.18);border-radius:50%;
+  box-shadow:0 0 0 34px rgba(34,228,255,.025),0 0 0 72px rgba(139,92,255,.025),0 0 70px rgba(34,228,255,.06)
+}
+body.redesign #homeScreen .hero-copy{min-width:0;gap:14px}
+body.redesign #homeScreen .eyebrow{
+  color:var(--v32-lime);font:700 .66rem "Press Start 2P",monospace;
+  letter-spacing:.035em;line-height:1.8
+}
+body.redesign #homeScreen .hero h1{
+  margin:8px 0 6px;color:var(--v32-text);
+  font:700 clamp(2.8rem,5.2vw,5rem)/.98 "Chakra Petch",Manrope,sans-serif;
+  letter-spacing:-.045em;text-transform:uppercase
+}
+body.redesign #homeScreen .hero h1 span{
+  color:var(--v32-cyan);text-shadow:0 0 28px rgba(34,228,255,.32)
+}
+body.redesign #homeScreen .hero-copy>p:not(.eyebrow){
+  max-width:58ch;color:#c2c0df;font-size:1rem;line-height:1.75
+}
+body.redesign #homeScreen .home-focus-note{
+  width:fit-content;max-width:100%;padding:8px 12px;border:1px solid rgba(124,255,107,.22);
+  border-radius:999px;background:rgba(124,255,107,.055);color:#c6eec0;font-size:.76rem
+}
+body.redesign #homeScreen .hero-quick-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+body.redesign #homeScreen .hero-art{width:min(100%,400px);justify-self:center;filter:saturate(1.25);transform:scale(1.03)}
+body.redesign #homeScreen .hero-art .art-tile{border-color:rgba(34,228,255,.35);background:linear-gradient(145deg,#1c1c3d,#121228);box-shadow:0 10px 38px rgba(0,0,0,.35),0 0 28px rgba(34,228,255,.08)}
+body.redesign #homeScreen .hero-art .tile-quiz{color:var(--v32-pink)}
+body.redesign #homeScreen .hero-art .tile-play{color:var(--v32-cyan)}
+body.redesign #homeScreen .hero-art .tile-geo{color:var(--v32-lime)}
+body.redesign #homeScreen .hero-art .art-coordinate,body.redesign #homeScreen .hero-art .art-caption{color:var(--v32-muted)}
+body.redesign #homeScreen .hero-stats{grid-column:1/-1;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:4px}
+body.redesign #homeScreen .hero-stats>div{
+  min-width:0;min-height:78px;padding:14px 16px;border:1px solid var(--v32-line);
+  border-radius:14px;background:rgba(7,7,18,.45)
+}
+body.redesign #homeScreen .hero-stats>div:nth-child(4) b{color:var(--v32-lime)}
+body.redesign #homeScreen .hero-stats b{color:var(--v32-cyan);font:700 1.55rem "Chakra Petch",sans-serif}
+body.redesign #homeScreen .hero-stats span{color:var(--v32-muted);font-size:.72rem}
+body.redesign #homeScreen .mini-glance-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+body.redesign #homeScreen .glance-card{
+  min-width:0;min-height:78px;padding:15px 17px;border:1px solid var(--v32-line);
+  border-radius:15px;background:linear-gradient(145deg,#17172f,#101020)
+}
+body.redesign #homeScreen .glance-card strong{font:700 .94rem "Chakra Petch",sans-serif;color:var(--v32-text)}
+body.redesign #homeScreen .glance-card span{color:var(--v32-muted);font-size:.72rem;line-height:1.4}
+body.redesign #homeScreen .glance-card i{color:var(--v32-cyan)}
+body.redesign #homeScreen .home-section{
+  min-width:0;padding:clamp(18px,2.5vw,30px);border:1px solid var(--v32-line);
+  border-radius:20px;background:linear-gradient(145deg,rgba(19,19,42,.97),rgba(13,13,29,.98));
+  box-shadow:0 16px 44px rgba(0,0,0,.22)
+}
+body.redesign #homeScreen .section-copy{min-width:0;margin-bottom:18px}
+body.redesign #homeScreen .section-copy h2{
+  margin:5px 0 8px;color:var(--v32-text);
+  font:700 clamp(1.5rem,3vw,2.45rem)/1.05 "Chakra Petch",Manrope,sans-serif;
+  letter-spacing:-.025em;text-transform:uppercase
+}
+body.redesign #homeScreen .section-copy p:last-child{max-width:65ch;color:var(--v32-muted);font-size:.84rem;line-height:1.55}
+body.redesign #homeScreen .home-arcade-ranked{
+  background:radial-gradient(ellipse at 88% 0,rgba(255,46,147,.12),transparent 38%),linear-gradient(145deg,#18142e,#111126);
+  border-color:rgba(255,46,147,.23)
+}
+body.redesign #homeScreen .home-ranked-head h2{font:700 clamp(1.55rem,3vw,2.35rem) "Chakra Petch",sans-serif;text-transform:uppercase}
+body.redesign #homeScreen .home-ranked-table,body.redesign #homeScreen .home-ranked-side{
+  background:rgba(8,8,21,.45);border-color:var(--v32-line);border-radius:14px
+}
+body.redesign #homeScreen .home-ranked-side h3{color:var(--v32-pink);font:700 1rem "Chakra Petch",sans-serif;text-transform:uppercase}
+body.redesign #homeScreen .home-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+body.redesign #homeScreen .feature-card{
+  position:relative;overflow:hidden;display:grid;align-content:start;gap:13px;min-width:0;min-height:218px;
+  padding:18px;border:1px solid rgba(139,92,255,.24);border-radius:16px;
+  background:linear-gradient(150deg,#1b1b3b,#111125);
+  box-shadow:0 10px 30px rgba(0,0,0,.24);transition:transform .18s,border-color .18s,box-shadow .18s
+}
+body.redesign #homeScreen .feature-card:before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 100% 0,rgba(34,228,255,.09),transparent 44%)
+}
+body.redesign #homeScreen .feature-card:hover{
+  transform:translateY(-3px);border-color:rgba(34,228,255,.52);
+  box-shadow:0 16px 36px rgba(0,0,0,.32),0 0 24px rgba(34,228,255,.06)
+}
+body.redesign #homeScreen .feature-card .feature-icon{
+  display:grid;place-items:center;width:48px;height:48px;border:1px solid rgba(34,228,255,.25);
+  border-radius:13px;background:rgba(34,228,255,.08);font-size:1.42rem
+}
+body.redesign #homeScreen .feature-card:nth-child(2) .feature-icon{border-color:rgba(255,46,147,.25);background:rgba(255,46,147,.08)}
+body.redesign #homeScreen .feature-card:nth-child(3) .feature-icon{border-color:rgba(255,210,63,.25);background:rgba(255,210,63,.08)}
+body.redesign #homeScreen .feature-card:nth-child(4) .feature-icon{border-color:rgba(124,255,107,.25);background:rgba(124,255,107,.08)}
+body.redesign #homeScreen .feature-card h3{color:var(--v32-text);font:700 1.08rem "Chakra Petch",sans-serif;text-transform:uppercase}
+body.redesign #homeScreen .feature-card p{color:var(--v32-muted);font-size:.76rem;line-height:1.55}
+body.redesign #homeScreen .feature-card .feature-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+body.redesign #homeScreen .mode-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+body.redesign #homeScreen .mode-card,body.redesign #homeScreen .universe-card,body.redesign .gg-new-card{
+  min-width:0;border:1px solid var(--v32-line);border-radius:15px;
+  background:linear-gradient(145deg,#1a1a37,#111124);box-shadow:0 8px 24px rgba(0,0,0,.2);
+  transition:transform .18s,border-color .18s,box-shadow .18s
+}
+body.redesign #homeScreen .mode-card:hover,body.redesign #homeScreen .universe-card:hover,body.redesign .gg-new-card:hover{
+  transform:translateY(-3px);border-color:rgba(34,228,255,.4);box-shadow:0 14px 32px rgba(0,0,0,.3)
+}
+body.redesign #homeScreen .mode-card h3,body.redesign #homeScreen .universe-card h3{font-family:"Chakra Petch",Manrope,sans-serif}
+body.redesign #homeScreen .arena-callout{
+  background:radial-gradient(ellipse at 85% 10%,rgba(255,46,147,.13),transparent 40%),linear-gradient(120deg,#19142f,#11172d);
+  border-color:rgba(255,46,147,.28)
+}
+body.redesign #homeScreen .arena-callout .eyebrow{color:var(--v32-pink)}
+body.redesign #homeScreen .arena-callout h2{color:var(--v32-text)}
+body.redesign #homeScreen .arena-actions{display:flex;flex-wrap:wrap;gap:9px}
+body.redesign #homeScreen .home-bottom-note{border-color:var(--v32-line);background:#0e0e20;color:var(--v32-muted)}
+body.redesign #homeScreen .home-bottom-note b{color:var(--v32-cyan);font-family:"Chakra Petch",sans-serif}
+body.redesign .primary-btn,body.redesign .ggv30-primary{
+  border:1px solid rgba(255,46,147,.5)!important;border-radius:10px!important;
+  background:linear-gradient(115deg,#ff2e93,#d72586)!important;color:#fff!important;
+  box-shadow:0 7px 22px rgba(255,46,147,.18);font:700 .79rem "Chakra Petch",Manrope,sans-serif!important;
+  letter-spacing:.055em;transition:transform .16s,filter .16s,box-shadow .16s
+}
+body.redesign .primary-btn:hover,body.redesign .ggv30-primary:hover{
+  transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 10px 26px rgba(255,46,147,.25)
+}
+body.redesign .secondary-btn,body.redesign .back-link,body.redesign .ggv30-secondary{
+  border:1px solid var(--v32-line)!important;border-radius:10px!important;
+  background:#181832!important;color:var(--v32-text)!important;
+  font:700 .76rem "Chakra Petch",Manrope,sans-serif!important;letter-spacing:.04em
+}
+body.redesign .back-link:hover,body.redesign .secondary-btn:hover{border-color:rgba(34,228,255,.35)!important;color:var(--v32-cyan)!important}
+body.redesign :is(input,select,textarea){
+  border-color:rgba(169,167,204,.25)!important;border-radius:10px!important;
+  background:#0d0d20!important;color:var(--v32-text)!important
+}
+body.redesign :is(input,select,textarea):focus{
+  border-color:var(--v32-cyan)!important;box-shadow:0 0 0 3px rgba(34,228,255,.12)!important;outline:0
+}
+body.redesign :is(.setup-card,.setup-summary,.quiz-question-card,.quiz-stage,.ranking-main,.ranking-sidebar,.friends-panel,.duel-panel,.gg-game-panel,.gg-party-panel,.result-modal,.panel-modal,.arcade-v2-card,.arcade-online-choice-card,.arcade-room-v2){
+  border-color:var(--v32-line)!important;border-radius:16px;background:linear-gradient(145deg,#17172f,#101022);
+  box-shadow:0 14px 34px rgba(0,0,0,.25)
+}
+body.redesign .section-heading h2,body.redesign .arcade-v2-heading h2{
+  color:var(--v32-text);font-family:"Chakra Petch",Manrope,sans-serif;text-transform:uppercase
+}
+body.redesign .quiz-option{border:1px solid var(--v32-line);border-radius:13px;background:#17172f;transition:transform .16s,border-color .16s,background .16s}
+body.redesign .quiz-option:hover{transform:translateY(-2px);border-color:rgba(34,228,255,.42);background:#1b1b3c}
+body.redesign .quiz-option.selected,body.redesign .quiz-option.correct{border-color:var(--v32-lime)}
+body.redesign .arcade-v2-card{background:linear-gradient(145deg,#1b1b3b,#101022)}
+body.redesign .arcade-v2-card-head h3,body.redesign .arcade-mode-card b{font-family:"Chakra Petch",Manrope,sans-serif}
+body.redesign .arcade-mode-card{border-color:var(--v32-line);background:#101024;color:var(--v32-text)}
+body.redesign .arcade-mode-card:hover{border-color:var(--v32-cyan);background:#171735}
+body.redesign .arcade-v2-system{color:var(--v32-cyan)}
+body.redesign .arcade-mode-card.online{border-color:rgba(124,255,107,.3);background:#111f24}
+body.redesign .arcade-mode-card.online:hover{border-color:var(--v32-lime)}
+body.redesign .arcade-v2-status,body.redesign .arcade-online-status,body.redesign .arcade-room-v2-status{border-color:var(--v32-line);background:#111126;color:var(--v32-muted)}
+body.redesign .ranking-card,body.redesign .ranking-side,body.redesign .ranking-main,body.redesign .ranking-sidebar,body.redesign .stat-card{
+  border-color:var(--v32-line);border-radius:15px;background:linear-gradient(145deg,#17172f,#101022)
+}
+body.redesign .ranking-head{color:var(--v32-cyan)}
+body.redesign .duel-lobby-grid .duel-panel{background:linear-gradient(145deg,#17172f,#101022);border-color:var(--v32-line)}
+body.redesign .duel-panel h3{color:var(--v32-cyan);font-family:"Chakra Petch",sans-serif}
+body.redesign .home-mobile-nav{display:none!important}
+body.redesign button:focus-visible,body.redesign a:focus-visible{outline:2px solid var(--v32-cyan);outline-offset:3px}
+body.redesign :is(button,a,[role=button]){-webkit-tap-highlight-color:transparent}
+@media(max-width:1100px){
+  body.redesign .shell{width:min(100% - 30px,1020px)}
+  body.redesign #homeScreen .home-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.redesign #homeScreen .mode-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .v32-nav button{padding:9px 8px;font-size:.7rem}
+}
+@media(max-width:760px){
+  body.redesign .shell{width:100%;padding:8px 12px 96px}
+  body.redesign .topbar{top:6px;flex-wrap:wrap;gap:9px;padding:9px 11px;border-radius:15px;margin-bottom:12px}
+  body.redesign .brand{margin-right:auto}
+  body.redesign .brand small{display:none}
+  body.redesign .top-actions{width:100%;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+  body.redesign .top-actions>*{flex:0 0 auto}
+  .v32-nav{
+    position:fixed;z-index:80;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));
+    display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;padding:7px;
+    border:1px solid rgba(169,167,204,.25);border-radius:17px;
+    background:rgba(10,10,23,.96);box-shadow:0 12px 36px rgba(0,0,0,.55);backdrop-filter:blur(16px)
+  }
+  .v32-nav button{display:grid;justify-items:center;gap:3px;min-width:0;min-height:48px;padding:5px 2px;font-size:.64rem;white-space:normal}
+  .v32-nav-icon{font-size:1.1rem}
+  body.redesign #homeScreen{gap:13px;padding:4px 0 20px}
+  body.redesign #homeScreen .hero{grid-template-columns:minmax(0,1fr);gap:13px;padding:22px 17px;border-radius:20px}
+  body.redesign #homeScreen .hero h1{font-size:clamp(2.65rem,12vw,4rem)}
+  body.redesign #homeScreen .hero-copy>p:not(.eyebrow){font-size:.86rem;line-height:1.6}
+  body.redesign #homeScreen .hero-art{width:min(270px,70%);min-height:150px;transform:none}
+  body.redesign #homeScreen .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  body.redesign #homeScreen .hero-stats>div{min-height:66px;padding:10px}
+  body.redesign #homeScreen .hero-stats b{font-size:1.3rem}
+  body.redesign #homeScreen .mini-glance-row{grid-template-columns:1fr;gap:7px}
+  body.redesign #homeScreen .glance-card{min-height:62px;padding:11px 13px}
+  body.redesign #homeScreen .home-section{padding:15px 12px;border-radius:16px}
+  body.redesign #homeScreen .section-copy{margin-bottom:13px}
+  body.redesign #homeScreen .home-feature-grid,body.redesign #homeScreen .mode-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  body.redesign #homeScreen .feature-card{min-height:184px;padding:12px;gap:9px;border-radius:13px}
+  body.redesign #homeScreen .feature-card .feature-icon{width:40px;height:40px;font-size:1.2rem}
+  body.redesign #homeScreen .feature-card h3{font-size:.88rem}
+  body.redesign #homeScreen .feature-card p{font-size:.71rem;line-height:1.42}
+  body.redesign #homeScreen .feature-actions{gap:5px}
+  body.redesign #homeScreen .feature-actions button{font-size:.66rem;padding:8px 6px}
+  body.redesign #homeScreen .mode-card,body.redesign #homeScreen .universe-card{min-height:145px;padding:11px;border-radius:13px}
+  body.redesign #homeScreen .arena-callout .arena-actions{display:grid;grid-template-columns:1fr}
+  body.redesign #homeScreen .arena-callout .arena-actions button{width:100%}
+  body.redesign .ggv30-game-screen{padding:8px 0 20px}
+  body.redesign .ggv30-game-panel{padding:13px;border-radius:15px}
+  body.redesign .arcade-v2-card{padding:13px}
+  body.redesign .arcade-v2-modes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.redesign .section-heading{align-items:flex-start}
+  body.redesign .ranking-layout,body.redesign .duel-lobby-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:390px){
+  body.redesign .shell{padding-inline:9px}
+  body.redesign #homeScreen .home-feature-grid,body.redesign #homeScreen .mode-grid{gap:6px}
+  body.redesign #homeScreen .feature-card{padding:9px;min-height:178px}
+  body.redesign #homeScreen .feature-card p{font-size:.68rem}
+  .v32-nav{left:6px;right:6px}
+  .v32-nav button{font-size:.59rem}
+}
+@media(prefers-reduced-motion:reduce){
+  body.redesign .screen.active{animation:none}
+  body.redesign *,body.redesign *:before,body.redesign *:after{scroll-behavior:auto!important;transition-duration:.01ms!important}
+}

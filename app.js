@@ -252,6 +252,8 @@
     document.body.classList.toggle('kof-performance-active', kofPerformance);
     document.documentElement.style.scrollBehavior = kofPerformance ? 'auto' : '';
     window.scrollTo({top:0,behavior:kofPerformance?'auto':'smooth'});
+    // Public event for the primary navigation; no DOM observer or polling needed.
+    window.dispatchEvent(new CustomEvent('gameguess:screenchange', { detail: { screen: id } }));
   }
 
   function setApiStatus(type,text) {
