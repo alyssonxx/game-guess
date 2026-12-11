@@ -11,7 +11,7 @@ const required=[
 ];
 for(const [label,token] of required)assert(css.includes(token), 'Missing prototype layout: '+label);
 for(const token of ['#FF2E93','#22E4FF','#8B5CFF','#FFD23F','#7CFF6B','#0B0B14','#13132A','#2C2C54'])assert(css.includes(token),'Missing reference color '+token);
-for(const id of ['imageShell','guessInput','guessButton','skipButton','roundScorePreview','assistPanel','duelUniverseSelect','duelDifficultySelect','duelQuizCategorySelect','duelChallengeSelect','joinDuelCode','createDuelButton','joinDuelButton'])assert(html.includes('id="'+id+'"'),'Missing real control '+id);
+for(const id of ['imageShell','guessInput','guessButton','skipButton','roundScorePreview','assistResult','duelUniverseSelect','duelDifficultySelect','duelQuizCategorySelect','duelChallengeSelect','joinDuelCode','createDuelButton','joinDuelButton'])assert(html.includes('id="'+id+'"'),'Missing real control '+id);
 for(const token of ['mountHeroPreview','mountArenaOptions','mountArenaHomeCard','v33-option-group','GameGuessArcadeX1.open','GameGuessDuel.open'])assert(js.includes(token),'Missing functional connection '+token);
 assert(html.includes('experience-v33.css?v=33.0.0'),'V33 styles not loaded');
 assert(html.includes('experience-v33.js?v=33.0.0'),'V33 script not loaded');
