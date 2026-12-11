@@ -1,4 +1,4 @@
-name: Game Guess V24 checks
+name: Game Guess regression checks
 
 on:
   push:
@@ -33,6 +33,8 @@ jobs:
           node --check firebase.js
           node --check experience-v23.js
           node --check experience-v24.js
+          node --check experience-v30.js
+          node --check challenges.js
           node --check api-handlers/word.js
       - name: Build V24 ZIP
         if: github.event_name == 'push'
