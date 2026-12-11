@@ -34,8 +34,8 @@ jobs:
           node --check experience-v23.js
           node --check experience-v24.js
           node --check experience-v30.js
-          node --check experience-v30.js
           node --check experience-v31.js
+          node --check experience-v32.js
           node --check challenges.js
           node --check api-handlers/word.js
       - name: Build V24 ZIP
