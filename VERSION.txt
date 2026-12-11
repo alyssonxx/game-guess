@@ -1,1 +1,1 @@
-Game Guess V32.0.0 — arquitetura de navegação por áreas, design neon arcade e telas funcionais integradas
+Game Guess V33.0.0 — reprodução do protótipo de quatro telas, com integração aos módulos funcionais existentes

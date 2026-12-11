@@ -1,12 +1,12 @@
 {
   "name": "game-guess",
-  "version": "32.0.0",
+  "version": "33.0.0",
   "private": true,
   "type": "module",
   "dependencies": {
     "firebase-admin": "14.5.0"
   },
   "scripts": {
-    "test": "node tests/table-games-logic.cjs && node tests/table-room-v22-rules.cjs && node tests/classic-games-logic.cjs && node tests/card-room-rules.cjs && node tests/geoguess-rules.cjs && node tests/quiz-v24-rules.cjs && node tests/responsive-v25-rules.cjs && node tests/stop-autofinish-v26-rules.cjs && node tests/game-guess-v26-rules.cjs && node tests/game-guess-v30-rules.cjs && node tests/game-guess-v31-design.cjs && node tests/game-guess-v32-architecture.cjs"
+    "test": "node tests/table-games-logic.cjs && node tests/table-room-v22-rules.cjs && node tests/classic-games-logic.cjs && node tests/card-room-rules.cjs && node tests/geoguess-rules.cjs && node tests/quiz-v24-rules.cjs && node tests/responsive-v25-rules.cjs && node tests/stop-autofinish-v26-rules.cjs && node tests/game-guess-v26-rules.cjs && node tests/game-guess-v30-rules.cjs && node tests/game-guess-v31-design.cjs && node tests/game-guess-v32-architecture.cjs && node tests/game-guess-v33-prototype.cjs"
   }
 }
