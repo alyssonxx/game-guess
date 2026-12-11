@@ -11,7 +11,7 @@ function init(){
   if(which==='games'){window.GameGuessCore?.showScreen('homeScreen');setTimeout(()=>$('modeGrid')?.scrollIntoView({behavior:'smooth',block:'start'}),40);}
   if(which==='quiz'){$('homeQuizButton')?.click();}
   if(which==='arcade'){$('homeKofButton')?.click();}
-  if(which==='arena'){window.GameGuessDuel?.open?.()||$('homeDuelButton')?.click();}
+  if(which==='arena'){if(window.GameGuessDuel?.open){window.GameGuessDuel.open();}else{$('homeDuelButton')?.click();}}
  }
  nav.addEventListener('click',e=>{const b=e.target.closest('[data-v31]');if(b)activate(b.dataset.v31);});
  const screens=[...document.querySelectorAll('.screen')];
