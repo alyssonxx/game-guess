@@ -188,7 +188,7 @@
   const DEFAULT_PROFILE = {
     coins:120, highScore:0, gamesPlayed:0, gamesWon:0, bestStreak:0, sound:true,
     arcadePlayed:0, arcadeWins:0, arcadeLosses:0, arcadeBestStreak:0, arcadeCurrentStreak:0, arcadeRating:1000, arcadeGames:{}, arcadeCompetitive:{version:2,rp:0,played:0,wins:0,losses:0,currentStreak:0,bestStreak:0,revision:0,updatedAt:0,lastMatchCode:'',lastDelta:0,games:{},appliedMatches:{}}, arcadeRewards:{version:1,coins:0,earned:0,spent:0,revision:0,updatedAt:0,matchClaims:{},rankClaims:{},milestoneClaims:{},tournamentClaims:{},purchases:{},unlocks:{title_rookie:1,frame_rookie:1},equipped:{title:'title_rookie',frame:'frame_rookie',banner:'',effect:''},seasonBadges:{},trophies:{tournaments:0}},
-    achievements:{}, platformWins:{}, modeWins:{}, modeRecords:{survival:0,blitz:0}, recentGameIds:[], tutorialSeen:false
+    achievements:{}, completedChallenges:{}, platformWins:{}, modeWins:{}, modeRecords:{survival:0,blitz:0}, recentGameIds:[], tutorialSeen:false
   };
 
   let profile = loadProfile();
@@ -210,6 +210,7 @@
         ...DEFAULT_PROFILE,
         ...saved,
         achievements:{...DEFAULT_PROFILE.achievements,...(saved.achievements||{})},
+        completedChallenges:{...DEFAULT_PROFILE.completedChallenges,...(saved.completedChallenges||{})},
         platformWins:{...DEFAULT_PROFILE.platformWins,...(saved.platformWins||{})},
         modeWins:{...DEFAULT_PROFILE.modeWins,...(saved.modeWins||{})},
         modeRecords:{...DEFAULT_PROFILE.modeRecords,...(saved.modeRecords||{})},

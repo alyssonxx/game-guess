@@ -291,6 +291,27 @@ function recordRankedResult(profile={},detail={}){
   applyRankedDetail(s,detail);s.seasonId=currentSeasonId();s.seasonLabel=currentSeasonLabel();profile.seasonProfile=s;return profile;
 }
 
+function compactChallengeClaims(value={}) {
+  const out = {};
+  for (const [key, record] of Object.entries(value && typeof value === 'object' ? value : {}).slice(-80)) {
+    const id = String(key || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 80);
+    if (!id || !record || typeof record !== 'object') continue;
+    out[id] = {
+      completedAt: clampInt(record.completedAt, 0, 9999999999999),
+      day: clampInt(record.day, 0, 9999999),
+      periodKey: String(record.periodKey || '').slice(0, 32)
+    };
+  }
+  return out;
+}
+function mergeChallengeClaims(a={}, b={}) {
+  const out = { ...a };
+  for (const [id, record] of Object.entries(b || {})) {
+    if (!out[id] || Number(record?.completedAt || 0) >= Number(out[id]?.completedAt || 0)) out[id] = record;
+  }
+  return out;
+}
+
 function compactProfile(p={}){
   return {
     coins:num(p.coins), highScore:num(p.highScore), gamesPlayed:num(p.gamesPlayed), gamesWon:num(p.gamesWon),
@@ -301,7 +322,7 @@ function compactProfile(p={}){
     kofPlayed:num(p.kofPlayed), kofWins:num(p.kofWins), kofLosses:num(p.kofLosses), kofBestStreak:num(p.kofBestStreak), kofCurrentStreak:num(p.kofCurrentStreak), kofRating:Math.max(1000,Number(p.kofRating)||1000),
     arcadePlayed:Math.max(num(p.arcadePlayed),num(p.kofPlayed)), arcadeWins:Math.max(num(p.arcadeWins),num(p.kofWins)), arcadeLosses:Math.max(num(p.arcadeLosses),num(p.kofLosses)), arcadeBestStreak:Math.max(num(p.arcadeBestStreak),num(p.kofBestStreak)), arcadeCurrentStreak:num(p.arcadeCurrentStreak), arcadeRating:arcadeRating(Math.max(num(p.arcadeWins),num(p.kofWins)),Math.max(num(p.arcadeLosses),num(p.kofLosses))), arcadeGames:normalizeArcadeGames(p.arcadeGames), arcadeCompetitive:normalizeArcadeCompetitive(p.arcadeCompetitive), arcadeRewards:normalizeArcadeRewards(p.arcadeRewards),
     geoPlayed:num(p.geoPlayed), geoWins:num(p.geoWins), geoBestScore:num(p.geoBestScore), nickname:String(p.nickname||''), bio:String(p.bio||''), favoriteGame:String(p.favoriteGame||''), avatar:p.avatar&&typeof p.avatar==='object'?p.avatar:{}, avatarOwned:Array.isArray(p.avatarOwned)?p.avatarOwned.slice(0,1000):[], avatarSpent:num(p.avatarSpent),
-    rankedStats:normalizeRankedStats(p.rankedStats), ggGlobalXP:num(p.ggGlobalXP), gameGuessPlayed:num(p.gameGuessPlayed), gameGuessWins:num(p.gameGuessWins), ggDailyBest:num(p.ggDailyBest), termoX1Wins:num(p.termoX1Wins), termoX1BestGuesses:num(p.termoX1BestGuesses)
+    rankedStats:normalizeRankedStats(p.rankedStats), completedChallenges:compactChallengeClaims(p.completedChallenges), weeklyComboSum:num(p.weeklyComboSum), ggGlobalXP:num(p.ggGlobalXP), gameGuessPlayed:num(p.gameGuessPlayed), gameGuessWins:num(p.gameGuessWins), ggDailyBest:num(p.ggDailyBest), termoX1Wins:num(p.termoX1Wins), termoX1BestGuesses:num(p.termoX1BestGuesses)
   };
 }
 
@@ -322,7 +343,7 @@ function mergeProfiles(local={},remote={}){
     kofPlayed:Math.max(l.kofPlayed,r.kofPlayed),kofWins:Math.max(l.kofWins,r.kofWins),kofLosses:Math.max(l.kofLosses,r.kofLosses),kofBestStreak:Math.max(l.kofBestStreak,r.kofBestStreak),kofCurrentStreak:Math.max(l.kofCurrentStreak,r.kofCurrentStreak),kofRating:Math.max(l.kofRating,r.kofRating,1000),
     arcadePlayed:Math.max(l.arcadePlayed,r.arcadePlayed,l.kofPlayed,r.kofPlayed),arcadeWins:Math.max(l.arcadeWins,r.arcadeWins,l.kofWins,r.kofWins),arcadeLosses:Math.max(l.arcadeLosses,r.arcadeLosses,l.kofLosses,r.kofLosses),arcadeBestStreak:Math.max(l.arcadeBestStreak,r.arcadeBestStreak,l.kofBestStreak,r.kofBestStreak),arcadeCurrentStreak:Math.max(l.arcadeCurrentStreak,r.arcadeCurrentStreak),arcadeRating:arcadeRating(Math.max(l.arcadeWins,r.arcadeWins,l.kofWins,r.kofWins),Math.max(l.arcadeLosses,r.arcadeLosses,l.kofLosses,r.kofLosses)),arcadeGames:mergeArcadeGames(l.arcadeGames,r.arcadeGames),arcadeCompetitive:mergeArcadeCompetitive(l.arcadeCompetitive,r.arcadeCompetitive),arcadeRewards:mergeArcadeRewards(l.arcadeRewards,r.arcadeRewards),
     geoPlayed:Math.max(l.geoPlayed,r.geoPlayed),geoWins:Math.max(l.geoWins,r.geoWins),geoBestScore:Math.max(l.geoBestScore,r.geoBestScore),nickname:l.nickname||r.nickname,bio:l.bio||r.bio,favoriteGame:l.favoriteGame||r.favoriteGame,avatar:Object.keys(l.avatar||{}).length?l.avatar:r.avatar,avatarOwned:[...new Set([...(l.avatarOwned||[]),...(r.avatarOwned||[])])],avatarSpent:Math.max(l.avatarSpent,r.avatarSpent),
-    rankedStats:mergeRankedStats(l.rankedStats,r.rankedStats), ggGlobalXP:Math.max(l.ggGlobalXP,r.ggGlobalXP), gameGuessPlayed:Math.max(l.gameGuessPlayed,r.gameGuessPlayed), gameGuessWins:Math.max(l.gameGuessWins,r.gameGuessWins), ggDailyBest:Math.max(l.ggDailyBest,r.ggDailyBest), termoX1Wins:Math.max(l.termoX1Wins,r.termoX1Wins), termoX1BestGuesses:([l.termoX1BestGuesses,r.termoX1BestGuesses].filter(n=>n>0).sort((a,b)=>a-b)[0]||0)
+    rankedStats:mergeRankedStats(l.rankedStats,r.rankedStats), completedChallenges:mergeChallengeClaims(l.completedChallenges,r.completedChallenges), weeklyComboSum:Math.max(l.weeklyComboSum,r.weeklyComboSum), ggGlobalXP:Math.max(l.ggGlobalXP,r.ggGlobalXP), gameGuessPlayed:Math.max(l.gameGuessPlayed,r.gameGuessPlayed), gameGuessWins:Math.max(l.gameGuessWins,r.gameGuessWins), ggDailyBest:Math.max(l.ggDailyBest,r.ggDailyBest), termoX1Wins:Math.max(l.termoX1Wins,r.termoX1Wins), termoX1BestGuesses:([l.termoX1BestGuesses,r.termoX1BestGuesses].filter(n=>n>0).sort((a,b)=>a-b)[0]||0)
   };
 }
 
