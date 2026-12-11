@@ -14,10 +14,31 @@ function init(){
   if(which==='arena'){if(window.GameGuessDuel?.open){window.GameGuessDuel.open();}else{$('homeDuelButton')?.click();}}
  }
  nav.addEventListener('click',e=>{const b=e.target.closest('[data-v31]');if(b)activate(b.dataset.v31);});
- const screens=[...document.querySelectorAll('.screen')];
- function sync(){const active=document.querySelector('.screen.active');document.body.classList.toggle('v31-home-active',active?.id==='homeScreen');const id=active?.id||'';nav.querySelectorAll('button').forEach(b=>{const k=b.dataset.v31;const on=(k==='home'&&id==='homeScreen')||(k==='quiz'&&/^quiz/.test(id))||(k==='arcade'&&/kof|arcade/i.test(id))||(k==='arena'&&/duel|party/i.test(id))||(k==='games'&&id==='homeScreen');if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});}
- new MutationObserver(sync).observe(document.body,{subtree:true,attributes:true,attributeFilter:['class']});sync();
- window.GameGuessExperienceV31={version:'31.0.0',navigate:activate};
+ function sync(){
+  const active=document.querySelector('.screen.active');
+  const id=active?.id||'';
+  nav.querySelectorAll('button').forEach(b=>{
+   const k=b.dataset.v31;
+   const on=(k==='home'&&id==='homeScreen')||(k==='quiz'&&/^quiz/.test(id))||(k==='arcade'&&/kof|arcade/i.test(id))||(k==='arena'&&/duel|party/i.test(id))||(k==='games'&&id==='homeScreen');
+   if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');
+  });
+ }
+ // Atualiza o destaque da navegação apenas quando a navegação central muda de tela.
+ // Evita observar o DOM inteiro, que contém componentes de jogos com muitas mutações.
+ const core=window.GameGuessCore;
+ if(core&&typeof core.showScreen==='function'&&!core.showScreen.__v31Wrapped){
+  const original=core.showScreen;
+  const wrapped=function(id){
+   const result=original.call(this,id);
+   sync();
+   return result;
+  };
+  wrapped.__v31Wrapped=true;
+  core.showScreen=wrapped;
+ }
+ nav.addEventListener('click',()=>{window.requestAnimationFrame(sync);});
+ sync();
+ window.GameGuessExperienceV31={version:'31.0.1',navigate:activate};
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
