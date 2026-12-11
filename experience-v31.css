@@ -14,7 +14,7 @@ body.redesign .brand small{color:#82978e;letter-spacing:.13em}
 .v31-nav button:hover,.v31-nav button[aria-current=page]{background:rgba(168,240,106,.1);border-color:rgba(168,240,106,.18);color:var(--v31-accent)}
 body.redesign .top-actions{gap:7px}
 body.redesign .mini-pill,body.redesign .icon-btn{border-color:var(--v31-line);background:#132027;color:#dcebe4;border-radius:12px}
-body.redesign .screen{animation:v31-enter .32s ease both}
+body.redesign .screen.active:not(#kofPlayScreen){animation:v31-enter .18s ease-out both}
 @keyframes v31-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 body.redesign #homeScreen{gap:22px;padding:14px 0 90px}
 body.redesign #homeScreen .hero{position:relative;isolation:isolate;overflow:hidden;grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);gap:24px;align-items:center;padding:clamp(26px,4vw,54px);border:1px solid rgba(168,240,106,.22);border-radius:30px;background:radial-gradient(ellipse at 82% 0%,rgba(168,240,106,.15),transparent 44%),linear-gradient(125deg,#14251f 0%,#102027 55%,#111b25 100%);box-shadow:0 26px 70px #0005}
@@ -129,4 +129,4 @@ body.redesign button:focus-visible,body.redesign a:focus-visible{outline:2px sol
  body.redesign .v31-nav{left:6px;right:6px}
  body.redesign .v31-nav button{font-size:.58rem}
 }
-@media(prefers-reduced-motion:reduce){body.redesign .screen{animation:none}body.redesign *{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+@media(prefers-reduced-motion:reduce){body.redesign .screen.active{animation:none}body.redesign *{scroll-behavior:auto!important;transition-duration:.01ms!important}}

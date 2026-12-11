@@ -292,11 +292,24 @@ function initialize(){
  registerAchievement('gg_v30_truth_perfect','⚡','Mestre dos Games','Acerte as dez afirmações de Mito ou Verdade?');
  createGames();addCards();addDashboard();addLibraryTools();scanCards();
  if(observer)observer.disconnect();
- observer=new MutationObserver(()=>{
-  if(!$('ggV30Dashboard'))addDashboard();if(!$('ggV30LibraryTools'))addLibraryTools();
-  addCards();scanCards();
- });
- observer.observe(document.body,{childList:true,subtree:true});
+ const home=$('homeScreen');
+ if(home&&'MutationObserver'in window){
+  let refreshQueued=false;
+  observer=new MutationObserver(()=>{
+   if(refreshQueued)return;
+   refreshQueued=true;
+   requestAnimationFrame(()=>{
+    refreshQueued=false;
+    if(!home.isConnected)return;
+    if(!$('ggV30Dashboard'))addDashboard();
+    if(!$('ggV30LibraryTools'))addLibraryTools();
+    addCards();scanCards();
+   });
+  });
+  // A biblioteca e o hub de novos jogos ficam dentro da Home.
+  // Alterações em quiz, partidas e salas não precisam disparar uma varredura dos cards.
+  observer.observe(home,{childList:true,subtree:true});
+ }
  window.GameGuessExperienceV30={version:'30.0.0',openMemory,openTruth,refresh:renderDashboard,filterBy:value=>{
   filter=value||'Todos';document.querySelector('[data-v30-filter="'+filter+'"]')?.click();
  }};
