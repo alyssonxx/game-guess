@@ -1,1 +1,1 @@
-Game Guess V31.0.0 — redesign visual completo, navegação unificada e experiência responsiva
+Game Guess V26.0.0 — Biblioteca expandida, novos minijogos e experiência responsiva
