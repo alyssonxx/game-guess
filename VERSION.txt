@@ -1,1 +1,1 @@
-Game Guess V31.0.0 — redesign visual completo, navegação unificada e experiência responsiva
+Game Guess V31.0.1 — correção de desempenho na inicialização e navegação
