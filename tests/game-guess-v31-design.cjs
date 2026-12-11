@@ -1,0 +1,12 @@
+'use strict';
+const fs=require('fs');const assert=require('assert');
+const css=fs.readFileSync('experience-v31.css','utf8');
+const js=fs.readFileSync('experience-v31.js','utf8');
+const html=fs.readFileSync('index.html','utf8');
+for(const token of ['--v31-bg','--v31-accent','#homeScreen .hero','feature-card','mode-card','quiz-option','arcade-v2-card','@media(max-width:760px)','prefers-reduced-motion']) assert(css.includes(token), 'CSS V31 missing '+token);
+for(const token of ['data-v31="home"','data-v31="games"','data-v31="quiz"','data-v31="arcade"','data-v31="arena"','GameGuessExperienceV31']) assert(js.includes(token), 'Navigation V31 missing '+token);
+assert(html.includes('experience-v31.css?v=31.0.0'),'V31 stylesheet not loaded');
+assert(html.includes('experience-v31.js?v=31.0.0'),'V31 navigation not loaded');
+assert(html.indexOf('experience-v31.css')>html.indexOf('experience-v30.css'),'V31 styles must load after V30');
+assert(html.indexOf('experience-v31.js')>html.indexOf('experience-v30.js'),'V31 script must load after V30');
+console.log('Game Guess V31 visual and navigation checks passed.');
