@@ -1,1 +1,1 @@
-Game Guess V22.0.1 — Correção do Stop e isolamento das mesas
+Game Guess V26.0.0 — Biblioteca expandida, novos minijogos e experiência responsiva
