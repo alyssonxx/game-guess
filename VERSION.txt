@@ -1,1 +1,1 @@
-Game Guess V31.0.1 — correção de desempenho na inicialização e navegação
+Game Guess V31.0.2 — estabilização da inicialização e observadores localizados

@@ -1,6 +1,6 @@
 {
   "name": "game-guess",
-  "version": "31.0.1",
+  "version": "31.0.2",
   "private": true,
   "type": "module",
   "dependencies": {
