@@ -1,0 +1,206 @@
+/* Game Guess V34 — organização de Home/Biblioteca, telas exclusivas e jogo em nova aba */
+:root{
+ --v34-bg:#0b0b14;--v34-panel:#13132a;--v34-border:#2c2c54;
+ --v34-text:#f1efff;--v34-muted:#a9a7cc;--v34-cyan:#22e4ff;
+ --v34-pink:#ff2e93;--v34-purple:#8b5cff;--v34-yellow:#ffd23f;--v34-lime:#7cff6b;
+}
+/* Corrige a causa do conteúdo do jogo aparecer abaixo da Home:
+   a regra da V33 mantinha #homeScreen em display:flex mesmo inativa. */
+body.redesign #homeScreen:not(.active){display:none!important}
+body.redesign #homeScreen.active{display:flex!important}
+body.redesign #gameLibraryScreen:not(.active){display:none!important}
+body.redesign #gameLibraryScreen.active{display:block!important}
+body.redesign .screen.active:not(#kofPlayScreen){animation:none!important}
+
+/* Home fica como painel inicial: apresentação, progresso resumido e atalhos competitivos. */
+body.redesign #homeScreen{gap:0!important;padding-bottom:0!important;overflow:visible}
+body.redesign #homeScreen .hero{
+ padding-top:clamp(42px,6vw,78px)!important;padding-bottom:clamp(42px,6vw,78px)!important;
+ grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr)!important;gap:clamp(22px,4vw,56px)!important;
+ border-bottom:1px solid var(--v34-border)!important;border-radius:0!important;
+}
+body.redesign #homeScreen .hero-copy{gap:20px!important}
+body.redesign #homeScreen .hero-stats{margin:0!important}
+body.redesign #homeScreen #homeArcadeRankedSection{padding-top:56px!important}
+body.redesign #homeScreen .arena-callout{margin-bottom:54px!important}
+body.redesign #homeScreen .home-mobile-nav{display:none!important}
+
+/* Cartão da adivinhação é uma entrada real para a partida, sem campo de resposta falso. */
+#v34HeroGameCard{
+ width:100%;max-width:520px;justify-self:center;min-width:0;overflow:hidden;
+ border:2px solid var(--v34-border);border-radius:0;background:var(--v34-panel);
+ box-shadow:9px 9px 0 var(--v34-purple);color:var(--v34-text)
+}
+#v34HeroGameCard .v34-hero-card-top{
+ display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;
+ border-bottom:2px solid var(--v34-border);font:10px "Press Start 2P",monospace;color:var(--v34-muted)
+}
+#v34HeroGameCard .v34-hero-card-top span:last-child{color:var(--v34-cyan)}
+#v34HeroGameCard .v34-hero-card-art{
+ min-height:220px;display:grid;place-items:center;position:relative;overflow:hidden;
+ background:
+  linear-gradient(135deg,transparent 49%,rgba(34,228,255,.08) 50%,transparent 51%),
+  linear-gradient(45deg,transparent 49%,rgba(255,46,147,.08) 50%,transparent 51%),
+  radial-gradient(circle at 50% 45%,rgba(139,92,255,.23),transparent 58%),#0c0c1b;
+ background-size:42px 42px,42px 42px,auto,auto
+}
+#v34HeroGameCard .v34-hero-card-art:before{
+ content:"?";display:grid;place-items:center;width:112px;height:112px;
+ border:3px solid var(--v34-cyan);color:var(--v34-cyan);
+ font:700 76px "Chakra Petch",sans-serif;box-shadow:0 0 32px rgba(34,228,255,.3),8px 8px 0 var(--v34-pink)
+}
+#v34HeroGameCard .v34-hero-card-info{display:flex;flex-direction:column;gap:12px;padding:20px}
+#v34HeroGameCard .v34-hero-card-info small{color:var(--v34-pink);font:9px "Press Start 2P",monospace;line-height:1.7}
+#v34HeroGameCard .v34-hero-card-info h3{margin:0;color:var(--v34-text);font:700 26px "Chakra Petch",sans-serif;text-transform:uppercase}
+#v34HeroGameCard .v34-hero-card-info p{margin:0;color:var(--v34-muted);font:14px/1.5 Inter,sans-serif}
+#v34HeroGameCard .v34-hero-card-info button{width:100%;min-height:48px;border:0;border-radius:0;background:var(--v34-cyan);color:var(--v34-bg);font:700 15px "Chakra Petch",sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+
+/* Nova área Jogar: biblioteca independente, sem empilhar todos os jogos na Home. */
+body.redesign #gameLibraryScreen{
+ width:min(1280px,100%);max-width:1280px;margin:0 auto;padding:44px 32px 100px;
+ color:var(--v34-text);min-height:70vh
+}
+#gameLibraryScreen .v34-library-heading{display:flex;flex-direction:column;gap:12px;margin-bottom:34px}
+#gameLibraryScreen .v34-library-heading .eyebrow{color:var(--v34-cyan)!important}
+#gameLibraryScreen .v34-library-heading h1{margin:0;color:var(--v34-text);font:700 clamp(38px,5vw,58px)/1 "Chakra Petch",sans-serif;text-transform:uppercase}
+#gameLibraryScreen .v34-library-heading p{max-width:720px;margin:0;color:var(--v34-muted);font:17px/1.55 Inter,sans-serif}
+#gameLibraryScreen .v34-library-content{display:flex;flex-direction:column;gap:30px}
+#gameLibraryScreen .home-section,#gameLibraryScreen .gg-new-hub{
+ width:100%;max-width:none;margin:0;padding:28px;
+ border:1px solid var(--v34-border);border-radius:0;background:var(--v34-panel);
+ box-shadow:none;box-sizing:border-box
+}
+#gameLibraryScreen .home-section .section-copy{display:flex;flex-direction:column;gap:10px;margin:0 0 22px}
+#gameLibraryScreen .home-section .section-copy .eyebrow{color:var(--v34-cyan)!important}
+#gameLibraryScreen .home-section .section-copy h2{
+ margin:0;color:var(--v34-text);font:700 clamp(26px,3vw,38px)/1.08 "Chakra Petch",sans-serif;text-transform:uppercase
+}
+#gameLibraryScreen .home-section .section-copy p:last-child{margin:0;color:var(--v34-muted);font:15px/1.5 Inter,sans-serif}
+#gameLibraryScreen .home-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#gameLibraryScreen .feature-card{
+ display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-width:0;min-height:240px;
+ padding:22px;border:1px solid var(--v34-border);border-top:4px solid var(--v34-cyan);
+ border-radius:0;background:#0f0f20;box-shadow:none
+}
+#gameLibraryScreen .feature-card:nth-child(2){border-top-color:var(--v34-pink)}
+#gameLibraryScreen .feature-card:nth-child(3){border-top-color:var(--v34-yellow)}
+#gameLibraryScreen .feature-card:nth-child(4){border-top-color:var(--v34-purple)}
+#gameLibraryScreen .feature-card .feature-icon{width:auto;height:auto;border:0;border-radius:0;background:transparent;font-size:25px}
+#gameLibraryScreen .feature-card h3{margin:0;color:var(--v34-text);font:700 25px "Chakra Petch",sans-serif;text-transform:uppercase}
+#gameLibraryScreen .feature-card p{margin:0;color:var(--v34-muted);font:14px/1.55 Inter,sans-serif}
+#gameLibraryScreen .feature-card .feature-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+#gameLibraryScreen .gg-new-hub{display:flex;flex-direction:column;gap:22px}
+#gameLibraryScreen .gg-daily{
+ display:grid;grid-template-columns:minmax(0,1.4fr) minmax(240px,.8fr);gap:22px;
+ padding:22px;border:1px solid var(--v34-border);border-left:5px solid var(--v34-yellow);background:#101020
+}
+#gameLibraryScreen .gg-daily h2{margin:8px 0;color:var(--v34-text);font:700 29px "Chakra Petch",sans-serif}
+#gameLibraryScreen .gg-daily p{color:var(--v34-muted);font:14px/1.5 Inter,sans-serif}
+#gameLibraryScreen .gg-daily-side{padding:16px;border:1px solid var(--v34-border);background:#0b0b17}
+#gameLibraryScreen .gg-new-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#gameLibraryScreen .gg-new-card{
+ display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0;min-height:230px;
+ padding:20px;border:1px solid var(--v34-border);border-top:4px solid var(--v34-cyan);
+ border-radius:0;background:#0e0e1e;box-shadow:none
+}
+#gameLibraryScreen .gg-new-card:nth-child(3n+2){border-top-color:var(--v34-pink)}
+#gameLibraryScreen .gg-new-card:nth-child(3n){border-top-color:var(--v34-purple)}
+#gameLibraryScreen .gg-new-card h3{margin:0;color:var(--v34-text);font:700 22px "Chakra Petch",sans-serif}
+#gameLibraryScreen .gg-new-card p{margin:0;color:var(--v34-muted);font:14px/1.5 Inter,sans-serif}
+#gameLibraryScreen .gg-new-card .primary-btn{width:100%;margin-top:auto}
+#gameLibraryScreen #ggV30LibraryTools{width:100%;margin:0 0 20px;padding:0;border:0;background:transparent}
+#gameLibraryScreen .ggv30-search{width:100%;max-width:620px}
+#gameLibraryScreen .ggv30-search input{min-height:48px;border:1px solid var(--v34-border)!important;border-radius:0!important;background:#0b0b17!important;color:var(--v34-text)}
+#gameLibraryScreen .ggv30-filter-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#gameLibraryScreen .ggv30-filter-list button{
+ padding:9px 13px;border:1px solid var(--v34-border);border-radius:0;background:transparent;
+ color:var(--v34-muted);font:600 13px "Chakra Petch",sans-serif
+}
+#gameLibraryScreen .ggv30-filter-list button.is-active{border-color:var(--v34-cyan);color:var(--v34-cyan);background:rgba(34,228,255,.07)}
+#gameLibraryScreen #modeGrid{display:flex;flex-wrap:wrap;gap:10px}
+#gameLibraryScreen .ggv30-card-wrap{display:block}
+#gameLibraryScreen #modeGrid .mode-card{
+ display:flex;align-items:center;gap:10px;min-height:46px;padding:10px 16px;
+ border:1px solid var(--glow,var(--v34-cyan));border-radius:0;background:#0d0d1b;
+ color:var(--glow,var(--v34-cyan));font:700 15px "Chakra Petch",sans-serif;text-transform:uppercase
+}
+#gameLibraryScreen #modeGrid .mode-card .mode-icon{font-size:18px}
+#gameLibraryScreen #modeGrid .mode-card h3{margin:0;font:inherit}
+#gameLibraryScreen #modeGrid .mode-card p,#gameLibraryScreen #modeGrid .mode-card small{display:none!important}
+#gameLibraryScreen #universeGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#gameLibraryScreen #universeGrid .universe-card{min-height:56px;padding:14px;border:1px solid var(--v34-border);border-radius:0;background:#0d0d1b;color:var(--v34-text)}
+#gameLibraryScreen .gg-new-card[hidden],#gameLibraryScreen .ggv30-card-wrap[hidden]{display:none!important}
+
+/* Progressão sai do meio da Home; fica recolhida na área de ranking. */
+#v34ProgressDetails{
+ margin:0 0 26px;border:1px solid var(--v34-border);background:#101020
+}
+#v34ProgressDetails>summary{
+ display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 20px;
+ color:var(--v34-cyan);font:700 17px "Chakra Petch",sans-serif;text-transform:uppercase;cursor:pointer;list-style:none
+}
+#v34ProgressDetails>summary::-webkit-details-marker{display:none}
+#v34ProgressDetails>summary:after{content:"+";font:22px "Chakra Petch",sans-serif;color:var(--v34-pink)}
+#v34ProgressDetails[open]>summary:after{content:"−"}
+#v34ProgressDetails #ggV30Dashboard{
+ display:flex;flex-direction:column;gap:18px;margin:0;padding:18px;border:0;border-top:1px solid var(--v34-border);border-radius:0;background:transparent
+}
+#v34ProgressDetails .ggv30-progress-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#v34ProgressDetails .ggv30-mission-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#v34ProgressDetails .ggv30-level-card,#v34ProgressDetails .ggv30-season-card,
+#v34ProgressDetails .ggv30-mission-card{border:1px solid var(--v34-border);border-radius:0;background:#0c0c1b;box-shadow:none}
+
+/* Adivinhação real: imagem, campo e feedback sempre visíveis na própria tela do jogo. */
+body.redesign #ggGuessScreen .gg-game-panel{max-width:1000px;margin:0 auto;border:1px solid var(--v34-border);border-radius:0;background:var(--v34-panel);box-shadow:none}
+body.redesign #ggGuessScreen .gg-cover-stage{
+ min-height:clamp(260px,42vw,500px);display:grid;place-items:center;overflow:hidden;
+ border:2px solid var(--v34-border);border-radius:0;background:#070711
+}
+body.redesign #ggGuessScreen .gg-cover-stage img{
+ width:100%;height:100%;min-height:clamp(260px,42vw,500px);max-height:500px;object-fit:contain;
+ display:block;background:#070711;filter:blur(10px);transition:filter .2s
+}
+body.redesign #ggGuessScreen .gg-cover-stage img:not(.blurred){filter:none}
+body.redesign #ggGuessScreen .gg-cover-placeholder{
+ width:100%;min-height:260px;display:grid;place-content:center;gap:12px;
+ color:var(--v34-cyan);text-align:center;font:700 54px "Chakra Petch",sans-serif;
+ background:radial-gradient(circle at 50% 45%,rgba(34,228,255,.15),transparent 45%),#070711
+}
+body.redesign #ggGuessScreen .gg-cover-placeholder:after{
+ content:"IMAGEM DE DICA NÃO DISPONÍVEL • USE AS PISTAS";display:block;color:var(--v34-muted);
+ font:10px "Press Start 2P",monospace;line-height:1.8
+}
+body.redesign #ggGuessScreen .gg-answer-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+body.redesign #ggGuessScreen #ggAnswer{min-height:52px;padding:13px 15px;border:2px solid var(--v34-cyan)!important;border-radius:0!important;background:#090914!important;color:var(--v34-text);font:17px Inter,sans-serif}
+body.redesign #ggGuessScreen #ggSubmit{min-height:52px;padding:12px 22px}
+body.redesign #ggGuessScreen .gg-feedback{min-height:32px;color:var(--v34-muted)}
+body.redesign #ggGuessScreen .gg-feedback.good{color:var(--v34-lime)}
+body.redesign #ggGuessScreen .gg-feedback:not(.good){color:var(--v34-muted)}
+/* Telas de jogos são top-level: o estado ativo ocupa a janela inteira, nunca o rodapé da Home. */
+body.redesign .gg-game-screen:not(.active),body.redesign .gg-card-screen:not(.active),
+body.redesign .gg-party-screen:not(.active),body.redesign #gameScreen:not(.active),
+body.redesign #setupScreen:not(.active),body.redesign #quizSetupScreen:not(.active),
+body.redesign #quizGameScreen:not(.active),body.redesign #kofScreen:not(.active),
+body.redesign #duelLobbyScreen:not(.active),body.redesign #duelGameScreen:not(.active),
+body.redesign #termoScreen:not(.active),body.redesign #rankingScreen:not(.active),
+body.redesign #rankingScreenV20:not(.active){display:none!important}
+@media(max-width:1000px){
+ #gameLibraryScreen .gg-new-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #gameLibraryScreen #universeGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ body.redesign #homeScreen .hero{grid-template-columns:minmax(0,1fr)!important;padding:38px 20px!important}
+ #v34HeroGameCard{max-width:100%}
+ #v34HeroGameCard .v34-hero-card-art{min-height:170px}
+ body.redesign #gameLibraryScreen{padding:28px 16px 88px}
+ #gameLibraryScreen .v34-library-heading{margin-bottom:22px}
+ #gameLibraryScreen .home-section,#gameLibraryScreen .gg-new-hub{padding:16px}
+ #gameLibraryScreen .home-feature-grid,#gameLibraryScreen .gg-new-grid{grid-template-columns:1fr}
+ #gameLibraryScreen .gg-daily{grid-template-columns:1fr;padding:16px}
+ #gameLibraryScreen #universeGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #gameLibraryScreen #modeGrid{gap:8px}
+ #gameLibraryScreen #modeGrid .mode-card{width:100%;justify-content:flex-start}
+ #v34ProgressDetails .ggv30-progress-grid,#v34ProgressDetails .ggv30-mission-columns{grid-template-columns:1fr}
+ body.redesign #ggGuessScreen{padding:20px 14px 80px}
+ body.redesign #ggGuessScreen .gg-answer-row{grid-template-columns:1fr}
+}
