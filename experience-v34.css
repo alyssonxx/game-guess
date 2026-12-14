@@ -9,6 +9,7 @@
 body.redesign #homeScreen:not(.active){display:none!important}
 body.redesign #homeScreen.active{display:flex!important}
 body.redesign #gameLibraryScreen:not(.active){display:none!important}
+body.redesign main.shell > .screen:not(.active){display:none!important}
 body.redesign #gameLibraryScreen.active{display:block!important}
 body.redesign .screen.active:not(#kofPlayScreen){animation:none!important}
 
