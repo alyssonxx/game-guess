@@ -43,7 +43,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          zip -q Game-Guess-V34.0.0-Sem-ROMs.zip -@ < <(git ls-files | grep -Ev '(^|/)roms/|(^|/)qsound\\.bin$|(^|/)(node_modules|\\.git)/')
+          zip -q Game-Guess-V34.0.0-Sem-ROMs.zip -@ < <(git ls-files | grep -Ev '(^|/)roms/|(^|/)qsound\.bin$|(^|/)(node_modules|\.git)/')
           unzip -l Game-Guess-V34.0.0-Sem-ROMs.zip | tail -n 4
       - name: Upload source ZIP without ROMs
         if: github.event_name == 'pull_request'
