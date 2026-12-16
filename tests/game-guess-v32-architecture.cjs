@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('fs');const assert=require('assert');
+const html=fs.readFileSync('index.html','utf8');
+const app=fs.readFileSync('app.js','utf8');
+const css=fs.readFileSync('experience-v33.css','utf8');
+const js=fs.readFileSync('experience-v33.js','utf8');
+for(const id of ['homeScreen','gameScreen','kofScreen','duelLobbyScreen','rankingScreen','setupScreen']) assert(html.includes('id="'+id+'"'),'Missing existing game screen '+id);
+for(const selector of ['#homeScreen .hero','#homeScreen .hero-stats','#gameScreen .game-layout','#kofScreen .arcade-v2-grid','#duelLobbyScreen .duel-lobby-grid']) assert(css.includes(selector),'Missing reference layout selector '+selector);
+for(const fn of ['GameGuessArcadeX1.open','GameGuessDuel.open','GameGuessRankingV20.loadRankingV20']) assert(js.includes(fn),'V33 navigation is not connected to '+fn);
+assert(js.includes('select.dispatchEvent(new Event(\'change\''),'Arena chip controls must update original selects');
+assert(js.includes('openClassic()'),'Play destination must use the existing Classic mode');
+assert(app.includes("new CustomEvent('gameguess:screenchange'"),'Core screen events are required for nav state');
+assert(!js.includes('MutationObserver')&&!js.includes('setInterval'),'V33 must not add page-wide observers or polling');
+console.log('Game Guess V33 integration and functional routing checks passed.');

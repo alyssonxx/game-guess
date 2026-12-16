@@ -1,0 +1,481 @@
+/* ==========================================================================
+   Game Guess V35 — Redesign unificado (Arcade Neon)
+   Carregado POR ÚLTIMO. Não altera HTML, IDs ou JS: só unifica tokens,
+   contêiner, tipografia e componentes de todas as telas.
+   ========================================================================== */
+
+/* ---------- 1. Tokens (sobrescrevem todas as gerações anteriores) ---------- */
+:root{
+  --gg-bg:#0B0B14; --gg-bg2:#0F0F1F; --gg-surface:#13132A; --gg-surface2:#1A1A38;
+  --gg-line:#2C2C54; --gg-line2:#3A3A70;
+  --gg-text:#F1EFFF; --gg-muted:#A9A7CC;
+  --gg-cyan:#22E4FF; --gg-pink:#FF2E93; --gg-yellow:#FFD23F; --gg-violet:#8B5CFF; --gg-lime:#7CFF6B; --gg-red:#FF5D73;
+  --gg-display:"Chakra Petch",system-ui,sans-serif;
+  --gg-pixel:"Press Start 2P",monospace;
+  --gg-body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gg-w:1280px; --gg-gutter:32px;
+  --gg-gap:24px;
+
+  /* legados: faz telas antigas herdarem a paleta nova */
+  --bg:var(--gg-bg); --panel:var(--gg-surface); --panel2:var(--gg-surface2); --line:var(--gg-line);
+  --muted:var(--gg-muted); --text:var(--gg-text); --cyan:var(--gg-cyan); --pink:var(--gg-pink);
+  --green:var(--gg-lime); --amber:var(--gg-yellow); --red:var(--gg-red);
+  --radius:0px; --radius-sm:0px; --radius-md:0px; --radius-lg:0px;
+  --v33-bg:var(--gg-bg); --v33-bg2:var(--gg-bg2); --v33-panel:var(--gg-surface); --v33-border:var(--gg-line);
+  --v33-text:var(--gg-text); --v33-muted:var(--gg-muted); --v33-cyan:var(--gg-cyan); --v33-pink:var(--gg-pink);
+  --v33-purple:var(--gg-violet); --v33-yellow:var(--gg-yellow); --v33-lime:var(--gg-lime);
+  --v34-bg:var(--gg-bg); --v34-panel:var(--gg-surface); --v34-border:var(--gg-line);
+  --v34-text:var(--gg-text); --v34-muted:var(--gg-muted); --v34-cyan:var(--gg-cyan); --v34-pink:var(--gg-pink);
+  --v34-purple:var(--gg-violet); --v34-yellow:var(--gg-yellow); --v34-lime:var(--gg-lime);
+}
+
+/* ---------- 2. Base ---------- */
+html{scroll-behavior:smooth}
+body.redesign{background:var(--gg-bg)!important;color:var(--gg-text);font-family:var(--gg-body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+body.redesign h1,body.redesign h2,body.redesign h3,body.redesign h4{font-family:var(--gg-display);text-transform:uppercase;letter-spacing:.005em;color:var(--gg-text)}
+body.redesign p{color:var(--gg-muted)}
+body.redesign ::selection{background:var(--gg-pink);color:#0B0B14}
+body.redesign :focus-visible{outline:3px solid var(--gg-yellow);outline-offset:3px}
+body.redesign .eyebrow,
+body.redesign .ggv23-eyebrow,
+body.redesign .ggv24-kicker{font-family:var(--gg-pixel)!important;font-size:11px!important;line-height:1.6;letter-spacing:.12em!important;text-transform:uppercase;color:var(--gg-pink);font-weight:400}
+
+/* ---------- 3. Topbar ---------- */
+body.redesign .topbar{
+  position:sticky!important;top:0;z-index:60;
+  background:rgba(11,11,20,.88)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:2px solid var(--gg-line)!important;
+  padding:12px max(var(--gg-gutter),calc((100vw - var(--gg-w))/2))!important;
+  gap:16px!important;
+}
+body.redesign .brand{display:flex;align-items:center;gap:12px;background:none;border:0;color:var(--gg-text);cursor:pointer;min-height:44px}
+body.redesign .brand-icon{
+  font-family:var(--gg-pixel)!important;font-size:13px!important;letter-spacing:0;
+  background:var(--gg-pink)!important;color:#0B0B14!important;border-radius:0!important;
+  padding:11px 10px 9px!important;box-shadow:4px 4px 0 var(--gg-cyan)!important;width:auto!important;height:auto!important;
+}
+body.redesign .brand-icon span{display:none}
+body.redesign .brand b{font-family:var(--gg-display);font-size:24px;letter-spacing:.02em;text-transform:none}
+body.redesign .brand small{display:none}
+body.redesign .brand-dot{color:var(--gg-pink)}
+.v33-nav button{font-family:var(--gg-display)!important;font-weight:600!important;font-size:15px!important;letter-spacing:.1em!important;text-transform:uppercase;min-height:44px;color:var(--gg-text);background:none;border:0;padding:0 4px;position:relative}
+.v33-nav button:hover,.v33-nav button[aria-current=page]{color:var(--gg-cyan)!important}
+.v33-nav button[aria-current=page]::after{content:"";position:absolute;left:4px;right:4px;bottom:4px;height:3px;background:var(--gg-cyan);box-shadow:0 0 12px var(--gg-cyan)}
+body.redesign .top-actions{gap:10px}
+body.redesign .mini-pill,body.redesign .icon-btn{
+  background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;color:var(--gg-text)!important;
+  font-family:var(--gg-display);font-weight:600;min-height:44px;transition:border-color .15s,transform .15s;
+}
+body.redesign .mini-pill:hover,body.redesign .icon-btn:hover{border-color:var(--gg-cyan)!important}
+body.redesign .account-pill{background:var(--gg-cyan)!important;border-color:var(--gg-cyan)!important;color:#0B0B14!important;text-transform:uppercase;letter-spacing:.08em;padding-inline:18px}
+body.redesign .status-pill{display:none}
+
+/* ---------- 4. Contêiner único de tela ---------- */
+body.redesign main.shell > .screen{
+  width:min(var(--gg-w),calc(100% - 2 * var(--gg-gutter)))!important;
+  max-width:var(--gg-w)!important;margin:0 auto!important;
+  padding:40px 0 112px!important;box-sizing:border-box;
+}
+body.redesign main.shell > #kofPlayScreen,
+body.redesign main.shell > #arcadePlayScreen{width:min(1440px,calc(100% - 24px))!important;max-width:1440px!important;padding-top:16px!important}
+body.redesign #homeScreen.active{display:flex!important;flex-direction:column;gap:56px!important}
+body.redesign #homeScreen{padding-top:32px!important}
+
+/* ---------- 5. Cabeçalho de página (back + título) ---------- */
+body.redesign .section-heading,
+body.redesign .meta-page-head{
+  display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:14px!important;
+  margin:0 0 32px!important;padding:0!important;width:100%;
+}
+body.redesign .section-heading > div,
+body.redesign .section-heading .section-copy{min-width:0;display:flex;flex-direction:column;gap:10px}
+body.redesign .section-heading h1,body.redesign .section-heading h2,
+body.redesign .meta-page-head h1,body.redesign .meta-page-head h2{
+  margin:0;font-size:clamp(38px,5.4vw,64px);line-height:1;font-weight:700;
+}
+body.redesign .section-heading p:not(.eyebrow){margin:0;font-size:18px;max-width:760px}
+body.redesign .back-link{
+  display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;background:none;border:0;
+  color:var(--gg-muted);font-family:var(--gg-display);font-weight:600;font-size:15px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;
+}
+body.redesign .back-link:hover{color:var(--gg-cyan)}
+
+/* ---------- 6. Botões ---------- */
+body.redesign .primary-btn,
+body.redesign .secondary-btn,
+body.redesign .danger-btn{
+  font-family:var(--gg-display)!important;font-weight:700!important;font-size:16px!important;letter-spacing:.08em!important;text-transform:uppercase;
+  border-radius:0!important;min-height:48px;padding:12px 24px!important;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  transition:transform .12s,box-shadow .12s,filter .12s,background .15s;
+}
+body.redesign .primary-btn{background:var(--gg-pink)!important;color:#0B0B14!important;border:2px solid var(--gg-pink)!important;box-shadow:4px 4px 0 var(--gg-cyan)!important}
+body.redesign .primary-btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--gg-cyan)!important;filter:brightness(1.08)}
+body.redesign .primary-btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--gg-cyan)!important}
+body.redesign .primary-btn.huge{min-height:56px;font-size:18px!important;width:100%}
+body.redesign .secondary-btn{background:transparent!important;color:var(--gg-cyan)!important;border:2px solid var(--gg-cyan)!important;box-shadow:none!important}
+body.redesign .secondary-btn:hover{background:rgba(34,228,255,.12)!important}
+body.redesign .danger-btn{background:transparent!important;color:var(--gg-red)!important;border:2px solid var(--gg-red)!important}
+body.redesign button:disabled,body.redesign .primary-btn:disabled{opacity:.45;cursor:not-allowed;box-shadow:none!important;transform:none!important}
+
+/* ---------- 7. Campos ---------- */
+body.redesign input[type=text],body.redesign input[type=search],body.redesign input[type=email],
+body.redesign input[type=password],body.redesign input[type=number],body.redesign select,body.redesign textarea,
+body.redesign .guess-input,body.redesign #ggAnswer,body.redesign #ggTermoInput{
+  background:var(--gg-bg)!important;color:var(--gg-text)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;
+  min-height:48px;padding:12px 16px;font-family:var(--gg-body);font-size:17px;
+}
+body.redesign input:focus,body.redesign select:focus,body.redesign textarea:focus{border-color:var(--gg-cyan)!important;outline:none;box-shadow:0 0 0 3px rgba(34,228,255,.22)}
+body.redesign input::placeholder{color:#7C7AA3}
+
+/* ---------- 8. Painéis e cartões genéricos ---------- */
+body.redesign .setup-card,
+body.redesign .setup-summary,
+body.redesign .competitive-panel,
+body.redesign .arcade-comp-panel,
+body.redesign .arcade-reward-section,
+body.redesign .meta-section,
+body.redesign .duel-panel,
+body.redesign .attempt-panel,
+body.redesign .guess-box,
+body.redesign .arcade-v2-card,
+body.redesign .arcade-online-choice-card,
+body.redesign .glance-card{
+  background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;box-shadow:none!important;
+}
+body.redesign .setup-card{padding:24px!important;margin:0 0 20px}
+body.redesign .setup-card-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+body.redesign .setup-card-title span{font-family:var(--gg-display);font-weight:700;font-size:20px;letter-spacing:.06em;text-transform:uppercase;color:var(--gg-text)}
+body.redesign .setup-card-title small{color:var(--gg-muted);font-size:14px}
+
+body.redesign .setup-layout{display:grid!important;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start;padding:0!important}
+body.redesign .setup-main{min-width:0}
+body.redesign .setup-summary{position:sticky;top:96px;padding:28px!important;border-color:var(--gg-pink)!important;box-shadow:8px 8px 0 var(--gg-violet)!important}
+body.redesign .summary-list>*,body.redesign .summary-list li{border-bottom:1px solid var(--gg-line)}
+
+/* escolhas (dificuldade, plataforma, época, categorias, quiz) */
+body.redesign .choice-grid,body.redesign .select-grid,body.redesign .quiz-choice-grid{display:grid;gap:12px}
+body.redesign .choice-grid.four{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+body.redesign .select-grid,body.redesign .quiz-choice-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+body.redesign .choice-btn,body.redesign .select-btn,body.redesign .quiz-choice,body.redesign .platform-btn,body.redesign .period-btn,
+body.redesign .choice-grid > button,body.redesign .select-grid > button,body.redesign .quiz-choice-grid > button{
+  background:var(--gg-bg)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;color:var(--gg-text)!important;
+  min-height:64px;padding:14px 16px;text-align:left;cursor:pointer;font-family:var(--gg-body);transition:border-color .15s,background .15s,transform .15s;
+}
+body.redesign .choice-grid > button:hover,body.redesign .select-grid > button:hover,body.redesign .quiz-choice-grid > button:hover{border-color:var(--gg-cyan)!important;transform:translateY(-2px)}
+body.redesign .choice-grid > button.active,body.redesign .select-grid > button.active,body.redesign .quiz-choice-grid > button.active,
+body.redesign .choice-grid > .selected,body.redesign .select-grid > .selected{
+  border-color:var(--gg-cyan)!important;background:rgba(34,228,255,.10)!important;box-shadow:inset 4px 0 0 var(--gg-cyan);
+}
+body.redesign .choice-grid > button strong,body.redesign .select-grid > button strong,body.redesign .quiz-choice-grid > button strong,
+body.redesign .choice-grid > button b,body.redesign .select-grid > button b{font-family:var(--gg-display);font-weight:700;font-size:17px;color:var(--gg-text)}
+body.redesign .choice-grid > button small,body.redesign .select-grid > button small,body.redesign .quiz-choice-grid > button small{color:var(--gg-muted)}
+
+/* ---------- 9. HOME ---------- */body.redesign #homeScreen > *{width:100%!important;max-width:none!important;margin:0!important;box-sizing:border-box!important}body.redesign #homeScreen .hero{order:1!important}body.redesign #homeScreen .hero-stats{order:2!important}body.redesign #homeScreen #ggv24Quickbar{order:3!important}body.redesign #homeScreen #ggv23Catalog{order:4!important}body.redesign #homeScreen #homeArcadeRankedSection{order:5!important}body.redesign #homeScreen .arena-callout{order:6!important}body.redesign #homeScreen .home-bottom-note{order:7!important}
+
+/* hero */body.redesign #homeScreen .hero{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)!important;gap:56px!important;align-items:center!important;padding:72px 56px!important;min-height:0!important;background:radial-gradient(ellipse 60% 70% at 85% 20%,rgba(255,46,147,.22),transparent 70%),
+             radial-gradient(ellipse 50% 60% at 5% 100%,rgba(34,228,255,.14),transparent 70%),var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;box-shadow:10px 10px 0 var(--gg-violet)!important}body.redesign #homeScreen .hero-copy{display:flex!important;flex-direction:column!important;gap:24px!important;align-items:flex-start!important}body.redesign #homeScreen .hero h1{margin:0!important;font-size:clamp(44px,5.2vw,76px)!important;line-height:.98!important;font-weight:700!important;letter-spacing:-.01em!important}body.redesign #homeScreen .hero h1 span{color:var(--gg-cyan)!important;text-shadow:0 0 32px rgba(34,228,255,.5)!important}body.redesign #homeScreen .hero-copy > p:not(.eyebrow){font-size:20px!important;line-height:1.55!important;max-width:560px!important;margin:0!important}body.redesign #homeScreen .hero-quick-actions{display:flex!important;flex-wrap:wrap!important;gap:16px!important}body.redesign #homeScreen .home-focus-note{font-family:var(--gg-display)!important;font-size:15px!important;letter-spacing:.04em!important;color:var(--gg-muted)!important;background:none!important;border:0!important;padding:0!important}body.redesign #homeScreen .live-dot{display:inline-block!important;width:10px!important;height:10px!important;background:var(--gg-lime)!important;margin-right:8px!important;box-shadow:0 0 10px var(--gg-lime)!important;animation:ggblink 1.6s steps(2) infinite!important}
+@keyframes ggblink{50%{opacity:.25}}body.redesign #homeScreen .hero-art{display:none!important}
+
+/* cartão do jogo no hero */body.redesign #homeScreen #v34HeroGameCard{background:var(--gg-bg)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;box-shadow:8px 8px 0 var(--gg-pink)!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;max-width:520px!important;width:100%!important;justify-self:end!important}body.redesign #homeScreen #v34HeroGameCard .v34-hero-card-top{display:flex!important;justify-content:space-between!important;gap:12px!important;padding:14px 18px!important;border-bottom:2px solid var(--gg-line)!important;font-family:var(--gg-pixel)!important;font-size:10px!important;letter-spacing:.08em!important;color:var(--gg-muted)!important}body.redesign #homeScreen #v34HeroGameCard .v34-hero-card-top span:last-child{color:var(--gg-cyan)!important}body.redesign #homeScreen #v34HeroGameCard .v34-hero-card-art{aspect-ratio:16/9!important;border:0!important;border-radius:0!important}body.redesign #homeScreen #v34HeroGameCard .v34-hero-card-info{padding:20px!important;display:flex!important;flex-direction:column!important;gap:10px!important}body.redesign #homeScreen #v34HeroGameCard .v34-hero-card-info small{font-family:var(--gg-pixel)!important;font-size:9px!important;letter-spacing:.1em!important;color:var(--gg-pink)!important}body.redesign #homeScreen #v34HeroGameCard h3{margin:0!important;font-size:26px!important}body.redesign #homeScreen #v34HeroGameCard p{margin:0!important;font-size:15px!important}body.redesign #homeScreen #v34HeroPlay{font-family:var(--gg-display)!important;font-weight:700!important;font-size:16px!important;letter-spacing:.08em!important;text-transform:uppercase!important;background:var(--gg-cyan)!important;color:#0B0B14!important;border:0!important;border-radius:0!important;min-height:48px!important;padding:12px 20px!important;cursor:pointer!important;margin-top:6px!important}body.redesign #homeScreen #v34HeroPlay:hover{filter:brightness(1.1)!important}
+
+/* estatísticas */body.redesign #homeScreen .hero-stats{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:20px!important;padding:0!important;background:none!important;border:0!important}body.redesign #homeScreen .hero-stats > div{background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-left:6px solid var(--gg-cyan)!important;border-radius:0!important;padding:20px 22px!important;display:flex!important;flex-direction:column!important;gap:6px!important}body.redesign #homeScreen .hero-stats > div:nth-child(2){border-left-color:var(--gg-pink)!important}body.redesign #homeScreen .hero-stats > div:nth-child(3){border-left-color:var(--gg-yellow)!important}body.redesign #homeScreen .hero-stats > div:nth-child(4){border-left-color:var(--gg-lime)!important}body.redesign #homeScreen .hero-stats b{font:700 40px/1 var(--gg-display)!important;color:var(--gg-text)!important}body.redesign #homeScreen .hero-stats span{font:500 15px var(--gg-body)!important;color:var(--gg-muted)!important}
+
+/* atalhos rápidos */body.redesign #homeScreen .ggv24-quickbar{display:grid!important;grid-template-columns:minmax(220px,300px) minmax(0,1fr)!important;gap:28px!important;align-items:center!important;padding:24px 28px!important;background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-radius:0!important}body.redesign #homeScreen .ggv24-quickbar-heading{display:flex!important;flex-direction:column!important;gap:6px!important}body.redesign #homeScreen .ggv24-quickbar-heading strong{font-family:var(--gg-display)!important;font-size:24px!important;line-height:1.1!important;text-transform:uppercase!important;color:var(--gg-text)!important}body.redesign #homeScreen .ggv24-quickbar-heading small{color:var(--gg-muted)!important;font-size:14px!important}body.redesign #homeScreen .ggv24-quickbar-actions{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:12px!important}body.redesign #homeScreen .ggv24-quickbar-actions button{position:relative!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:8px!important;min-height:92px!important;padding:14px 8px!important;background:var(--gg-bg)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;color:var(--gg-text)!important;cursor:pointer!important;transition:border-color .15s,transform .15s!important}body.redesign #homeScreen .ggv24-quickbar-actions button:hover{border-color:var(--gg-cyan)!important;transform:translateY(-3px)!important}body.redesign #homeScreen .ggv24-quickbar-actions button span{font-size:26px!important;line-height:1!important}body.redesign #homeScreen .ggv24-quickbar-actions button b{font-family:var(--gg-display)!important;font-size:14px!important;letter-spacing:.06em!important;text-transform:uppercase!important}body.redesign #homeScreen .ggv24-quickbar-actions kbd{position:absolute!important;top:6px!important;right:8px!important;font-family:var(--gg-pixel)!important;font-size:7px!important;color:var(--gg-muted)!important;background:none!important;border:0!important}
+
+/* catálogo / busca */body.redesign #homeScreen .ggv23-catalog{display:flex!important;flex-direction:column!important;gap:20px!important;padding:32px!important;background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-radius:0!important}body.redesign #homeScreen .ggv23-catalog-head{display:flex!important;justify-content:space-between!important;align-items:flex-end!important;gap:16px!important;flex-wrap:wrap!important}body.redesign #homeScreen .ggv23-catalog h2{margin:6px 0!important;font-size:clamp(30px,3.6vw,44px)!important;line-height:1.05!important}body.redesign #homeScreen .ggv23-catalog h2 span{color:var(--gg-pink)!important}body.redesign #homeScreen .ggv23-catalog p{margin:0!important}body.redesign #homeScreen .ggv23-count{font-family:var(--gg-display)!important;font-weight:700!important;font-size:15px!important;letter-spacing:.08em!important;text-transform:uppercase!important;color:var(--gg-lime)!important}body.redesign #homeScreen .ggv23-search{display:flex!important;align-items:center!important;gap:12px!important;background:var(--gg-bg)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;padding:0 16px!important}body.redesign #homeScreen .ggv23-search:focus-within{border-color:var(--gg-cyan)!important}body.redesign #homeScreen .ggv23-search input{flex:1!important;min-width:0!important;border:0!important;background:none!important;box-shadow:none!important;padding-inline:0!important}body.redesign #homeScreen .ggv23-search kbd{font-family:var(--gg-pixel)!important;font-size:10px!important;color:var(--gg-muted)!important;border:1px solid var(--gg-line)!important;padding:4px 8px!important}body.redesign #homeScreen .ggv23-filters{display:flex!important;flex-wrap:wrap!important;gap:10px!important}body.redesign #homeScreen .ggv23-filter-chip,
+body.redesign #homeScreen .gg-chip{font-family:var(--gg-display)!important;font-weight:600!important;font-size:14px!important;letter-spacing:.08em!important;text-transform:uppercase!important;min-height:44px!important;padding:0 18px!important;background:transparent!important;border:2px solid var(--gg-line)!important;border-radius:0!important;color:var(--gg-text)!important;cursor:pointer!important}body.redesign #homeScreen .ggv23-filter-chip:hover{border-color:var(--gg-cyan)!important}body.redesign #homeScreen .ggv23-filter-chip.active{background:var(--gg-cyan)!important;border-color:var(--gg-cyan)!important;color:#0B0B14!important}
+
+/* Arcade ranked */body.redesign #homeScreen .home-arcade-ranked{display:flex!important;flex-direction:column!important;gap:28px!important;padding:0!important;background:none!important;border:0!important}body.redesign #homeScreen .home-ranked-head{display:flex!important;flex-direction:column!important;gap:24px!important}body.redesign #homeScreen .home-arcade-ranked h2,
+body.redesign #homeScreen .home-section h2{margin:8px 0 10px!important;font-size:clamp(34px,4.4vw,56px)!important;line-height:1!important}body.redesign #homeScreen .home-arcade-ranked .section-copy p:not(.eyebrow),
+body.redesign #homeScreen .home-section .section-copy p:not(.eyebrow){margin:0!important;font-size:19px!important;max-width:680px!important}body.redesign #homeScreen .home-ranked-actions{display:flex!important;flex-wrap:wrap!important;gap:10px!important}body.redesign #homeScreen .home-ranked-actions .secondary-btn,
+body.redesign #homeScreen .home-ranked-actions .primary-btn{min-height:44px!important;font-size:14px!important;padding:8px 18px!important}body.redesign #homeScreen .home-ranked-grid{display:grid!important;grid-template-columns:minmax(0,2fr) minmax(280px,1fr)!important;gap:24px!important}body.redesign #homeScreen .home-ranked-table,
+body.redesign #homeScreen .home-ranked-side,
+body.redesign #homeScreen .home-arcade-identity,
+body.redesign #homeScreen .competitive-challenge-inbox{background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;padding:28px!important;margin:0!important}body.redesign #homeScreen .home-ranked-side{border-style:solid!important;border-color:var(--gg-pink)!important}body.redesign #homeScreen .home-ranked-side h3{margin:0 0 10px!important;font-size:26px!important;color:var(--gg-text)!important}body.redesign #homeScreen .home-ranked-empty,
+body.redesign #homeScreen .meta-empty{color:var(--gg-muted)!important;font-size:16px!important;text-align:left!important;padding:0!important;background:none!important;border:0!important}body.redesign #homeScreen .home-arcade-identity,
+body.redesign #homeScreen .competitive-challenge-inbox{display:block!important}
+
+/* arena callout */body.redesign #homeScreen .arena-callout{display:grid!important;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)!important;gap:40px!important;align-items:center!important;padding:56px!important;background:radial-gradient(ellipse 70% 120% at 100% 50%,rgba(255,46,147,.28),transparent 70%),var(--gg-surface)!important;border:2px solid var(--gg-pink)!important;border-radius:0!important;box-shadow:8px 8px 0 var(--gg-pink)!important}body.redesign #homeScreen .arena-callout h2{margin:10px 0 14px!important;font-size:clamp(34px,4.2vw,52px)!important}body.redesign #homeScreen .arena-actions{display:flex!important;flex-wrap:wrap!important;gap:14px!important;align-items:center!important}body.redesign #homeScreen .arena-callout .room-code-preview,
+body.redesign #homeScreen .arena-callout [class*=code]{max-width:100%!important}
+
+/* rodapé */body.redesign #homeScreen .home-bottom-note{display:flex!important;flex-wrap:wrap!important;gap:16px!important;justify-content:space-between!important;align-items:center!important;padding:36px 0 0!important;margin-top:24px!important;border:0!important;border-top:2px solid var(--gg-line)!important;background:none!important;border-radius:0!important}body.redesign #homeScreen .home-bottom-note b{font-family:var(--gg-display)!important;font-size:24px!important;text-transform:none!important;color:var(--gg-text)!important}body.redesign #homeScreen .home-bottom-note span:last-child{font-family:var(--gg-pixel)!important;font-size:10px!important;letter-spacing:.1em!important;color:var(--gg-cyan)!important}
+
+
+/* botões da Home (vencem as camadas antigas com ID) */
+body.redesign #homeScreen .primary-btn{background:var(--gg-pink)!important;color:#0B0B14!important;border:2px solid var(--gg-pink)!important;border-radius:0!important;box-shadow:4px 4px 0 var(--gg-cyan)!important;font-family:var(--gg-display)!important;font-weight:700!important;letter-spacing:.08em!important;text-transform:uppercase!important;font-size:16px!important}
+body.redesign #homeScreen .primary-btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--gg-cyan)!important}
+body.redesign #homeScreen .secondary-btn{background:transparent!important;color:var(--gg-cyan)!important;border:2px solid var(--gg-cyan)!important;border-radius:0!important;box-shadow:none!important;font-family:var(--gg-display)!important;font-weight:700!important;letter-spacing:.08em!important;text-transform:uppercase!important;font-size:16px!important}
+body.redesign #homeScreen .secondary-btn:hover{background:rgba(34,228,255,.12)!important}
+body.redesign #homeScreen .home-ranked-actions .primary-btn,body.redesign #homeScreen .home-ranked-actions .secondary-btn{font-size:14px!important;min-height:44px!important;padding:8px 18px!important}
+body.redesign #homeScreen .hero h1 span{background:none!important;-webkit-text-fill-color:var(--gg-cyan)!important;color:var(--gg-cyan)!important}
+body.redesign #homeScreen .hero h1{letter-spacing:-.01em!important;text-transform:uppercase!important}
+body.redesign #homeScreen .hero .eyebrow{font-size:11px!important;color:var(--gg-pink)!important;letter-spacing:.12em!important}
+body.redesign #homeScreen .section-copy h2,body.redesign #homeScreen .ggv23-catalog h2{letter-spacing:.005em!important;color:var(--gg-text)!important;font-size:clamp(32px,4.2vw,52px)!important}
+body.redesign #homeScreen .section-copy .eyebrow{color:var(--gg-yellow)!important}
+body.redesign #homeScreen .hero-stats > div{padding:20px 22px!important}
+body.redesign #homeScreen #homeArcadeRankedSection{gap:28px!important}
+body.redesign #homeScreen .competitive-challenge-inbox{border-style:dashed!important}
+body.redesign #homeScreen .home-arcade-identity:empty,body.redesign #homeScreen .home-arcade-identity:has(.meta-empty){padding:20px 28px!important}
+body.redesign #homeScreen{gap:56px!important}
+
+/* ---------- 10. BIBLIOTECA / cartões de jogo ---------- */
+body.redesign .v34-library-heading{margin-bottom:32px}
+body.redesign #v34LibraryContent{display:flex;flex-direction:column;gap:56px}
+body.redesign #v34LibraryContent > .home-section,
+body.redesign #v34LibraryContent > .gg-new-hub{padding:0!important;background:none!important;border:0!important;box-shadow:none!important;margin:0!important}
+body.redesign .home-section{display:flex;flex-direction:column;gap:28px;padding:0;background:none;border:0}
+body.redesign .home-feature-grid,body.redesign .mode-grid,body.redesign #modeGrid,body.redesign .universe-grid{
+  display:grid!important;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))!important;gap:20px!important;
+}
+body.redesign .feature-card,
+body.redesign .mode-card,
+body.redesign .universe-card,
+body.redesign .ggv23-card{
+  position:relative;display:flex!important;flex-direction:column;align-items:flex-start;gap:12px;
+  min-height:0;padding:56px 24px 24px!important;text-align:left;
+  background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-top:5px solid var(--card-accent,var(--glow,var(--u-color,var(--gg-cyan))))!important;
+  border-radius:0!important;box-shadow:none!important;color:var(--gg-text);overflow:hidden;
+  transition:transform .15s,border-color .15s,box-shadow .15s;
+}
+body.redesign .feature-card:hover,body.redesign .mode-card:hover,body.redesign .universe-card:hover{transform:translateY(-4px);border-color:var(--gg-line2)!important;box-shadow:6px 6px 0 rgba(139,92,255,.55)!important}
+body.redesign .feature-card h3,body.redesign .mode-card h3,body.redesign .universe-card h3{margin:0;font-size:24px;line-height:1.1}
+body.redesign .feature-card p,body.redesign .mode-card p,body.redesign .universe-card p{margin:0;font-size:15px;line-height:1.5;flex:1}
+body.redesign .mode-card small,body.redesign .universe-card small{font-family:var(--gg-display);font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--gg-cyan)}
+body.redesign .feature-icon,body.redesign .mode-icon,body.redesign .u-icon{
+  position:absolute;left:24px;top:14px;width:auto;height:auto;margin:0;background:none!important;border:0!important;font-size:30px;line-height:1;filter:none;
+}
+body.redesign .feature-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+body.redesign .feature-actions .primary-btn,body.redesign .feature-actions .secondary-btn{min-height:44px;font-size:14px!important;padding:8px 18px!important}
+body.redesign .ggv23-favorite-marker{position:absolute;top:10px;right:10px;width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:2px solid var(--gg-line);background:var(--gg-bg);color:var(--gg-yellow);font-size:16px;border-radius:0}
+body.redesign .ggv23-category-tag{position:absolute;top:16px;right:56px;left:auto;font-family:var(--gg-pixel);font-size:8px;letter-spacing:.08em;color:var(--gg-muted);background:none;border:0;padding:0}
+body.redesign .feature-card .feature-icon + div{display:flex;flex-direction:column;gap:8px}
+body.redesign .universe-card{padding-top:60px!important}
+body.redesign .universe-card::after,body.redesign .universe-card::before{display:none!important}
+
+/* ---------- 11. Arcade (hub + cartões) ---------- */
+body.redesign .arcade-hub-screen .arcade-v2-topbar,
+body.redesign .arcade-comp-heading{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:24px}
+body.redesign .arcade-comp-panel{padding:28px!important;margin-bottom:32px}
+body.redesign .arcade-comp-panel p{margin:0 0 20px;max-width:720px}
+body.redesign .arcade-comp-btn{
+  background:var(--gg-bg)!important;border:2px solid var(--gg-line)!important;border-left:6px solid var(--gg-cyan)!important;border-radius:0!important;
+  padding:18px 20px;text-align:left;color:var(--gg-text);min-height:96px;cursor:pointer;display:flex;flex-direction:column;gap:6px;transition:border-color .15s,transform .15s;
+}
+body.redesign .arcade-comp-btn:hover{transform:translateY(-3px);border-color:var(--gg-cyan)!important}
+body.redesign .arcade-comp-btn:nth-child(2){border-left-color:var(--gg-pink)!important}
+body.redesign .arcade-comp-btn:nth-child(3){border-left-color:var(--gg-violet)!important}
+body.redesign .arcade-comp-btn:nth-child(4){border-left-color:var(--gg-lime)!important}
+body.redesign .arcade-v2-card{padding:0!important;overflow:hidden;display:flex;flex-direction:column}
+body.redesign .arcade-v2-card-head{padding:20px 24px;background:linear-gradient(135deg,var(--gg-pink),var(--gg-yellow));color:#0B0B14}
+body.redesign .arcade-v2-card-head h3,body.redesign .arcade-v2-card-head *{color:#0B0B14!important}
+body.redesign .arcade-v2-modes{display:flex;flex-direction:column;gap:10px;padding:20px 24px 24px}
+body.redesign .arcade-mode-card{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;padding:10px 16px;text-align:left;
+  background:var(--gg-bg)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;color:var(--gg-text);cursor:pointer;transition:border-color .15s,background .15s;
+}
+body.redesign .arcade-mode-card:hover{border-color:var(--gg-cyan)!important;background:rgba(34,228,255,.08)!important}
+body.redesign .arcade-mode-card b,body.redesign .arcade-mode-card strong{font-family:var(--gg-display);letter-spacing:.08em;text-transform:uppercase;color:var(--gg-cyan)}
+
+/* ---------- 12. Telas de jogo (HUD, imagem, pistas) ---------- */
+body.redesign .game-toolbar,body.redesign .game-metrics,body.redesign .session-badges{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+body.redesign .game-layout{display:grid!important;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:28px;align-items:start}
+body.redesign .image-shell,body.redesign .visual-column .image-shell{background:var(--gg-bg)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;box-shadow:8px 8px 0 var(--gg-violet)}
+body.redesign .metric,body.redesign .timer-metric,body.redesign .combo-chip,body.redesign .mode-badge,body.redesign .source-badge{
+  background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;color:var(--gg-text)!important;font-family:var(--gg-display);font-weight:600;padding:6px 14px
+}
+body.redesign .hint-display,body.redesign .hint-placeholder{background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-radius:0!important}
+body.redesign .assist-btn,body.redesign .skip-btn{background:var(--gg-bg)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;color:var(--gg-text)!important;min-height:48px;font-family:var(--gg-display);font-weight:600;cursor:pointer}
+body.redesign .assist-btn:hover:not(:disabled){border-color:var(--gg-yellow)!important}
+
+/* Termo, Quiz e minijogos */
+body.redesign .termo-screen{max-width:960px!important}
+body.redesign .termo-tile{border-radius:0!important;border:2px solid var(--gg-line)!important;background:var(--gg-bg)!important;font-family:var(--gg-display);font-weight:700;color:var(--gg-text)}
+body.redesign .termo-tile.selected{border-color:var(--gg-cyan)!important;box-shadow:0 0 0 3px rgba(34,228,255,.25)}
+body.redesign .termo-mode-btn{background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;color:var(--gg-text)!important;min-height:56px;font-family:var(--gg-display)}
+body.redesign .termo-mode-btn.active{border-color:var(--gg-cyan)!important;background:rgba(34,228,255,.10)!important}
+body.redesign .termo-key{border-radius:0!important;background:var(--gg-surface2)!important;border:2px solid var(--gg-line)!important;color:var(--gg-text)!important;font-family:var(--gg-display);font-weight:700;min-height:48px}
+
+/* ---------- 13. Modais ---------- */
+body.redesign .overlay{background:rgba(5,5,12,.82)!important;backdrop-filter:blur(6px)}
+body.redesign .panel-modal,body.redesign .result-modal,body.redesign .modal{
+  background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;box-shadow:10px 10px 0 var(--gg-violet)!important;color:var(--gg-text);
+}
+body.redesign .modal-close{background:var(--gg-bg)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;color:var(--gg-text)!important;min-width:44px;min-height:44px}
+body.redesign .modal-actions{display:flex;flex-wrap:wrap;gap:12px}
+body.redesign .tutorial-modal li,body.redesign .tutorial-modal .tutorial-step{background:var(--gg-bg)!important;border:2px solid var(--gg-line)!important;border-radius:0!important}
+body.redesign .toast{background:var(--gg-surface)!important;border:2px solid var(--gg-cyan)!important;border-radius:0!important;box-shadow:6px 6px 0 rgba(34,228,255,.35)!important}
+
+/* ---------- 14. Responsivo ---------- */
+@media (max-width:1100px){
+  body.redesign .setup-layout{grid-template-columns:1fr}
+  body.redesign .setup-summary{position:static}
+  body.redesign .game-layout{grid-template-columns:1fr}
+  body.redesign .ggv24-quickbar{grid-template-columns:1fr}
+  body.redesign .ggv24-quickbar-actions{grid-template-columns:repeat(3,minmax(0,1fr))}
+  body.redesign #homeScreen .hero{grid-template-columns:1fr;padding:48px 32px!important;gap:40px}
+  body.redesign #v34HeroGameCard{justify-self:stretch;max-width:none}
+  body.redesign .arena-callout{grid-template-columns:1fr;padding:40px 32px!important}
+  body.redesign .home-ranked-grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  :root{--gg-gutter:16px}
+  body.redesign main.shell > .screen{padding:24px 0 120px!important}
+  body.redesign #homeScreen.active{gap:32px}
+  body.redesign #homeScreen .hero{padding:32px 20px!important;box-shadow:6px 6px 0 var(--gg-violet)}
+  body.redesign #homeScreen .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  body.redesign #homeScreen .hero-stats b{font-size:30px!important}
+  body.redesign .ggv24-quickbar-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.redesign .ggv23-catalog{padding:20px!important}
+  body.redesign .arena-callout{padding:28px 20px!important;box-shadow:5px 5px 0 var(--gg-pink)}
+  body.redesign .home-ranked-table,body.redesign .home-ranked-side,body.redesign .home-arcade-identity,body.redesign .competitive-challenge-inbox{padding:20px!important}
+  body.redesign .home-feature-grid,body.redesign #modeGrid,body.redesign .universe-grid{grid-template-columns:1fr!important}
+  body.redesign .brand b{font-size:20px}
+  body.redesign .primary-btn.huge{font-size:16px!important}
+}
+@media (prefers-reduced-motion:reduce){
+  body.redesign *{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- 15. Ajustes finos da Home ---------- */
+body.redesign #homeScreen .hero-stats > div,
+body.redesign #homeScreen .hero-stats > div:first-child{padding:20px 22px 20px 24px!important}
+body.redesign #homeScreen .hero{padding:56px!important}
+body.redesign #homeScreen #v33ArenaCode{grid-column:1/-1!important;justify-self:center;display:flex!important;flex-direction:column;align-items:center;gap:12px;margin-top:8px!important}
+body.redesign #homeScreen #v33ArenaCode .v33-code-slots{display:flex;gap:8px}
+body.redesign #homeScreen #v33ArenaCode .v33-code-slots i{width:52px;height:64px;display:flex;align-items:center;justify-content:center;background:var(--gg-bg);border:2px solid var(--gg-cyan);border-radius:0;box-shadow:0 0 18px rgba(34,228,255,.3);font:normal 18px var(--gg-pixel);color:var(--gg-cyan)}
+body.redesign #homeScreen .competitive-challenge-inbox:empty{display:none!important}
+@media (max-width:760px){
+  body.redesign #homeScreen .hero{padding:32px 20px!important}
+  body.redesign #homeScreen #v33ArenaCode .v33-code-slots i{width:40px;height:52px}
+}
+
+/* ---------- 16. Cabeçalhos e telas específicas ---------- */
+body.redesign .section-heading,
+body.redesign #duelLobbyScreen .section-heading,
+body.redesign #rankingScreenV20 .section-heading{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+body.redesign .gg-screen-head{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:10px!important;height:auto!important;margin:0 0 28px!important;padding:0!important;background:none!important;border:0!important}
+body.redesign .gg-screen-head > div{display:flex;flex-direction:column;gap:8px;min-width:0}
+body.redesign .gg-screen-head h1,body.redesign .gg-screen-head h2{margin:0;font-size:clamp(34px,4.6vw,56px);line-height:1}
+body.redesign .gg-screen-head p{margin:0;font-size:17px}
+body.redesign .gg-screen-head [class*=badge],body.redesign .gg-screen-head [class*=tag]{align-self:flex-start;font-family:var(--gg-pixel);font-size:9px;letter-spacing:.1em;padding:6px 10px;background:rgba(124,255,107,.12)!important;color:var(--gg-lime)!important;border:2px solid var(--gg-lime)!important}
+body.redesign .gg-game-panel{background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;box-shadow:8px 8px 0 var(--gg-violet)!important;padding:24px!important}
+body.redesign #ggGuessScreen .gg-game-panel{margin:0 auto}
+body.redesign .gg-cover-stage{background:var(--gg-bg)!important;border:2px solid var(--gg-line)!important}
+body.redesign .gg-answer-row{display:flex;gap:12px;flex-wrap:wrap}
+body.redesign .gg-answer-row input{flex:1 1 260px}
+body.redesign .gg-hints{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+body.redesign .gg-game-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* Arcade hub */
+body.redesign .arcade-v2-topbar{padding:0!important;background:none!important;display:flex!important;flex-direction:column;align-items:flex-start;gap:16px;margin-bottom:40px;min-height:0!important}
+body.redesign .arcade-v2-heading{display:flex;flex-direction:column;gap:12px;max-width:820px}
+body.redesign .arcade-v2-heading h1,body.redesign .arcade-v2-heading h2{margin:0;font-size:clamp(38px,5.2vw,64px);line-height:1}
+body.redesign .arcade-v2-capabilities{display:flex!important;flex-wrap:wrap;gap:10px;width:auto!important;height:auto!important}
+body.redesign .arcade-v2-capabilities > *{font-family:var(--gg-pixel)!important;font-size:10px!important;letter-spacing:.08em;color:var(--gg-cyan)!important;background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;padding:10px 14px!important;white-space:nowrap}
+body.redesign .arcade-competitive-strip{display:flex!important;flex-direction:column;gap:20px;padding:0!important;margin:0 0 40px!important;background:none!important;border:0!important}
+body.redesign .arcade-comp-copy{padding:0!important;border:0!important;background:none!important;display:flex;flex-direction:column;gap:8px}
+body.redesign .arcade-comp-copy p{margin:0;max-width:720px}
+body.redesign .arcade-competitive-strip > div:not(.arcade-comp-copy){display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+body.redesign .arcade-v2-grid{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(400px,1fr));gap:24px!important;padding:0!important}
+body.redesign .arcade-v2-featured{grid-column:1/-1}
+
+/* Arena */
+body.redesign .duel-lobby-grid{display:grid!important;grid-template-columns:minmax(0,2fr) minmax(300px,1fr);gap:24px!important;padding:0!important;align-items:start}
+body.redesign .duel-panel{padding:32px!important}
+body.redesign .duel-panel h2,body.redesign .duel-panel h3{margin:0 0 16px}
+
+/* Ranking */
+body.redesign .ranking-layout-v20{display:grid!important;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+body.redesign #v34ProgressDetails{background:var(--gg-surface);border:2px solid var(--gg-line);margin-bottom:24px}
+body.redesign #v34ProgressDetails > summary{font-family:var(--gg-display);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gg-cyan);cursor:pointer;min-height:56px}
+
+/* ---------- 17. Cantos retos em todos os componentes (estética arcade) ---------- */
+body.redesign main.shell > .screen:not(#arcadePlayScreen):not(#kofPlayScreen) :is(
+  [class*=card],[class*=panel],[class*=box],[class*=section],[class*=chip],[class*=pill],[class*=badge],[class*=toolbar],
+  [class*=stat],[class*=tile],[class*=layout],[class*=table-surface],[class*=choice],[class*=strip],[class*=grid] > *,
+  .glance-card,.result-icon,summary,details,button:not([class*=avatar]),input,select,textarea,img.gg-cover,[class*=hint]
+){border-radius:0!important}
+body.redesign .gg-sol-table-surface{border-radius:0!important}
+
+@media (max-width:1100px){
+  body.redesign .duel-lobby-grid,body.redesign .ranking-layout-v20{grid-template-columns:1fr}
+  body.redesign .arcade-v2-grid{grid-template-columns:1fr}
+}
+
+/* ---------- 18. Correções de segunda passada ---------- */
+body.redesign .arcade-v2-topbar{height:auto!important;max-height:none!important;overflow:visible!important}
+body.redesign .arcade-v2-topbar > *,body.redesign .arcade-v2-capabilities,body.redesign .arcade-v2-capabilities > *{margin-left:0!important;margin-right:0!important}
+body.redesign .arcade-v2-capabilities{padding:0!important;justify-content:flex-start!important}
+body.redesign .arcade-competitive-strip{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important;position:relative!important;margin-top:0!important}
+body.redesign .arcade-competitive-strip > .arcade-comp-copy{grid-column:1/-1}
+body.redesign .arcade-comp-btn{min-width:0;margin:0!important}
+@media (max-width:1100px){body.redesign .arcade-competitive-strip{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media (max-width:560px){body.redesign .arcade-competitive-strip{grid-template-columns:1fr!important}}
+body.redesign .ranking-main > *,body.redesign .ranking-sidebar > *,body.redesign .ranking-layout-v20 *:is(div,section,aside,article,header,table){border-radius:0!important}
+body.redesign .ranking-main > *,body.redesign .ranking-sidebar > *{background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important}
+body.redesign .arcade-v2-capabilities{width:100%!important;max-width:none!important}
+body.redesign .arcade-competitive-strip{margin-top:40px!important}
+
+/* ---------- 19. Tablet e celular (vencem as regras !important da Home) ---------- */
+@media (max-width:1100px){
+  body.redesign #homeScreen .hero{grid-template-columns:1fr!important;padding:40px 28px!important;gap:36px!important}
+  body.redesign #homeScreen #v34HeroGameCard{justify-self:stretch!important;max-width:none!important}
+  body.redesign #homeScreen .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  body.redesign #homeScreen .ggv24-quickbar{grid-template-columns:1fr!important;gap:20px!important}
+  body.redesign #homeScreen .ggv24-quickbar-actions{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  body.redesign #homeScreen .arena-callout{grid-template-columns:1fr!important;padding:40px 32px!important;gap:32px!important}
+  body.redesign #homeScreen .home-ranked-grid{grid-template-columns:1fr!important}
+}
+@media (max-width:760px){
+  body.redesign .topbar{display:flex!important;flex-wrap:wrap!important;align-items:center;justify-content:space-between;padding:10px 16px!important;gap:6px 12px!important}
+  body.redesign .topbar .brand{order:1}
+  body.redesign .topbar .top-actions{order:2;margin-left:auto}
+  body.redesign .topbar .v33-nav{order:3;flex:1 0 100%;display:flex!important;flex-wrap:nowrap!important;gap:18px!important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;border-top:1px solid var(--gg-line);margin:0 -16px;padding:0 16px}
+  body.redesign .topbar .v33-nav::-webkit-scrollbar{display:none}
+  body.redesign .topbar .v33-nav button{flex:0 0 auto;white-space:nowrap;font-size:14px!important}
+  body.redesign .account-pill{font-size:13px!important;padding:0 14px!important;min-width:44px;text-indent:0!important}
+  body.redesign #homeScreen .hero{padding:28px 20px!important;gap:28px!important}
+  body.redesign #homeScreen .hero h1{font-size:clamp(40px,12.5vw,56px)!important}
+  body.redesign #homeScreen .hero-copy > p:not(.eyebrow){font-size:17px!important}
+  body.redesign #homeScreen .hero-quick-actions{flex-direction:column;align-items:stretch;width:100%}
+  body.redesign #homeScreen .hero-quick-actions > *{width:100%}
+  body.redesign #homeScreen .hero-stats{gap:12px!important}
+  body.redesign #homeScreen .hero-stats > div{padding:16px!important}
+  body.redesign #homeScreen .hero-stats b{font-size:30px!important}
+  body.redesign #homeScreen .ggv24-quickbar{padding:20px!important}
+  body.redesign #homeScreen .ggv24-quickbar-actions{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  body.redesign #homeScreen .ggv24-quickbar-actions kbd{display:none}
+  body.redesign #homeScreen .ggv23-catalog{padding:20px!important}
+  body.redesign #homeScreen .arena-callout{padding:28px 20px!important;box-shadow:5px 5px 0 var(--gg-pink)!important}
+  body.redesign #homeScreen .arena-callout h2{font-size:clamp(30px,9vw,40px)!important}
+  body.redesign #homeScreen .arena-actions{flex-direction:column;align-items:stretch;width:100%}
+  body.redesign #homeScreen .arena-actions > *{width:100%}
+  body.redesign #homeScreen #v33ArenaCode .v33-code-slots i{width:38px;height:50px}
+  body.redesign #homeScreen .home-ranked-table,body.redesign #homeScreen .home-ranked-side,body.redesign #homeScreen .home-arcade-identity{padding:20px!important}
+  body.redesign .setup-summary{padding:20px!important;box-shadow:5px 5px 0 var(--gg-violet)!important}
+  body.redesign .gg-game-panel{padding:16px!important;box-shadow:5px 5px 0 var(--gg-violet)!important}
+  body.redesign .arcade-v2-grid{grid-template-columns:1fr!important}
+}
+@media (max-width:760px){
+  body.redesign .top-actions .account-pill b,body.redesign .top-actions #accountButton b{display:inline!important;max-width:96px}
+  body.redesign .top-actions #accountButton span{display:none!important}
+  body.redesign .top-actions .mini-pill:not(.account-pill) b{display:none!important}
+}
+
+/* ---------- 20. Arcade online e tela do emulador ---------- */
+body.redesign .arcade-online-v2{max-width:none!important;width:100%!important;margin:0!important}
+body.redesign .arcade-online-status{background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-left:6px solid var(--gg-cyan)!important;border-radius:0!important;padding:16px 20px!important}
+body.redesign .arcade-online-choice-grid{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px!important;margin-top:24px!important}
+body.redesign .arcade-online-choice-card{padding:28px!important}
+body.redesign .arcade-online-help{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-start!important;margin-top:24px!important}
+body.redesign .arcade-online-help > *{font-family:var(--gg-display)!important;font-weight:600!important;letter-spacing:.06em;text-transform:uppercase;font-size:13px!important;background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;color:var(--gg-text)!important;padding:8px 14px!important}
+body.redesign .arcade-online-game-badge{display:flex;align-items:center;gap:16px}
+body.redesign .arcade-online-game-badge h1,body.redesign .arcade-online-game-badge h2{margin:2px 0;font-size:clamp(30px,4vw,48px);line-height:1}
+body.redesign .arcade-online-game-badge [class*=icon]{border-radius:0!important;background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important}
+body.redesign .arcade-play-v2-head{display:flex!important;align-items:center;gap:16px;padding:8px 4px!important}
+body.redesign .arcade-play-v2-state{border-radius:0!important;background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;font-family:var(--gg-display)!important;font-weight:600!important;letter-spacing:.04em}
+body.redesign .arcade-emulator-shell,body.redesign .kof-emulator-shell{border-radius:0!important;border:2px solid var(--gg-line)!important;background:var(--gg-bg)!important;box-shadow:8px 8px 0 var(--gg-violet)!important}
+body.redesign .arcade-emulator-shell [class*=card],body.redesign .arcade-emulator-shell [class*=overlay] > div,body.redesign .kof-emulator-shell [class*=card]{border-radius:0!important;background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;box-shadow:none!important}
+body.redesign .arcade-emulator-shell button:not([class*=pad]):not([class*=touch]):not([class*=ctrl]),body.redesign .kof-emulator-shell button:not([class*=pad]):not([class*=touch]):not([class*=ctrl]){border-radius:0!important;font-family:var(--gg-display)!important;font-weight:700!important;letter-spacing:.08em;text-transform:uppercase}

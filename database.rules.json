@@ -428,7 +428,13 @@
             }
           }
         },
-        ".read": "auth != null"
+        ".read": "auth != null",
+        "state": {
+          ".write": "auth != null && root.child('tableRooms').child($code).child('players').child(auth.uid).exists() && root.child('tableRooms').child($code).child('game').val() === 'stop' && root.child('tableRooms').child($code).child('status').val() === 'playing' && root.child('tableRooms').child($code).child('state').child('deadlineAt').isNumber() && now >= root.child('tableRooms').child($code).child('state').child('deadlineAt').val() + 2200 && newData.child('phase').val() === 'finished' && newData.child('results').exists() && newData.child('deadlineAt').val() === root.child('tableRooms').child($code).child('state').child('deadlineAt').val() && newData.child('round').val() === root.child('tableRooms').child($code).child('state').child('round').val() && newData.child('letter').val() === root.child('tableRooms').child($code).child('state').child('letter').val()"
+        },
+        "status": {
+          ".write": "auth != null && root.child('tableRooms').child($code).child('players').child(auth.uid).exists() && root.child('tableRooms').child($code).child('game').val() === 'stop' && root.child('tableRooms').child($code).child('status').val() === 'playing' && root.child('tableRooms').child($code).child('state').child('deadlineAt').isNumber() && now >= root.child('tableRooms').child($code).child('state').child('deadlineAt').val() + 2200 && newData.val() === 'finished'"
+        }
       }
     },
     "tableRoomSecrets": {
@@ -477,7 +483,7 @@
     },
     "tableRoomInputs": {
       "$code": {
-        ".read": "auth != null && root.child('tableRooms').child($code).child('hostUid').val() === auth.uid",
+        ".read": "auth != null && (root.child('tableRooms').child($code).child('hostUid').val() === auth.uid || (root.child('tableRooms').child($code).child('players').child(auth.uid).exists() && root.child('tableRooms').child($code).child('game').val() === 'stop' && root.child('tableRooms').child($code).child('status').val() === 'playing' && root.child('tableRooms').child($code).child('state').child('deadlineAt').isNumber() && now >= root.child('tableRooms').child($code).child('state').child('deadlineAt').val() + 2200))",
         "$uid": {
           ".read": "auth != null && (auth.uid === $uid || root.child('tableRooms').child($code).child('hostUid').val() === auth.uid)",
           ".write": "auth != null && auth.uid === $uid && root.child('tableRooms').child($code).child('players').child($uid).exists() && root.child('tableRooms').child($code).child('status').val() === 'playing'",

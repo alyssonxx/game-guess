@@ -204,22 +204,54 @@
     return { current, required: req.threshold, completed, percentage: Math.min(100, Math.round(current / req.threshold * 100)) };
   }
 
+  function challengePeriod(challenge, now = FB()?.serverNow?.() || Date.now()) {
+    const day = Math.floor(now / 86400000);
+    return challenge?.type === 'weekly'
+      ? { day, periodKey: 'weekly:' + Math.floor(day / 7) }
+      : { day, periodKey: 'daily:' + day };
+  }
+
+  function isChallengeClaimed(challengeId, now = FB()?.serverNow?.() || Date.now()) {
+    const challenge = CHALLENGES[challengeId];
+    const record = (CORE()?.getProfile?.() || {}).completedChallenges?.[challengeId];
+    if (!challenge || !record) return false;
+    const period = challengePeriod(challenge, now);
+    if (record.periodKey) return record.periodKey === period.periodKey;
+    if (challenge.type === 'weekly') {
+      return Number(record.completedAt || 0) >= Math.floor(now / (86400000 * 7)) * 7 * 86400000;
+    }
+    return Number(record.day) === period.day;
+  }
+
   function completedChallenge(challengeId) {
     const profile = CORE()?.getProfile?.() || {};
     const challenge = CHALLENGES[challengeId];
-    if (!challenge) return;
-
-    const completed = profile.completedChallenges || {};
-    const today = Math.floor((FB()?.serverNow?.() || Date.now()) / 86400000);
-
-    completed[challengeId] = { completedAt: Date.now(), day: today };
-    CORE()?.replaceProfile?.({ ...profile, completedChallenges: completed });
-
-    CORE()?.toast?.(
-      `✅ ${challenge.title}`,
-      `+${challenge.reward.coins} 🪙 +${challenge.reward.xp} XP`,
-      'achievement'
-    );
+    if (!challenge) return false;
+    if (isChallengeClaimed(challengeId)) {
+      CORE()?.toast?.('Missão já resgatada', 'Esta recompensa já foi recebida neste período.');
+      return false;
+    }
+    const progress = getChallengeProgress(challengeId);
+    if (!progress.completed) {
+      CORE()?.toast?.('Missão em andamento', 'Complete o objetivo antes de resgatar a recompensa.');
+      return false;
+    }
+    const now = FB()?.serverNow?.() || Date.now();
+    const period = challengePeriod(challenge, now);
+    const completed = { ...(profile.completedChallenges || {}) };
+    completed[challengeId] = { completedAt: now, day: period.day, periodKey: period.periodKey };
+    const coins = Math.max(0, Number(challenge.reward?.coins) || 0);
+    const xp = Math.max(0, Number(challenge.reward?.xp) || 0);
+    const next = {
+      ...profile,
+      coins: Math.max(0, Number(profile.coins) || 0) + coins,
+      ggGlobalXP: Math.max(0, Number(profile.ggGlobalXP) || 0) + xp,
+      completedChallenges: completed
+    };
+    CORE()?.replaceProfile?.(next);
+    CORE()?.saveProfile?.();
+    CORE()?.toast?.('✅ ' + challenge.title, '+' + coins + ' moedas • +' + xp + ' XP', 'achievement');
+    return true;
   }
 
   function renderChallengeCard(challengeId) {
@@ -323,6 +355,7 @@
     getDailyChallenge,
     getWeeklyChallenges,
     getChallengeProgress,
+    isChallengeClaimed,
     completedChallenge,
     renderChallengeCard,
     renderDailyChallenges,

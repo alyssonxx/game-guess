@@ -1,4 +1,4 @@
-name: Game Guess V24 checks
+name: Game Guess regression checks
 
 on:
   push:
@@ -33,7 +33,32 @@ jobs:
           node --check firebase.js
           node --check experience-v23.js
           node --check experience-v24.js
+          node --check experience-v30.js
+          node --check experience-v33.js
+          node --check experience-v34.js
+          node --check challenges.js
           node --check api-handlers/word.js
+      - name: Package current source without game ROMs
+        if: github.event_name == 'pull_request'
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -t project_files < <(git ls-files | grep -Ev '(^|/)roms/|(^|/)qsound\.bin$|(^|/)(node_modules|\.git)/')
+          test "${#project_files[@]}" -gt 50
+          git archive --format=zip --output=Game-Guess-V34.0.0-Sem-ROMs.zip HEAD "${project_files[@]}"
+          if unzip -Z1 Game-Guess-V34.0.0-Sem-ROMs.zip | grep -Eq '(^|/)roms/|(^|/)qsound\.bin$'; then
+            echo "ROM assets unexpectedly present in source archive."
+            exit 1
+          fi
+          unzip -l Game-Guess-V34.0.0-Sem-ROMs.zip | tail -n 4
+      - name: Upload source ZIP without ROMs
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: Game-Guess-V34.0.0-Sem-ROMs
+          path: Game-Guess-V34.0.0-Sem-ROMs.zip
+          if-no-files-found: error
+          retention-days: 7
       - name: Build V24 ZIP
         if: github.event_name == 'push'
         run: git archive --format=zip HEAD -o Game-Guess-V24.0.0.zip

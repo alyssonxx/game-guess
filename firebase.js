@@ -291,6 +291,27 @@ function recordRankedResult(profile={},detail={}){
   applyRankedDetail(s,detail);s.seasonId=currentSeasonId();s.seasonLabel=currentSeasonLabel();profile.seasonProfile=s;return profile;
 }
 
+function compactChallengeClaims(value={}) {
+  const out = {};
+  for (const [key, record] of Object.entries(value && typeof value === 'object' ? value : {}).slice(-80)) {
+    const id = String(key || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 80);
+    if (!id || !record || typeof record !== 'object') continue;
+    out[id] = {
+      completedAt: clampInt(record.completedAt, 0, 9999999999999),
+      day: clampInt(record.day, 0, 9999999),
+      periodKey: String(record.periodKey || '').slice(0, 32)
+    };
+  }
+  return out;
+}
+function mergeChallengeClaims(a={}, b={}) {
+  const out = { ...a };
+  for (const [id, record] of Object.entries(b || {})) {
+    if (!out[id] || Number(record?.completedAt || 0) >= Number(out[id]?.completedAt || 0)) out[id] = record;
+  }
+  return out;
+}
+
 function compactProfile(p={}){
   return {
     coins:num(p.coins), highScore:num(p.highScore), gamesPlayed:num(p.gamesPlayed), gamesWon:num(p.gamesWon),
@@ -301,7 +322,7 @@ function compactProfile(p={}){
     kofPlayed:num(p.kofPlayed), kofWins:num(p.kofWins), kofLosses:num(p.kofLosses), kofBestStreak:num(p.kofBestStreak), kofCurrentStreak:num(p.kofCurrentStreak), kofRating:Math.max(1000,Number(p.kofRating)||1000),
     arcadePlayed:Math.max(num(p.arcadePlayed),num(p.kofPlayed)), arcadeWins:Math.max(num(p.arcadeWins),num(p.kofWins)), arcadeLosses:Math.max(num(p.arcadeLosses),num(p.kofLosses)), arcadeBestStreak:Math.max(num(p.arcadeBestStreak),num(p.kofBestStreak)), arcadeCurrentStreak:num(p.arcadeCurrentStreak), arcadeRating:arcadeRating(Math.max(num(p.arcadeWins),num(p.kofWins)),Math.max(num(p.arcadeLosses),num(p.kofLosses))), arcadeGames:normalizeArcadeGames(p.arcadeGames), arcadeCompetitive:normalizeArcadeCompetitive(p.arcadeCompetitive), arcadeRewards:normalizeArcadeRewards(p.arcadeRewards),
     geoPlayed:num(p.geoPlayed), geoWins:num(p.geoWins), geoBestScore:num(p.geoBestScore), nickname:String(p.nickname||''), bio:String(p.bio||''), favoriteGame:String(p.favoriteGame||''), avatar:p.avatar&&typeof p.avatar==='object'?p.avatar:{}, avatarOwned:Array.isArray(p.avatarOwned)?p.avatarOwned.slice(0,1000):[], avatarSpent:num(p.avatarSpent),
-    rankedStats:normalizeRankedStats(p.rankedStats), ggGlobalXP:num(p.ggGlobalXP), gameGuessPlayed:num(p.gameGuessPlayed), gameGuessWins:num(p.gameGuessWins), ggDailyBest:num(p.ggDailyBest), termoX1Wins:num(p.termoX1Wins), termoX1BestGuesses:num(p.termoX1BestGuesses)
+    rankedStats:normalizeRankedStats(p.rankedStats), completedChallenges:compactChallengeClaims(p.completedChallenges), weeklyComboSum:num(p.weeklyComboSum), ggGlobalXP:num(p.ggGlobalXP), gameGuessPlayed:num(p.gameGuessPlayed), gameGuessWins:num(p.gameGuessWins), ggDailyBest:num(p.ggDailyBest), termoX1Wins:num(p.termoX1Wins), termoX1BestGuesses:num(p.termoX1BestGuesses)
   };
 }
 
@@ -322,7 +343,7 @@ function mergeProfiles(local={},remote={}){
     kofPlayed:Math.max(l.kofPlayed,r.kofPlayed),kofWins:Math.max(l.kofWins,r.kofWins),kofLosses:Math.max(l.kofLosses,r.kofLosses),kofBestStreak:Math.max(l.kofBestStreak,r.kofBestStreak),kofCurrentStreak:Math.max(l.kofCurrentStreak,r.kofCurrentStreak),kofRating:Math.max(l.kofRating,r.kofRating,1000),
     arcadePlayed:Math.max(l.arcadePlayed,r.arcadePlayed,l.kofPlayed,r.kofPlayed),arcadeWins:Math.max(l.arcadeWins,r.arcadeWins,l.kofWins,r.kofWins),arcadeLosses:Math.max(l.arcadeLosses,r.arcadeLosses,l.kofLosses,r.kofLosses),arcadeBestStreak:Math.max(l.arcadeBestStreak,r.arcadeBestStreak,l.kofBestStreak,r.kofBestStreak),arcadeCurrentStreak:Math.max(l.arcadeCurrentStreak,r.arcadeCurrentStreak),arcadeRating:arcadeRating(Math.max(l.arcadeWins,r.arcadeWins,l.kofWins,r.kofWins),Math.max(l.arcadeLosses,r.arcadeLosses,l.kofLosses,r.kofLosses)),arcadeGames:mergeArcadeGames(l.arcadeGames,r.arcadeGames),arcadeCompetitive:mergeArcadeCompetitive(l.arcadeCompetitive,r.arcadeCompetitive),arcadeRewards:mergeArcadeRewards(l.arcadeRewards,r.arcadeRewards),
     geoPlayed:Math.max(l.geoPlayed,r.geoPlayed),geoWins:Math.max(l.geoWins,r.geoWins),geoBestScore:Math.max(l.geoBestScore,r.geoBestScore),nickname:l.nickname||r.nickname,bio:l.bio||r.bio,favoriteGame:l.favoriteGame||r.favoriteGame,avatar:Object.keys(l.avatar||{}).length?l.avatar:r.avatar,avatarOwned:[...new Set([...(l.avatarOwned||[]),...(r.avatarOwned||[])])],avatarSpent:Math.max(l.avatarSpent,r.avatarSpent),
-    rankedStats:mergeRankedStats(l.rankedStats,r.rankedStats), ggGlobalXP:Math.max(l.ggGlobalXP,r.ggGlobalXP), gameGuessPlayed:Math.max(l.gameGuessPlayed,r.gameGuessPlayed), gameGuessWins:Math.max(l.gameGuessWins,r.gameGuessWins), ggDailyBest:Math.max(l.ggDailyBest,r.ggDailyBest), termoX1Wins:Math.max(l.termoX1Wins,r.termoX1Wins), termoX1BestGuesses:([l.termoX1BestGuesses,r.termoX1BestGuesses].filter(n=>n>0).sort((a,b)=>a-b)[0]||0)
+    rankedStats:mergeRankedStats(l.rankedStats,r.rankedStats), completedChallenges:mergeChallengeClaims(l.completedChallenges,r.completedChallenges), weeklyComboSum:Math.max(l.weeklyComboSum,r.weeklyComboSum), ggGlobalXP:Math.max(l.ggGlobalXP,r.ggGlobalXP), gameGuessPlayed:Math.max(l.gameGuessPlayed,r.gameGuessPlayed), gameGuessWins:Math.max(l.gameGuessWins,r.gameGuessWins), ggDailyBest:Math.max(l.ggDailyBest,r.ggDailyBest), termoX1Wins:Math.max(l.termoX1Wins,r.termoX1Wins), termoX1BestGuesses:([l.termoX1BestGuesses,r.termoX1BestGuesses].filter(n=>n>0).sort((a,b)=>a-b)[0]||0)
   };
 }
 
@@ -1826,8 +1847,9 @@ async function setTableRoomSecret(code,secret){if(!currentUser||!db)throw new Er
 async function setTableRoomPrivate(code,playerUid,privateState){if(!currentUser||!db)throw new Error('Entre na sua conta.');code=String(code||'').toUpperCase();const room=(await get(ref(db,`tableRooms/${code}`))).val();if(!room||room.hostUid!==currentUser.uid||!room.players?.[playerUid])throw new Error('Somente o anfitrião pode distribuir dados privados aos jogadores.');await set(ref(db,`tableRoomPrivate/${code}/${playerUid}`),privateState);return true;}
 async function getTableRoomPrivate(code){if(!currentUser||!db)return null;return (await get(ref(db,`tableRoomPrivate/${String(code||'').toUpperCase()}/${currentUser.uid}`))).val();}
 function watchTableRoomPrivate(code,cb){if(!currentUser||!db)return()=>{};return onValue(ref(db,`tableRoomPrivate/${String(code||'').toUpperCase()}/${currentUser.uid}`),s=>cb(s.val()),e=>cb(null,e));}
-async function submitTableRoomInput(code,input={}){if(!currentUser||!db)throw new Error('Faça login para enviar suas respostas.');code=String(code||'').toUpperCase();const submittedAt=serverNow();const room=(await get(ref(db,`tableRooms/${code}`))).val();if(!room?.players?.[currentUser.uid]||room.status!=='playing')throw new Error('Você não participa desta rodada.');if(room.game==='stop'&&room.state?.deadlineAt&&submittedAt>=Number(room.state.deadlineAt))throw new Error('O tempo da rodada acabou. Aguarde a apuração.');let safe=JSON.parse(JSON.stringify(input||{}));if(JSON.stringify(safe).length>6000)throw new Error('As respostas ultrapassam o limite permitido.');await set(ref(db,`tableRoomInputs/${code}/${currentUser.uid}`),{uid:currentUser.uid,round:Number(room.state?.round||0),data:safe,at:submittedAt});return true;}
+async function submitTableRoomInput(code,input={}){if(!currentUser||!db)throw new Error('Faça login para enviar suas respostas.');code=String(code||'').toUpperCase();const submittedAt=serverNow();const room=(await get(ref(db,`tableRooms/${code}`))).val();if(!room?.players?.[currentUser.uid]||room.status!=='playing')throw new Error('Você não participa desta rodada.');if(room.game==='stop'&&room.state?.deadlineAt&&submittedAt>Number(room.state.deadlineAt)+2200)throw new Error('O tempo da rodada acabou. Aguarde a apuração.');let safe=JSON.parse(JSON.stringify(input||{}));if(JSON.stringify(safe).length>6000)throw new Error('As respostas ultrapassam o limite permitido.');await set(ref(db,`tableRoomInputs/${code}/${currentUser.uid}`),{uid:currentUser.uid,round:Number(room.state?.round||0),data:safe,at:submittedAt});return true;}
 async function getTableRoomInputs(code){if(!currentUser||!db)return {};return (await get(ref(db,`tableRoomInputs/${String(code||'').toUpperCase()}`))).val()||{};}
+async function finalizeStopTableRoom(code,state){if(!currentUser||!db)throw new Error('Faça login para concluir a rodada.');code=String(code||'').toUpperCase();const rr=ref(db,`tableRooms/${code}`),room=(await get(rr)).val();if(!room?.players?.[currentUser.uid])throw new Error('Você não participa desta mesa.');if(room.game!=='stop')throw new Error('Esta mesa não é uma partida de Stop.');if(room.status==='finished'||room.state?.phase==='finished')return true;if(room.status!=='playing'||room.state?.phase!=='playing')throw new Error('A rodada não está mais ativa.');const deadline=Number(room.state?.deadlineAt||0);if(!deadline||serverNow()<deadline+2200)throw new Error('Aguarde o fim do prazo de envio.');if(state?.phase!=='finished'||!state?.results)throw new Error('O resultado da rodada ainda não foi calculado.');await update(rr,{state,status:'finished'});return true;}
 function watchTableRoomInputs(code,cb){if(!currentUser||!db)return()=>{};return onValue(ref(db,`tableRoomInputs/${String(code||'').toUpperCase()}`),s=>cb(s.val()||{}),e=>cb({},e));}
 async function submitTableRoomAction(code,type,payload={}){
   if(!currentUser||!db)throw new Error('Faça login para jogar.');code=String(code||'').toUpperCase();const room=(await get(ref(db,`tableRooms/${code}`))).val();
@@ -1946,7 +1968,7 @@ window.GameGuessFirebase={
   arcadeReplayCloudVersion:ARCADE_REPLAY_CLOUD_VERSION, replayCloudReady:()=>Boolean(storage), uploadArcadeReplay, listArcadeCloudReplays, getArcadeCloudReplay, resolveArcadeReplayAssets, setArcadeReplayVisibility, deleteArcadeCloudReplay,
   partyRoomProtocolVersion:PARTY_ROOM_PROTOCOL_VERSION, createPartyRoom, joinPartyRoom, watchPartyRoom, setPartyRoomRound, submitPartyRoomGuess, submitPartyRoomDrawing, finishPartyRoomRound, updatePartyRoomPlayer, leavePartyRoom, getPartyRoom,
   cardRoomProtocolVersion:CARD_ROOM_PROTOCOL_VERSION, createCardRoom, joinCardRoom, watchCardRoom, getCardRoom, updateCardRoomState, getCardRoomSecret, setCardRoomSecret, getCardRoomPrivate, watchCardRoomPrivate, setCardRoomPrivate, submitCardRoomAction, leaveCardRoom,
-  tableRoomProtocolVersion:TABLE_ROOM_PROTOCOL_VERSION, createTableRoom, joinTableRoom, watchTableRoom, getTableRoom, updateTableRoom, getTableRoomSecret, setTableRoomSecret, setTableRoomPrivate, getTableRoomPrivate, watchTableRoomPrivate, submitTableRoomAction, submitTableRoomInput, getTableRoomInputs, watchTableRoomInputs, leaveTableRoom, sendTableRoomChat, watchTableRoomChat, joinTableRoomSpectator, leaveTableRoomSpectator, watchTableRoomSpectators, watchPublicTableRooms, recordTableHistory, watchTableHistory,
+  tableRoomProtocolVersion:TABLE_ROOM_PROTOCOL_VERSION, createTableRoom, joinTableRoom, watchTableRoom, getTableRoom, updateTableRoom, getTableRoomSecret, setTableRoomSecret, setTableRoomPrivate, getTableRoomPrivate, watchTableRoomPrivate, submitTableRoomAction, submitTableRoomInput, getTableRoomInputs, finalizeStopTableRoom, watchTableRoomInputs, leaveTableRoom, sendTableRoomChat, watchTableRoomChat, joinTableRoomSpectator, leaveTableRoomSpectator, watchTableRoomSpectators, watchPublicTableRooms, recordTableHistory, watchTableHistory,
   geoProtocolVersion:GEO_PROTOCOL_VERSION, createGeoRoom, joinGeoRoom, watchGeoRoom, startGeoRoom, mutateGeoRoom, ensureGeoHost, leaveGeoRoom, attachGeoPresence, detachGeoPresence, cleanupExpiredGeoRoom, getGeoRoom:async code=>configured?(await get(ref(db,'geoRooms/'+String(code||'').toUpperCase()))).val():null,
   syncPublicProfile, searchPlayers, sendFriendRequest, respondFriendRequest, removeFriend, getSocialData, sendGameInvite, dismissGameInvite, watchSocialInbox, createArcadeFriendChallenge, acceptArcadeFriendChallenge, declineArcadeFriendChallenge, getArcadeChallengeInbox, listenToRanking
 };

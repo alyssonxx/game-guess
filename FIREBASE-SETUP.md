@@ -118,3 +118,17 @@ git push origin main
 ```
 
 Depois que a Vercel estiver `Ready`, faça `Ctrl + Shift + R` uma vez no PC.
+
+
+## 12. Encerramento automático do Stop (V27)
+
+A apuração do Stop agora pode ser executada por qualquer participante ainda conectado à mesa depois do prazo. Isso evita que a rodada fique presa quando a aba do anfitrião não estiver ativa.
+
+**Publique também as regras atualizadas do Realtime Database.** A publicação do site pela Vercel não atualiza as regras do Firebase.
+
+1. Abra Firebase Console → Realtime Database → Rules.
+2. No repositório, abra `database.rules.json` na mesma versão do código que será publicada.
+3. Substitua as regras no Console pelo arquivo completo e clique em **Publish**.
+4. Só depois teste uma nova mesa de Stop com ao menos um participante conectado após o cronômetro zerar.
+
+As regras permitem a leitura coletiva das respostas somente depois do prazo e autorizam a mudança de uma rodada Stop para `finished` somente após o deadline do servidor e a tolerância de 2,2 segundos. A gravação do resultado é feita por um dos participantes ativos.

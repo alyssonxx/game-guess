@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('fs');const assert=require('assert');
+const html=fs.readFileSync('index.html','utf8');
+const css=fs.readFileSync('experience-v33.css','utf8');
+const js=fs.readFileSync('experience-v33.js','utf8');
+assert(html.includes('experience-v33.css?v=33.0.0'),'V33 stylesheet must load');
+assert(html.includes('experience-v33.js?v=33.0.0'),'V33 navigation must load');
+assert(!html.includes('experience-v32.css?v=32.0.0'),'Previous approximation stylesheet must not load');
+assert(!html.includes('experience-v32.js?v=32.0.0'),'Previous approximation navigation must not load');
+for(const color of ['#0B0B14','#0F0F1F','#13132A','#2C2C54','#F1EFFF','#A9A7CC','#22E4FF','#FF2E93','#8B5CFF','#FFD23F','#7CFF6B']) assert(css.includes(color),'Missing reference palette '+color);
+for(const font of ['Chakra Petch','Inter','Press Start 2P']) assert(css.includes(font),'Missing reference font '+font);
+assert(js.includes('Início')&&js.includes('Jogar')&&js.includes('Arcade')&&js.includes('Arena')&&js.includes('Ranking'),'Reference navigation is incomplete');
+assert(js.includes('v33HeroPreview')&&js.includes('v33ArenaCode'),'Reference home composition is incomplete');
+console.log('Game Guess V33 reference styling and navigation checks passed.');

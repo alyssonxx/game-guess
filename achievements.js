@@ -42,7 +42,12 @@
 
     // Rare Conditions
     comeback: { id: 'comeback', icon: '🔄', title: 'Volta Triunfal', desc: 'Ganhe após estar perdendo por 3+ acertos', category: 'rare', threshold: 1, type: 'comeback' },
-    allModes: { id: 'allModes', icon: '🎮', title: 'Polivalente', desc: 'Ganhe em todos os 6 modos de jogo', category: 'rare', threshold: 6, type: 'allModes' }
+    allModes: { id: 'allModes', icon: '🎮', title: 'Polivalente', desc: 'Ganhe em todos os 6 modos de jogo', category: 'rare', threshold: 6, type: 'allModes' },
+
+    // Game Guess V26 — conquistas dos novos minijogos
+    gg_who_perfect: { id: 'gg_who_perfect', icon: '🕵️', title: 'Mente Detetive', desc: 'Acerte todas as rodadas de Quem sou eu?', category: 'modes', threshold: 1, type: 'manual' },
+    gg_connection_perfect: { id: 'gg_connection_perfect', icon: '🧩', title: 'Mestre das Conexões', desc: 'Acerte todas as rodadas de Conexão', category: 'modes', threshold: 1, type: 'manual' },
+    gg_connection_streak: { id: 'gg_connection_streak', icon: '🔗', title: 'Elo Inquebrável', desc: 'Acerte cinco conexões seguidas', category: 'modes', threshold: 5, type: 'manual' }
   };
 
   const CATEGORIES = {
