@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#090914">
+  <link rel="stylesheet" href="/academy-v3.css?v=3.0.0">
   <meta name="description" content="Seu próximo desafio começa aqui. Descubra jogos, jogue com amigos e dispute torneios no Game Guess.">
   <title>Game Guess — Seu próximo desafio</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
@@ -156,6 +157,7 @@
         <button class="mini-pill arcade-meta-pill" id="arcadeRpTop" title="RP do Arcade Ranked">🏆 <small>RP</small> <b>0</b></button>
         <button class="mini-pill online-pill" id="duelButton" title="Duelo 1x1">⚔️ <b>1x1</b></button>
         <button class="mini-pill" id="rankingButton" title="Ranking global">🌍 <b>Ranking</b></button>
+        <button class="mini-pill" id="academyNavButton" title="Preparação para concursos">📚 <b>Academia</b></button>
         <button class="mini-pill account-pill" id="accountButton" title="Conta"><span>👤</span> <b id="accountLabel">Entrar</b></button>
         <button class="icon-btn" id="achievementsButton" title="Conquistas">🏅</button>
         <button class="icon-btn" id="soundButton" title="Som">🔊</button>
@@ -1057,6 +1059,7 @@
   <script src="/scoring.js?v=20.0.0" defer></script>
   <script src="/offline-games.js?v=36.0.0" defer></script>
   <script src="/app.js?v=36.0.0" defer></script>
+  <script src="/academy-v3.js?v=3.0.0" defer></script>
   <script src="/multiverse.js?v=17.0.0" defer></script>
   <script src="/termo-core.js?v=36.0.0" defer></script>
   <script src="/termo.js?v=36.0.0" defer></script>
@@ -1084,6 +1087,7 @@
   <script src="/classic-games.js?v=36.0.0" defer></script>
   <script src="/table-games.js?v=36.0.0" defer></script>
 
+  <script data-academy-v3-screen>(function(){const s=document.createElement("section");s.className="screen";s.id="academyScreen";s.setAttribute("aria-label","Academia Game Guess");document.querySelector("main")?.appendChild(s);document.addEventListener("DOMContentLoaded",()=>document.getElementById("academyNavButton")?.addEventListener("click",()=>window.GameGuessAcademyV3?.open?.()));})();</script>
   <script data-portrait-fix-v19>
     (function(){
       const TARGETS=['#resultImage','#universeResultImage','#duelQuestionImage','.result-body img','.duel-image-shell img','.assist-result img'];
