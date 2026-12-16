@@ -103,9 +103,9 @@
     list.innerHTML=`<section class="gg-rank-empty" role="status"><div class="gg-rank-empty-icon">🏆</div><p class="eyebrow">RANKING GLOBAL</p><h3>${escapeHtml(title)}</h3><p>${escapeHtml(description)}</p><div class="gg-rank-empty-actions"><button type="button" class="primary-btn" data-ranking-play>JOGAR AGORA</button><button type="button" class="secondary-btn" data-ranking-login>ENTRAR / SALVAR PROGRESSO</button></div></section>`;
   }
 
-  function renderPodium(rows) {
+  function renderPodium(rows, sortBy='rating') {
     if (rows.length === 0) return;
-    const top3 = rows.slice(0, 3);
+    const top3 = [...rows].sort((a,b)=>Number(b[sortBy]||0)-Number(a[sortBy]||0)).slice(0, 3);
     const medals = ['🥇', '🥈', '🥉'];
 
     let html = '';
@@ -149,56 +149,38 @@
 
   function renderFilters() {
     $('rankingFilters').innerHTML = `
-      <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <button class="ranking-filter-btn active" data-rank-mode="rating" style="border:1px solid rgba(66,232,255,.3);background:rgba(66,232,255,.1);color:var(--cyan);border-radius:8px;padding:8px 14px;cursor:pointer;font:700 .8rem 'Orbitron';transition:var(--transition-normal)">🌍 Geral</button>
-        <button class="ranking-filter-btn" data-rank-mode="bestScore" style="border:1px solid rgba(255,255,255,.1);background:transparent;color:#aeb7d2;border-radius:8px;padding:8px 14px;cursor:pointer;font:700 .8rem 'Orbitron';transition:var(--transition-normal)">⭐ Melhor Score</button>
-        <button class="ranking-filter-btn" data-rank-mode="bestStreak" style="border:1px solid rgba(255,255,255,.1);background:transparent;color:#aeb7d2;border-radius:8px;padding:8px 14px;cursor:pointer;font:700 .8rem 'Orbitron';transition:var(--transition-normal)">🔥 Sequência</button>
+      <div class="ggv37-rank-filters">
+        <button class="ranking-filter-btn active" data-rank-mode="rating">🌍 Geral</button>
+        <button class="ranking-filter-btn" data-rank-mode="bestScore">⭐ Melhor score</button>
+        <button class="ranking-filter-btn" data-rank-mode="bestStreak">🔥 Sequência</button>
+        <button class="ranking-filter-btn" data-rank-mode="wins">🎮 Game Guess</button>
+        <button class="ranking-filter-btn" data-rank-mode="termWins">🟩 Termo</button>
+        <button class="ranking-filter-btn" data-rank-mode="duelWins">⚔️ Arena</button>
+        <button class="ranking-filter-btn" data-rank-mode="kofWins">🥊 KOF</button>
+        <button class="ranking-filter-btn" data-rank-mode="geoWins">🌎 GeoGuess</button>
       </div>
     `;
-    $('rankingFilters').addEventListener('click', e => {
+    if(!$('rankingFilters').dataset.bound){$('rankingFilters').addEventListener('click', e => {
       const btn = e.target.closest('.ranking-filter-btn');
       if (!btn) return;
-      $('rankingFilters').querySelectorAll('.ranking-filter-btn').forEach(b => {
-        b.classList.toggle('active', b === btn);
-        b.style.borderColor = b === btn ? 'rgba(66,232,255,.3)' : 'rgba(255,255,255,.1)';
-        b.style.background = b === btn ? 'rgba(66,232,255,.1)' : 'transparent';
-        b.style.color = b === btn ? 'var(--cyan)' : '#aeb7d2';
-      });
+      $('rankingFilters').querySelectorAll('.ranking-filter-btn').forEach(b => b.classList.toggle('active', b === btn));
       loadRankingV20(btn.dataset.rankMode);
-    });
+    });$('rankingFilters').dataset.bound='1';}
   }
 
   function renderLeaderboard(rows, sortBy = 'rating') {
-    if (rows.length === 0) {
-      $('rankingList').innerHTML = '<div style="padding:40px;text-align:center;color:#7f89a8">Nenhum jogador no ranking ainda.</div>';
-      return;
+    if (!rows.length) {$('rankingList').innerHTML='<div style="padding:40px;text-align:center;color:#7f89a8">Nenhum jogador no ranking ainda.</div>';return;}
+    const sorted=[...rows].sort((a,b)=>Number(b[sortBy]||0)-Number(a[sortBy]||0));
+    let html='';
+    for(let i=0;i<sorted.length;i++){
+      const p=sorted[i],me=FB()?.getUser?.(),isMe=!!(me&&p.uid===me.uid),medal=i<3?['🥇','🥈','🥉'][i]:'#'+(i+1);
+      const played={wins:p.played,termWins:p.termPlayed,duelWins:p.duelPlayed,kofWins:p.kofPlayed,geoWins:p.geoPlayed}[sortBy];
+      const detail=played===undefined?formatNumber(p.totalPlayed)+' partidas • '+(p.accuracy||0)+'% aproveitamento':formatNumber(played)+' partidas nesta modalidade';
+      const label=sortBy==='rating'?'RP':sortBy==='bestScore'?'pontos':sortBy==='bestStreak'?'recorde':'vitórias';
+      html+='<div class="leaderboard-row'+(isMe?' me':'')+'"><div class="leaderboard-medal">'+medal+'</div><div class="leaderboard-player"><span>'+escapeHtml(p.displayName)+'</span><small>'+detail+'</small></div><div class="leaderboard-rating">'+formatNumber(p[sortBy]||0)+' <small>'+label+'</small></div><div class="leaderboard-stats">'+(p.duelWins||0)+'A / '+(p.kofWins||0)+'K</div></div>';
     }
-
-    const sorted = [...rows].sort((a, b) => Number(b[sortBy] || 0) - Number(a[sortBy] || 0));
-    let html = '';
-
-    for (let i = 0; i < sorted.length; i++) {
-      const p = sorted[i];
-      const me = FB()?.getUser?.();
-      const isMe = me && p.uid === me.uid;
-      const medal = i < 3 ? ['🥇', '🥈', '🥉'][i] : `#${i + 1}`;
-
-      html += `
-        <div class="leaderboard-row${isMe ? ' me' : ''}">
-          <div class="leaderboard-medal">${medal}</div>
-          <div class="leaderboard-player">
-            <span>${escapeHtml(p.displayName)}</span>
-            <small>${formatNumber(p.totalPlayed)} partidas • ${p.accuracy}% aproveitamento</small>
-          </div>
-          <div class="leaderboard-rating">${formatNumber(p[sortBy] || 0)}</div>
-          <div class="leaderboard-stats">${p.duelWins || 0}V / ${p.kofWins || 0}K</div>
-        </div>
-      `;
-    }
-
-    $('rankingList').innerHTML = html;
+    $('rankingList').innerHTML=html;
   }
-
   function renderMyStats(profile) {
     if (!profile) {
       $('myRankDisplay').innerHTML = '<p style="color:#7f89a8">Faça login para ver seu ranking</p>';
@@ -220,7 +202,6 @@
 
     const modes = [
       { icon: '🎮', label: 'Game Guess', wins: p.gamesWon, played: p.gamesPlayed },
-      { icon: '📚', label: 'Quiz', wins: 0, played: 0 },
       { icon: '∞', label: 'Termo', wins: p.termWins, played: p.termPlayed },
       { icon: '⚔️', label: 'Arena', wins: p.duelWins, played: p.duelPlayed },
       { icon: '🥊', label: 'KOF', wins: p.kofWins, played: p.kofPlayed },
@@ -260,12 +241,12 @@
       }
       renderSeasonInfo();
       renderFilters();
-      renderPodium(rows);
+      renderPodium(rows,sortBy);
       renderLeaderboard(rows, sortBy);
       renderMyStats(CORE()?.getProfile?.());
       window.GameGuessSeasons?.renderSeasonCountdown?.('seasonCountdownSection');
       $('seasonCountdownSection').style.display = 'block';
-      $('rankingModeLabel').textContent = sortBy === 'bestScore' ? 'Melhor Score' : sortBy === 'bestStreak' ? 'Sequência' : 'Geral';
+      $('rankingModeLabel').textContent = ({rating:'Geral',bestScore:'Melhor score',bestStreak:'Sequência',wins:'Game Guess',termWins:'Termo',duelWins:'Arena',kofWins:'KOF',geoWins:'GeoGuess'})[sortBy]||'Geral';
     });
   }
 

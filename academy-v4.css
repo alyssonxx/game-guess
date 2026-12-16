@@ -1,0 +1,23 @@
+/* Game Guess Academy V4 */
+.gga4-toolbar{display:grid;grid-template-columns:minmax(0,2fr) minmax(180px,1fr);gap:12px;margin:14px 0}
+.gga4-toolbar label,.gga3-full{display:grid;gap:7px;color:rgba(229,237,255,.8);font-size:.84rem}
+.gga4-toolbar input,.gga4-toolbar select,.gga3-full input,.gga3-full select{width:100%;min-width:0;padding:11px 13px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0b1328;color:#f4f7ff;outline:none}
+.gga4-question-list,.gga4-history{display:grid;gap:10px;margin:14px 0}
+.gga4-question,.gga4-history-item{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,.38fr);gap:14px;align-items:start;padding:15px;border-radius:16px;border:1px solid rgba(255,255,255,.09);background:linear-gradient(145deg,rgba(14,23,45,.94),rgba(8,14,29,.94))}
+.gga4-question h3,.gga4-history-item h3{margin:8px 0 5px;font-size:.98rem;color:#f4f7ff;line-height:1.45}
+.gga4-question p,.gga4-history-item p{margin:5px 0;color:#aebbd5;font-size:.84rem;line-height:1.45}
+.gga4-question small,.gga4-history-item small{color:#8090b0;font-size:.75rem}
+.gga4-question details{padding:10px;border-radius:11px;background:rgba(255,255,255,.035);color:#c9d5eb;font-size:.82rem}
+.gga4-question summary{cursor:pointer;color:#8cecff;font-weight:800;margin-bottom:7px}
+.gga4-question details p{color:#c2cce0}
+.gga4-empty{padding:28px 18px;border:1px dashed rgba(255,255,255,.16);border-radius:16px;text-align:center;color:#9eacc7;background:rgba(255,255,255,.025)}
+.gga4-actions{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0}
+.gga4-actions button,.gga4-history-item button{border:1px solid rgba(255,255,255,.13);border-radius:11px;padding:10px 13px;background:rgba(255,255,255,.05);color:#e8f4ff;font-weight:800;cursor:pointer}
+.gga4-actions button:disabled,.gga4-history-item button:disabled{opacity:.4;cursor:not-allowed}
+.gga4-history-item{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.gga4-history-item button{white-space:nowrap}
+.ggv37-rank-filters{display:flex;flex-wrap:wrap;gap:8px}
+.ggv37-rank-filters .ranking-filter-btn{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.025);color:#b5c3dc;border-radius:10px;padding:9px 12px;cursor:pointer;font:700 .76rem 'Orbitron';transition:background .2s,border-color .2s,color .2s}
+.ggv37-rank-filters .ranking-filter-btn.active{border-color:rgba(66,232,255,.4);background:rgba(66,232,255,.12);color:#a8f4ff}
+.leaderboard-rating small{display:block;color:#7f91b1;font:600 .58rem 'Inter';text-transform:uppercase;letter-spacing:.05em}
+@media(max-width:680px){.gga4-toolbar{grid-template-columns:1fr}.gga4-question,.gga4-history-item{grid-template-columns:1fr}.gga4-history-item button{width:100%}.gga4-actions button{flex:1 1 100%}}

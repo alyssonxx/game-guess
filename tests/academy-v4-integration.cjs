@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('fs'),assert=require('assert');
+const a=fs.readFileSync('academy-v3.js','utf8'),i=fs.readFileSync('index.html','utf8'),r=fs.readFileSync('ranking.js','utf8');
+assert(a.includes("$('g3CatalogPrev').disabled")&&a.includes("$('g3CatalogNext').disabled"),'catalog pagination ids');
+assert(a.includes("['errors','Caderno de erros']")&&a.includes("['history','Histórico']"),'new Academy tabs');
+assert(a.includes('function startReview')&&a.includes('updateMistakeBook'),'error revision');
+assert(a.includes('exportBackup')&&a.includes('restoreBackup'),'backup and restore');
+assert(a.includes('chooseQuestions?.(pool,recent,count)'),'fresh questions');
+assert(i.indexOf('/academy-v4-core.js')<i.indexOf('/academy-v3.js'),'core script order');
+assert(i.includes('/academy-v4.css')&&r.includes('data-rank-mode="termWins"')&&r.includes('data-rank-mode="kofWins"'),'new UI assets and per-game rankings');
+console.log('Academia V4 integration checks passed');

@@ -1,0 +1,15 @@
+'use strict';
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const context={window:{},Math,Date,Map,Set,Object,Array,Number,String};context.globalThis=context;
+vm.runInNewContext(fs.readFileSync('academy-v4-core.js','utf8'),context);
+const core=context.window.GameGuessAcademyCore;assert(core,'core exported');
+const pool=[{id:'a',answer:0,subject:'Português'},{id:'b',answer:1,subject:'Matemática'},{id:'c',answer:0,subject:'Português'}];
+const picked=core.chooseQuestions(pool,['a','b'],2,()=>0.25);
+assert.strictEqual(picked.length,2);assert.strictEqual(new Set(picked.map(x=>x.id)).size,2);assert(picked.some(x=>x.id==='c'),'fresh question is preferred');
+const report=core.buildAttempt(pool.slice(0,2),{a:0,b:0},1000);
+assert.strictEqual(report.correct,1);assert.deepStrictEqual(Array.from(report.errors),['b']);assert.strictEqual(report.breakdown['Português'].correct,1);
+let book=core.updateMistakeBook([],report.review,1000,false);assert.strictEqual(book.length,1);assert.strictEqual(book[0].question.id,'b');
+book=core.updateMistakeBook(book,[{id:'b',question:pool[1],selected:1,correct:true}],2000,true);assert.strictEqual(book.length,1);assert.strictEqual(book[0].streak,1);
+book=core.updateMistakeBook(book,[{id:'b',question:pool[1],selected:1,correct:true}],3000,true);assert.strictEqual(book.length,0,'two successful reviews clear an error');
+book=core.updateMistakeBook(book,[{id:'c',question:pool[2],selected:null,correct:false}],4000,false);assert.strictEqual(book[0].question.id,'c','blank answers are added to the mistake book');
+console.log('Academia V4 core tests passed');
