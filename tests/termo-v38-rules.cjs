@@ -21,7 +21,7 @@ let outOfOrder = core.placeLetter(['','','','',''], 3, 'A');
 assert.deepEqual(Array.from(outOfOrder.cells), ['','','','A','']);
 assert.equal(outOfOrder.cursor, 0, 'após digitação fora de ordem, próxima casa vazia deve ser selecionada');
 assert.deepEqual(Array.from(core.evaluate('termo','termo')), ['correct','correct','correct','correct','correct'], 'palavra idêntica deve marcar todas as letras como corretas');
-assert.deepEqual(Array.from(core.evaluate('arara','carro')), ['absent','present','absent','correct','correct']);
+assert.deepEqual(Array.from(core.evaluate('arara','carro')), ['present','present','absent','correct','absent']);
 assert.ok(core.isValid('TERMO'));
 const app = fs.readFileSync('termo.js','utf8');
 assert.ok(app.includes('TERMO_CORE?.placeLetter?.(state.cells,state.cursor,l)'), 'UI deve usar o helper testado para posicionar letras');

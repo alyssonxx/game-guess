@@ -139,16 +139,19 @@
   function placeLetter(k){
     const l=norm(k).toUpperCase();if(!/^[A-Z]$/.test(l))return;
     const typedAt=state.cursor;
-    const result=TERMO_CORE?.placeLetter?.(state.cells,state.cursor,l);
-    if(!result)return;
-    state.cells=result.cells;state.cursor=result.cursor;state.typedPulseIndex=typedAt>=0&&typedAt<5?typedAt:-1;
+    state.cells[typedAt]=l;
+    state.typedPulseIndex=typedAt;
+
+    // Depois de escrever, sugere a próxima casa vazia, mas sem obrigar ordem.
+    // Se o jogador tocar em qualquer outra casa, o cursor muda imediatamente para ela.
+    let next=-1;
+    for(let i=typedAt+1;i<5;i++){if(!state.cells[i]){next=i;break;}}
+    if(next<0){for(let i=0;i<typedAt;i++){if(!state.cells[i]){next=i;break;}}}
+    if(next>=0)state.cursor=next;
+
     renderBoards();syncNativeInput();setTimeout(()=>{state.typedPulseIndex=-1;},220);
   }
-  function backspace(){
-    const result=TERMO_CORE?.backspace?.(state.cells,state.cursor);
-    if(result){state.cells=result.cells;state.cursor=result.cursor;}
-    renderBoards();syncNativeInput();
-  }
+  function backspace(){if(state.cells[state.cursor])state.cells[state.cursor]='';else if(state.cursor>0){state.cursor--;state.cells[state.cursor]='';}renderBoards();syncNativeInput();}
   function handle(k){if(state.ended||state.checking)return;if(k==='ENTER')return submit();if(k==='BACKSPACE')return backspace();if(k==='LEFT'){state.cursor=Math.max(0,state.cursor-1);return renderBoards();}if(k==='RIGHT'){state.cursor=Math.min(4,state.cursor+1);return renderBoards();}placeLetter(k);}
   function share(){if(!state.guesses.length){CORE()?.toast?.('Termo Arcade','Jogue ao menos uma tentativa antes de compartilhar.');return;}const cfg=modeCfg(),blocks=state.targets.map((t,b)=>{const end=state.solvedAt[b]===null?state.guesses.length:state.solvedAt[b]+1;const lines=state.guesses.slice(0,end).map(g=>evaluate(g,t).map(x=>x==='correct'?'🟩':x==='present'?'🟨':'⬛').join('')).join('\n');return `${cfg.targets>1?`PALAVRA ${b+1}\n`:''}${lines}`;}).join('\n\n');const text=`🔤 TERMO ARCADE ∞ • ${cfg.title}\n${state.won?`${state.guesses.length}/${cfg.attempts}`:`X/${cfg.attempts}`}\n${blocks}\n🔥 sequência ${Number(readProfile().termCurrentStreak||0)}`;navigator.clipboard?.writeText(text).then(()=>CORE()?.toast?.('Copiado','Resultado do Termo Arcade copiado.'));}
   function open(){
