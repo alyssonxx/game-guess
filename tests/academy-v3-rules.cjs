@@ -1,1 +1,14 @@
-'use strict';const fs=require('fs'),a=require('assert');const j=fs.readFileSync('academy-v3.js','utf8'),c=fs.readFileSync('academy-v3.css','utf8'),h=fs.readFileSync('api-handlers/academy.js','utf8'),r=fs.readFileSync('api/[...path].js','utf8'),i=fs.readFileSync('index.html','utf8');a(j.includes('/api/academy')&&j.includes('Radar Concursos'),'open contest source');a(j.includes('function importQ')&&j.includes('sourceUrl')&&j.includes('license'),'traceable import');a(j.includes('function startSim')&&j.includes('function finishSim'),'simulator');a(j.includes('id=\"g3qnext\"')&&j.includes('id=\"g3qprev\"'),'simulator navigation controls exist');a(j.includes(\"#g3qnext\")&&j.includes(\"#g3qprev\"),'simulator navigation handlers match controls');a(j.includes('sim.i++;sim.seconds=60;drawQ()'),'timer resets on next question');a(j.includes('function planView')&&j.includes('breakdown'),'performance plan');a(h.includes('concursos.csv')&&h.includes('CC BY 4.0')&&h.includes('per_page'),'cached paginated open data');a(r.includes('academy')&&i.includes('academy-v3.js')&&i.includes('academyScreen'),'routes and UI wired');a(c.includes('max-width:620px'),'responsive layout');console.log('Academia V3 checks passed');
+'use strict';
+const fs=require('fs'),a=require('assert');
+const j=fs.readFileSync('academy-v3.js','utf8'),c=fs.readFileSync('academy-v3.css','utf8'),h=fs.readFileSync('api-handlers/academy.js','utf8'),r=fs.readFileSync('api/[...path].js','utf8'),i=fs.readFileSync('index.html','utf8');
+a(j.includes('/api/academy')&&j.includes('Radar Concursos'),'open contest source');
+a(j.includes('function importQ')&&j.includes('sourceUrl')&&j.includes('license'),'traceable import');
+a(j.includes('function startSim')&&j.includes('function finishSim'),'simulator');
+a(j.includes('id="g3qnext"')&&j.includes('id="g3qprev"'),'simulator navigation controls exist');
+a(j.includes("#g3qnext")&&j.includes("#g3qprev"),'simulator navigation handlers match controls');
+a(j.includes('sim.i++;sim.seconds=60;drawQ()'),'timer resets on next question');
+a(j.includes('function planView')&&j.includes('breakdown'),'performance plan');
+a(h.includes('concursos.csv')&&h.includes('CC BY 4.0')&&h.includes('per_page'),'cached paginated open data');
+a(r.includes('academy')&&i.includes('academy-v3.js')&&i.includes('academyScreen'),'routes and UI wired');
+a(c.includes('max-width:620px'),'responsive layout');
+console.log('Academia V3 checks passed');
