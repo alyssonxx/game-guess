@@ -1,0 +1,13 @@
+'use strict';
+const fs=require('fs'),assert=require('assert');
+const js=fs.readFileSync('academy-v2.js','utf8'),html=fs.readFileSync('index.html','utf8'),css=fs.readFileSync('academy-v2.css','utf8');
+assert(js.includes('function importFile'),'Importador deve validar arquivos');
+assert(js.includes('sourceUrl')&&js.includes('license'),'Importação exige fonte, URL e licença');
+assert(js.includes('function analyticsView'),'Análise por banca deve existir');
+assert(js.includes('function reviewView'),'Revisão espaçada deve existir');
+assert(js.includes('function finish'),'Correção e desempenho devem existir');
+assert(js.includes('state.attempts'),'Histórico de simulados deve persistir');
+assert(js.includes('Questão autoral — estilo não atribuído'),'Questões próprias não podem ser atribuídas falsamente a bancas');
+assert(html.includes('/academy-v2.js?v=2.0.0'),'Script V2 precisa estar carregado');
+assert(css.includes('.gga-v2-table'),'CSS V2 precisa existir');
+console.log('Academia V2 checks passed');
