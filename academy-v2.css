@@ -1,0 +1,4 @@
+
+.gga-v2-table{width:100%;border-collapse:collapse;margin-top:12px;display:block;overflow-x:auto}.gga-v2-table th,.gga-v2-table td{padding:11px 13px;text-align:left;border-bottom:1px solid #ffffff1c;white-space:nowrap}.gga-v2-table th{color:#42e8ff;font-size:.78rem;text-transform:uppercase}.gga-v2-table td{color:#dbe4fa}.gga-card code{color:#a5f4ff;overflow-wrap:anywhere}.gga-card ol{color:#cbd6ee;line-height:1.8;padding-left:22px}.gga-card small{color:#9fb0d1}.gga-v2-table{font-size:.9rem}
+
+#academyScreen.active{display:block!important;width:100%;min-height:70vh}#academyScreen:not(.active){display:none!important}

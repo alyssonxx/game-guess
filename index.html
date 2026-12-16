@@ -134,6 +134,8 @@
   <link rel="stylesheet" href="/experience-v34.css?v=34.0.0">
   <link rel="stylesheet" href="/redesign-v35.css?v=35.0.0">
   <link rel="stylesheet" href="/experience-v36.css?v=36.0.0">
+  <link rel="stylesheet" href="/academy.css?v=1.0.0">
+  <link rel="stylesheet" href="/academy-v2.css?v=2.0.0">
 </head>
 <body class="redesign">
   <div id="ggGlobalAnnouncer" class="gg-sr-only" aria-live="polite" aria-atomic="true"></div>
@@ -156,6 +158,7 @@
         <button class="mini-pill arcade-meta-pill" id="arcadeRpTop" title="RP do Arcade Ranked">🏆 <small>RP</small> <b>0</b></button>
         <button class="mini-pill online-pill" id="duelButton" title="Duelo 1x1">⚔️ <b>1x1</b></button>
         <button class="mini-pill" id="rankingButton" title="Ranking global">🌍 <b>Ranking</b></button>
+        <button class="mini-pill" id="academyNavButton" title="Preparação para concursos">📚 <b>Academia</b></button>
         <button class="mini-pill account-pill" id="accountButton" title="Conta"><span>👤</span> <b id="accountLabel">Entrar</b></button>
         <button class="icon-btn" id="achievementsButton" title="Conquistas">🏅</button>
         <button class="icon-btn" id="soundButton" title="Som">🔊</button>
@@ -932,6 +935,7 @@
         </aside>
       </div>
     </section>
+    <section class="screen" id="academyScreen" aria-label="Academia Game Guess"></section>
   </main>
 
   <div class="overlay" id="duelResultOverlay" aria-hidden="true">
@@ -1136,5 +1140,7 @@
       });
     })();
   </script>
+  <script src="/academy.js?v=1.0.0" defer></script>
+  <script src="/academy-v2.js?v=2.0.0" defer></script>
 </body>
 </html>
