@@ -19,7 +19,7 @@ assert.deepEqual(Array.from(erased.cells), ['T','E','R','M',''], 'backspace com 
 assert.equal(erased.cursor, 4);
 let outOfOrder = core.placeLetter(['','','','',''], 3, 'A');
 assert.deepEqual(Array.from(outOfOrder.cells), ['','','','A','']);
-assert.equal(outOfOrder.cursor, 0, 'após digitação fora de ordem, próxima casa vazia deve ser selecionada');
+assert.equal(outOfOrder.cursor, 4, 'após digitação fora de ordem, próxima casa vazia deve ser selecionada');
 assert.deepEqual(Array.from(core.evaluate('termo','termo')), ['correct','correct','correct','correct','correct'], 'palavra idêntica deve marcar todas as letras como corretas');
 assert.deepEqual(Array.from(core.evaluate('arara','carro')), ['present','present','absent','correct','absent']);
 assert.ok(core.isValid('TERMO'));

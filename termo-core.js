@@ -9,37 +9,5 @@
     for(let i=0;i<5;i++){if(status[i]==='correct')continue;if(counts[g[i]]>0){status[i]='present';counts[g[i]]--;}}
     return status;
   }
-  function placeLetter(cells, cursor, letter) {
-    const nextCells = Array.from({ length: 5 }, (_, i) => String(cells?.[i] || '').slice(0, 1));
-    const value = String(letter || '').toUpperCase();
-    if (!/^[A-Z]$/.test(value)) return { cells: nextCells, cursor };
-    let at = Number.isInteger(cursor) && cursor >= 0 && cursor < 5 ? cursor : nextCells.findIndex(x => !x);
-    if (at < 0 || at > 4) return { cells: nextCells, cursor: -1 };
-    nextCells[at] = value;
-    let next = -1;
-    for (let i = at + 1; i < 5; i++) if (!nextCells[i]) { next = i; break; }
-    if (next < 0) for (let i = 0; i < at; i++) if (!nextCells[i]) { next = i; break; }
-    return { cells: nextCells, cursor: next };
-  }
-  function backspace(cells, cursor) {
-    const nextCells = Array.from({ length: 5 }, (_, i) => String(cells?.[i] || '').slice(0, 1));
-    let at = Number.isInteger(cursor) ? cursor : 0;
-    if (at < 0 || at > 4) at = 4;
-    if (nextCells[at]) {
-      nextCells[at] = '';
-      return { cells: nextCells, cursor: at };
-    }
-    for (let i = at - 1; i >= 0; i--) {
-      if (nextCells[i]) {
-        nextCells[i] = '';
-        return { cells: nextCells, cursor: i };
-      }
-    }
-    return { cells: nextCells, cursor: Math.max(0, at) };
-  }
-  window.GameGuessTermoCore = {
-    SOLUTIONS, norm, evaluate,
-    isValid(value) { const word=norm(value); return word.length===5 && WORD_SET.has(word); },
-    placeLetter, backspace
-  };
+  window.GameGuessTermoCore = { SOLUTIONS, norm, evaluate, isValid(value) { const word=norm(value); return word.length===5 && WORD_SET.has(word); } };
 })();
