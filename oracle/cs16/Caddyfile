@@ -1,4 +1,0 @@
-{$CS_HOST} {
-    encode gzip
-    reverse_proxy cs16:27016
-}
