@@ -156,6 +156,7 @@
         <button class="mini-pill arcade-meta-pill" id="arcadeRpTop" title="RP do Arcade Ranked">🏆 <small>RP</small> <b>0</b></button>
         <button class="mini-pill online-pill" id="duelButton" title="Duelo 1x1">⚔️ <b>1x1</b></button>
         <button class="mini-pill" id="rankingButton" title="Ranking global">🌍 <b>Ranking</b></button>
+        <button class="mini-pill" id="academyNavButton" title="Preparação para concursos">📚 <b>Academia</b></button>
         <button class="mini-pill account-pill" id="accountButton" title="Conta"><span>👤</span> <b id="accountLabel">Entrar</b></button>
         <button class="icon-btn" id="achievementsButton" title="Conquistas">🏅</button>
         <button class="icon-btn" id="soundButton" title="Som">🔊</button>
@@ -1053,10 +1054,12 @@
   <div class="arcade-vs-overlay" id="arcadeVsOverlay" aria-hidden="true"><div class="vs-card"><div class="vs-title"><small>RANKED MATCH</small><b id="arcadeVsGame">ARCADE</b></div><div class="vs-grid"><div class="vs-player"><div class="vs-avatar" id="arcadeVsP1Avatar"></div><h3 id="arcadeVsP1Name">PLAYER 1</h3><span id="arcadeVsP1Rank">🎮 0 RP</span></div><div class="vs-mark">VS</div><div class="vs-player"><div class="vs-avatar" id="arcadeVsP2Avatar"></div><h3 id="arcadeVsP2Name">PLAYER 2</h3><span id="arcadeVsP2Rank">🎮 0 RP</span></div></div></div></div>
   <div class="arcade-postmatch-overlay" id="arcadePostMatchOverlay" aria-hidden="true"><div class="postmatch-card"><small id="postMatchGame">ARCADE</small><h2 id="postMatchResult">RESULTADO</h2><p id="postMatchTotalRp">0 RP</p><div class="postmatch-stats"><span id="postMatchRp">+0 RP</span><span id="postMatchCoins">🪙 +0 AC</span><span id="postMatchPass">🎫 +0 XP</span><span id="postMatchStreak">🔥 0</span></div><p id="postMatchUnlocked">Continue jogando para desbloquear recompensas.</p><div class="postmatch-actions"><button class="primary" data-postmatch="rematch">REVANCHE</button><button data-postmatch="profile">PERFIL</button><button data-postmatch="rewards">RECOMPENSAS</button><button data-postmatch="close">FECHAR</button></div></div></div>
 
+  <link rel="stylesheet" href="/academy-v3.css?v=3.0.0">
   <script src="/firebase-config.js?v=12.0.0" defer></script>
   <script src="/scoring.js?v=20.0.0" defer></script>
   <script src="/offline-games.js?v=36.0.0" defer></script>
   <script src="/app.js?v=36.0.0" defer></script>
+  <script src="/academy-v3.js?v=3.0.0" defer></script>
   <script src="/multiverse.js?v=17.0.0" defer></script>
   <script src="/termo-core.js?v=36.0.0" defer></script>
   <script src="/termo.js?v=36.0.0" defer></script>
@@ -1084,6 +1087,7 @@
   <script src="/classic-games.js?v=36.0.0" defer></script>
   <script src="/table-games.js?v=36.0.0" defer></script>
 
+  <script data-academy-v3-screen>(function(){const s=document.createElement("section");s.className="screen";s.id="academyScreen";s.setAttribute("aria-label","Academia Game Guess");document.querySelector("main")?.appendChild(s);document.addEventListener("DOMContentLoaded",()=>document.getElementById("academyNavButton")?.addEventListener("click",()=>window.GameGuessAcademyV3?.open?.()));})();</script>
   <script data-portrait-fix-v19>
     (function(){
       const TARGETS=['#resultImage','#universeResultImage','#duelQuestionImage','.result-body img','.duel-image-shell img','.assist-result img'];
