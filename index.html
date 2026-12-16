@@ -1074,7 +1074,7 @@
   <script src="/cosmetics.js?v=20.1.0" defer></script>
   <script src="/tournaments.js?v=20.1.1" defer></script>
   <script src="/social.js?v=20.1.0" defer></script>
-  <script src="/ranking.js?v=37.0.0" defer></script>
+  <!-- Ranking V12 fica centralizado no Firebase; evita dois listeners concorrentes. -->
   <script type="module" src="/firebase.js?v=39.0.1"></script>
   <script src="/duel.js?v=17.0.0" defer></script>
   <script src="/kof-catalog.js?v=19.10.4" defer></script>
@@ -1089,7 +1089,7 @@
   <script src="/classic-games.js?v=36.0.0" defer></script>
   <script src="/table-games.js?v=36.0.0" defer></script>
 
-  <script data-academy-v3-screen>(function(){const s=document.createElement("section");s.className="screen";s.id="academyScreen";s.setAttribute("aria-label","Academia Game Guess");document.querySelector("main")?.appendChild(s);document.addEventListener("DOMContentLoaded",()=>document.getElementById("academyNavButton")?.addEventListener("click",()=>window.GameGuessAcademyV3?.open?.()));})();</script>
+  <script data-academy-v3-screen>(function(){const s=document.createElement("section");s.className="screen";s.id="academyScreen";s.setAttribute("aria-label","Academia Game Guess");document.querySelector("main")?.appendChild(s);})();</script>
   <script data-portrait-fix-v19>
     (function(){
       const TARGETS=['#resultImage','#universeResultImage','#duelQuestionImage','.result-body img','.duel-image-shell img','.assist-result img'];
