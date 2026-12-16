@@ -25,6 +25,7 @@ jobs:
         run: npm test
       - name: Check JavaScript syntax
         run: |
+          node --check academy.js
           node --check app.js
           node --check quiz.js
           node --check quiz-bank.js
