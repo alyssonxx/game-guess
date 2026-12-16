@@ -97,6 +97,12 @@
     return Number(n || 0).toLocaleString('pt-BR');
   }
 
+  function renderEmptyState(title, description){
+    const list=$('rankingList'); if(!list)return;
+    $('rankingPodium') && ($('rankingPodium').innerHTML='');
+    list.innerHTML=`<section class="gg-rank-empty" role="status"><div class="gg-rank-empty-icon">🏆</div><p class="eyebrow">RANKING GLOBAL</p><h3>${escapeHtml(title)}</h3><p>${escapeHtml(description)}</p><div class="gg-rank-empty-actions"><button type="button" class="primary-btn" data-ranking-play>JOGAR AGORA</button><button type="button" class="secondary-btn" data-ranking-login>ENTRAR / SALVAR PROGRESSO</button></div></section>`;
+  }
+
   function renderPodium(rows) {
     if (rows.length === 0) return;
     const top3 = rows.slice(0, 3);
@@ -249,7 +255,7 @@
     const limit = 100;
     FB()?.listenToRanking?.(limit, (rows) => {
       if (!rows || rows.length === 0) {
-        $('rankingList').innerHTML = '<div style="padding:40px;text-align:center;color:#7f89a8">Nenhum jogador no ranking ainda. Comece a jogar!</div>';
+        renderEmptyState('Ainda não há jogadores no ranking.', 'Jogue como convidado para começar a criar seu histórico. Entre na conta depois para sincronizar seu progresso.');
         return;
       }
       renderSeasonInfo();
@@ -266,13 +272,13 @@
   function loadRankingV20(sortBy = 'rating') {
     CORE()?.showScreen?.('rankingScreenV20');
     if (!FB()?.ready?.()) {
-      $('rankingList').innerHTML = '<div style="padding:40px;text-align:center;color:#ff9eac">Configure o Firebase para ativar o ranking global.</div>';
+      renderEmptyState('Ranking temporariamente indisponível.', 'Não foi possível conectar ao serviço de ranking. Você ainda pode jogar normalmente e voltar depois.');
       return;
     }
 
     const user = FB()?.getUser?.();
     if (!user) {
-      $('rankingList').innerHTML = '<div style="padding:40px;text-align:center;color:#7f89a8">Entre na sua conta para ver o ranking.</div>';
+      renderEmptyState('Seu lugar no ranking começa com uma partida.', 'Jogue como convidado. Quando entrar, você poderá manter suas estatísticas, XP e conquistas sincronizados.');
       return;
     }
 
@@ -282,6 +288,7 @@
 
   function bind() {
     $('rankingBackV20')?.addEventListener('click', () => CORE()?.showScreen?.('homeScreen'));
+    $('rankingScreenV20')?.addEventListener('click', e=>{if(e.target.closest('[data-ranking-play]')){CORE()?.showScreen?.('homeScreen');document.getElementById('modeGrid')?.scrollIntoView({behavior:'smooth',block:'center'});}if(e.target.closest('[data-ranking-login]'))document.getElementById('accountButton')?.click();});
     $('rankingButton')?.addEventListener('click', () => loadRankingV20('rating'));
     $('homeRankingButton')?.addEventListener('click', () => loadRankingV20('rating'));
   }

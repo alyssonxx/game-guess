@@ -266,6 +266,8 @@
     $('toastStack').appendChild(el); setTimeout(()=>el.remove(),4200);
   }
 
+  function announce(message){const region=$('ggGlobalAnnouncer');if(!region)return;region.textContent='';requestAnimationFrame(()=>{region.textContent=String(message||'');});}
+
   function updatePersistentUI() {
     $('coinsTop').querySelector('b').textContent=profile.coins;
     $('recordTop').querySelector('b').textContent=profile.highScore;
@@ -382,9 +384,33 @@
     return [...fresh,...repeated];
   }
 
+  function offlineClueImage(game) {
+    const palette={Fighting:['#7f1d1d','#ef4444'],RPG:['#312e81','#a78bfa'],Platform:['#064e3b','#34d399'],Racing:['#7c2d12','#fb923c'],Puzzle:['#164e63','#22d3ee'],Shooter:['#1e3a8a','#60a5fa'],Adventure:['#3f3f46','#facc15'],Horror:['#3b0764','#c084fc'],Strategy:['#365314','#bef264'],Simulator:['#134e4a','#5eead4'],Arcade:['#701a75','#e879f9']};
+    const genre=game.genres?.[0]?.name||'Adventure', colors=palette[genre]||['#172554','#60a5fa'];
+    const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${colors[0]}"/><stop offset="1" stop-color="${colors[1]}"/></linearGradient><pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 0h16v16H0zM16 16h16v16H16z" fill="#fff" opacity=".055"/></pattern></defs><rect width="600" height="400" fill="url(#g)"/><rect width="600" height="400" fill="url(#p)"/><circle cx="470" cy="82" r="106" fill="#fff" opacity=".08"/><circle cx="106" cy="330" r="130" fill="#000" opacity=".11"/><path d="M0 285L130 215l92 63 110-112 100 81 168-97v250H0z" fill="#050816" opacity=".25"/><text x="300" y="225" text-anchor="middle" font-size="124">${game._offlineEmoji||'🎮'}</text><path d="M40 40h72M40 40v54M560 360h-72M560 360v-54" fill="none" stroke="#fff" stroke-width="5" opacity=".5"/></svg>`;
+    return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
+  }
+
+  function startOfflineQuick() {
+    const source=window.GameGuessOfflineGames||[];
+    if(source.length<10){toast('Banco offline indisponível','Atualize os arquivos do Game Guess e tente novamente.','error');return;}
+    stopTicker();closeAllOverlays();
+    const games=shuffle(source).map(game=>({...game,_puzzleImage:offlineClueImage(game)}));
+    const config={mode:'quick',difficulty:'normal',platform:'all',decade:'all',category:'all',timed:false,offline:true};
+    session={config,games,index:0,score:0,wins:0,losses:0,streak:0,lives:3,currentGame:null,currentDifficulty:null,attemptsLeft:0,hintsUsed:new Set(),assistsUsed:new Set(),revealed:new Set(),pieceOrder:[],roundResolved:false,roundStart:0,roundDeadline:null,blitzEndsAt:null,blitzStarted:false,roundErrors:0,purchases:0,lastHotCold:null,ended:false,imageSkips:0,totalRounds:10};
+    $('sourceBadge') && ($('sourceBadge').textContent='BANCO OFFLINE');
+    $('igdbRecoveryPanel')?.classList.add('hidden');
+    setApiStatus('offline','Banco local • sem conexão externa');
+    showScreen('gameScreen');
+    loadRound().then(()=>startTicker());
+  }
+
   async function startSession(config) {
     stopTicker(); closeAllOverlays();
     const finalConfig={...config};
+    lastFailedConfig={...finalConfig};
+    $('igdbRecoveryPanel')?.classList.add('hidden');
+    $('sourceBadge') && ($('sourceBadge').textContent='IGDB');
     showScreen('loadingScreen'); setApiStatus('','Conectando à IGDB...');
     $('loadingTitle').textContent=MODES[finalConfig.mode].title;
     $('loadingText').textContent=finalConfig.category==='brazil'?'Montando uma seleção de jogos muito lembrados no Brasil para o console escolhido...':'Sorteando jogos, screenshots e posições para esta sessão...';
@@ -399,10 +425,18 @@
         roundResolved:false,roundStart:0,roundDeadline:null,blitzEndsAt:null,blitzStarted:false,roundErrors:0,purchases:0,
         lastHotCold:null,ended:false,imageSkips:0,totalRounds:finalConfig.mode==='quick'?1:['survival','blitz'].includes(finalConfig.mode)?games.length:Math.min(30,games.length)
       };
+      $('sourceBadge') && ($('sourceBadge').textContent='IGDB');
       showScreen('gameScreen'); await loadRound(); startTicker();
     } catch(e) {
-      console.error(e); setApiStatus('error','Falha na IGDB'); toast('Não consegui iniciar',e?.name==='AbortError'?'A IGDB demorou demais para responder.':(e.message||'Erro desconhecido'),'error');
-      showScreen(finalConfig.mode && MODES[finalConfig.mode].setup?'setupScreen':'homeScreen');
+      console.error(e); setApiStatus('error','Falha na IGDB');
+      const message=e?.name==='AbortError'?'A IGDB demorou demais para responder.':(e.message||'Erro desconhecido.');
+      if($('igdbRecoveryMessage'))$('igdbRecoveryMessage').textContent=`Não foi possível iniciar a partida pela IGDB. ${message}`;
+      $('igdbRecoveryPanel')?.classList.remove('hidden');
+      setupConfig={...finalConfig};
+      renderSetup();
+      if($('igdbRecoveryMessage'))$('igdbRecoveryMessage').textContent=`Não foi possível iniciar a partida pela IGDB. ${message}`;
+      showScreen('setupScreen');
+      announce(`Falha ao conectar à IGDB. ${message} Tente novamente ou escolha o modo rápido offline.`);
     }
   }
 
@@ -424,9 +458,14 @@
     session.roundResolved=false; session.roundErrors=0; session.purchases=0; session.lastHotCold=null; isResolving=false; isGuessing=false;
     resetRoundUI();
 
-    if(!game._puzzleImage) game._puzzleImage=await choosePuzzleImage(game);
+    if(!game._puzzleImage) {
+      const status=$('imageSkipStatus'); if(status){status.textContent=session.imageSkips?`Carregando outra imagem (${session.imageSkips}/12)…`:'Carregando imagem do jogo…';status.classList.remove('hidden');}
+      game._puzzleImage=game._preloadPromise?await game._preloadPromise:await choosePuzzleImage(game);
+      game._preloadPromise=null;
+    }
     if(!game._puzzleImage) {
       session.index++; session.imageSkips=(session.imageSkips||0)+1;
+      const skipStatus=$('imageSkipStatus'); if(skipStatus){skipStatus.textContent=`Carregando outra imagem (${session.imageSkips}/12)…`;skipStatus.classList.remove('hidden');}
       // Não empilha dezenas de avisos se um lote raro da IGDB vier com mídia quebrada.
       if(session.imageSkips===1) toast('Procurando outra imagem','Encontrei um registro sem mídia utilizável e já estou tentando o próximo.');
       if(session.imageSkips>=12) {
@@ -436,7 +475,9 @@
       return loadRound();
     }
     session.imageSkips=0;
+    $('imageSkipStatus')?.classList.add('hidden');
     setupImageGrid(game._puzzleImage,diff.zoom);
+    preloadUpcoming();
     for(let i=0;i<diff.initialPieces;i++) revealNextPiece(false);
     setupHints();
     session.roundStart=Date.now();
@@ -444,14 +485,13 @@
     if(session.config.mode==='blitz' && !session.blitzStarted) { session.blitzStarted=true; session.blitzEndsAt=Date.now()+120000; }
     updateGameUI();
     if(window.matchMedia?.('(hover:hover) and (pointer:fine)').matches){try{$('guessInput').focus({preventScroll:true});}catch{$('guessInput').focus();}}
-    preloadUpcoming();
   }
 
   function resetRoundUI() {
     $('hintDisplay').className='hint-display'; $('hintDisplay').innerHTML='<span class="hint-placeholder">💡 Use uma pista apenas quando precisar. Menos pistas = mais pontos.</span>';
     $('hotColdPanel').className='hotcold'; $('hotColdPanel').innerHTML='<b>🌡️ Quente ou frio</b><span>Erre um jogo conhecido e eu comparo console, gênero e época.</span>';
     $('assistResult').classList.add('hidden'); $('assistResult').innerHTML='';
-    $('guessInput').value=''; $('suggestions').classList.remove('active'); $('suggestions').innerHTML='';
+    $('guessInput').value=''; $('suggestions').classList.remove('active'); $('suggestions').innerHTML=''; $('guessInput').setAttribute('aria-expanded','false'); suggestionIndex=-1;
     qsa('.assist-btn').forEach(b=>b.disabled=false);
   }
 
@@ -483,7 +523,8 @@
 
   async function preloadUpcoming() {
     if(!session) return; const next=session.games[session.index+1]; if(!next||next._puzzleImage||next._preloading)return;
-    next._preloading=true; try{next._puzzleImage=await choosePuzzleImage(next);}finally{next._preloading=false;}
+    next._preloading=true;next._preloadPromise=choosePuzzleImage(next);
+    try{next._puzzleImage=await next._preloadPromise;}finally{next._preloading=false;next._preloadPromise=null;}
   }
 
   function setupImageGrid(url,zoom) {
@@ -601,8 +642,9 @@
     if(!session||session.roundResolved||isResolving||isGuessing)return; const raw=$('guessInput').value.trim(); if(raw.length<2)return toast('Digite um jogo','Escreva o nome do jogo antes de tentar.');
     isGuessing=true;
     try {
-      if(isCorrectGuess(raw,session.currentGame.name)) { winRound(); return; }
+      if(isCorrectGuess(raw,session.currentGame.name)) { announce(`Acertou! ${session.currentGame.name}.`); winRound(); return; }
       session.attemptsLeft--; session.roundErrors++; const withLives=roundUsesLives(); if(withLives)session.lives=Math.max(0,Number(session.lives||0)-1); revealNextPiece(true); playSound('error');
+      announce(withLives?`Resposta incorreta. Restam ${session.lives} vidas.`:`Resposta incorreta. Restam ${session.attemptsLeft} tentativas.`);
       $('hintDisplay').className='hint-display error'; $('hintDisplay').innerHTML=withLives?`<strong>❌ Não é esse. -1 ❤️</strong> Você ainda tem ${session.lives} vida(s). Um novo fragmento foi liberado.`:`<strong>❌ Não é esse.</strong> Restam ${session.attemptsLeft} tentativa(s) nesta rodada. Um novo fragmento foi liberado.`;
       await updateHotCold(raw); if(!session||session.roundResolved)return; $('guessInput').value=''; updateGameUI();
       if(roundUsesLives()&&session.lives<=0) loseRound('vidas',false); else if(session.attemptsLeft<=0) loseRound('tentativas',false); else if(document.activeElement===$('guessInput')||window.matchMedia?.('(hover:hover) and (pointer:fine)').matches){try{$('guessInput').focus({preventScroll:true});}catch{$('guessInput').focus();}}
@@ -644,7 +686,7 @@
   }
 
   function winRound() {
-    if(!session||session.roundResolved)return; session.roundResolved=true; isResolving=true; const elapsed=(Date.now()-session.roundStart)/1000; const nextStreak=session.streak+1; const points=currentPotentialPoints(); session.streak=nextStreak; session.wins++; profile.gamesPlayed++;profile.gamesWon++;profile.bestStreak=Math.max(profile.bestStreak,session.streak);
+    if(!session||session.roundResolved)return; announce(`Você acertou ${session.currentGame.name}.`); session.roundResolved=true; isResolving=true; const elapsed=(Date.now()-session.roundStart)/1000; const nextStreak=session.streak+1; const points=currentPotentialPoints(); session.streak=nextStreak; session.wins++; profile.gamesPlayed++;profile.gamesWon++;profile.bestStreak=Math.max(profile.bestStreak,session.streak);
     const mult=comboMultiplier(session.streak); const speedBonus=elapsed<5?120:elapsed<10?60:elapsed<20?25:0; const finalPoints=points+Math.round(speedBonus*mult); const d=DIFFICULTIES[session.currentDifficulty];
     // V20: Use unified coin reward system
     const coinsEarned=window.GameGuessScoring?.pointsToCoinReward?.(finalPoints,session.currentDifficulty)||3+(d===DIFFICULTIES.hard?2:d===DIFFICULTIES.insane?3:d===DIFFICULTIES.normal?1:0)+(elapsed<10?1:0)+Math.min(2,Math.floor(session.streak/4));
@@ -657,7 +699,7 @@
   function loseRound(reason='tentativas',consumeLife=true) {
     if(!session||session.roundResolved)return;
     const withLives=roundUsesLives(); if(consumeLife&&withLives) session.lives=Math.max(0,Number(session.lives||0)-1);
-    session.roundResolved=true; isResolving=true; session.losses++; profile.gamesPlayed++; profile.coins=Number(profile.coins||0)+1; session.streak=0; rememberCurrentGame();saveProfile();revealAllPieces();playSound('lose');updateGameUI();
+    announce(`Você não acertou. A resposta era ${session.currentGame.name}.`); session.roundResolved=true; isResolving=true; session.losses++; profile.gamesPlayed++; profile.coins=Number(profile.coins||0)+1; session.streak=0; rememberCurrentGame();saveProfile();revealAllPieces();playSound('lose');updateGameUI();
     if(session.config.mode==='blitz'&&(!withLives||session.lives>0)){toast(reason==='tempo'?(withLives?'⏱️ Tempo da rodada! -1 ❤️':'⏱️ Tempo da rodada!'):(withLives?'❌ Rodada perdida -1 ❤️':'❌ Rodada perdida'),`Era ${session.currentGame.name}.`,'error');setTimeout(()=>advanceRound(),650);isResolving=false;return;}
     showRoundResult(false,{reason}); isResolving=false;
   }
@@ -679,7 +721,7 @@
     $('rewardLine').innerHTML=won?`⭐ <b>+${data.points} pontos</b> &nbsp; 🪙 <b>+${data.coins} pontos</b> &nbsp; 🔥 combo x${comboMultiplier(session.streak)}`:(roundUsesLives()?`A sequência foi zerada. Restam <b>${session.lives}</b> vida(s).`:'A sequência foi zerada. A próxima rodada começa com novas tentativas.');
     $('learnButton').classList.toggle('hidden',!game.url); $('learnButton').onclick=()=>{if(game.url)window.open(game.url,'_blank','noopener,noreferrer');};
     $('nextButton').textContent=(roundUsesLives()&&session.lives===0)?'VER RESULTADO ▶':session.config.mode==='quick'?(won?'OUTRO JOGO ▶':'TENTAR OUTRO ▶'):'PRÓXIMO ▶';
-    resultAction=()=>{closeOverlay('resultOverlay'); if(roundUsesLives()&&session.lives===0)endSession('lives'); else if(session.config.mode==='quick')startSession({...session.config}); else advanceRound();};
+    resultAction=()=>{closeOverlay('resultOverlay'); if(roundUsesLives()&&session.lives===0)endSession('lives'); else if(session.config.mode==='quick'&&session.config.offline)advanceRound(); else if(session.config.mode==='quick')startSession({...session.config}); else advanceRound();};
     openOverlay('resultOverlay');
   }
 
@@ -740,18 +782,22 @@
 
   function createParticles(){const c=$('particles');for(let i=0;i<28;i++){const p=document.createElement('i');p.className='particle';p.style.left=Math.random()*100+'%';p.style.animationDelay=-Math.random()*16+'s';p.style.animationDuration=12+Math.random()*14+'s';if(Math.random()>.5)p.style.background='#ff54e8';c.appendChild(p);}}
 
-  function renderSuggestions(value){const sd=$('suggestions');sd.innerHTML='';const n=normalizeStr(value);if(n.length<2||!session){sd.classList.remove('active');return;}const matches=session.games.filter(g=>normalizeStr(g.name).includes(n)).sort((a,b)=>normalizeStr(a.name).indexOf(n)-normalizeStr(b.name).indexOf(n)).slice(0,7);matches.forEach(g=>{const item=document.createElement('div');item.className='suggestion-item';const year=g.first_release_date?new Date(g.first_release_date*1000).getUTCFullYear():'';item.innerHTML=`<b>${escapeHTML(g.name)}</b><small>${escapeHTML(year)}${g.platforms?.[0]?.name?` • ${escapeHTML(g.platforms[0].name)}`:''}</small>`;item.onclick=()=>{$('guessInput').value=g.name;sd.classList.remove('active');$('guessInput').focus();};sd.appendChild(item);});sd.classList.toggle('active',matches.length>0);}
+  function renderSuggestions(value){const sd=$('suggestions');sd.innerHTML='';suggestionIndex=-1;const n=normalizeStr(value);if(n.length<2||!session){sd.classList.remove('active');return;}const matches=session.games.filter(g=>normalizeStr(g.name).includes(n)).sort((a,b)=>normalizeStr(a.name).indexOf(n)-normalizeStr(b.name).indexOf(n)).slice(0,7);matches.forEach((g,i)=>{const item=document.createElement('div');item.className='suggestion-item';item.id=`guess-suggestion-${i}`;item.setAttribute('role','option');item.setAttribute('aria-selected','false');const year=g.first_release_date?new Date(g.first_release_date*1000).getUTCFullYear():'';item.innerHTML=`<b>${escapeHTML(g.name)}</b><small>${escapeHTML(year)}${g.platforms?.[0]?.name?` • ${escapeHTML(g.platforms[0].name)}`:''}</small>`;item.onclick=()=>selectSuggestion(i);sd.appendChild(item);});sd.setAttribute('role','listbox');sd.classList.toggle('active',matches.length>0);$('guessInput').setAttribute('aria-expanded',matches.length?'true':'false');} 
+  function selectSuggestion(index){const items=[...$('suggestions').querySelectorAll('[role="option"]')];if(!items.length)return; suggestionIndex=Math.max(0,Math.min(items.length-1,index));items.forEach((item,i)=>{item.classList.toggle('active',i===suggestionIndex);item.setAttribute('aria-selected',i===suggestionIndex?'true':'false');});$('guessInput').value=items[suggestionIndex].querySelector('b')?.textContent||$('guessInput').value;}
+  function acceptSuggestion(){const active=$('suggestions')?.querySelector('[aria-selected="true"]');if(active){$('guessInput').value=active.querySelector('b')?.textContent||$('guessInput').value;$('suggestions').classList.remove('active');$('guessInput').setAttribute('aria-expanded','false');return true;}return false;}
 
   function requestQuit(){if(!session)return showScreen('homeScreen');openOverlay('confirmOverlay');}
-  function quitSession(){stopTicker();session=null;closeOverlay('confirmOverlay');closeOverlay('resultOverlay');showScreen('homeScreen');updatePersistentUI();}
+  function quitSession(){stopTicker();session=null;$('sourceBadge')&&($('sourceBadge').textContent='IGDB');closeOverlay('confirmOverlay');closeOverlay('resultOverlay');showScreen('homeScreen');updatePersistentUI();}
 
   function bindEvents(){
     $('brandButton').onclick=()=>session?requestQuit():showScreen('homeScreen'); qsa('[data-go-home]').forEach(b=>b.onclick=()=>showScreen('homeScreen'));
     qsa('[data-home-action]').forEach(b=>b.addEventListener('click',e=>{const action=e.target.closest('[data-home-action]').dataset.homeAction;if(action==='scroll-modes')$('modeGrid').scrollIntoView({behavior:'smooth',block:'center'});else if(action==='open-duel')window.GameGuessDuel?.open?.();else if(action==='open-termo')window.GameGuessTermo?.open?.();}));
     $('homeDuelButton').addEventListener('click',()=>window.GameGuessDuel?.open?.());$('homeRankingButton').addEventListener('click',()=>showScreen('rankingScreen'));
     $('timerToggle').addEventListener('change',e=>{setupConfig.timed=e.target.checked;updateSetupSummary();}); $('startButton').onclick=()=>startSession({...setupConfig});
-    $('guessButton').onclick=makeGuess;$('skipButton').onclick=skipRound;$('guessInput').addEventListener('keydown',e=>{if(e.key==='Enter')makeGuess();});$('guessInput').addEventListener('input',e=>renderSuggestions(e.target.value));
-    document.addEventListener('click',e=>{if(!e.target.closest('.input-wrapper'))$('suggestions').classList.remove('active');});qsa('.assist-btn').forEach(b=>b.onclick=()=>buyAssist(b.dataset.assist));
+    $('igdbRetryButton')?.addEventListener('click',()=>startSession({...lastFailedConfig||setupConfig}));
+    $('igdbOfflineButton')?.addEventListener('click',startOfflineQuick);
+    $('guessButton').onclick=makeGuess;$('skipButton').onclick=skipRound;$('guessInput').setAttribute('aria-controls','suggestions');$('guessInput').setAttribute('aria-autocomplete','list');$('guessInput').addEventListener('keydown',e=>{if(e.key==='ArrowDown'&&$('suggestions').classList.contains('active')){e.preventDefault();selectSuggestion(suggestionIndex+1);}else if(e.key==='ArrowUp'&&$('suggestions').classList.contains('active')){e.preventDefault();selectSuggestion(suggestionIndex<0?0:suggestionIndex-1);}else if(e.key==='Escape'){$('suggestions').classList.remove('active');$('guessInput').setAttribute('aria-expanded','false');suggestionIndex=-1;}else if(e.key==='Enter'){e.preventDefault();if(!acceptSuggestion())makeGuess();}});$('guessInput').addEventListener('input',e=>renderSuggestions(e.target.value));
+    document.addEventListener('click',e=>{if(!e.target.closest('.input-wrapper')){$('suggestions').classList.remove('active');$('guessInput').setAttribute('aria-expanded','false');}});qsa('.assist-btn').forEach(b=>b.onclick=()=>buyAssist(b.dataset.assist));
     $('quitButton').onclick=requestQuit;$('confirmQuit').onclick=quitSession;$('cancelQuit').onclick=()=>closeOverlay('confirmOverlay');
     $('nextButton').onclick=()=>{if(resultAction){const fn=resultAction;resultAction=null;fn();}};$('resultClose').onclick=()=>{if(resultAction){const fn=resultAction;resultAction=null;fn();}else closeOverlay('resultOverlay');};$('shareButton').onclick=shareResult;
     $('achievementsButton').onclick=()=>{renderAchievements();openOverlay('achievementsOverlay');};qsa('[data-close-achievements]').forEach(b=>b.onclick=()=>closeOverlay('achievementsOverlay'));
@@ -761,7 +807,7 @@
   }
 
   window.GameGuessCore={
-    showScreen, toast, spawnConfetti, playSound,
+    showScreen, toast, spawnConfetti, playSound, announce, startOfflineQuick,
     syncProfile(){profile=loadProfile();updatePersistentUI();},
     getProfile(){return JSON.parse(JSON.stringify(profile));},
     replaceProfile(next){ if(!next||typeof next!=='object')return; profile={...DEFAULT_PROFILE,...profile,...next}; localStorage.setItem(STORAGE_KEY,JSON.stringify(profile)); updatePersistentUI(); },

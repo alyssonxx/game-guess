@@ -45,14 +45,14 @@ function inject(){
     <div class="geo-stage" id="geoStage">
       <section class="geo-street-card">
         <div id="geoStreetView" class="geo-street-view" aria-label="Imagem de rua da rodada"></div>
-        <div class="geo-street-loading" id="geoStreetLoading" role="status"><div class="geo-spinner"></div><b>Preparando imagens da rua...</b><span>Procurando uma sequência de imagens de rua navegável.</span></div>
+        <div class="geo-street-loading" id="geoStreetLoading"><div class="geo-spinner"></div><b>Preparando imagens da rua...</b><span>Procurando uma sequência de imagens de rua navegável.</span></div>
         <div class="geo-street-toolbar"><button id="geoReturnStart" class="geo-float-btn" title="Voltar ao ponto inicial">↩️ INÍCIO</button><span id="geoMoveHint">🚶 Avance pelas imagens para encontrar pistas • © Mapillary</span></div>
       </section>
       <section class="geo-map-card" id="geoMapCard">
         <div class="geo-map-head"><b>📍 SEU PALPITE</b><button class="geo-map-toggle" id="geoMapToggle" title="Expandir/recolher mapa" aria-label="Expandir ou recolher o mapa">⛶</button></div>
         <div id="geoMap" class="geo-map" aria-label="Mapa para marcar seu palpite"></div>
         <div class="geo-map-actions"><button class="primary-btn" id="geoSubmitGuess" disabled>📍 CONFIRMAR LOCAL</button><button class="primary-btn hidden" id="geoNextRound">PRÓXIMA RODADA ▶</button></div>
-        <div id="geoFeedback" class="geo-feedback" aria-live="polite">Clique no mapa para colocar seu palpite.</div>
+        <div id="geoFeedback" class="geo-feedback">Clique no mapa para colocar seu palpite.</div>
       </section>
     </div>
     <section class="geo-scoreboard hidden" id="geoScoreboard"><h3>🏆 Placar da Arena</h3><div id="geoScoreRows"></div></section>

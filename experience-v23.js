@@ -110,7 +110,7 @@
       '<div class="ggv23-catalog-head"><div><span class="ggv23-eyebrow">SUA BIBLIOTECA DE JOGOS</span>' +
       '<h2>Encontre sua próxima partida<span>.</span></h2>' +
       '<p>Pesquise, filtre e salve os jogos que você mais gosta.</p></div>' +
-      '<span class="ggv23-count" id="ggv23Count" aria-live="polite">Carregando jogos…</span></div>' +
+      '<span class="ggv23-count" id="ggv23Count">Carregando jogos…</span></div>' +
       '<label class="ggv23-search"><span aria-hidden="true">⌕</span>' +
       '<input id="ggv23Search" type="search" placeholder="Buscar por nome de jogo ou modalidade…" autocomplete="off"><kbd>/</kbd></label>' +
       '<div class="ggv23-filters" id="ggv23Filters" role="group" aria-label="Filtros">' + filterButtons + '</div>';

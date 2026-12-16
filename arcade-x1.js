@@ -4,7 +4,7 @@
   const $ = id => document.getElementById(id);
   const CORE = () => window.GameGuessCore;
   const FB = () => window.GameGuessFirebase;
-  const VERSION = '3.6.1';
+  const VERSION = '3.6.2';
 
   const GAMES = {
     kf2k2mp2: {
@@ -111,20 +111,46 @@
         setHubStatus(`A ROM de ${g.title} não está no deploy: ${g.url}`, 'error');
         setOnlineStatus(`ROM ausente no deploy: ${g.url}`, 'error');
         toast(g.title, `ROM não encontrada: ${g.url}`, 'error');
+        showRomMissing(g, `A checagem HTTP retornou ${r.status}.`, key);
       }
       return false;
     }
     if (r.ok && r.size && g.size && r.size !== g.size) {
       if (!quiet) {
         const msg = `ROM com tamanho diferente: ${r.size} bytes; esperado ${g.size}.`;
-        setHubStatus(msg, 'error'); setOnlineStatus(msg, 'error'); toast(g.title, msg, 'error');
+        showRomMissing(g, msg, key); setHubStatus(msg, 'error'); setOnlineStatus(msg, 'error'); toast(g.title, msg, 'error');
       }
       return false;
     }
+    $('arcadeRomMissingPanel')?.classList.add('hidden');
     // Em Vercel/CDNs, HEAD pode falhar mesmo com GET funcionando. O player faz a
     // validação definitiva e mostra erro dentro da própria tela.
     return true;
   }
+
+  function showRomMissing(g, detail='Arquivo não encontrado no deploy.', key=selected) {
+    const box=$('arcadeRomMissingPanel'); if(!box)return;
+    const file=String(g?.url||'').split('/').pop()||'arquivo ROM';
+    const folder=String(g?.url||'').slice(0,String(g?.url||'').lastIndexOf('/'))||'/roms';
+    box.classList.remove('hidden');
+    box.innerHTML=`<div class="gg-rom-missing-icon">📦</div><div class="gg-rom-missing-copy"><p class="eyebrow">ARQUIVO NECESSÁRIO</p><h3>ROM de ${esc(g?.title||'Jogo')} não encontrada</h3><p>${esc(detail)}</p><dl><div><dt>Arquivo</dt><dd><code>${esc(file)}</code></dd></div><div><dt>Pasta esperada</dt><dd><code>${esc(folder)}/</code></dd></div></dl><div class="gg-rom-missing-actions"><a class="secondary-btn" href="/KOF-SETUP.md" target="_blank" rel="noopener">ABRIR KOF-SETUP.md</a><button type="button" class="primary-btn" data-rom-recheck="${esc(key)}">VERIFICAR NOVAMENTE</button></div></div>`;
+  }
+
+  async function renderRomIndicators(){
+    const cards=[...document.querySelectorAll('[data-game-card]')];
+    await Promise.all(cards.map(async card=>{
+      const key=card.dataset.gameCard,g=GAMES[key]; if(!g)return;
+      const head=card.querySelector('.arcade-v2-card-head'); if(!head)return;
+      let badge=head.querySelector('.gg-rom-indicator');
+      if(!badge){badge=document.createElement('span');badge.className='gg-rom-indicator';badge.textContent='Verificando ROM…';head.appendChild(badge);}
+      const r=await headCheck(g.url,3000);
+      if(r.status===404||r.status===410){badge.textContent='ROM FALTANDO';badge.dataset.state='missing';}
+      else if(r.ok&&r.size&&g.size&&r.size!==g.size){badge.textContent='ROM COM TAMANHO DIFERENTE';badge.dataset.state='missing';}
+      else if(r.ok){badge.textContent='ROM OK';badge.dataset.state='ok';}
+      else {badge.textContent='ROM NÃO CONFIRMADA';badge.dataset.state='unknown';}
+    }));
+  }
+  const headCheck=(url,timeout=3000)=>head(url,timeout);
 
   function playUrl(mode, launchAt=0) {
     const g = game();
@@ -157,11 +183,19 @@
     selected = key;
     const g = game();
     if (!g) return;
-    markBusy(button, true, '⏳ ABRINDO…');
-    setHubStatus(`Abrindo ${g.title} para ${players} jogador${players > 1 ? 'es' : ''}…`, 'loading');
+    markBusy(button, true, '⏳ VERIFICANDO ROM…');
+    $('arcadeRomMissingPanel')?.classList.add('hidden');
+    setHubStatus(`Verificando o arquivo de ${g.title} antes de abrir…`, 'loading');
+    const rom=await head(g.url,4500);
+    const missing=rom.status===404||rom.status===410||(rom.ok&&rom.size&&g.size&&rom.size!==g.size);
+    if(missing){
+      const detail=rom.status===404||rom.status===410?'O servidor respondeu que o arquivo não existe neste endereço.':`O arquivo publicado tem ${rom.size} bytes; o catálogo espera ${g.size} bytes.`;
+      showRomMissing(g,detail);setHubStatus(`Não foi possível abrir ${g.title}: ROM ausente ou incompatível.`, 'error');
+      markBusy(button,false);CORE()?.announce?.(`ROM de ${g.title} faltando ou incompatível. Consulte o guia de instalação.`);return;
+    }
+    if(!rom.ok)setHubStatus(`Não foi possível confirmar a ROM de ${g.title} antes de abrir. O player fará a checagem final.`, 'info');
+    else setHubStatus(`ROM verificada. Abrindo ${g.title}…`, 'ok');
 
-    // A navegação é imediata; a validação final acontece no player e nunca deixa o
-    // botão parecer “morto”.
     const frame = $('arcadePlayFrame');
     $('arcadePlayTitle').textContent = `${g.icon} ${g.title.toUpperCase()}`;
     $('arcadePlayMode').textContent = players === 2 ? '2 PLAYERS LOCAL' : '1 PLAYER LOCAL';
@@ -554,8 +588,10 @@
 
   function openHub() {
     stopPlayer();
+    $('arcadeRomMissingPanel')?.classList.add('hidden');
     show('kofScreen');
-    setHubStatus('Escolha 1 Player, 2 Players local ou Online X1.', 'ok');
+    renderRomIndicators();
+    setHubStatus('Verificando as ROMs instaladas. Escolha 1 Player, 2 Players local ou Online X1.', 'ok');
   }
 
   async function copyRoom() {
@@ -576,10 +612,12 @@
     window.__GG_ARCADE_V2_BOUND__ = true;
 
     $('homeKofButton')?.addEventListener('click', openHub);
+    renderRomIndicators();
     $('kofBackButton')?.addEventListener('click', () => show('homeScreen'));
 
     // Delegação: os botões continuam funcionando mesmo se os cards forem re-renderizados.
     document.addEventListener('click', e => {
+      const retry=e.target.closest?.('[data-rom-recheck]');if(retry){const key=retry.dataset.romRecheck;validate(key).then(ok=>{if(ok){$('arcadeRomMissingPanel')?.classList.add('hidden');renderRomIndicators();setHubStatus('ROM encontrada. Você já pode iniciar a partida.','ok');}});return;}
       const btn = e.target.closest?.('[data-arcade-game][data-arcade-mode]');
       if (!btn) return;
       e.preventDefault();
@@ -637,7 +675,7 @@
     });
   }
 
-  window.GameGuessArcadeX1 = { open:openHub, openOnline, openRoomCode, launchLocal, games:GAMES, getState:()=>({selected,roomCode,room,launched,isHost:isHost()}), claimDisconnectWin:()=>roomCode?FB()?.claimDisconnectWin?.(roomCode):Promise.reject(new Error('Sem sala ativa.')), diagnosticReport, downloadDiagnostic };
+  window.GameGuessArcadeX1 = { open:openHub, openOnline, openRoomCode, launchLocal, games:GAMES, refreshRomStatuses:renderRomIndicators, getState:()=>({selected,roomCode,room,launched,isHost:isHost()}), claimDisconnectWin:()=>roomCode?FB()?.claimDisconnectWin?.(roomCode):Promise.reject(new Error('Sem sala ativa.')), diagnosticReport, downloadDiagnostic };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bind);
   else bind();
 })();

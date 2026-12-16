@@ -22,7 +22,7 @@ assert.doesNotMatch(quiz, /setTimeout\(\(\)=>\{state\.index\+\+;loadQuestion\(\)
 
 assert.match(index, /experience-v24\.css\?v=24\.0\.0/);
 assert.match(index, /experience-v24\.js\?v=24\.0\.0/);
-assert.match(index, /quiz\.js\?v=24\.0\.0/);
+assert.match(index, /quiz\.js\?v=36\.0\.0/);
 assert.match(styles, /ggv24-quickbar/);
 assert.match(styles, /ggv24-command-overlay/);
 assert.match(styles, /ggv24-review/);

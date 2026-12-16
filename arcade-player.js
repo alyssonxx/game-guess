@@ -1289,7 +1289,7 @@
         post('arcade-player-ready', `${game.title} carregado.`, { online, players: online ? 2 : localPlayers, role, room, localInputPort: online ? actualOnlinePlayer() : 0, localPlayer: online ? actualOnlinePlayer() + 1 : 1 });
       };
 
-      const loadLoader = (dataPath, label) => new Promise((resolve, reject) => {
+      const loadLoader = (dataPath, label, timeoutMs=10000) => new Promise((resolve, reject) => {
         EJS_DATA = dataPath; window.EJS_pathtodata = dataPath;
         setBootStage(`loader:${label}`, `Carregando EmulatorJS ${EJS_VERSION} (${label})…`);
         document.querySelectorAll('script[data-gg-ejs-loader="1"]').forEach(el => el.remove());
@@ -1297,15 +1297,16 @@
         script.dataset.ggEjsLoader = '1';
         script.src = `${dataPath}loader.js?v=gg310`;
         script.async = true;
-        script.onload = () => resolve(label);
-        script.onerror = () => { script.remove(); reject(new Error(`Falha ao carregar loader (${label})`)); };
+        const timeout=setTimeout(()=>{script.remove();reject(new Error(`Emulador indisponível: ${label} não respondeu dentro do limite de ${Math.ceil(timeoutMs/1000)} segundos.`));},timeoutMs);
+        script.onload = () => {clearTimeout(timeout);resolve(label);};
+        script.onerror = () => {clearTimeout(timeout);script.remove();reject(new Error(`Emulador indisponível: falha ao carregar loader (${label}).`));};
         document.body.appendChild(script);
       });
-      try { await loadLoader(EJS_PROXY_DATA, 'proxy da Vercel'); }
+      try { await loadLoader(EJS_PROXY_DATA, 'proxy da Vercel', 3500); }
       catch {
         setBootStage('loader:fallback-cdn', `Proxy indisponível. Tentando CDN direto do EmulatorJS ${EJS_VERSION}…`);
-        try { await loadLoader(EJS_DIRECT_DATA, 'CDN direto'); }
-        catch { throw new Error(`Não foi possível carregar EmulatorJS ${EJS_VERSION} pelo proxy da Vercel nem pelo CDN direto.`); }
+        try { await loadLoader(EJS_DIRECT_DATA, 'CDN direto', 6500); }
+        catch { throw new Error(`Emulador indisponível: o proxy e o CDN não responderam em cerca de 10 segundos. Verifique sua conexão e tente novamente.`); }
       }
     } catch (e) { fail(e?.message || String(e)); }
   }

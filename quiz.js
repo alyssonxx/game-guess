@@ -5,7 +5,7 @@
   const DIFF={easy:{label:'Fácil',icon:'🌱',seconds:25,mult:.9},normal:{label:'Normal',icon:'🎯',seconds:20,mult:1},hard:{label:'Difícil',icon:'🔥',seconds:15,mult:1.25},insane:{label:'Insano',icon:'💀',seconds:12,mult:1.55}};
   const MODES={classic:{label:'Clássico',icon:'🏁',description:'Tempo e pontuação equilibrados'},practice:{label:'Treino',icon:'📘',description:'Sem tempo ou ranking, aprenda no seu ritmo'},blitz:{label:'Blitz',icon:'⚡',description:'12 segundos por pergunta'}};
   let config={category:'random',difficulty:'normal',count:10,mode:'classic'};
-  let state=null,timer=null,loading=false;
+  let state=null,timer=null,loading=false,retryQuestions=null;
   function readProfile(){try{return CORE()?.getProfile?.()||JSON.parse(localStorage.getItem(PROFILE_KEY)||'{}')}catch{return {}}}
   function saveProfile(p){CORE()?.replaceProfile?.(p);CORE()?.saveProfile?.();window.GameGuessFirebase?.syncLocalProfile?.(p);}
   function show(id){CORE()?.showScreen?.(id)}
@@ -31,15 +31,16 @@
     updateSetupSummary();
   }
   function updateSetupSummary(){const c=meta(config.category),d=DIFF[config.difficulty],m=MODES[config.mode]||MODES.classic,available=BANK()?.questions?.filter?.(q=>config.category==='random'||q.category===config.category).length||0;if($('quizSetupSummary'))$('quizSetupSummary').innerHTML=`<div><span>Categoria</span><b>${c.icon} ${esc(c.title)}</b></div><div><span>Dificuldade</span><b>${d.icon} ${d.label}</b></div><div><span>Formato</span><b>${m.icon} ${m.label}</b></div><div><span>Perguntas</span><b>${config.count}</b></div><div><span>Banco local</span><b>${available} disponíveis + gerador online</b></div><div><span>Tempo</span><b>${config.mode==='practice'?'Sem limite':config.mode==='blitz'?'12s por pergunta':d.seconds+'s por pergunta'}</b></div>`;}
-  function openSetup(){if(!BANK())return CORE()?.toast?.('Quiz ainda carregando','Tente novamente em um instante.');renderSetup();show('quizSetupScreen');}
+  function openSetup(){if(!BANK())return CORE()?.toast?.('Quiz ainda carregando','Tente novamente em um instante.');try{const saved=localStorage.getItem('ggQuizSuggestedDifficulty');if(saved&&DIFF[saved])config.difficulty=saved;}catch{}renderSetup();show('quizSetupScreen');}
   async function start(){
     if(loading)return;const bank=BANK();if(!bank)return CORE()?.toast?.('Quiz ainda carregando','Tente novamente em um instante.');
     loading=true;const btn=$('quizStartButton'),again=$('quizResultAgain');
     if(btn){btn.disabled=true;btn.dataset.old=btn.textContent;btn.textContent='BUSCANDO PERGUNTAS NOVAS...';}
     if(again){again.disabled=true;}
     try{
-      const questions=bank.fetchQuestions?await bank.fetchQuestions({category:config.category,count:config.count,difficulty:config.difficulty}):bank.getQuestions({category:config.category,count:config.count});
-      if(!Array.isArray(questions)||questions.length<5)throw new Error('Não consegui preparar perguntas suficientes agora.');
+      const replayingMistakes=Array.isArray(retryQuestions)&&retryQuestions.length>0;
+      const questions=replayingMistakes?retryQuestions.splice(0):bank.fetchQuestions?await bank.fetchQuestions({category:config.category,count:config.count,difficulty:config.difficulty}):bank.getQuestions({category:config.category,count:config.count});
+      if(!Array.isArray(questions)||questions.length<(replayingMistakes?1:5))throw new Error('Não consegui preparar perguntas suficientes agora.');
       state={questions,index:0,score:0,correct:0,wrong:0,streak:0,bestStreak:0,answered:false,finished:false,history:[],startedAt:Date.now(),deadline:0};
       show('quizGameScreen');loadQuestion();
     }catch(e){CORE()?.toast?.('Quiz indisponível',e.message||'Tente novamente.','error');}
@@ -64,7 +65,7 @@
     if($('quizCategoryBadge'))$('quizCategoryBadge').textContent=`${m.icon} ${m.title}`;
     if($('quizQuestion'))$('quizQuestion').textContent=q.question;
     const opts=$('quizOptions');if(opts){opts.innerHTML=q.options.map((o,i)=>`<button type="button" class="quiz-option" data-answer="${esc(o)}" aria-label="Alternativa ${String.fromCharCode(65+i)}: ${esc(o)}"><span>${String.fromCharCode(65+i)}</span><b>${esc(o)}</b></button>`).join('');}
-    if($('quizFeedback')){$('quizFeedback').className='quiz-feedback';$('quizFeedback').textContent=config.mode==='practice'?'Modo treino: responda no seu ritmo.':'Escolha uma alternativa antes que o tempo acabe.';}
+    if($('quizFeedback')){$('quizFeedback').setAttribute('role','status');$('quizFeedback').className='quiz-feedback';$('quizFeedback').textContent=config.mode==='practice'?'Modo treino: responda no seu ritmo.':'Escolha uma alternativa antes que o tempo acabe.';}
     const seconds=questionSeconds();state.deadline=seconds?Date.now()+seconds*1000:0;
     if($('quizTimer'))$('quizTimer').textContent=seconds?`⏱️ ${seconds}`:'∞ Treino';
     if($('quizV24TimerFill')){$('quizV24TimerFill').style.width='100%';$('quizV24TimerFill').parentElement.hidden=!seconds;}
@@ -80,7 +81,7 @@
   function answer(raw,timeout=false){
     if(!state||state.answered)return;state.answered=true;clearTimer();const q=current(),seconds=questionSeconds(),left=seconds?Math.max(0,Math.ceil((state.deadline-Date.now())/1000)):0,correct=raw===q.correct;
     state.history.push({id:q.id||'',category:q.category||config.category,question:q.question,selected:raw,correctAnswer:q.correct,isCorrect:correct,timedOut:Boolean(timeout),source:q.source||'',explanation:q.explanation||q.explicacao||''});
-    document.querySelectorAll('#quizOptions .quiz-option').forEach(b=>{b.disabled=true;const val=b.dataset.answer;if(val===q.correct)b.classList.add('correct');else if(raw&&val===raw)b.classList.add('wrong');});
+    document.querySelectorAll('#quizOptions .quiz-option').forEach(b=>{b.disabled=true;const val=b.dataset.answer;const isCorrect=val===q.correct,isWrong=Boolean(raw&&val===raw&&!isCorrect);if(isCorrect)b.classList.add('correct');else if(isWrong)b.classList.add('wrong');const mark=document.createElement('span');mark.className='ggv36-option-mark';mark.setAttribute('aria-hidden','true');mark.textContent=isCorrect?'✓':isWrong?'✗':'';if(mark.textContent)b.appendChild(mark);});
     let earned=0;if(correct){earned=points(left);state.score+=earned;state.correct++;state.streak++;state.bestStreak=Math.max(state.bestStreak,state.streak);CORE()?.playSound?.('win');}
     else{state.wrong++;state.streak=0;CORE()?.playSound?.('error');}
     if($('quizScore'))$('quizScore').textContent=state.score;if($('quizStreak'))$('quizStreak').textContent=`🔥 ${state.streak}`;
@@ -88,6 +89,7 @@
     const explanation=q.explanation||q.explicacao||`Resposta correta: ${q.correct}. Tema: ${meta(q.category).title}.`;
     if($('quizFeedback')){$('quizFeedback').className=`quiz-feedback ${correct?'success':'error'} ggv24-feedback`; $('quizFeedback').innerHTML=`<div class="ggv24-feedback-heading">${correct?`<strong>✓ Acertou! +${earned} pontos</strong>`:timeout?'<strong>⌛ Tempo esgotado</strong>':'<strong>✕ Não foi dessa vez</strong>'}</div><p>${correct?'Boa!':`A resposta certa é <b>${esc(q.correct)}</b>.`} ${esc(explanation)}</p>${source}<button type="button" class="primary-btn ggv24-next-question" data-quiz-next>${state.index+1>=state.questions.length?'VER RESULTADO':'PRÓXIMA PERGUNTA →'}</button>`;}
     $('quizGameScreen')?.classList.remove('ggv24-time-critical');
+    CORE()?.announce?.(correct?`Resposta correta. Você ganhou ${earned} pontos.`:timeout?`Tempo esgotado. A resposta correta era ${q.correct}.`:`Resposta incorreta. A resposta correta era ${q.correct}.`);
   }
   function advanceQuestion(){if(!state||!state.answered)return;state.index++;loadQuestion();}
   function saveQuizHistory(){
@@ -105,7 +107,7 @@
     if(stats.nextElementSibling?.classList.contains('ggv24-review'))stats.nextElementSibling.remove();
     const missed=state.history.filter(x=>!x.isCorrect);
     const rows=state.history.map((x,i)=>`<article class="ggv24-review-row ${x.isCorrect?'is-correct':'is-wrong'}"><span class="ggv24-review-index">${String(i+1).padStart(2,'0')}</span><div><b>${esc(x.question)}</b><small>Sua resposta: ${esc(x.selected||'Não respondeu')}</small>${x.isCorrect?'':`<small class="ggv24-review-correct">Correta: ${esc(x.correctAnswer)}</small>`}</div><strong>${x.isCorrect?'✓':'×'}</strong></article>`).join('');
-    const wrap=document.createElement('details');wrap.className='ggv24-review';wrap.innerHTML=`<summary>Revisar respostas <span>${missed.length} erro(s) • ${state.history.length} questões</span></summary><div class="ggv24-review-list">${rows}</div>`;stats.insertAdjacentElement('afterend',wrap);
+    const wrap=document.createElement('details');wrap.className='ggv24-review';wrap.innerHTML=`<summary>Revisar respostas <span>${missed.length} erro(s) • ${state.history.length} questões</span></summary><div class="ggv24-review-list">${rows}</div>${missed.length?'<button type="button" class="primary-btn ggv24-retry-wrong" data-quiz-retry-wrong>JOGAR SÓ AS QUE ERREI</button>':''}`;stats.insertAdjacentElement('afterend',wrap);
   }
   function finish(){
     clearTimer();if(!state||state.finished)return;state.finished=true;const p=readProfile(),won=config.mode!=='practice'&&state.correct>=Math.ceil(state.questions.length*.6),cat=meta(config.category);
@@ -117,7 +119,12 @@
     if(won)CORE()?.spawnConfetti?.();
     if($('quizResultTitle'))$('quizResultTitle').textContent=config.mode==='practice'?'Treino concluído':won?'Mandou bem!':'Fim do Quiz';
     if($('quizResultScore'))$('quizResultScore').textContent=config.mode==='practice'?`${state.correct} acertos • treino`:`${state.score} pts`;
-    if($('quizResultStats'))$('quizResultStats').innerHTML=`<div><span>✅ Acertos</span><b>${state.correct}/${state.questions.length}</b></div><div><span>🎯 Aproveitamento</span><b>${Math.round(state.correct/state.questions.length*100)}%</b></div><div><span>🔥 Sequência</span><b>${state.bestStreak}</b></div><div><span>📚 Categoria</span><b>${cat.icon} ${esc(cat.title)}</b></div>`;
+    const accuracy=Math.round(state.correct/state.questions.length*100);
+    const order=['easy','normal','hard','insane'],currentIndex=order.indexOf(config.difficulty);
+    const recommended=accuracy>80?order[Math.min(order.length-1,currentIndex+1)]:accuracy<40?order[Math.max(0,currentIndex-1)]:config.difficulty;
+    try{localStorage.setItem('ggQuizSuggestedDifficulty',recommended);}catch{}
+    const recommendation=recommended!==config.difficulty?`<div class="ggv36-adaptive"><span>🧭 Próxima dificuldade sugerida</span><b>${DIFF[recommended].icon} ${DIFF[recommended].label}</b><small>${accuracy>80?'Você superou 80% de acertos. Vamos aumentar o desafio.':'Seu aproveitamento ficou abaixo de 40%. Vamos ajustar o ritmo.'}</small></div>`:`<div class="ggv36-adaptive"><span>🧭 Dificuldade sugerida</span><b>${DIFF[recommended].icon} Manter ${DIFF[recommended].label}</b><small>Seu aproveitamento ficou na faixa de manutenção.</small></div>`;
+    if($('quizResultStats'))$('quizResultStats').innerHTML=`<div><span>✅ Acertos</span><b>${state.correct}/${state.questions.length}</b></div><div><span>🎯 Aproveitamento</span><b>${accuracy}%</b></div><div><span>🔥 Sequência</span><b>${state.bestStreak}</b></div><div><span>📚 Categoria</span><b>${cat.icon} ${esc(cat.title)}</b></div>${recommendation}`;
     renderReview();
     $('quizResultOverlay')?.classList.add('active');$('quizResultOverlay')?.setAttribute('aria-hidden','false');
   }
@@ -126,7 +133,8 @@
   function bind(){
     ensureQuizEnhancements();
     $('quizFeedback')?.addEventListener('click',e=>{if(e.target.closest('[data-quiz-next]'))advanceQuestion();});
-    document.addEventListener('keydown',e=>{const screen=$('quizGameScreen');if(!screen?.classList.contains('active')||!state||state.answered||e.altKey||e.ctrlKey||e.metaKey||/input|textarea|select/i.test(e.target?.tagName||''))return;const n=Number(e.key);if(n>=1&&n<=4){const option=$('quizOptions')?.querySelectorAll('.quiz-option')[n-1];option?.click();}});
+    $('quizResultOverlay')?.addEventListener('click',e=>{if(!e.target.closest('[data-quiz-retry-wrong]')||!state)return;retryQuestions=state.questions.filter((q,i)=>state.history[i]&&!state.history[i].isCorrect);if(!retryQuestions.length)return;config.count=retryQuestions.length;closeResult();start();CORE()?.announce?.(`Iniciando treino com ${retryQuestions.length} pergunta(s) que você errou.`);});
+    document.addEventListener('keydown',e=>{const screen=$('quizGameScreen');if(!screen?.classList.contains('active')||!state||e.altKey||e.ctrlKey||e.metaKey||/input|textarea|select/i.test(e.target?.tagName||''))return;if(e.key==='Enter'&&state.answered){e.preventDefault();$('quizFeedback')?.querySelector('[data-quiz-next]')?.click();return;}if(state.answered)return;const n=Number(e.key);if(n>=1&&n<=4){e.preventDefault();const option=$('quizOptions')?.querySelectorAll('.quiz-option')[n-1];option?.click();}});
     $('quizSetupScreen')?.addEventListener('click',e=>{const b=e.target.closest('[data-quiz-mode]');if(!b)return;config.mode=b.dataset.quizMode;renderSetup();});
     $('homeQuizButton')?.addEventListener('click',openSetup);$('homeQuizArenaButton')?.addEventListener('click',openArena);$('quizBackButton')?.addEventListener('click',()=>show('homeScreen'));$('quizQuitButton')?.addEventListener('click',()=>{clearTimer();show('homeScreen');});$('quizStartButton')?.addEventListener('click',start);
     $('quizCategoryChoices')?.addEventListener('click',e=>{const b=e.target.closest('[data-quiz-category]');if(!b)return;config.category=b.dataset.quizCategory;renderSetup();});

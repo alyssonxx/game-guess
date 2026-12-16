@@ -1,0 +1,6 @@
+/* Shared V36 design tokens for isolated emulator pages. */
+:root{--gg-bg:#080b17;--gg-panel:rgba(17,23,43,.92);--gg-line:rgba(144,164,221,.2);--gg-cyan:#42e8ff;--gg-purple:#8b78ff;--gg-green:#75efb6;--gg-red:#ff788d}
+:focus-visible{outline:2px solid var(--gg-cyan)!important;outline-offset:3px!important}
+#boot .panel{border-color:var(--gg-line);background:var(--gg-panel)}
+#boot #startButton{background:linear-gradient(135deg,var(--gg-cyan),var(--gg-purple))}
+.tool,.badge,.modal-card{border-color:var(--gg-line)}

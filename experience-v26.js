@@ -42,13 +42,13 @@ const CONNECTIONS=[
 {g:'Armas de Halo',w:['MA5','Needler','Energy Sword','Battle Rifle'],o:['Armas de Halo','Itens de Zelda','Armas de Fortnite','Personagens de KOF'],e:'Todas são armas conhecidas do universo Halo.'},
 {g:'Universos da Valve',w:['Half-Life','Portal','Left 4 Dead','Counter-Strike'],o:['Jogos da Valve','Jogos da SEGA','Jogos da Nintendo','Jogos da Capcom'],e:'Todos são jogos da Valve ou franquias publicadas por ela.'}
 ];
-const state={who:{items:[],i:0,score:0,correct:0,hints:1,attempts:0,resolved:false,awarded:false},connection:{items:[],i:0,score:0,correct:0,streak:0,bestStreak:0,resolved:false,awarded:false}};
+const state={who:{items:[],i:0,score:0,correct:0,hints:1,attempts:0,resolved:false,awarded:false},connection:{items:[],i:0,score:0,correct:0,streak:0,bestStreak:0,hintsUsed:0,resolved:false,awarded:false}};
 function show(id){core()?.showScreen?.(id);}
 function toast(t,m,type){core()?.toast?.(t,m,type||'');}
 function createScreen(id,title,eyebrow,desc,kind){
  if($(id))return;
  const section=document.createElement('section');section.id=id;section.className='screen ggv26-game-screen';
- section.innerHTML='<div class="ggv26-screen-head"><button class="back-link" type="button" data-v26-home>← Biblioteca</button><div><p class="ggv26-eyebrow">'+eyebrow+'</p><h2>'+title+'</h2><p>'+desc+'</p></div></div><div class="ggv26-game-wrap"><div class="ggv26-game-top"><span data-v26-round>Rodada 1/10</span><span data-v26-score>⭐ 0 pontos</span><span data-v26-progress>0 acertos</span></div><div class="ggv26-game-panel" data-v26-panel></div><div class="ggv26-feedback" data-v26-feedback role="status" aria-live="polite">Prepare-se para jogar.</div><div class="ggv26-game-actions" data-v26-actions></div><div class="ggv26-summary" data-v26-summary hidden></div><div class="ggv26-finish-actions" data-v26-finish hidden><button class="primary-btn" type="button" data-v26-replay>JOGAR NOVAMENTE</button><button class="secondary-btn" type="button" data-v26-home>VOLTAR À BIBLIOTECA</button></div></div>';
+ section.innerHTML='<div class="ggv26-screen-head"><button class="back-link" type="button" data-v26-home>← Biblioteca</button><div><p class="ggv26-eyebrow">'+eyebrow+'</p><h2>'+title+'</h2><p>'+desc+'</p></div></div><div class="ggv26-game-wrap"><div class="ggv26-game-top"><span data-v26-round>Rodada 1/10</span><span data-v26-score>⭐ 0 pontos</span><span data-v26-progress>0 acertos</span></div><div class="ggv26-game-panel" data-v26-panel></div><div class="ggv26-feedback" data-v26-feedback>Prepare-se para jogar.</div><div class="ggv26-game-actions" data-v26-actions></div><div class="ggv26-summary" data-v26-summary hidden></div><div class="ggv26-finish-actions" data-v26-finish hidden><button class="primary-btn" type="button" data-v26-replay>JOGAR NOVAMENTE</button><button class="secondary-btn" type="button" data-v26-home>VOLTAR À BIBLIOTECA</button></div></div>';
  const anchor=$('ggPartyScreen')||$('ggDrawScreen')||$('ggTermoScreen')||$('ggGuessScreen');if(anchor)anchor.insertAdjacentElement('afterend',section);else $('homeScreen')?.insertAdjacentElement('afterend',section);
  section.querySelectorAll('[data-v26-home]').forEach(b=>b.addEventListener('click',()=>show('homeScreen')));
  section.querySelector('[data-v26-replay]').addEventListener('click',()=>open(kind));
@@ -62,7 +62,7 @@ function addHomeCards(){
 }
 function root(kind){return $(kind==='who'?'ggV26WhoScreen':'ggV26ConnectionScreen');}
 function update(kind){const s=state[kind],r=root(kind);r.querySelector('[data-v26-round]').textContent='Rodada '+Math.min(s.i+1,s.items.length)+'/'+s.items.length;r.querySelector('[data-v26-score]').textContent='⭐ '+s.score.toLocaleString('pt-BR')+' pontos';r.querySelector('[data-v26-progress]').textContent=s.correct+' acertos';}
-function feedback(kind,msg,cls){const el=root(kind).querySelector('[data-v26-feedback]');el.textContent=msg;el.className='ggv26-feedback '+(cls||'');}
+function feedback(kind,msg,cls){const el=root(kind).querySelector('[data-v26-feedback]');el.textContent=msg;el.className='ggv26-feedback '+(cls||'');core()?.announce?.(msg);}
 function award(kind){
  const s=state[kind];if(s.awarded)return;s.awarded=true;const total=s.items.length,xp=Math.max(0,Math.round(s.score+s.correct*12)),p=core()?.getProfile?.()||{};
  p.ggGlobalXP=Number(p.ggGlobalXP||0)+xp;p.gamesPlayed=Number(p.gamesPlayed||0)+1;if(s.correct>0)p.gamesWon=Number(p.gamesWon||0)+1;p.highScore=Math.max(Number(p.highScore||0),s.score);
@@ -76,8 +76,8 @@ function award(kind){
 }
 function finish(kind){
  const s=state[kind];if(s.awarded)return;award(kind);const r=root(kind),summary=r.querySelector('[data-v26-summary]'),pct=Math.round(s.correct/Math.max(1,s.items.length)*100);
- summary.innerHTML='<div class="ggv26-result-icon">'+(kind==='who'?'🕵️':'🧩')+'</div><p class="ggv26-eyebrow">DESAFIO CONCLUÍDO</p><h2>'+(kind==='who'?'Quem sou eu?':'Conexão')+'</h2><strong class="ggv26-result-score">'+s.score.toLocaleString('pt-BR')+'</strong><span class="ggv26-result-label">PONTOS</span><div class="ggv26-result-stats"><div><b>'+s.correct+'/'+s.items.length+'</b><span>Acertos</span></div><div><b>'+pct+'%</b><span>Precisão</span></div></div><p>'+(pct===100?'Perfeito! Você dominou todas as rodadas.':'Boa partida! Jogue novamente para superar seu recorde.')+'</p>';
- summary.hidden=false;r.querySelector('[data-v26-panel]').hidden=true;r.querySelector('[data-v26-actions]').hidden=true;r.querySelector('[data-v26-finish]').hidden=false;update(kind);
+ summary.innerHTML='<div class="ggv26-result-icon">'+(kind==='who'?'🕵️':'🧩')+'</div><p class="ggv26-eyebrow">DESAFIO CONCLUÍDO</p><h2>'+(kind==='who'?'Quem sou eu?':'Conexão')+'</h2><strong class="ggv26-result-score">'+s.score.toLocaleString('pt-BR')+'</strong><span class="ggv26-result-label">PONTOS</span><div class="ggv26-result-stats"><div><b>'+s.correct+'/'+s.items.length+'</b><span>Acertos</span></div><div><b>'+pct+'%</b><span>Precisão</span></div></div><p>'+(pct===100?'Perfeito! Você dominou todas as rodadas.':'Boa partida! Jogue novamente para superar seu recorde.')+'</p><button type="button" class="primary-btn" data-v26-share>COMPARTILHAR RESULTADO</button>';
+ summary.hidden=false;summary.querySelector('[data-v26-share]')?.addEventListener('click',()=>{const text=`Game Guess • ${kind==='who'?'Quem sou eu?':'Conexão'} • ${s.score} pontos • ${s.correct}/${s.items.length} acertos`;if(navigator.share)navigator.share({text}).catch(()=>{});else navigator.clipboard?.writeText(text).then(()=>toast('Resultado copiado','Compartilhe sua pontuação.'));});r.querySelector('[data-v26-panel]').hidden=true;r.querySelector('[data-v26-actions]').hidden=true;r.querySelector('[data-v26-finish]').hidden=false;update(kind);
 }
 function renderWho(){
  const s=state.who,item=s.items[s.i],r=root('who');if(!item)return finish('who');update('who');
@@ -104,20 +104,21 @@ function nextWho(){const s=state.who;s.i++;s.hints=1;s.attempts=0;s.resolved=fal
 function renderConnection(){
  const s=state.connection,item=s.items[s.i],r=root('connection');if(!item)return finish('connection');update('connection');
  const panel=r.querySelector('[data-v26-panel]');panel.hidden=false;panel.innerHTML='<div class="ggv26-prompt"><span>QUAL É A CONEXÃO?</span><h3>Encontre o elo entre as quatro palavras</h3><p>Escolha a categoria que explica todas as opções.</p></div><div class="ggv26-connection-tiles">'+item.w.map(x=>'<div>'+esc(x)+'</div>').join('')+'</div><div class="ggv26-connection-options">'+shuffle(item.o).map(x=>'<button class="ggv26-connection-option" type="button" data-v26-option="'+esc(x)+'">'+esc(x)+'</button>').join('')+'</div>';
- const actions=r.querySelector('[data-v26-actions]');actions.hidden=false;actions.innerHTML='<span class="ggv26-tip">Atenção aos detalhes. Só existe uma relação correta.</span>';feedback('connection','Escolha uma conexão para continuar.');
+ const actions=r.querySelector('[data-v26-actions]');actions.hidden=false;actions.innerHTML='<span class="ggv26-tip">Atenção aos detalhes. Só existe uma relação correta.</span><button class="secondary-btn" type="button" data-v26-connection-hint>REVELAR PISTA</button>';feedback('connection','Escolha uma conexão para continuar.');actions.querySelector('[data-v26-connection-hint]').addEventListener('click',revealConnectionHint);
  panel.querySelectorAll('[data-v26-option]').forEach(b=>b.addEventListener('click',()=>resolveConnection(b.dataset.v26Option)));
 }
+function revealConnectionHint(){const s=state.connection;if(s.resolved||s.hintsUsed>=2)return;const item=s.items[s.i];s.hintsUsed++;const r=root('connection');const actions=r.querySelector('[data-v26-actions]');const button=actions.querySelector('[data-v26-connection-hint]');const words=String(item.g||'').split(/\s+/);const masked=words.map((w,i)=>i===0?w[0]+'•'.repeat(Math.max(0,w.length-1)):'•'.repeat(w.length)).join(' ');const msg=s.hintsUsed===1?`Pista 1: pense na área geral da relação. ${/personagens|heróis/i.test(item.g)?'São personagens ou heróis.':/jogos|franquias/i.test(item.g)?'São títulos ou franquias de jogos.':/empresas/i.test(item.g)?'São empresas do setor de games.':'A conexão pertence ao universo dos videogames.'}`:`Pista 2: o rótulo da conexão se parece com “${masked}”.`;feedback('connection',msg);if(button){button.textContent=s.hintsUsed===1?'REVELAR ÚLTIMA PISTA':'PISTAS ESGOTADAS';button.disabled=s.hintsUsed>=2;}core()?.announce?.(msg);}
 function resolveConnection(selected){
  const s=state.connection;if(s.resolved)return;s.resolved=true;const item=s.items[s.i],correct=norm(selected)===norm(item.g);let points=0;
- if(correct){s.correct++;s.streak++;s.bestStreak=Math.max(s.bestStreak,s.streak);points=100+Math.min(50,Math.max(0,s.streak-1)*10);s.score+=points;}else s.streak=0;
+ if(correct){s.correct++;s.streak++;s.bestStreak=Math.max(s.bestStreak,s.streak);points=(s.hintsUsed===0?100:s.hintsUsed===1?70:40)+Math.min(20,Math.max(0,s.streak-1)*4);s.score+=points;}else s.streak=0;
  feedback('connection',correct?'✅ '+item.e+' +'+points+' pontos.':'❌ A conexão era: '+item.g+'. '+item.e,correct?'is-correct':'is-wrong');
  const r=root('connection');r.querySelectorAll('[data-v26-option]').forEach(b=>{b.disabled=true;if(norm(b.dataset.v26Option)===norm(item.g))b.classList.add('is-correct');else if(norm(b.dataset.v26Option)===norm(selected)&&!correct)b.classList.add('is-wrong');});
  const actions=r.querySelector('[data-v26-actions]');actions.innerHTML='<button class="primary-btn" type="button" data-v26-continue>PRÓXIMA RODADA →</button>';actions.querySelector('button').addEventListener('click',nextConnection);update('connection');
 }
-function nextConnection(){const s=state.connection;s.i++;s.resolved=false;if(s.i>=s.items.length)return finish('connection');renderConnection();}
+function nextConnection(){const s=state.connection;s.i++;s.hintsUsed=0;s.resolved=false;if(s.i>=s.items.length)return finish('connection');renderConnection();}
 function open(kind){
  if(kind==='who'){state.who={items:shuffle(WHO).slice(0,10),i:0,score:0,correct:0,hints:1,attempts:0,resolved:false,awarded:false};const r=root('who');r.querySelector('[data-v26-summary]').hidden=true;r.querySelector('[data-v26-finish]').hidden=true;r.querySelector('[data-v26-actions]').hidden=false;show('ggV26WhoScreen');renderWho();}
- else{state.connection={items:shuffle(CONNECTIONS).slice(0,10),i:0,score:0,correct:0,streak:0,bestStreak:0,resolved:false,awarded:false};const r=root('connection');r.querySelector('[data-v26-summary]').hidden=true;r.querySelector('[data-v26-finish]').hidden=true;r.querySelector('[data-v26-actions]').hidden=false;show('ggV26ConnectionScreen');renderConnection();}
+ else{state.connection={items:shuffle(CONNECTIONS).slice(0,10),i:0,score:0,correct:0,streak:0,bestStreak:0,hintsUsed:0,resolved:false,awarded:false};const r=root('connection');r.querySelector('[data-v26-summary]').hidden=true;r.querySelector('[data-v26-finish]').hidden=true;r.querySelector('[data-v26-actions]').hidden=false;show('ggV26ConnectionScreen');renderConnection();}
 }
 function init(){
  if(!$('homeScreen'))return;createScreens();addHomeCards();

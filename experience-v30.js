@@ -47,16 +47,16 @@ function newScreen(id,title,description,icon,markup){
 function createGames(){
  const m=newScreen('ggV30MemoryScreen','Memória Gamer','Encontre todos os pares e vença seu próprio recorde.','🧠',
  '<div class="ggv30-game-intro"><span class="ggv30-game-icon">🧠</span><div><h3>Treine sua memória</h3><p>Escolha o tamanho do desafio. Menos movimentos e menos tempo rendem mais pontos.</p></div></div>'+
- '<div class="ggv30-difficulty" aria-label="Dificuldade"><button type="button" data-pairs="6"><b>Fácil</b><small>6 pares</small></button><button type="button" data-pairs="8" class="is-selected"><b>Normal</b><small>8 pares</small></button><button type="button" data-pairs="10"><b>Difícil</b><small>10 pares</small></button></div>'+
+ '<div class="ggv30-difficulty" aria-label="Dificuldade"><button type="button" data-pairs="6"><b>Fácil</b><small>6 pares</small></button><button type="button" data-pairs="8" class="is-selected"><b>Normal</b><small>8 pares</small></button><button type="button" data-pairs="12"><b>Difícil</b><small>12 pares • 6×4</small></button></div>'+
  '<div class="ggv30-memory-meta" id="ggV30MemoryMeta" hidden></div><div class="ggv30-memory-board" id="ggV30MemoryBoard" aria-label="Tabuleiro da memória"></div>'+
- '<p class="ggv30-feedback" id="ggV30MemoryFeedback" role="status" aria-live="polite">Escolha uma dificuldade para começar.</p>'+
+ '<p class="ggv30-feedback" id="ggV30MemoryFeedback">Escolha uma dificuldade para começar.</p>'+
  '<div class="ggv30-actions"><button class="ggv30-primary" id="ggV30MemoryStart" type="button">COMEÇAR PARTIDA</button><button class="ggv30-secondary" id="ggV30MemoryAgain" type="button" hidden>JOGAR NOVAMENTE</button><button class="ggv30-secondary" type="button" data-v30-home>VOLTAR</button></div><div class="ggv30-result" id="ggV30MemoryResult" hidden></div>');
  const t=newScreen('ggV30TruthScreen','Mito ou Verdade?','Teste seu conhecimento sobre videogames em dez afirmações.','⚡',
  '<div class="ggv30-game-intro"><span class="ggv30-game-icon">⚡</span><div><h3>Você conhece os games?</h3><p>Leia cada afirmação, escolha mito ou verdade e confira a explicação.</p></div></div>'+
  '<div class="ggv30-truth-meta" id="ggV30TruthMeta"><span>10 rodadas</span><span>⭐ 0 pontos</span><span>🔥 0 sequência</span></div>'+
  '<div class="ggv30-truth-card" id="ggV30TruthCard"><span class="ggv30-eyebrow">PRONTO PARA JOGAR?</span><h3>De clássicos a lançamentos, mostre o quanto você sabe.</h3><p>Uma afirmação por rodada. Você recebe a explicação após responder.</p></div>'+
  '<div class="ggv30-truth-options" id="ggV30TruthOptions"><button class="ggv30-secondary" id="ggV30TruthStart" type="button">INICIAR DESAFIO</button></div>'+
- '<p class="ggv30-feedback" id="ggV30TruthFeedback" role="status" aria-live="polite">Prepare-se para dez rodadas.</p>'+
+ '<p class="ggv30-feedback" id="ggV30TruthFeedback">Prepare-se para dez rodadas.</p>'+
  '<div class="ggv30-actions"><button class="ggv30-secondary" id="ggV30TruthNext" type="button" hidden>PRÓXIMA RODADA →</button><button class="ggv30-secondary" type="button" data-v30-home>VOLTAR À BIBLIOTECA</button></div><div class="ggv30-result" id="ggV30TruthResult" hidden></div>');
  m.querySelectorAll('[data-pairs]').forEach(b=>b.addEventListener('click',()=>{
    m.querySelectorAll('[data-pairs]').forEach(x=>x.classList.toggle('is-selected',x===b));
@@ -105,7 +105,8 @@ function updateMemoryMeta(){
  if(!memory)return;
  const seconds=Math.floor((Date.now()-memory.startedAt)/1000);
  $('ggV30MemoryMeta').hidden=false;
- $('ggV30MemoryMeta').innerHTML='<span>🧩 '+memory.matches+'/'+memory.pairs+' pares</span><span>↔ '+memory.moves+' movimentos</span><span>⏱ '+seconds+'s</span>';
+ const best=memoryRecords()[String(memory.pairs)];
+ $('ggV30MemoryMeta').innerHTML='<span>🧩 '+memory.matches+'/'+memory.pairs+' pares</span><span>↔ '+memory.moves+' movimentos</span><span>⏱ '+seconds+'s</span><span>🏅 Recorde: '+(best?`${best.seconds}s / ${best.moves} movimentos`:'Ainda não registrado')+'</span>';
 }
 function startMemory(pairs){
  stopMemory();pairs=Number(pairs)||8;
@@ -124,31 +125,59 @@ function flipMemory(index){
  const a=memory.cards[memory.opened[0]],b=memory.cards[memory.opened[1]];
  if(a.symbol===b.symbol){
   a.matched=true;b.matched=true;memory.matches++;memory.opened=[];memory.locked=false;
-  $('ggV30MemoryFeedback').textContent='✅ Par encontrado! Continue assim.';$('ggV30MemoryFeedback').className='ggv30-feedback is-good';
+  $('ggV30MemoryFeedback').textContent='✅ Par encontrado! Continue assim.';CORE()?.announce?.('Par encontrado.');$('ggV30MemoryFeedback').className='ggv30-feedback is-good';
   renderMemory();updateMemoryMeta();if(memory.matches===memory.pairs){const completed=memory;setTimeout(()=>{if(memory===completed)finishMemory();},350);}
  }else{
-  $('ggV30MemoryFeedback').textContent='Ainda não. Observe as posições e tente novamente.';$('ggV30MemoryFeedback').className='ggv30-feedback is-wrong';
+  $('ggV30MemoryFeedback').textContent='Ainda não. Observe as posições e tente novamente.';CORE()?.announce?.('As cartas não combinam. Tente novamente.');$('ggV30MemoryFeedback').className='ggv30-feedback is-wrong';
   const current=memory;setTimeout(()=>{if(memory!==current||current.finished)return;current.cards[current.opened[0]].open=false;current.cards[current.opened[1]].open=false;current.opened=[];current.locked=false;renderMemory();updateMemoryMeta();},780);
  }
  updateMemoryMeta();
 }
+function miniDayKey(){const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}
+function miniYesterday(day){const d=new Date(`${day}T12:00:00`);d.setDate(d.getDate()-1);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}
+function grantMiniDailyBonus(mode){
+ const key='ggV36MiniDaily',day=miniDayKey();let all={};try{all=JSON.parse(localStorage.getItem(key)||'{}')||{};}catch{}
+ const prev=all[mode]||{};if(prev.day===day)return {xp:0,streak:Number(prev.streak)||1,claimed:false};
+ const streak=prev.day===miniYesterday(day)?Math.max(1,Number(prev.streak)||0)+1:1;
+ all[mode]={day,streak};try{localStorage.setItem(key,JSON.stringify(all));}catch{}
+ const p=CORE()?.getProfile?.()||{};p.ggGlobalXP=Number(p.ggGlobalXP||0)+50;p.minigameDailyStreaks={...(p.minigameDailyStreaks||{}),[mode]:streak};CORE()?.replaceProfile?.(p);CORE()?.saveProfile?.();window.GameGuessFirebase?.syncLocalProfile?.(CORE()?.getProfile?.()||p);
+ return {xp:50,streak,claimed:true};
+}
+function copyMiniResult(text){
+ const full=`🎮 Game Guess\n${text}\nJogue também!`;
+ if(navigator.share){navigator.share({text:full}).catch(()=>{});return;}
+ if(navigator.clipboard?.writeText){navigator.clipboard.writeText(full).then(()=>CORE()?.toast?.('Resultado copiado','Compartilhe sua pontuação.','achievement')).catch(()=>CORE()?.toast?.('Compartilhar',full));return;}
+ CORE()?.toast?.('Resultado',full);
+}
+function memoryRecords(){try{return JSON.parse(localStorage.getItem('ggV36MemoryBest')||'{}')||{};}catch{return {};}}
+
 function finishMemory(){
  if(!memory||memory.finished||memory.awarded)return;
  memory.finished=true;memory.awarded=true;stopMemory();
  const elapsed=Math.max(1,Math.floor((Date.now()-memory.startedAt)/1000));
  const score=Math.max(100,memory.pairs*160-memory.moves*12-elapsed*2),perfect=memory.moves===memory.pairs;
  const reward=awardGame({mode:'memory-gamer',score,correct:memory.pairs,total:memory.pairs});
+ const daily=grantMiniDailyBonus('memory');reward.xp+=daily.xp;
+ const records=memoryRecords(),recordKey=String(memory.pairs),previous=records[recordKey]||null;
+ const isRecord=!previous||elapsed<Number(previous.seconds)|| (elapsed===Number(previous.seconds)&&memory.moves<Number(previous.moves||Infinity));
+ if(isRecord){records[recordKey]={seconds:elapsed,moves:memory.moves,score,at:new Date().toISOString()};try{localStorage.setItem('ggV36MemoryBest',JSON.stringify(records));}catch{}}
+ CORE()?.announce?.(`Memória concluída. ${memory.pairs} pares em ${elapsed} segundos. ${daily.claimed?'Bônus diário de 50 XP recebido.':''}`);
  $('ggV30MemoryFeedback').textContent=perfect?'🏆 Memória perfeita! Nenhum movimento desperdiçado.':'Desafio concluído. Tente reduzir seus movimentos.';
  $('ggV30MemoryFeedback').className='ggv30-feedback is-good';
  $('ggV30MemoryResult').hidden=false;
- $('ggV30MemoryResult').innerHTML='<span class="ggv30-eyebrow">PARTIDA CONCLUÍDA</span><strong>'+score.toLocaleString('pt-BR')+' pts</strong><div><span>'+memory.pairs+' pares</span><span>'+memory.moves+' movimentos</span><span>'+elapsed+' segundos</span></div><p>+'+reward.xp+' XP • +'+reward.coins+' moedas</p>';
+ const streakText=daily.claimed?`Bônus diário: +50 XP • sequência ${daily.streak} dia(s)`:`Sequência diária: ${daily.streak} dia(s)`;
+ $('ggV30MemoryResult').innerHTML='<span class="ggv30-eyebrow">PARTIDA CONCLUÍDA</span><strong>'+score.toLocaleString('pt-BR')+' pts</strong><div><span>'+memory.pairs+' pares</span><span>'+memory.moves+' movimentos</span><span>'+elapsed+' segundos</span></div><p>+'+reward.xp+' XP • +'+reward.coins+' moedas</p><small>'+streakText+'</small>'+(isRecord?'<b class="ggv36-record">🏅 Novo recorde neste nível!</b>':'')+'<button class="ggv30-secondary" type="button" id="ggV36MemoryShare">COPIAR / COMPARTILHAR RESULTADO</button>';
+ $('ggV36MemoryShare').addEventListener('click',()=>copyMiniResult(`Memória Gamer • ${memory.pairs} pares • ${score} pontos • ${memory.moves} movimentos • ${elapsed}s`));
  $('ggV30MemoryAgain').hidden=false;$('ggV30MemoryStart').textContent='NOVA PARTIDA';
  if(perfect)window.GameGuessAchievements?.unlockAchievement?.('gg_v30_memory_perfect');
  CORE()?.saveProfile?.();
 }
 function openTruth(){navigate('ggV30TruthScreen');startTruth();}
+function truthId(item){return norm(item.text).replace(/\s+/g,'-').slice(0,80);}
+function truthCategory(item){const t=item.text.toLowerCase();if(/valve|ubisoft|namco|nintendo|rare|capcom|square/.test(t))return 'Estúdios';if(/mario|sonic|samus|pikachu|geralt|lara|master chief|link|ganondorf|kirby/.test(t))return 'Personagens';if(/lançado|lançada|198[0-9]|199[0-9]|200[0-9]|1981|1984|1986|1991|1994|1997|2005/.test(t))return 'História';return 'Franquias';}
+function pickTruthItems(){let seen=[];try{seen=JSON.parse(localStorage.getItem('ggV36TruthSeen')||'[]');if(!Array.isArray(seen))seen=[];}catch{}let fresh=shuffle(FACTS.filter(x=>!seen.includes(truthId(x))));if(fresh.length<10){try{localStorage.removeItem('ggV36TruthSeen');}catch{}fresh=shuffle(FACTS);CORE()?.announce?.('Você já viu todas as afirmações. A lista foi reiniciada.');}const chosen=fresh.slice(0,10);try{localStorage.setItem('ggV36TruthSeen',JSON.stringify([...seen,...chosen.map(truthId)].slice(-100)));}catch{}return chosen;}
 function startTruth(){
- truth={items:shuffle(FACTS).slice(0,10),index:0,score:0,correct:0,streak:0,bestStreak:0,resolved:false,awarded:false};
+ truth={items:pickTruthItems(),index:0,score:0,correct:0,streak:0,bestStreak:0,resolved:false,awarded:false,categoryScores:{}};
  $('ggV30TruthResult').hidden=true;$('ggV30TruthNext').hidden=true;renderTruth();
 }
 function renderTruth(){
@@ -162,11 +191,11 @@ function renderTruth(){
 }
 function answerTruth(answer){
  if(!truth||truth.resolved)return;truth.resolved=true;
- const item=truth.items[truth.index],correct=answer===item.a;let points=0;
+ const item=truth.items[truth.index],correct=answer===item.a,category=truthCategory(item);let points=0;truth.categoryScores[category]=truth.categoryScores[category]||{correct:0,total:0};truth.categoryScores[category].total++;if(correct)truth.categoryScores[category].correct++;
  if(correct){truth.correct++;truth.streak++;truth.bestStreak=Math.max(truth.bestStreak,truth.streak);points=100+Math.min(50,(truth.streak-1)*10);truth.score+=points;}else truth.streak=0;
  $('ggV30TruthOptions').querySelectorAll('[data-answer]').forEach(b=>{b.disabled=true;if((b.dataset.answer==='true')===item.a)b.classList.add('is-correct');else if((b.dataset.answer==='true')===answer)b.classList.add('is-wrong');});
  $('ggV30TruthFeedback').textContent=(correct?'✅ Correto! +'+points+' pontos. ':'❌ Não foi dessa vez. ')+item.e;
- $('ggV30TruthFeedback').className='ggv30-feedback '+(correct?'is-good':'is-wrong');
+ $('ggV30TruthFeedback').className='ggv30-feedback '+(correct?'is-good':'is-wrong');CORE()?.announce?.((correct?'Resposta correta. ':'Resposta incorreta. ')+item.e);
  $('ggV30TruthMeta').innerHTML='<span>Rodada '+(truth.index+1)+'/10</span><span>⭐ '+truth.score+' pontos</span><span>🔥 '+truth.streak+' sequência</span>';
  $('ggV30TruthNext').hidden=false;$('ggV30TruthNext').textContent=truth.index===9?'VER RESULTADO →':'PRÓXIMA RODADA →';
 }
@@ -175,9 +204,13 @@ function finishTruth(){
  if(!truth||truth.awarded)return;truth.awarded=true;
  const perfect=truth.correct===truth.items.length;
  const reward=awardGame({mode:'myth-or-truth',score:truth.score,correct:truth.correct,total:truth.items.length});
+ const daily=grantMiniDailyBonus('truth');reward.xp+=daily.xp;
+ const categorySummary=Object.entries(truth.categoryScores).map(([name,v])=>`${esc(name)} ${v.correct}/${v.total}`).join(' • ');
+ CORE()?.announce?.(`Mito ou Verdade concluído. ${truth.correct} de ${truth.items.length} acertos. ${daily.claimed?'Bônus diário de 50 XP recebido.':''}`);
  $('ggV30TruthCard').innerHTML='<span class="ggv30-eyebrow">DESAFIO CONCLUÍDO</span><h3>'+(perfect?'Conhecimento impecável!':'Continue aprendendo!')+'</h3><p>Você concluiu as dez afirmações.</p>';
  $('ggV30TruthOptions').innerHTML='';$('ggV30TruthNext').hidden=true;$('ggV30TruthResult').hidden=false;
- $('ggV30TruthResult').innerHTML='<strong>'+truth.score.toLocaleString('pt-BR')+' pts</strong><div><span>'+truth.correct+'/10 acertos</span><span>'+Math.round(truth.correct/10*100)+'% de precisão</span><span>Melhor sequência: '+truth.bestStreak+'</span></div><p>+'+reward.xp+' XP • +'+reward.coins+' moedas</p><button class="ggv30-primary" id="ggV30TruthReplay" type="button">JOGAR NOVAMENTE</button>';
+ $('ggV30TruthResult').innerHTML='<strong>'+truth.score.toLocaleString('pt-BR')+' pts</strong><div><span>'+truth.correct+'/10 acertos</span><span>'+Math.round(truth.correct/10*100)+'% de precisão</span><span>Melhor sequência: '+truth.bestStreak+'</span></div><p>+'+reward.xp+' XP • +'+reward.coins+' moedas</p><small>Por categoria: '+categorySummary+'</small><small>Sequência diária: '+daily.streak+' dia(s)'+(daily.claimed?' • bônus +50 XP':'')+'</small><button class="ggv30-secondary" id="ggV36TruthShare" type="button">COPIAR / COMPARTILHAR RESULTADO</button><button class="ggv30-primary" id="ggV30TruthReplay" type="button">JOGAR NOVAMENTE</button>';
+ $('ggV36TruthShare').addEventListener('click',()=>copyMiniResult(`Mito ou Verdade • ${truth.score} pontos • ${truth.correct}/10 acertos • Melhor sequência ${truth.bestStreak}`));
  $('ggV30TruthReplay').addEventListener('click',startTruth);
  if(perfect)window.GameGuessAchievements?.unlockAchievement?.('gg_v30_truth_perfect');
  CORE()?.saveProfile?.();

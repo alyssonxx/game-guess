@@ -4,7 +4,7 @@ const root=path.resolve(__dirname,'..');
 const read=name=>fs.readFileSync(path.join(root,name),'utf8');
 const html=read('index.html'),source=read('experience-v26.js'),css=read('experience-v26.css'),achievements=read('achievements.js'),pkg=JSON.parse(read('package.json'));
 assert.match(html,/experience-v26\.css\?v=26\.0\.0/);
-assert.match(html,/experience-v26\.js\?v=26\.0\.0/);
+assert.match(html,/experience-v26\.js\?v=36\.0\.0/);
 assert.match(source,/const WHO=\[/);assert.match(source,/const CONNECTIONS=\[/);
 assert.match(source,/function submitWho\(\)/);assert.match(source,/function resolveConnection\(selected\)/);
 assert.match(source,/GameGuessRanked\?\.record/);assert.match(source,/ggGlobalXP/);assert.match(source,/Imagem Misteriosa/);
