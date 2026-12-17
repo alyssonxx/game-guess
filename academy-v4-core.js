@@ -24,8 +24,8 @@ function updateMistakeBook(book,review,now,fromReview){
   const previous=map.get(id);
   if(result.correct){
    if(previous){
-    if(fromReview){const streak=Number(previous.streak||0)+1;if(streak>=2)map.delete(id);else map.set(id,{...previous,streak,dueAt:timestamp+3*86400000,lastSeenAt:timestamp});}
-    else map.delete(id);
+    if(fromReview){const streak=Number(previous.streak||0)+1;if(streak>=2)map.delete(id);else map.set(id,{...previous,streak,dueAt:timestamp+3*86400000,lastSeenAt:timestamp,lastReviewCorrectAt:timestamp});}
+    else map.set(id,{...previous,lastPracticeCorrectAt:timestamp,lastSeenAt:timestamp});
    }
   }else{
    map.set(id,{question:result.question||(previous&&previous.question),lastAnswer:result.selected==null?null:result.selected,attempts:Number(previous&&previous.attempts||0)+1,streak:0,dueAt:timestamp+86400000,lastSeenAt:timestamp});
