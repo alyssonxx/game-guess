@@ -10,7 +10,7 @@ const navigation = fs.readFileSync('experience-v34.js', 'utf8');
 assert.ok(index.includes('id="arcadeCoinsTop"') && index.includes('aria-label="Abrir recompensas Arcade Coins"'), 'AC must be exposed as a rewards navigation control');
 assert.ok(index.includes('id="arcadeRpTop"') && index.includes('aria-label="Abrir ranking Arcade Ranked"'), 'RP must be exposed as a ranking navigation control');
 assert.ok(index.includes('/arcade-competitive.js?v=40.0.0'), 'Arcade button bindings must bypass stale browser caches');
-assert.ok(index.includes('/academy-v3.js?v=45.0.0'), 'Academy fix must bypass stale browser caches');
+assert.ok(index.includes('/academy-v3.js?v=46.0.0'), 'Academy fix must bypass stale browser caches');
 
 assert.ok(arcade.includes("$('arcadeCoinsTop')?.addEventListener('click', openRewards)"), 'AC click must open the rewards screen');
 assert.ok(arcade.includes("$('arcadeRpTop')?.addEventListener('click', openRanked)"), 'RP click must open the Arcade Ranked view');
@@ -19,6 +19,6 @@ assert.ok(academy.includes("academyNavButton.addEventListener('click',open)"), '
 assert.ok(academy.includes("core()?.showScreen('academyScreen')"), 'Academy action must switch to its screen');
 assert.ok(navigation.includes("if(button.id==='academyNavButton')") && navigation.includes('openAcademyFromTopbar();'), 'Academy must bypass the central capture handler');
 
-assert.ok(index.includes('/experience-v34.js?v=45.0.0'), 'Central navigation router must bypass stale browser cache');
+assert.ok(index.includes('/experience-v34.js?v=46.0.0'), 'Central navigation router must bypass stale browser cache');
 
 console.log('Topbar V40: AC, RP e Academia com destinos e cache bust aprovados.');
