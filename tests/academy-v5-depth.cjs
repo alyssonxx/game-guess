@@ -31,6 +31,6 @@ assert.ok(ui.includes('intervalDays')&&ui.includes('dueAt'),'flashcards persist 
 assert.ok(ui.includes('lessonDone')&&ui.includes('customSyllabus'),'lesson and custom syllabus progress');
 assert.ok(html.indexOf('/academy-v5-content.js')<html.indexOf('/academy-v5-ui.js'),'content module loads before UI');
 assert.ok(html.indexOf('/academy-v3.js')<html.indexOf('/academy-v5-content.js'),'legacy Academy loads before V5 add-on');
-assert.ok(html.includes('/academy-v5.css?v=5.0.0'),'Academy V5 styles are loaded');
+assert.ok(html.includes('/academy-v5.css?v=6.0.0'),'Academy V5 styles are loaded');
 assert.ok(css.includes('@media(max-width:620px)'),'responsive V5 layout');
 console.log('Academia V5 depth checks passed.');
