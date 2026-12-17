@@ -156,10 +156,11 @@ function openAcademyFromTopbar(forceReload=false){
  script.dataset.academyV43Loader='1';
  script.src='/academy-v3.js?v=43.0.0'+(forceReload?'&retry=1':'');
  script.onload=()=>{
+  script.remove();
   try{if(!run())showAcademyBootError('O arquivo academy-v3.js foi carregado, mas não registrou GameGuessAcademyV3. Verifique o erro JavaScript no console.');}
   catch(error){showAcademyBootError(error?.message||String(error));}
  };
- script.onerror=()=>showAcademyBootError('O navegador não conseguiu carregar /academy-v3.js. Verifique a publicação desse arquivo na Vercel.');
+ script.onerror=()=>{script.remove();showAcademyBootError('O navegador não conseguiu carregar /academy-v3.js. Verifique a publicação desse arquivo na Vercel.');};
  document.head.appendChild(script);
 }
 function bindLaunchCapture(){
