@@ -1,12 +1,12 @@
 {
   "name": "game-guess",
-  "version": "46.0.0",
+  "version": "47.0.0",
   "private": true,
   "type": "module",
   "dependencies": {
     "firebase-admin": "14.5.0"
   },
   "scripts": {
-    "test": "node --check firebase.js && node --check academy-v3.js && node --check academy-v5-content.js && node --check academy-v6-focus-content.js && node --check academy-v7-content.js && node --check termo-dictionary.js && node --check academy-v5-ui.js && node tests/academy-v5-depth.cjs && node tests/academy-v6-integrated.cjs && node tests/academy-v7-content.cjs && node tests/academy-central-open-v43.cjs && node tests/arcade-topbar-actions-v40.cjs && node tests/ranking-academy-v39-rules.cjs && node tests/termo-v38-rules.cjs && node tests/table-games-logic.cjs && node tests/table-room-v22-rules.cjs && node tests/classic-games-logic.cjs && node tests/card-room-rules.cjs && node tests/geoguess-rules.cjs && node tests/quiz-v24-rules.cjs && node tests/responsive-v25-rules.cjs && node tests/stop-autofinish-v26-rules.cjs && node tests/game-guess-v26-rules.cjs && node tests/game-guess-v30-rules.cjs && node tests/game-guess-v31-design.cjs && node tests/game-guess-v32-architecture.cjs && node tests/game-guess-v33-prototype.cjs && node tests/game-guess-v34-navigation.cjs && node tests/game-guess-v36-improvements.cjs && node tests/academy-v3-rules.cjs && node tests/academy-v4-core.cjs && node tests/academy-v4-integration.cjs"
+    "test": "node --check firebase.js && node --check academy-v3.js && node --check academy-v5-content.js && node --check academy-v6-focus-content.js && node --check academy-v7-content.js && node --check academy-v8-content.js && node --check termo-dictionary.js && node --check academy-v5-ui.js && node tests/academy-v5-depth.cjs && node tests/academy-v6-integrated.cjs && node tests/academy-v7-content.cjs && node tests/academy-v8-content.cjs && node tests/academy-central-open-v43.cjs && node tests/arcade-topbar-actions-v40.cjs && node tests/ranking-academy-v39-rules.cjs && node tests/termo-v38-rules.cjs && node tests/table-games-logic.cjs && node tests/table-room-v22-rules.cjs && node tests/classic-games-logic.cjs && node tests/card-room-rules.cjs && node tests/geoguess-rules.cjs && node tests/quiz-v24-rules.cjs && node tests/responsive-v25-rules.cjs && node tests/stop-autofinish-v26-rules.cjs && node tests/game-guess-v26-rules.cjs && node tests/game-guess-v30-rules.cjs && node tests/game-guess-v31-design.cjs && node tests/game-guess-v32-architecture.cjs && node tests/game-guess-v33-prototype.cjs && node tests/game-guess-v34-navigation.cjs && node tests/game-guess-v36-improvements.cjs && node tests/academy-v3-rules.cjs && node tests/academy-v4-core.cjs && node tests/academy-v4-integration.cjs"
   }
 }
