@@ -19,6 +19,6 @@ assert.ok(academy.includes("academyNavButton.addEventListener('click',open)"), '
 assert.ok(academy.includes("core()?.showScreen('academyScreen')"), 'Academy action must switch to its screen');
 assert.ok(navigation.includes("academyNavButton:'academy'"), 'Academy must be registered in the central launch router');
 assert.ok(navigation.includes("if(kind==='academy')return window.GameGuessAcademyV3?.open?(window.GameGuessAcademyV3.open(),true):false;"), 'Academy deep-link must execute its open method');
-assert.ok(index.includes('/experience-v34.js?v=41.0.0'), 'Central navigation router must bypass stale browser cache');
+assert.ok(index.includes('/experience-v34.js?v=42.0.0'), 'Central navigation router must bypass stale browser cache');
 
 console.log('Topbar V40: AC, RP e Academia com destinos e cache bust aprovados.');
