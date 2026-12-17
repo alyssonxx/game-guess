@@ -28,35 +28,37 @@ const profiles={
  health:{id:'health',name:'Saúde — Médico e concursos da área da Saúde',description:'SUS, legislação sanitária, epidemiologia, segurança do paciente e fundamentos clínicos para provas.',subjects:[{name:'Saúde Pública e SUS',weight:70},{name:'Legislação',weight:10},{name:'Português',weight:7},{name:'Raciocínio Lógico',weight:5},{name:'Informática',weight:3},{name:'Matemática',weight:5}]}
 };
 const exams=[
-{number:47,year:2026,status:'Realizado',url:'https://oab.fgv.br/',note:'Consulte caderno e gabarito definitivo no portal oficial.'},
+{number:48,year:2026,status:'Calendário publicado',url:'https://oab.fgv.br/home.aspx?key=651',note:'Página oficial do 48º EOU; consulte cronograma e arquivos à medida que forem publicados.'},
+
+{number:47,year:2026,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=650',note:'Caderno Tipo 1 e gabarito definitivo disponíveis no arquivo oficial FGV.'},
 {number:46,year:2026,status:'Realizado',url:'https://oab.fgv.br/arq/649/103500_oab261_gabarito_definitivo.pdf',booklet:'https://oab.fgv.br/',note:'Gabarito definitivo oficial; caderno no portal FGV.'},
 {number:45,year:2025,status:'Realizado',url:'https://oab.fgv.br/arq/648/405589_ADVOGADO%20OAB%28CNS01%29%20Tipo%201.pdf',note:'Caderno oficial Tipo 1 — prova objetiva.'},
-{number:44,year:2025,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
+{number:44,year:2025,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=647',note:'Caderno e gabarito na página do exame.'},
 {number:43,year:2025,status:'Realizado',url:'https://oab.fgv.br/arq/646/194143_oab251_gabarito_definitivo_ms.pdf',note:'Gabarito definitivo oficial.'},
-{number:42,year:2024,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:41,year:2024,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:40,year:2024,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:39,year:2023,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:38,year:2023,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:37,year:2023,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:36,year:2022,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:35,year:2022,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:34,year:2022,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:33,year:2021,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:32,year:2021,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:31,year:2020,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:30,year:2019,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:29,year:2019,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:28,year:2018,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:27,year:2018,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:26,year:2018,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:25,year:2018,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:24,year:2017,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:23,year:2017,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:22,year:2017,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:21,year:2016,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:20,year:2016,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'},
-{number:19,year:2015,status:'Realizado',url:'https://oab.fgv.br/',note:'Caderno e gabarito na página do exame.'}
+{number:42,year:2024,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=645',note:'Caderno e gabarito na página do exame.'},
+{number:41,year:2024,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=644',note:'Caderno e gabarito na página do exame.'},
+{number:40,year:2024,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=643',note:'Caderno e gabarito na página do exame.'},
+{number:39,year:2023,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=642',note:'Caderno e gabarito na página do exame.'},
+{number:38,year:2023,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=641',note:'Caderno e gabarito na página do exame.'},
+{number:37,year:2023,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=640',note:'Caderno e gabarito na página do exame.'},
+{number:36,year:2022,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=639',note:'Caderno e gabarito na página do exame.'},
+{number:35,year:2022,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=638',note:'Caderno e gabarito na página do exame.'},
+{number:34,year:2022,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=637',note:'Caderno e gabarito na página do exame.'},
+{number:33,year:2021,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=636',note:'Caderno e gabarito na página do exame.'},
+{number:32,year:2021,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=635',note:'Caderno e gabarito na página do exame.'},
+{number:31,year:2020,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=634',note:'Caderno e gabarito na página do exame.'},
+{number:30,year:2019,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=633',note:'Caderno e gabarito na página do exame.'},
+{number:29,year:2019,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=632',note:'Caderno e gabarito na página do exame.'},
+{number:28,year:2018,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=631',note:'Caderno e gabarito na página do exame.'},
+{number:27,year:2018,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=630',note:'Caderno e gabarito na página do exame.'},
+{number:26,year:2018,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=629',note:'Caderno e gabarito na página do exame.'},
+{number:25,year:2018,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=628',note:'Caderno e gabarito na página do exame.'},
+{number:24,year:2017,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=627',note:'Caderno e gabarito na página do exame.'},
+{number:23,year:2017,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=626',note:'Caderno e gabarito na página do exame.'},
+{number:22,year:2017,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=625',note:'Caderno e gabarito na página do exame.'},
+{number:21,year:2016,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=624',note:'Caderno e gabarito na página do exame.'},
+{number:20,year:2016,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=621',note:'Caderno e gabarito na página do exame.'},
+{number:19,year:2015,status:'Realizado',url:'https://oab.fgv.br/home.aspx?key=620',note:'Caderno e gabarito na página do exame.'}
 ];
 const lessonRows=[
 ['Ética Profissional e Estatuto da OAB','Prerrogativas e direitos da advocacia','Estatuto da OAB: inscrição, atividade e prerrogativas','Compreender inscrição, exercício profissional, independência e instrumentos de proteção da advocacia.','O Estatuto da Advocacia e da OAB (Lei 8.906/1994) disciplina a atividade, a inscrição, os direitos e deveres profissionais e a organização da Ordem. O exercício da advocacia é privativo de quem preenche os requisitos legais e mantém inscrição regular.','As prerrogativas não são privilégios pessoais: são garantias funcionais para permitir defesa técnica, independência e acesso à Justiça. A violação pode configurar ilícito e exige análise do contexto e das exceções legais.','A inscrição exige requisitos legais, entre eles capacidade civil, diploma ou certidão de graduação, aprovação no Exame de Ordem, idoneidade moral e compromisso perante o Conselho. Incompatibilidade impede o exercício; impedimento limita-o em hipóteses legais.','A inviolabilidade profissional protege atos e manifestações no exercício da advocacia, dentro dos limites legais; não é autorização para ilícitos ou abuso.','Não confunda impedimento (restrição parcial) com incompatibilidade (proibição total enquanto durar a situação).',['Inscrição regular habilita ao exercício nos limites da lei.','Prerrogativa é garantia funcional, não privilégio pessoal.','Incompatibilidade e impedimento têm efeitos diferentes.'],'O que diferencia incompatibilidade e impedimento?','Incompatibilidade impede totalmente o exercício; impedimento restringe a atuação em situações definidas em lei.','oab'],
@@ -367,5 +369,5 @@ for(const [subject,rows] of Object.entries(BANK)){
   seq++;
  }
 }
-root.GameGuessAcademyV8Content={version:'8.0.0',profiles,defaultProfile:'general',lessons,questions,questionGoal:800,oabExams:exams,oabOfficial:{portal:'https://oab.fgv.br/',exam46Notice:'https://oab.fgv.br/arq/649/604111_46%20eou.%20edital%20de%20abertura..pdf',exam46AnswerKey:'https://oab.fgv.br/arq/649/103500_oab261_gabarito_definitivo.pdf',exam45Booklet:'https://oab.fgv.br/arq/648/405589_ADVOGADO%20OAB%28CNS01%29%20Tipo%201.pdf',exam43AnswerKey:'https://oab.fgv.br/arq/646/194143_oab251_gabarito_definitivo_ms.pdf'},notes:'Questões deste pacote são autorais e inspiradas em temas de edital. Os cadernos oficiais históricos permanecem no portal FGV; o texto integral das provas não é republicado neste pacote.'};
+root.GameGuessAcademyV8Content={version:'8.0.0',profiles,defaultProfile:'general',lessons,questions,questionGoal:800,oabExams:exams,oabOfficial:{portal:'https://oab.fgv.br/',exam48Page:'https://oab.fgv.br/home.aspx?key=651',exam47Page:'https://oab.fgv.br/home.aspx?key=650',exam47BookletType1:'https://oab.fgv.br/arq/650/566837_ADVOGADO%20OAB%28CNS01%29%20Tipo%201.pdf',exam47DefinitiveAnswerKey:'https://oab.fgv.br/arq/650/480420_gabarito%20definitivo%20%281%29.pdf',exam46Notice:'https://oab.fgv.br/arq/649/604111_46%20eou.%20edital%20de%20abertura..pdf',exam46AnswerKey:'https://oab.fgv.br/arq/649/103500_oab261_gabarito_definitivo.pdf',exam45Booklet:'https://oab.fgv.br/arq/648/405589_ADVOGADO%20OAB%28CNS01%29%20Tipo%201.pdf',exam43AnswerKey:'https://oab.fgv.br/arq/646/194143_oab251_gabarito_definitivo_ms.pdf'},notes:'Questões deste pacote são autorais e inspiradas em temas de edital. Os cadernos oficiais históricos permanecem no portal FGV; o texto integral das provas não é republicado neste pacote.'};
 })();
