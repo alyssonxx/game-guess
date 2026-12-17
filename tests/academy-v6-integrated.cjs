@@ -64,9 +64,9 @@ assert.ok(core.includes("q.reviewStatus!=='pending_review'"),'unreviewed questio
 assert.ok(core.includes('focusNames')&&core.includes('chooseQuestionsByWeight(pool,weights,count,recent)'),'exam question selection honors target focus and weighted quotas');
 assert.ok(core.includes('function resolveFocusSubject(q)')&&core.includes('function chooseQuestionsByWeight(pool,weights,count,recentIds=[])'),'legacy subjects are normalized and exams allocate weighted quotas');
 const focusNames=pack.target.subjects.map(x=>x.name);
-assert.deepEqual(focusNames.sort(),['Atendimento e ITIL','Redes e Infraestrutura','Segurança e Backup','Suporte Técnico','Windows Server e Active Directory'].sort(),'TI focus separates five disciplines');
+assert.equal(focusNames.slice().sort().join('|'),['Atendimento e ITIL','Redes e Infraestrutura','Segurança e Backup','Suporte Técnico','Windows Server e Active Directory'].sort().join('|'),'TI focus separates five disciplines');
 assert.equal(pack.target.subjects.reduce((n,x)=>n+x.weight,0),100,'subject weights sum to 100');
-assert.deepEqual([...new Set(pack.questions.map(q=>q.subject))].sort(),focusNames.sort(),'all new questions are assigned to the selected focus disciplines');
+assert.equal([...new Set(pack.questions.map(q=>q.subject))].sort().join('|'),focusNames.slice().sort().join('|'),'all new questions are assigned to the selected focus disciplines');
 const resolverSource=core.split(String.fromCharCode(10)).find(line=>line.startsWith('function resolveFocusSubject(q)'));
 assert.ok(resolverSource,'legacy subject mapper is testable');
 const resolver=new Function(resolverSource+';return resolveFocusSubject;')();
