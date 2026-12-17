@@ -93,7 +93,7 @@ function mountNavigation(){
 }
 const BUTTON_ROUTES={
  homeQuizButton:'quiz',homeQuizArenaButton:'arena-quiz',homeKofButton:'arcade',homeDuelButton:'arena',
- homeRankingButton:'ranking',duelButton:'arena',rankingButton:'ranking',
+ homeRankingButton:'ranking',duelButton:'arena',rankingButton:'ranking',academyNavButton:'academy',
  ggDailyStart:'daily',ggOpenGuess:'newgame-guess',ggOpenDraw:'drawing',ggOpenTermo:'newgame-termo',
  ggOpenParty:'party',ggOpenTourney:'tourney',ggOpenSolitaire:'solitaire',ggOpenBlackjack:'blackjack',ggOpenDomino:'domino',
  homeArcadeTournamentButton:'home-tourney',homeArcadeRankingButton:'arcade-ranking',
@@ -141,6 +141,7 @@ function bindLaunchCapture(){
 }
 function executeLaunch(kind,params){
  const click=id=>safeClick($(id));
+ if(kind==='academy')return window.GameGuessAcademyV3?.open?(window.GameGuessAcademyV3.open(),true):false;
  if(kind==='mode'){
   const wanted=norm(params.get('ggModeTitle')||'Clássico');
   const card=[...document.querySelectorAll('#modeGrid .mode-card')].find(x=>norm(x.querySelector('h3')?.textContent||x.textContent)===wanted);
