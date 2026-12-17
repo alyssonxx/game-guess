@@ -3,7 +3,7 @@
 ## Fluxo principal
 - Quatro áreas primárias: **Hoje**, **Aprender**, **Praticar** e **Progresso**. No celular, a navegação antiga de dez abas é ocultada e os quatro atalhos ficam em destaque.
 - “Estudar hoje” monta uma sessão conforme a disponibilidade diária, revisões vencidas, uma aula e questões do foco ativo. A ordem das alternativas das questões diárias fica preservada ao retomar a sessão.
-- O foco inicial é **TI — Suporte e Infraestrutura (trilha-base)**, com peso por área e campo para informar data de prova. É uma trilha-base e não representa edital oficial de nenhum concurso específico.
+- O foco inicial é **TI — Suporte e Infraestrutura (trilha-base)**, com peso por disciplina e campo para data da prova. As cinco áreas são Redes e Infraestrutura (25%), Windows Server e Active Directory (25%), Suporte Técnico (20%), Segurança e Backup (15%) e Atendimento e ITIL (15%). É uma trilha-base e não representa edital oficial de um concurso específico.
 
 ## Conteúdo
 - 10 novas aulas autorais de suporte/infraestrutura: Windows, AD, GPO, DHCP, DNS, TCP/IP/VLAN, impressão, service desk/SLA, segurança e backup.
@@ -21,7 +21,7 @@
 - Progresso V5 legado é migrado para o mesmo registro local da Academia, junto com simulados, caderno de erros, aulas concluídas, flashcards, edital verticalizado, sessões diárias, marcações e aprovações de conteúdo.
 - Backup versão 6 inclui também prova em andamento, foco, pesos e data do exame. A restauração combina dados e preserva os registros atuais.
 - Com login, o progresso é sincronizado no Firebase Realtime Database em academyProgress/{uid}. As regras de banco incluídas restringem leitura e gravação ao próprio auth.uid.
-- **Atenção operacional:** é necessário publicar o database.rules.json atualizado no Realtime Database Firebase do projeto para habilitar a sincronização. Até que as regras estejam publicadas, a Academia continua funcionando localmente e informa falha de sincronização.
+- **Atenção operacional:** é necessário publicar o database.rules.json atualizado no Realtime Database Firebase do projeto para habilitar a sincronização. O firebase.json e .firebaserc apontam para o projeto games-c5445; após autenticar o Firebase CLI, execute firebase deploy --only database. Até que as regras estejam publicadas, a Academia continua funcionando localmente e informa falha de sincronização.
 
 ## Limites atuais
 - Ainda não há 500 questões aprovadas. São 60 questões autorais novas aguardando revisão, além do acervo anterior. O catálogo Radar Concursos continua fornecendo metadados de concursos, não um banco licenciado de questões.
