@@ -132,11 +132,47 @@ function openTab(desc){
  if(!child){CORE()?.toast?.('Nova aba bloqueada','Permita pop-ups para abrir o jogo em outra aba.');return;}
  try{child.opener=null;}catch{}
 }
+function showAcademyBootError(message){
+ const screen=$('academyScreen');
+ if(screen){
+  document.querySelectorAll('.screen').forEach(el=>el.classList.toggle('active',el.id==='academyScreen'));
+  screen.innerHTML='<div style="max-width:760px;margin:8vh auto;padding:28px;border:1px solid rgba(255,255,255,.14);border-radius:22px;background:#11182c;color:#fff"><small style="color:#8fe8ff;font-weight:800;letter-spacing:.12em">GAME GUESS • ACADEMIA</small><h2 style="margin:12px 0">Não foi possível carregar a Academia</h2><p style="color:#c5cede;line-height:1.6">'+String(message||'Falha ao iniciar o módulo.').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))+'</p><button type="button" id="academyBootRetry" style="padding:11px 16px;border:0;border-radius:12px;background:#9cf05a;color:#111;font-weight:800">Tentar novamente</button> <button type="button" id="academyBootHome" style="padding:11px 16px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:transparent;color:#fff">Voltar ao início</button></div>';
+  $('academyBootRetry')?.addEventListener('click',()=>openAcademyFromTopbar(true));
+  $('academyBootHome')?.addEventListener('click',()=>CORE()?.showScreen?.('homeScreen'));
+ }
+ console.error('Game Guess Academy:',message);
+}
+function openAcademyFromTopbar(forceReload=false){
+ const run=()=>{
+  const api=window.GameGuessAcademyV3;
+  if(typeof api?.open!=='function')return false;
+  api.open();
+  return true;
+ };
+ try{if(run())return;}catch(error){showAcademyBootError(error?.message||String(error));return;}
+ const active=document.querySelector('script[data-academy-v43-loader]');
+ if(active)return;
+ const script=document.createElement('script');
+ script.dataset.academyV43Loader='1';
+ script.src='/academy-v3.js?v=43.0.0'+(forceReload?'&retry=1':'');
+ script.onload=()=>{
+  script.remove();
+  try{if(!run())showAcademyBootError('O arquivo academy-v3.js foi carregado, mas não registrou GameGuessAcademyV3. Verifique o erro JavaScript no console.');}
+  catch(error){showAcademyBootError(error?.message||String(error));}
+ };
+ script.onerror=()=>{script.remove();showAcademyBootError('O navegador não conseguiu carregar /academy-v3.js. Verifique a publicação desse arquivo na Vercel.');};
+ document.head.appendChild(script);
+}
 function bindLaunchCapture(){
  document.addEventListener('click',e=>{
   if(internalLaunch)return;
   const button=e.target?.closest?.('button,a,[role="button"]');if(!button)return;
   if(button.closest('.v34-nav'))return;
+  if(button.id==='academyNavButton'){
+   e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
+   openAcademyFromTopbar();
+   return;
+  }
   const desc=launchDescriptor(button);if(!desc)return;
   e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();openTab(desc);
  },true);
