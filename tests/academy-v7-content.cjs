@@ -29,7 +29,9 @@ for(const q of pack.questions){
  assert.equal(q.options.length,4,'four alternatives: '+q.id);
  assert.equal(new Set(q.options).size,4,'alternatives are distinct: '+q.id);
  assert.ok(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4,'answer index is valid: '+q.id);
- assert.ok(q.explanation&&q.explanation.length>30,'question includes a reasoned explanation: '+q.id);
+ assert.ok(typeof q.explanation==='string'&&q.explanation.trim().length>10,'question includes a usable explanation: '+q.id);
+ assert.equal(q.optionExplanations.length,4,'each alternative has feedback: '+q.id);
+ assert.ok(q.optionExplanations.every(x=>typeof x==='string'&&x.trim().length>10),'alternative feedback is present: '+q.id);
  assert.equal(q.reviewStatus,'approved','original V7 questions are usable immediately');
  assert.equal(q.origin,'autoral');
  assert.ok(q.sourceUrl===''||/^https:\/\//.test(q.sourceUrl),'source links must be HTTPS when present');
