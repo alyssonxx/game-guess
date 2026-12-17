@@ -460,6 +460,7 @@
 
     $('arcadeRewardsButton')?.addEventListener('click', openRewards);
     $('homeArcadeRewardsButton')?.addEventListener('click', openRewards);
+    $('arcadeCoinsTop')?.addEventListener('click', openRewards);
     $('arcadeRewardsBack')?.addEventListener('click', ()=>{stopRewardsWatch();show('kofScreen');});
     $('arcadeRewardInventory')?.addEventListener('click',e=>{const avatar=e.target.closest('[data-open-avatar-editor]'),equip=e.target.closest('[data-reward-equip]');if(avatar)window.GameGuessCompetitiveUI?.openAvatar?.();else if(equip)equipReward(equip.dataset.rewardEquip);});
     $('arcadeRewardShop')?.addEventListener('click',e=>{const avatar=e.target.closest('[data-open-avatar-editor]'),buy=e.target.closest('[data-reward-buy]'),equip=e.target.closest('[data-reward-equip]');if(avatar)window.GameGuessCompetitiveUI?.openAvatar?.();else if(buy)buyReward(buy.dataset.rewardBuy);else if(equip)equipReward(equip.dataset.rewardEquip);});
@@ -477,6 +478,7 @@
     const openRanked=()=>{if(!ensureLogin('Faça login para ver o Arcade Ranked.'))return;FB()?.loadRanking?.('arcadeRp');};
     $('arcadeRankingButton')?.addEventListener('click', openRanked);
     $('homeArcadeRankingButton')?.addEventListener('click', openRanked);
+    $('arcadeRpTop')?.addEventListener('click', openRanked);
 
     window.addEventListener('gameguess:authchange', ()=>{subscribeHomeRanking();subscribeRewards();});
     window.addEventListener('gameguess:arcade-replay-saved', async e => { const id=e?.detail?.replayId;if(id&&cloudReplayEnabled()&&e?.detail?.role==='host'){try{await uploadLocalReplay(id,{quiet:true});}catch(err){console.warn('Auto upload replay:',err);}} if ($('arcadeReplaysScreen')?.classList.contains('active')) { renderReplays(); renderCloudReplays(); } });
