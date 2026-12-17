@@ -6,7 +6,7 @@ const css=fs.readFileSync('experience-v34.css','utf8');
 const v30=fs.readFileSync('experience-v30.js','utf8');
 const newGames=fs.readFileSync('new-games.js','utf8');
 assert(html.includes('experience-v34.css?v=34.0.0'),'V34 CSS not loaded');
-assert(html.includes('experience-v34.js?v=47.0.0'),'V34 JS not loaded');
+assert(html.includes('experience-v34.js?v=48.0.0'),'V34 JS not loaded');
 assert(css.includes('#homeScreen:not(.active){display:none!important}'),'Home must hide when a game screen is active');
 assert(css.includes('main.shell > .screen:not(.active){display:none!important}'),'Inactive SPA screens must be hidden');
 for(const token of ["id='gameLibraryScreen'","home.querySelector('.home-section:has(.home-feature-grid)')","const hub=$('ggNewHub')","id='v34ProgressDetails'"])assert(js.includes(token),'Missing library/progression relocation '+token);
