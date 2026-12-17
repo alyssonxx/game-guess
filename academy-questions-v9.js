@@ -144,10 +144,11 @@
   }
 
   function mount() {
-    const nav = document.querySelector('#academyScreen .gga3-tabs');
-    if (!nav || nav.querySelector('[data-gga9-tab]')) return;
+    const nav = document.querySelector('#academyScreen #gga6Nav') || document.querySelector('#academyScreen .gga3-tabs');
+    if (!nav || document.querySelector('[data-gga9-tab]')) return;
     const b = document.createElement('button');
-    b.type = 'button'; b.dataset.gga9Tab = 'questions'; b.textContent = 'Questões';
+    b.type = 'button'; b.dataset.gga9Tab = 'questions';
+    b.innerHTML = nav.id === 'gga6Nav' ? '<span>🧠</span>Questões' : 'Questões';
     b.addEventListener('click', () => {
       document.querySelectorAll('#academyScreen .gga3-tabs button, [data-gga6-tab]').forEach(x => x.classList.toggle('active', x === b));
       render();
