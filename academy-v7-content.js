@@ -1,4 +1,4 @@
-(()=>{'use strict';
+(()=>{'use strict';const root=window;
 const target={
  id:'general-contests-v7',
  name:'Concursos — Base Geral Multidisciplinar',
