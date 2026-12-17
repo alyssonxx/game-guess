@@ -6,7 +6,7 @@ a(j.includes('function importQ')&&j.includes('sourceUrl')&&j.includes('license')
 a(j.includes('function startSim')&&j.includes('function finishSim'),'simulator');
 a(j.includes('id="g3qnext"')&&j.includes('id="g3qprev"'),'simulator navigation controls exist');
 a(j.includes("#g3qnext")&&j.includes("#g3qprev"),'simulator navigation handlers match controls');
-a(j.includes('sim.i++;sim.seconds=60;drawQ()'),'timer resets on next question');
+a(j.includes('secondsLeft:duration*60')&&!j.includes('sim.seconds=60'),'single overall exam timer does not reset between questions');
 a(j.includes('function planView')&&j.includes('breakdown'),'performance plan');
 a(h.includes('concursos.csv')&&h.includes('CC BY 4.0')&&h.includes('per_page'),'cached paginated open data');
 a(r.includes('academy')&&i.includes('academy-v3.js')&&i.includes('academyScreen'),'routes and UI wired');
