@@ -290,11 +290,11 @@ body.redesign .assist-btn:hover:not(:disabled){border-color:var(--gg-yellow)!imp
 
 /* Termo, Quiz e minijogos */
 body.redesign .termo-screen{max-width:960px!important}
-body.redesign .termo-tile{border-radius:0!important;border:2px solid var(--gg-line)!important;background:var(--gg-bg)!important;font-family:var(--gg-display);font-weight:700;color:var(--gg-text)}
+body.redesign .termo-tile:not(.correct):not(.present):not(.absent){border-radius:0!important;border:2px solid var(--gg-line)!important;background:var(--gg-bg)!important;font-family:var(--gg-display);font-weight:700;color:var(--gg-text)}
 body.redesign .termo-tile.selected{border-color:var(--gg-cyan)!important;box-shadow:0 0 0 3px rgba(34,228,255,.25)}
 body.redesign .termo-mode-btn{background:var(--gg-surface)!important;border:2px solid var(--gg-line)!important;border-radius:0!important;color:var(--gg-text)!important;min-height:56px;font-family:var(--gg-display)}
 body.redesign .termo-mode-btn.active{border-color:var(--gg-cyan)!important;background:rgba(34,228,255,.10)!important}
-body.redesign .termo-key{border-radius:0!important;background:var(--gg-surface2)!important;border:2px solid var(--gg-line)!important;color:var(--gg-text)!important;font-family:var(--gg-display);font-weight:700;min-height:48px}
+body.redesign .termo-key:not(.correct):not(.present):not(.absent){border-radius:0!important;background:var(--gg-surface2)!important;border:2px solid var(--gg-line)!important;color:var(--gg-text)!important;font-family:var(--gg-display);font-weight:700;min-height:48px}
 
 /* ---------- 13. Modais ---------- */
 body.redesign .overlay{background:rgba(5,5,12,.82)!important;backdrop-filter:blur(6px)}
