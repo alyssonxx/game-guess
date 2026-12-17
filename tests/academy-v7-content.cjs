@@ -48,7 +48,7 @@ const ui=read('academy-v5-ui.js');
 const html=read('index.html');
 const pkg=JSON.parse(read('package.json'));
 assert.ok(core.includes('apply(window.GameGuessAcademyV7Content?.questions)'),'Academia core includes V7 questions');
-assert.ok(core.includes("if(q.bank==='Game Guess — Banco V7')return String(q.subject||'')"),'V7 subject labels are preserved for weighted selection');
+assert.ok(core.includes("q.bank==='Game Guess — Banco V7'||q.bank==='Game Guess — Banco V8'")&&core.includes('return String(q.subject||\'\')'),'V7 and V8 subject labels are preserved for weighted selection');
 assert.ok(ui.includes('generalContent().lessons')&&ui.includes('generalContent().questions'),'Academia UI includes V7 lessons, flashcards and questions');
 assert.ok(ui.includes('function dailyTargets(minutes)')&&ui.includes('questions:45'),'daily study can schedule 45 questions in a 180-minute block');
 assert.ok(ui.includes("old.id==='ti-support-infra'"),'legacy TI-only focus is migrated to the broader V7 track');
