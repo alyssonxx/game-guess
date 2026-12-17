@@ -25,6 +25,12 @@ for(const q of pack.questions){
 }
 
 const core=read('academy-v3.js');
+const academyBootWindow={addEventListener(){}};
+const academyBootDocument={addEventListener(){},getElementById(){return null},querySelectorAll(){return []}};
+vm.runInNewContext(core,{window:academyBootWindow,document:academyBootDocument,console},{filename:'academy-v3.js'});
+assert.equal(typeof academyBootWindow.GameGuessAcademyV3?.open,'function','Academia module registers its open API during script evaluation');
+assert.equal(typeof academyBootWindow.GameGuessAcademyV3?.show,'function','Academia module exports the tab navigation API without runtime ReferenceErrors');
+assert.ok(!core.includes('show:openTab'),'Academia export must not reference an undefined openTab symbol');
 const ui=read('academy-v5-ui.js');
 const firebase=read('firebase.js');
 const html=read('index.html');
