@@ -1954,11 +1954,30 @@ async function leavePartyRoom(code){
 }
 async function getPartyRoom(code){if(!db)return null;return (await get(ref(db,`partyRooms/${String(code||'').toUpperCase()}`))).val();}
 
+async function loadAcademyProgress(){
+  if(!configured||!db||!currentUser)return null;
+  const snap=await get(ref(db,`academyProgress/${currentUser.uid}`));
+  return snap.val()||null;
+}
+async function saveAcademyProgress(payload){
+  if(!configured||!db||!currentUser)throw new Error('Entre na conta Game Guess para sincronizar a Academia.');
+  const envelope={schemaVersion:1,updatedAt:serverNow(),payload:payload&&typeof payload==='object'?payload:{}};
+  const bytes=JSON.stringify(envelope).length;
+  if(bytes>8*1024*1024)throw new Error('O progresso da Academia ultrapassou o limite seguro de sincronização. Exporte um backup e reduza o histórico/importações.');
+  await set(ref(db,`academyProgress/${currentUser.uid}`),envelope);
+  return {updatedAt:envelope.updatedAt,bytes};
+}
+function watchAcademyProgress(callback){
+  if(!configured||!db||!currentUser||typeof callback!=='function')return ()=>{};
+  const progressRef=ref(db,`academyProgress/${currentUser.uid}`);
+  return onValue(progressRef,snap=>callback(snap.val()||null),error=>console.warn('Academy cloud listener:',error));
+}
+
 window.GameGuessRanked={record:recordRankedResult};
 window.GameGuessFirebase={
   configured, appVersion:APP_VERSION, protocolVersion:PROTOCOL_VERSION, sessionId:CLIENT_SESSION_ID,
   ready:()=>configured&&Boolean(db), getUser:()=>currentUser, openAuth, loadRanking, login, register, googleLogin, logout,
-  syncLocalProfile, ratingOf, serverNow, isConnected, newSubmissionId, recordRankedResult, getSeason:()=>({...currentSeason}), getQuizHistory, markQuizHistory,
+  syncLocalProfile, ratingOf, serverNow, isConnected, newSubmissionId, recordRankedResult, getSeason:()=>({...currentSeason}), getQuizHistory, markQuizHistory, loadAcademyProgress, saveAcademyProgress, watchAcademyProgress,
   createDuelRoom, joinDuelRoom, startDuelRoom, leaveDuelRoom, ensureDuelHost, attachDuelPresence, detachDuelPresence, cleanupExpiredDuel,
   watchDuel, mutateDuel, deleteDuel,getRoom:async code=>configured?(await get(ref(db,`duels/${String(code||'').toUpperCase()}`))).val():null,
   fightProtocolVersion:FIGHT_PROTOCOL_VERSION, arcadeRankVersion:ARCADE_RANK_VERSION, arcadeRankInfo:(rp,played)=>arcadeCompetitiveLeague(rp,played), arcadeRankTransfer:arcadeCompetitiveTransfer, createFightRoom, joinFightRoom, watchFightRoom, markFightReady, requestFightLaunch, submitFightResult, claimFightRankedRecord, ensureArcadeRankedSettlement, recordArcadeMatchResult, syncPendingArcadeRanked, leaveFightRoom, attachFightPresence, detachFightPresence, concedeFight, markFightDisconnect, restoreFightConnectionState, claimDisconnectWin, createArcadeRematch, getFightRoom:async code=>configured?(await get(ref(db,`fightRooms/${String(code||'').toUpperCase()}`))).val():null,

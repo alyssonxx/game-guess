@@ -1,0 +1,81 @@
+/* Academia V6 — fluxo de estudo integrado */
+#academyScreen #gga6Nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:0 0 16px;padding:8px;border-radius:16px;background:rgba(7,12,27,.92);border:1px solid rgba(255,255,255,.09)}
+#academyScreen #gga6Nav button{display:flex;align-items:center;justify-content:center;gap:9px;min-width:0;padding:12px 14px;border:1px solid transparent;border-radius:12px;background:rgba(255,255,255,.035);color:#d9e5fa;font-weight:850;cursor:pointer}
+#academyScreen #gga6Nav button span{font-size:1.05rem}
+#academyScreen #gga6Nav button.active{background:rgba(66,232,255,.14);border-color:rgba(66,232,255,.42);color:#8cefff}
+#academyScreen .gga6-today-hero{padding:clamp(20px,4vw,34px);border-radius:22px;background:radial-gradient(circle at 85% 10%,rgba(66,232,255,.14),transparent 34%),linear-gradient(125deg,#101a32,#211a42);border:1px solid rgba(99,130,190,.28)}
+#academyScreen .gga6-today-hero h2{font-size:clamp(2rem,5vw,3rem);margin:7px 0}
+#academyScreen .gga6-today-hero p{max-width:70ch;color:#b7c4de;line-height:1.6}
+#academyScreen .gga6-focus-name{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:15px;padding:12px 15px;border-radius:13px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1)}
+#academyScreen .gga6-focus-name span{font-size:.82rem;color:#91a9cc}
+#academyScreen .gga6-today-settings{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap;padding:14px 0}
+#academyScreen .gga6-today-settings label,#academyScreen .gga6-focus-editor label{display:grid;gap:6px;min-width:190px;color:#dbe6f7;font-size:.84rem;font-weight:700}
+#academyScreen .gga6-today-settings select,#academyScreen .gga6-focus-editor input{width:100%;min-width:0;padding:11px 13px;border:1px solid rgba(255,255,255,.16);border-radius:10px;background:#090f20;color:#f4f7ff}
+#academyScreen .gga6-today-settings button,#academyScreen .gga6-active-session button,#academyScreen .gga6-today-links button,#academyScreen .gga6-practice-grid button,#academyScreen .gga6-focus-editor button,#academyScreen .gga6-progress-tools button,#academyScreen .gga6-cloud-state button{padding:11px 14px;border:1px solid rgba(255,255,255,.15);border-radius:11px;background:rgba(255,255,255,.055);color:#ecf4ff;font-weight:800;cursor:pointer}
+#academyScreen .gga6-today-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:8px 0 16px}
+#academyScreen .gga6-today-grid article,#academyScreen .gga6-progress-cards article{display:grid;gap:5px;padding:17px;border-radius:16px;background:#101629;border:1px solid rgba(100,120,165,.22)}
+#academyScreen .gga6-today-grid small,#academyScreen .gga6-progress-cards small{font-size:.68rem;letter-spacing:.1em;color:#8ea2c6;font-weight:900}
+#academyScreen .gga6-today-grid b,#academyScreen .gga6-progress-cards b{font-size:1.75rem;color:#4de7f7}
+#academyScreen .gga6-today-grid span{color:#b1bfd9;font-size:.82rem;line-height:1.4}
+#academyScreen .gga6-active-session{padding:18px;border-radius:16px;background:rgba(35,216,238,.06);border:1px solid rgba(66,232,255,.24)}
+#academyScreen .gga6-active-session p{color:#b7c5de;line-height:1.55}
+#academyScreen .gga6-active-session .gga3-primary,#academyScreen .gga6-focus-editor .gga3-primary{background:#23d8ee!important;color:#07121e!important;border:0}
+#academyScreen .gga6-today-links{display:flex;flex-wrap:wrap;gap:9px;margin:17px 0}
+#academyScreen .gga6-practice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#academyScreen .gga6-practice-grid article{padding:18px;border-radius:16px;background:#101629;border:1px solid rgba(100,120,165,.22)}
+#academyScreen .gga6-practice-grid h3{margin:0 0 8px}
+#academyScreen .gga6-practice-grid p{min-height:48px;color:#afbdd7;line-height:1.5;font-size:.88rem}
+#academyScreen .gga6-progress-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}
+#academyScreen .gga6-focus-editor,#academyScreen .gga6-progress-tools,#academyScreen .gga6-cloud-state{display:grid;gap:11px;margin:15px 0;padding:18px;border-radius:17px;background:#101629;border:1px solid rgba(100,120,165,.24)}
+#academyScreen .gga6-focus-editor h3,#academyScreen .gga6-progress-tools h3{margin:0}
+#academyScreen .gga6-focus-editor>label{max-width:600px}
+#academyScreen .gga6-focus-editor h4{margin:8px 0 0}
+#academyScreen .gga6-weight-row{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(90px,140px) 24px;align-items:center;gap:8px;max-width:560px!important}
+#academyScreen .gga6-weight-row input{min-width:0}
+#academyScreen .gga6-focus-editor small,#academyScreen .gga6-cloud-state p{color:#9eacc8;line-height:1.55;font-size:.82rem}
+#academyScreen .gga6-progress-tools{display:flex;flex-wrap:wrap;align-items:center}
+#academyScreen .gga6-progress-tools h3{width:100%}
+#academyScreen .gga6-cloud-state{grid-template-columns:1fr auto;align-items:center}
+#academyScreen .gga6-cloud-state b,#academyScreen .gga6-cloud-state p{grid-column:1}
+#academyScreen .gga6-cloud-state button{grid-column:2;grid-row:1}
+#academyScreen .gga6-cloud-state button+button{grid-row:2}
+#academyScreen .gga6-pending{margin-left:7px;background:rgba(255,188,89,.12);color:#ffd18e;border-color:rgba(255,188,89,.35)}
+#academyScreen [data-gga3-approve]{display:block;margin-top:10px;padding:9px 12px;border:1px solid rgba(66,232,255,.32);border-radius:9px;background:rgba(66,232,255,.09);color:#8cefff;font-weight:800;cursor:pointer}
+#academyScreen .gga6-exam-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0}
+#academyScreen .gga6-exam-tools span{margin-right:auto;color:#aab8d1;font-size:.82rem;font-variant-numeric:tabular-nums}
+#academyScreen .gga6-exam-tools button{padding:8px 11px;border:1px solid rgba(255,255,255,.15);border-radius:10px;background:rgba(255,255,255,.05);color:#eaf2ff;font-weight:800;cursor:pointer}
+#academyScreen .gga6-exam-tools button.marked{border-color:rgba(255,207,98,.55);background:rgba(255,207,98,.13);color:#ffdb85}
+#academyScreen .gga6-question-map{margin:12px 0;padding:13px;border:1px solid rgba(255,255,255,.12);border-radius:14px;background:rgba(9,15,30,.75)}
+#academyScreen .gga6-question-map>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:7px;margin:10px 0}
+#academyScreen .gga6-question-map button{height:38px;border-radius:9px;border:1px solid rgba(255,255,255,.17);background:rgba(255,255,255,.045);color:#e9f1ff;font-weight:850;cursor:pointer}
+#academyScreen .gga6-question-map button.current{outline:2px solid #42e8ff;outline-offset:1px}
+#academyScreen .gga6-question-map button.answered{background:rgba(56,216,143,.18);border-color:rgba(56,216,143,.45);color:#8ff1bf}
+#academyScreen .gga6-question-map button.bookmarked{box-shadow:inset 0 -3px #ffc85d}
+#academyScreen .gga6-question-map small{color:#91a2c2}
+#academyScreen .gga3-options button[aria-pressed="true"]{border-color:#42e8ff;background:rgba(66,232,255,.18);box-shadow:inset 0 0 0 1px rgba(66,232,255,.2)}
+#academyScreen .gga6-resume{margin:10px 0;border-color:rgba(66,232,255,.28)}
+@media(max-width:760px){
+ #academyScreen .gga3-tabs{display:none!important}
+ #academyScreen #gga6Nav{position:sticky;top:0;z-index:12;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:0 -2px 13px;padding:6px;backdrop-filter:blur(12px)}
+ #academyScreen #gga6Nav button{flex-direction:column;gap:3px;padding:9px 4px;font-size:.7rem}
+ #academyScreen #gga6Nav button span{font-size:1.12rem}
+ #academyScreen .gga6-today-grid{grid-template-columns:1fr}
+ #academyScreen .gga6-progress-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #academyScreen .gga6-practice-grid{grid-template-columns:1fr}
+ #academyScreen .gga6-cloud-state{grid-template-columns:1fr}
+ #academyScreen .gga6-cloud-state b,#academyScreen .gga6-cloud-state p,#academyScreen .gga6-cloud-state button{grid-column:1;grid-row:auto}
+ #academyScreen .gga6-cloud-state button{width:100%}
+}
+@media(max-width:480px){
+ #academyScreen .gga6-today-hero{padding:16px}
+ #academyScreen .gga6-today-settings{display:grid;grid-template-columns:1fr}
+ #academyScreen .gga6-today-settings label{min-width:0}
+ #academyScreen .gga6-today-settings button{width:100%}
+ #academyScreen .gga6-exam-tools{display:grid;grid-template-columns:1fr 1fr}
+ #academyScreen .gga6-exam-tools span{grid-column:1/-1}
+ #academyScreen .gga6-exam-tools button{width:100%;font-size:.76rem}
+ #academyScreen .gga6-focus-editor{padding:14px}
+ #academyScreen .gga6-weight-row{grid-template-columns:minmax(0,1fr) minmax(70px,100px) 18px}
+ #academyScreen .gga6-progress-tools button{width:100%}
+}
+#academyScreen .gga6-report-inline{display:inline-flex;align-items:center;margin:8px 0;padding:7px 10px;border:1px solid rgba(255,190,96,.3);border-radius:9px;background:rgba(255,190,96,.07);color:#ffd18e;font-size:.75rem;font-weight:800;cursor:pointer}

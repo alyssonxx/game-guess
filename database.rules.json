@@ -500,6 +500,13 @@
         ".write": "auth != null && (root.child('tableRooms').child($code).child('hostUid').val() === auth.uid || root.child('tableRooms').child($code).child('players').child(auth.uid).exists())",
         ".validate": "!newData.exists() || (newData.child('code').val() === $code && newData.child('game').isString() && (newData.child('status').val() === 'waiting' || newData.child('status').val() === 'playing' || newData.child('status').val() === 'finished') && newData.child('visibility').val() === 'public' && newData.child('playersCount').isNumber() && newData.child('playersCount').val() >= 1 && newData.child('playersCount').val() <= 8 && newData.child('maxPlayers').isNumber() && newData.child('updatedAt').isNumber())"
       }
+    },
+    "academyProgress": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "!newData.exists() || (newData.child('schemaVersion').val() === 1 && newData.child('updatedAt').isNumber() && newData.child('payload').exists())"
+      }
     }
   }
 }
