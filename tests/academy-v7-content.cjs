@@ -81,7 +81,7 @@ for(const q of v8.questions){
  assert.equal(q.bank,'Game Guess — Banco V8');
  assert.equal(q.origin,'autoral');
  assert.equal(q.reviewStatus,'approved');
- assert.ok(/^https:\\/\\//.test(q.sourceUrl),'primary reference: '+q.id);
+ assert.ok(String(q.sourceUrl).startsWith('https://'),'primary reference: '+q.id);
 }
 for(const lesson of v8.lessons){
  assert.ok(lesson.title&&lesson.goal);
@@ -89,7 +89,7 @@ for(const lesson of v8.lessons){
  assert.ok(lesson.sections.every(x=>x.title&&x.body.length>90));
  assert.ok(lesson.example&&lesson.trap&&lesson.summary.length>=3);
  assert.ok(lesson.cards.length>=2);
- assert.ok(lesson.sources.length&&lesson.sources.every(x=>/^https:\\/\\//.test(x.url)));
+ assert.ok(lesson.sources.length&&lesson.sources.every(x=>String(x.url).startsWith('https://')),'lesson has primary references: '+lesson.id);
 }
 for(const [id,profile] of Object.entries(v8.profiles)){
  assert.ok(profile.name&&profile.description);
