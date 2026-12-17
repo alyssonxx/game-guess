@@ -54,4 +54,71 @@ assert.ok(ui.includes('function dailyTargets(minutes)')&&ui.includes('questions:
 assert.ok(ui.includes("old.id==='ti-support-infra'"),'legacy TI-only focus is migrated to the broader V7 track');
 assert.ok(html.indexOf('/academy-v7-content.js?v=7.0.0')<html.indexOf('/academy-v5-ui.js?v=8.0.0'),'V7 pack loads before the Academy UI');
 assert.ok(pkg.version==='47.0.0'&&pkg.scripts.test.includes('academy-v7-content.cjs'),'V7 checks run in npm test');
+
+const advancedContext={window:{}};
+vm.runInNewContext(read('academy-v8-content.js'),advancedContext,{filename:'academy-v8-content.js'});
+const v8=advancedContext.window.GameGuessAcademyV8Content;
+assert.ok(v8,'V8 professional content pack exports to window');
+assert.equal(v8.version,'8.0.0');
+assert.equal(v8.lessons.length,51,'V8 adds 51 professional lessons');
+assert.equal(v8.questions.length,225,'V8 adds 225 authorial questions');
+assert.equal(v8.questionGoal,800,'V8 target is 800 total questions');
+assert.equal(v8.oabExams.length,29,'archive metadata covers OAB exams 19 to 47');
+assert.deepEqual(Object.keys(v8.profiles).sort(),['accounting','general','health','oab','ti']);
+const v8Subjects=[...new Set(v8.questions.map(q=>q.subject))].sort();
+assert.equal(v8Subjects.length,9,'V8 includes nine specialist subjects');
+for(const subject of v8Subjects)assert.equal(v8.questions.filter(q=>q.subject===subject).length,25,'25 questions for '+subject);
+const v8AnswerCounts=[0,1,2,3].map(i=>v8.questions.filter(q=>q.answer===i).length);
+assert.deepEqual(v8AnswerCounts,[57,56,56,56],'answer positions are balanced in V8');
+const v8Ids=new Set();
+for(const q of v8.questions){
+ assert.ok(q.id&&!v8Ids.has(q.id),'unique V8 question ID: '+q.id);v8Ids.add(q.id);
+ assert.equal(q.options.length,4);
+ assert.ok(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4);
+ assert.ok(q.explanation&&q.explanation.length>15,'explanation: '+q.id);
+ assert.equal(q.optionExplanations.length,4,'alternative feedback: '+q.id);
+ assert.ok(q.optionExplanations.every(x=>x.length>10),'each alternative is explained: '+q.id);
+ assert.equal(q.bank,'Game Guess — Banco V8');
+ assert.equal(q.origin,'autoral');
+ assert.equal(q.reviewStatus,'approved');
+ assert.ok(/^https:\\/\\//.test(q.sourceUrl),'primary reference: '+q.id);
+}
+for(const lesson of v8.lessons){
+ assert.ok(lesson.title&&lesson.goal);
+ assert.equal(lesson.sections.length,3);
+ assert.ok(lesson.sections.every(x=>x.title&&x.body.length>90));
+ assert.ok(lesson.example&&lesson.trap&&lesson.summary.length>=3);
+ assert.ok(lesson.cards.length>=2);
+ assert.ok(lesson.sources.length&&lesson.sources.every(x=>/^https:\\/\\//.test(x.url)));
+}
+for(const [id,profile] of Object.entries(v8.profiles)){
+ assert.ok(profile.name&&profile.description);
+ assert.ok(profile.subjects.length>=5);
+ assert.equal(profile.subjects.reduce((n,x)=>n+Number(x.weight||0),0),100,'weights: '+id);
+}
+assert.ok(v8.profiles.oab.subjects.some(x=>x.name==='Direito Penal'));
+assert.ok(v8.profiles.oab.subjects.some(x=>x.name==='Processo Penal'));
+assert.ok(v8.profiles.ti.subjects.some(x=>x.name==='TI Avançada e Segurança'));
+assert.ok(v8.profiles.accounting.subjects.some(x=>x.name==='Contabilidade Geral e Pública'));
+assert.ok(v8.profiles.health.subjects.some(x=>x.name==='Saúde Pública e SUS'));
+assert.equal(v8.oabOfficial.portal,'https://oab.fgv.br/');
+assert.ok(v8.oabOfficial.exam46Notice&&v8.oabOfficial.exam46AnswerKey&&v8.oabOfficial.exam45Booklet);
+assert.ok(v8.oabExams.some(x=>x.number===19)&&v8.oabExams.some(x=>x.number===47));
+assert.ok(core.includes("q.bank==='Game Guess — Banco V8'"));
+assert.ok(core.includes('apply(window.GameGuessAcademyV8Content?.questions)'));
+assert.ok(core.includes('function oabArchiveView(c)'));
+assert.ok(core.includes("['oabArchive','Provas oficiais OAB']"));
+assert.ok(core.includes("preset==='oab1'?80"));
+assert.ok(core.includes("preset==='oab1'?300"));
+assert.ok(core.includes('correct>=40'));
+assert.ok(core.includes('questões autorais'));
+assert.ok(ui.includes('advancedContent().lessons')&&ui.includes('advancedContent().questions'));
+assert.ok(ui.includes('profiles[selected]')&&ui.includes('gga8Profile'));
+const watcher=ui.split(String.fromCharCode(10)).find(line=>line.startsWith('function attachCloudSync'));
+assert.ok(watcher&&watcher.includes('A tela atual foi preservada.')&&!watcher.includes('renderPrimary()'),'realtime sync preserves the currently opened secondary screen');
+assert.ok(html.indexOf('/academy-v8-content.js?v=8.0.0')<html.indexOf('/academy-v5-ui.js?v=8.0.0'));
+assert.ok(html.includes('/academy-v3.js?v=47.0.0')&&html.includes('/academy-v6.css?v=8.0.0'));
+assert.ok(pkg.version==='47.0.0'&&pkg.scripts.test.includes('academy-v7-content.cjs'));
+console.log('Academia V8: 51 lessons, 225 authorial questions, five career profiles, OAB archive/preset and stable navigation passed.');
+
 console.log('Academia V7: 29 lessons, 300 questions, ten subjects, explanations, flashcards and daily study integration passed.');
