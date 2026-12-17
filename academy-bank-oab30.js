@@ -3,8 +3,11 @@
   // Banco OAB 30º Exame (1ª fase, FGV, 2019) — questões reais da prova oficial
   // (caderno tipo 1, aplicada em 20/10/2019), via SIJUR, conferidas com o
   // gabarito definitivo; questões 20, 30 e 57 foram anuladas e estão
-  // excluídas. Questões 73-76 e 78-80 pendentes de confirmação das
-  // alternativas na fonte. Explicações próprias do Game Guess.
+  // excluídas. Complemento: questões originais 73-76 e 78-80 incluídas
+  // (ids oab30-071 a oab30-077), com alternativas na ordem do caderno
+  // tipo 1 cruzadas com o JurisWay e gabarito definitivo confirmado
+  // (nenhuma delas anulada). Total: 77 questões. Explicações próprias
+  // do Game Guess.
   const questions = [
   {
     "id": "oab30-001",
@@ -1817,6 +1820,188 @@
     ],
     "answer": 1,
     "explanation": "O rito sumaríssimo não se aplica quando é parte a Administração Pública direta, autárquica ou fundacional (art. 852-A, parágrafo único, da CLT), seguindo-se o rito ordinário.",
+    "optionExplanations": [],
+    "ano": 2019,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 30",
+    "source": "Prova oficial OAB 30º Exame — FGV",
+    "sourceUrl": "https://www.sijur.com.br/provas-anteriores-oab/30-exame/",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab30-071",
+    "subject": "Direito do Trabalho",
+    "topic": "Trabalho do menor e trabalho noturno",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 30º Exame, questão 73) Vera Lúcia tem 17 anos e foi contratada como atendente em uma loja de conveniência, trabalhando em escala de 12x36 horas, no horário de 19 às 7h, com pausa alimentar de 1 hora. Essa escala é prevista no acordo coletivo assinado pela loja com o sindicato de classe, em vigor. A empregada teve a CTPS assinada e tem, como atribuições, auxiliar os clientes, receber o pagamento das compras e dar o troco quando necessário. Diante do quadro apresentado e das normas legais, assinale a afirmativa correta.",
+    "options": [
+      "A hipótese trata de trabalho proibido.",
+      "O contrato é plenamente válido.",
+      "A situação retrata caso de atividade com objeto ilícito.",
+      "Por ter 17 anos, Vera Lúcia fica impedida de trabalhar em escala 12x36 horas, devendo ser alterada a jornada."
+    ],
+    "answer": 0,
+    "explanation": "Ao menor de 18 anos é proibido o trabalho noturno (art. 7º, XXXIII, da CF e art. 404 da CLT). Como a escala 12x36 das 19h às 7h inclui o período noturno, trata-se de trabalho proibido, ainda que previsto em norma coletiva e com CTPS assinada; o objeto (atendente) não é ilícito em si.",
+    "optionExplanations": [],
+    "ano": 2019,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 30",
+    "source": "Prova oficial OAB 30º Exame — FGV",
+    "sourceUrl": "https://www.sijur.com.br/provas-anteriores-oab/30-exame/",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab30-072",
+    "subject": "Direito do Trabalho",
+    "topic": "Negociação coletiva e intervalo intrajornada",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 30º Exame, questão 74) O sindicato dos empregados X entabulou, com o sindicato dos empregadores Y, uma convenção coletiva de trabalho para vigorar de julho de 2019 a junho de 2021. Nela ficou acertado que a jornada seria marcada pelos trabalhadores por meio de um aplicativo desenvolvido pelos sindicatos; que haveria instituição de banco de horas anual; que, nas jornadas de trabalho de até 7 horas diárias, haveria intervalo para refeição de 20 minutos; e que a participação nos lucros seria dividida em 4 parcelas anuais. Considerando o teor da norma coletiva e suas cláusulas, e considerando o disposto na CLT, assinale a afirmativa correta.",
+    "options": [
+      "A convenção é nula quanto à participação nos lucros, que não pode ser dividida em mais de 2 parcelas anuais.",
+      "É nula a fixação de pausa alimentar inferior a 30 minutos para jornadas superiores a 6 horas, mesmo que por norma coletiva.",
+      "Inválida a cláusula referente à modalidade de registro da jornada de trabalho, que não pode ser feito por meio de um aplicativo.",
+      "Inválido o banco de horas estipulado, pois, em norma coletiva, ele somente pode ser realizado para compensação semestral."
+    ],
+    "answer": 1,
+    "explanation": "A negociação coletiva pode reduzir o intervalo intrajornada apenas até o mínimo de 30 minutos para jornadas superiores a 6 horas (art. 611-A, III, da CLT); pausa de 20 minutos em jornada de até 7 horas é, portanto, nula. O registro de jornada por aplicativo é matéria negociável (art. 611-A, X) e o banco de horas anual pode ser pactuado por norma coletiva (art. 59, § 2º), não apenas para compensação semestral.",
+    "optionExplanations": [],
+    "ano": 2019,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 30",
+    "source": "Prova oficial OAB 30º Exame — FGV",
+    "sourceUrl": "https://www.sijur.com.br/provas-anteriores-oab/30-exame/",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab30-073",
+    "subject": "Direito do Trabalho",
+    "topic": "Adicional de periculosidade",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 30º Exame, questão 75) Edimilson é vigia noturno em um condomínio residencial de apartamentos. Paulo é vigilante armado de uma agência bancária. Letícia é motociclista de entregas de uma empresa de logística. Avalie os três casos apresentados e, observadas as regras da CLT, assinale a afirmativa correta.",
+    "options": [
+      "Paulo e Letícia exercem atividade perigosa e fazem jus ao adicional de periculosidade. A atividade de Edimilson não é considerada perigosa, e, por isso, ele não deve receber adicional.",
+      "Considerando que os três empregados não lidam com explosivos e inflamáveis, salvo por disposição em norma coletiva, nenhum deles terá direito ao recebimento de adicional de periculosidade.",
+      "Os três empregados fazem jus ao adicional de periculosidade, pois as profissões de Edimilson e Paulo estão sujeitas ao risco de violência física e, a de Letícia, a risco de vida.",
+      "Apenas Paulo e Edimilson têm direito ao adicional de periculosidade por conta do risco de violência física."
+    ],
+    "answer": 0,
+    "explanation": "São perigosas as atividades de segurança pessoal ou patrimonial com exposição a roubos ou violência física (art. 193, II, da CLT), caso do vigilante armado, e o trabalho em motocicleta (art. 193, § 4º), caso da entregadora. O vigia de condomínio, sem função de segurança patrimonial armada, não se enquadra.",
+    "optionExplanations": [],
+    "ano": 2019,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 30",
+    "source": "Prova oficial OAB 30º Exame — FGV",
+    "sourceUrl": "https://www.sijur.com.br/provas-anteriores-oab/30-exame/",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab30-074",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Prescrição intercorrente na execução",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 30º Exame, questão 76) O juiz, em sede de execução trabalhista, intimou a parte para cumprir despacho, determinando que o exequente desse seguimento à execução, indicando os meios de prosseguimento na execução, já que não foram encontrados bens no patrimônio do réu. Com fundamento na legislação vigente, assinale a afirmativa correta.",
+    "options": [
+      "O processo ficará parado aguardando a manifestação do exequente por período indefinido de tempo.",
+      "A declaração de prescrição somente poderá ocorrer por requerimento da parte contrária.",
+      "A prescrição intercorrente ocorrerá após dois anos, se a parte não cumprir com o comando judicial.",
+      "O juiz deverá intimar novamente a parte, a fim de dar início ao curso do prazo prescricional."
+    ],
+    "answer": 2,
+    "explanation": "Na execução trabalhista, a prescrição intercorrente ocorre no prazo de dois anos contado de quando o exequente deixa de cumprir determinação judicial no curso da execução, podendo ser declarada de ofício em qualquer grau de jurisdição (art. 11-A da CLT).",
+    "optionExplanations": [],
+    "ano": 2019,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 30",
+    "source": "Prova oficial OAB 30º Exame — FGV",
+    "sourceUrl": "https://www.sijur.com.br/provas-anteriores-oab/30-exame/",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab30-075",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Liquidação e vista dos cálculos",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 30º Exame, questão 78) No decorrer de uma reclamação trabalhista, que transitou em julgado e que se encontra na fase executória, o juiz intimou o autor a apresentar os cálculos de liquidação respectivos, o que foi feito. Então, o juiz determinou que o cálculo fosse levado ao setor de Contadoria da Vara para conferência, tendo o calculista confirmado que os cálculos estavam adequados e em consonância com a coisa julgada. Diante disso, o juiz homologou a conta e determinou que o executado depositasse voluntariamente a quantia, sob pena de execução forçada. Diante dessa narrativa e dos termos da CLT, assinale a afirmativa correta.",
+    "options": [
+      "Equivocou-se o juiz, porque ele não poderia homologar o cálculo sem antes conceder vista ao executado pelo prazo de 8 dias.",
+      "Correta a atitude do magistrado, porque as contas foram conferidas e foi impressa celeridade ao processo do trabalho, observando a duração razoável do processo.",
+      "A Lei não fixa a dinâmica específica para a liquidação, daí porque cada juiz tem liberdade para criar a forma que melhor atenda aos anseios da justiça.",
+      "O juiz deveria conceder vista dos cálculos ao executado e ao INSS pelo prazo de 5 dias úteis, pelo que o procedimento adotado está errado."
+    ],
+    "answer": 0,
+    "explanation": "Elaborada a conta e tornada líquida, o juiz deve abrir às partes prazo comum de 8 dias para impugnação fundamentada, com indicação dos itens e valores objeto da discordância, antes de homologar (art. 879, § 2º, da CLT). A conferência pela Contadoria não supre essa vista.",
+    "optionExplanations": [],
+    "ano": 2019,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 30",
+    "source": "Prova oficial OAB 30º Exame — FGV",
+    "sourceUrl": "https://www.sijur.com.br/provas-anteriores-oab/30-exame/",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab30-076",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Homologação de acordo extrajudicial e recurso",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 30º Exame, questão 79) Wilma foi dispensada sem justa causa e recebeu a indenização correspondente do ex-empregador. Ela, no entanto, alega ter direito a uma equiparação salarial com um colega que realizava as mesmas atividades. Em razão disso, Wilma procura você, como advogado(a), e, com sua assessoria, dá início a um acordo extrajudicial com o ex-empregador. O acordo é materializado em documento, especificando o valor e a identificação da parcela, sendo assinado pelas partes e seus respectivos advogados, e levado à Justiça do Trabalho para homologação. Contudo, a juíza do caso nega-se a homologar o acordo, argumentando que ele seria lesivo à trabalhadora, proferindo decisão nesse sentido. Diante disso, e de acordo com a norma legal, assinale a opção que indica a medida processual adequada para buscar a reforma da decisão proferida.",
+    "options": [
+      "Não há medida cabível, por se tratar de decisão interlocutória.",
+      "Recurso Ordinário.",
+      "Mandado de Segurança.",
+      "Novo pedido de homologação de acordo extrajudicial idêntico, mas agora dirigido para outra Vara."
+    ],
+    "answer": 1,
+    "explanation": "A decisão que nega a homologação do acordo extrajudicial encerra o procedimento de jurisdição voluntária dos arts. 855-B a 855-E da CLT e é impugnável por recurso ordinário, cabível das decisões definitivas das Varas do Trabalho (art. 895, I, da CLT).",
+    "optionExplanations": [],
+    "ano": 2019,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 30",
+    "source": "Prova oficial OAB 30º Exame — FGV",
+    "sourceUrl": "https://www.sijur.com.br/provas-anteriores-oab/30-exame/",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab30-077",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Isenção do depósito recursal",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 30º Exame, questão 80) Considere as quatro situações jurídicas a seguir. (i) A Instituição ABCD é uma entidade sem fins lucrativos. (ii) Rosemary é uma empregadora doméstica. (iii) O Instituto Sonhar é uma entidade filantrópica. (iv) Mariana é uma microempreendedora individual. Considere que todas essas pessoas são empregadoras e têm reclamações trabalhistas ajuizadas contra si e que nenhuma delas comprovou ter as condições para ser beneficiária de justiça gratuita. Assinale a opção que indica, nos termos da CLT, quem estará isento de efetuar o depósito recursal para recorrer de uma sentença desfavorável proferida por uma Vara da Justiça do Trabalho.",
+    "options": [
+      "A Instituição ABCD e o Instituto Sonhar, somente.",
+      "Todos estarão dispensados.",
+      "Instituto Sonhar, somente.",
+      "Mariana e Rosemary, somente."
+    ],
+    "answer": 2,
+    "explanation": "São isentos do depósito recursal os beneficiários da justiça gratuita, as entidades filantrópicas e as empresas em recuperação judicial (art. 899, § 10, da CLT). Entidades sem fins lucrativos, empregador doméstico, MEI, ME e EPP apenas pagam metade do depósito (art. 899, § 9º), sem isenção total.",
     "optionExplanations": [],
     "ano": 2019,
     "orgao": "OAB",
