@@ -86,6 +86,8 @@ assert.ok(ui.includes('questionItems,questionIndex')&&ui.includes('s.questionIte
 assert.ok(ui.includes("['today','Hoje'")&&ui.includes("['learn','Aprender'")&&ui.includes("['practice','Praticar'")&&ui.includes("['progress','Progresso'"),'four primary learning areas exist');
 assert.ok(ui.includes("state.focusContest")&&ui.includes("examDate")&&ui.includes("data-gga6-weight"),'one active target, exam date and subject weighting exist');
 assert.ok(ui.includes('syncCloudNow')&&ui.includes('attachCloudSync')&&ui.includes('watchAcademyProgress'),'client cloud sync hooks are connected');
+assert.ok(ui.includes("if(!fb?.ready?.())throw new Error(")&&ui.includes("if(!fb.getUser?.()?.uid)throw new Error(")&&ui.includes('O progresso local foi preservado.'),'cloud sync requires login and reports failures without losing local progress');
+assert.ok(ui.includes('if(cloudBusy||applyingCloud)throw new Error('),'cloud sync must not report success when another sync is pending');
 assert.ok(ui.includes("academy()?.show?.(legacyTab.dataset.gga3Tab)"),'legacy resources remain accessible from Progress');
 assert.ok(ui.includes('data-gga5-report')&&ui.includes('reportQuestionIssue?.(q,reason)'),'lesson practice can report a question issue');
 

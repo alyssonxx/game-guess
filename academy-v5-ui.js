@@ -9,10 +9,32 @@ function mergeProgress(a={},b={}){const out={...a,...b};for(const k of ['lessonD
 function load(){const api=academy();let legacy={};try{legacy=JSON.parse(localStorage.getItem(LEGACY_KEY)||'{}')}catch{};const saved=api?.getLearningData?.()||{};Object.assign(state,mergeProgress(legacy,saved));state.lessonDone=state.lessonDone||{};state.cards=state.cards||{};state.syllabusDone=state.syllabusDone||{};state.customSyllabus=Array.isArray(state.customSyllabus)?state.customSyllabus:[];state.sessions=Array.isArray(state.sessions)?state.sessions:[];if(!state.focusContest)state.focusContest=JSON.parse(JSON.stringify(focusContent().target||{id:'ti-support-infra',name:'TI — Suporte e Infraestrutura (trilha-base)',subjects:[]}));api?.setLearningData?.(state);if(localStorage.getItem(LEGACY_KEY))localStorage.removeItem(LEGACY_KEY)}
 function save(){academy()?.setLearningData?.(state);if(!applyingCloud)scheduleCloudSync()}
 const lessons=()=>[...(content().lessons||[]),...(focusContent().lessons||[])];
-const questions=()=>{const base=academy()?.getQuestions?.()||[];const merged=[...base,...(content().questions||[]),...(focusContent().questions||[])];return [...new Map(merged.filter(q=>q&&q.id).map(q=>[String(q.id),q])).values()]};
+const questions=()=>{const base=academy()?.getQuestions?.()||[];const merged=[...(content().questions||[]),...(focusContent().questions||[]),...base];return [...new Map(merged.filter(q=>q&&q.id).map(q=>[String(q.id),q])).values()]};
 const flashcards=()=>lessons().flatMap(l=>(l.cards||[]).map((card,i)=>({id:l.id+'-card-'+i,lessonId:l.id,subject:l.subject,topic:l.topic,front:card[0],back:card[1]})));
 function scheduleCloudSync(){clearTimeout(cloudTimer);cloudTimer=setTimeout(()=>syncCloudNow().catch(e=>console.warn('Academia Firebase sync:',e)),1200)}
-async function syncCloudNow(){const fb=firebase(),api=academy();if(cloudBusy||applyingCloud||!fb?.ready?.()||!fb.getUser?.()?.uid||!fb.loadAcademyProgress||!api?.getSyncPayload)return;cloudBusy=true;try{const remote=await fb.loadAcademyProgress();if(remote?.payload){api.mergeSyncPayload(remote.payload);Object.assign(state,mergeProgress(state,api.getLearningData()));lastCloudUpdatedAt=Math.max(lastCloudUpdatedAt,Number(remote.updatedAt||0))}const payload=api.getSyncPayload();const saved=await fb.saveAcademyProgress(payload);lastCloudUpdatedAt=Math.max(lastCloudUpdatedAt,Number(saved?.updatedAt||0))}finally{cloudBusy=false}}
+async function syncCloudNow(){
+ const fb=firebase(),api=academy(),status=$('gga6CloudStatus');
+ if(!fb?.ready?.())throw new Error('Firebase não está configurado. O progresso continua salvo neste navegador.');
+ if(!fb.getUser?.()?.uid)throw new Error('Entre na sua conta Game Guess para sincronizar entre dispositivos.');
+ if(!fb.loadAcademyProgress||!fb.saveAcademyProgress||!api?.getSyncPayload)throw new Error('Os módulos de sincronização da Academia não terminaram de carregar.');
+ if(cloudBusy||applyingCloud)throw new Error('Já existe uma sincronização em andamento. Aguarde a conclusão.');
+ cloudBusy=true;
+ try{
+  const remote=await fb.loadAcademyProgress();
+  if(remote?.payload){
+   api.mergeSyncPayload(remote.payload);
+   Object.assign(state,mergeProgress(state,api.getLearningData()));
+   lastCloudUpdatedAt=Math.max(lastCloudUpdatedAt,Number(remote.updatedAt||0));
+  }
+  const payload=api.getSyncPayload(),saved=await fb.saveAcademyProgress(payload);
+  lastCloudUpdatedAt=Math.max(lastCloudUpdatedAt,Number(saved?.updatedAt||0));
+  if(status)status.textContent='Sincronização concluída. Seu progresso está salvo na conta Game Guess.';
+  return {status:'success',updatedAt:saved?.updatedAt||0};
+ }catch(error){
+  if(status)status.textContent='Falha na sincronização: '+error.message+' O progresso local foi preservado.';
+  throw error;
+ }finally{cloudBusy=false}
+}
 function detachCloudSync(){try{cloudUnsub?.()}catch{}cloudUnsub=null;lastCloudUpdatedAt=0}
 function attachCloudSync(){const fb=firebase(),api=academy();if(!fb?.ready?.()||!fb.getUser?.()?.uid||!fb.watchAcademyProgress||!api?.mergeSyncPayload)return;detachCloudSync();syncCloudNow().catch(e=>console.warn('Academia cloud initial sync:',e));cloudUnsub=fb.watchAcademyProgress(remote=>{if(!remote?.payload||Number(remote.updatedAt||0)<=lastCloudUpdatedAt)return;applyingCloud=true;try{api.mergeSyncPayload(remote.payload);Object.assign(state,mergeProgress(state,api.getLearningData()));lastCloudUpdatedAt=Number(remote.updatedAt||0);if(document.querySelector('#academyScreen.active'))renderPrimary()}finally{applyingCloud=false}})}
 
@@ -30,7 +52,7 @@ function ensureContent(){return $('gga3Content')}
 function showTab(id){currentTab=id;lessonId=null;practice=null;activeCard=null;revealed=false;setActive(id);const c=ensureContent();if(!c)return;if(id==='today')todayView(c);if(id==='learn')learnView(c);if(id==='flash')flashView(c);if(id==='practice')practiceHubView(c);if(id==='progress')progressView(c);if(id==='syllabus')syllabusView(c)}
 function renderPrimary(){showTab(currentTab||'today')}
 function focusSubjects(){return (state.focusContest?.subjects||focusContent().target?.subjects||[]).filter(x=>Number(x.weight||0)>0).map(x=>x.name)}
-function isInFocus(item){const set=focusSubjects();return !set.length||set.includes(item.subject)||((item.subject==='Informática'||item.subject==='Redes e Suporte de TI')&&set.some(x=>x==='Windows Server e Active Directory'||x==='Segurança e Backup'||x==='Atendimento e ITIL'))}
+function isInFocus(item){const set=focusSubjects(),subject=academy()?.resolveFocusSubject?.(item)||item.focusSubject||item.subject;return !set.length||set.includes(subject)}
 function targetDays(){const date=state.focusContest?.examDate;if(!date)return null;const d=new Date(date+'T00:00:00');if(Number.isNaN(d.getTime()))return null;return Math.ceil((d-Date.now())/86400000)}
 function chooseTodayLesson(){
  const candidates=lessons().filter(l=>isInFocus(l)&&!state.lessonDone[l.id]),pool=candidates.length?candidates:lessons().filter(isInFocus),attempts=academy()?.getSyncPayload?.()?.attempts||[],performance={};
