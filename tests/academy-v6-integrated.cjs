@@ -80,7 +80,7 @@ const pool=focusNames.flatMap(subject=>Array.from({length:20},(_,i)=>({id:subjec
 const weighted=chooseWeighted(pool,Object.fromEntries(pack.target.subjects.map(x=>[x.name,x.weight])),10,[]);
 assert.equal(weighted.length,10,'weighted selection fills requested question count');
 const quotaCounts=focusNames.map(subject=>weighted.filter(q=>q.subject===subject).length).sort((a,b)=>a-b);
-assert.deepEqual(quotaCounts,[1,1,2,3,3],'weighted selection distributes questions according to subject shares');
+assert.equal(quotaCounts.join(','),'1,1,2,3,3','weighted selection distributes questions according to subject shares');
 assert.ok(ui.includes('function todayView(c)')&&ui.includes('function buildTodaySession()'),'daily study session builder exists');
 assert.ok(ui.includes('questionItems,questionIndex')&&ui.includes('s.questionItems'),'daily question order and selected alternatives survive resume');
 assert.ok(ui.includes("['today','Hoje'")&&ui.includes("['learn','Aprender'")&&ui.includes("['practice','Praticar'")&&ui.includes("['progress','Progresso'"),'four primary learning areas exist');
