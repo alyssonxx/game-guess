@@ -9,6 +9,7 @@ assert.strictEqual(picked.length,2);assert.strictEqual(new Set(picked.map(x=>x.i
 const report=core.buildAttempt(pool.slice(0,2),{a:0,b:0},1000);
 assert.strictEqual(report.correct,1);assert.deepStrictEqual(Array.from(report.errors),['b']);assert.strictEqual(report.breakdown['Português'].correct,1);
 let book=core.updateMistakeBook([],report.review,1000,false);assert.strictEqual(book.length,1);assert.strictEqual(book[0].question.id,'b');
+book=core.updateMistakeBook(book,[{id:'b',question:pool[1],selected:1,correct:true}],1500,false);assert.strictEqual(book.length,1,'a correct answer during ordinary practice does not remove a caderno item');assert.strictEqual(book[0].streak,0,'ordinary practice does not advance the spaced-review streak');
 book=core.updateMistakeBook(book,[{id:'b',question:pool[1],selected:1,correct:true}],2000,true);assert.strictEqual(book.length,1);assert.strictEqual(book[0].streak,1);
 book=core.updateMistakeBook(book,[{id:'b',question:pool[1],selected:1,correct:true}],3000,true);assert.strictEqual(book.length,0,'two successful reviews clear an error');
 book=core.updateMistakeBook(book,[{id:'c',question:pool[2],selected:null,correct:false}],4000,false);assert.strictEqual(book[0].question.id,'c','blank answers are added to the mistake book');
