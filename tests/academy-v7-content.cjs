@@ -121,7 +121,7 @@ const watcher=ui.split(String.fromCharCode(10)).find(line=>line.startsWith('func
 assert.ok(watcher&&watcher.includes('A tela atual foi preservada.')&&!watcher.includes('renderPrimary()'),'realtime sync preserves the currently opened secondary screen');
 assert.ok(html.indexOf('/academy-v8-content.js?v=8.0.0')<html.indexOf('/academy-v5-ui.js?v=8.0.0'));
 assert.ok(html.includes('/academy-v3.js?v=48.0.0')&&html.includes('/academy-v6.css?v=8.0.0'));
-assert.ok(pkg.version==='47.0.0'&&pkg.scripts.test.includes('academy-v7-content.cjs'));
+assert.ok(pkg.version==='48.0.0'&&pkg.scripts.test.includes('academy-v7-content.cjs'));
 console.log('Academia V8: 51 lessons, 225 authorial questions, five career profiles, OAB archive/preset and stable navigation passed.');
 
 console.log('Academia V7: 29 lessons, 300 questions, ten subjects, explanations, flashcards and daily study integration passed.');
