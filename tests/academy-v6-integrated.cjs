@@ -101,9 +101,9 @@ assert.ok(firebase.includes('loadAcademyProgress')&&firebase.includes('saveAcade
 assert.ok(firebase.includes('academyProgress/'),'Firebase uses per-user Academy path');
 assert.ok(rules.rules.academyProgress.$uid['.read'].includes('auth.uid === $uid'),'Firebase reads are restricted to owner UID');
 assert.ok(rules.rules.academyProgress.$uid['.write'].includes('auth.uid === $uid'),'Firebase writes are restricted to owner UID');
-assert.ok(html.indexOf('/academy-v3.js?v=45.0.0')<html.indexOf('/academy-v5-content.js'),'core loads before bundled content');
+assert.ok(html.indexOf('/academy-v3.js?v=48.0.0')<html.indexOf('/academy-v5-content.js'),'core loads before bundled content');
 assert.ok(html.indexOf('/academy-v5-content.js')<html.indexOf('/academy-v6-focus-content.js')&&html.indexOf('/academy-v6-focus-content.js')<html.indexOf('/academy-v5-ui.js'),'content packs load before Academy UI');
-assert.ok(html.includes('/academy-v6.css?v=6.0.0')&&html.includes('/academy-v5-ui.js?v=6.0.0'),'V6 assets are cache-busted');
+assert.ok(html.includes('/academy-v6.css?v=8.0.0')&&html.includes('/academy-v5-ui.js?v=8.0.0'),'V6 assets are cache-busted');
 assert.ok(css.includes('#gga6Nav')&&css.includes('@media(max-width:760px)'),'mobile four-area navigation styles exist');
-assert.ok(pkg.version==='45.0.0'&&pkg.scripts.test.includes('academy-v6-integrated.cjs'),'V6 regression test is part of npm test');
+assert.ok(pkg.version==='48.0.0'&&pkg.scripts.test.includes('academy-v6-integrated.cjs'),'V6 regression test is part of npm test');
 console.log('Academia V6 integrated-study checks passed.');

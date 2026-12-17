@@ -79,3 +79,14 @@
  #academyScreen .gga6-progress-tools button{width:100%}
 }
 #academyScreen .gga6-report-inline{display:inline-flex;align-items:center;margin:8px 0;padding:7px 10px;border:1px solid rgba(255,190,96,.3);border-radius:9px;background:rgba(255,190,96,.07);color:#ffd18e;font-size:.75rem;font-weight:800;cursor:pointer}
+
+/* Academia V8: arquivos oficiais, perfis profissionais e revisão */
+.gga8-oab-archive{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:16px}
+.gga8-oab-archive article{display:flex;flex-direction:column;gap:7px;min-width:0;padding:14px;border:1px solid var(--gga3-line,#344054);border-radius:12px;background:var(--gga3-card,#151c29)}
+.gga8-oab-archive article b{font-size:14px}
+.gga8-oab-archive article span,.gga8-oab-archive article small{color:var(--gga3-muted,#a7b0c0);font-size:12px}
+.gga8-oab-archive article a{margin-top:auto;font-size:13px}
+.gga6-focus-editor #gga8Profile{width:100%;min-height:42px;padding:10px;border-radius:9px;border:1px solid var(--gga3-line,#344054);background:var(--gga3-input,#101725);color:inherit}
+.gga4-question details ul{padding-left:22px;margin:12px 0}
+.gga4-question details li{margin:8px 0;line-height:1.5}
+@media(max-width:640px){.gga8-oab-archive{grid-template-columns:repeat(2,minmax(0,1fr))}}
