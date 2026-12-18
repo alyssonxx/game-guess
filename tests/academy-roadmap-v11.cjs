@@ -40,6 +40,9 @@ assert.equal(saturday.weeklyMock, true, 'the last available study day carries th
 assert.equal(saturday.tasks[0].kind, 'mock');
 assert.equal(saturday.tasks.reduce((n, task) => n + task.minutes, 0), 90,
   'daily tasks distribute the available study time');
+const shortDay = roadmap.buildDay({...plan, dailyMinutes: 30}, '2026-12-18', stats);
+assert.equal(shortDay.tasks.reduce((n, task) => n + task.minutes, 0), 30,
+  'short daily plans still use exactly the selected study time');
 const sunday = roadmap.buildDay(plan, '2026-12-20', stats);
 assert.equal(sunday.rest, true, 'non-study days are treated as rest days');
 const afterExam = roadmap.buildDay(plan, '2027-01-11', stats);
