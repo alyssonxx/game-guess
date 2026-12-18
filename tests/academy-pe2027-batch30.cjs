@@ -44,5 +44,5 @@ assert.ok(html.includes('/academy-pe2027-batch30.css?v=1.0.0'),'batch CSS is loa
 assert.ok(html.includes('/academy-pe2027-batch30.js?v=1.0.0'),'batch script is loaded');
 assert.ok(css.includes('.pe27b-target-grid')&&css.includes('@media'),'responsive dashboard styles exist');
 assert.ok(pkg.scripts.test.includes('academy-pe2027-batch30.cjs'),'batch test is in npm test');
-assert.equal(pkg.version,'49.0.0');
+assert.equal(pkg.version,'50.0.0');
 console.log('PE 2027 Batch 30: 30 prova-base definitions, confirmed/forecast contest dates, dynamic bank matching, unresolved-question guard and responsive UI passed.');
