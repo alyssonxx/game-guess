@@ -39,6 +39,7 @@ for(const profile of api.profiles){
   assert.equal(built.questions.length,section.count);
  }
  assert.ok(result.questions.every(q=>api.validQuestion(q)));
+ if(profile.id==='crc-suporte'||profile.id==='crc-ti'){const basic=result.sections.find(x=>x.id==='basicos');assert.ok(basic.questions.some(q=>String(q.subject||'').toLowerCase().includes('ingl')||String(q.subject||'').toLowerCase().includes('english')),profile.id+' must include English when the bank has eligible English items')}
 }
 const incomplete=api.buildExam('ufpe-assistente',pool.slice(0,1),{random:rng});
 assert.equal(incomplete.complete,false,'incomplete source pool must never be presented as a complete mock');
