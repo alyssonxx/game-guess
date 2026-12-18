@@ -157,7 +157,7 @@
       noticeUrl: plan.noticeUrl,
       updatedAt: Date.now()
     } : learning.focusContest;
-    const practiceSnapshot = practice ? {task:practice.task,queue:practice.queue,index:practice.index,selected:practice.selected,hits:practice.hits,date:practice.date} : activePractice;
+    const practiceSnapshot = practice ? {task:practice.task,queue:practice.queue,index:practice.index,selected:practice.selected,hits:practice.hits,answers:practice.answers||{},date:practice.date} : activePractice;
     const roadmap = {version:VERSION, plan:plan, completions:completions, activePractice:practiceSnapshot, updatedAt:Date.now()};
     if (api() && api().setSettings) api().setSettings({dailyMinutes:plan ? plan.dailyMinutes : 90});
     if (api() && api().setLearningData) api().setLearningData({...learning, [STORE]:roadmap, focusContest:focus});
@@ -374,7 +374,7 @@
   }
   function persistActivePractice() {
     if (!practice) return;
-    activePractice = {task:practice.task,queue:practice.queue,index:practice.index,selected:practice.selected,hits:practice.hits,date:practice.date};
+    activePractice = {task:practice.task,queue:practice.queue,index:practice.index,selected:practice.selected,hits:practice.hits,answers:practice.answers||{},date:practice.date};
     save();
   }
   function startPractice(task) {
@@ -389,7 +389,7 @@
       const normalized = {...q, answer:normaliseAnswer(q)};
       return api()?.randomizeQuestion?.(normalized) || normalized;
     });
-    practice = {task:task, queue:queue, index:0, selected:null, hits:0, date:selectedDate};
+    practice = {task:task, queue:queue, index:0, selected:null, hits:0, answers:{}, date:selectedDate};
     view = 'practice';
     persistActivePractice();
     renderPractice();
@@ -417,6 +417,7 @@
     if (!q) {
       const total = practice.queue.length;
       const hits = practice.hits;
+      api()?.recordPracticeSession?.(practice.queue,practice.answers||{},{mode:practice.task?.kind==='mock'?'Simulado do cronograma':'Prática do cronograma',contest:plan?.name||plan?.contest||'',lessonId:'roadmap-'+(plan?.name||'concurso')});
       if (practice.task && practice.task.id) completions[practice.task.id] = true;
       activePractice = null;
       practice = null;
@@ -499,7 +500,7 @@
     if (event.target.closest('[data-ggr11-edit]')) { editOpen=true; render(); return; }
     if (event.target.closest('[data-ggr11-cancel]')) { editOpen=false; render(); return; }
     if (event.target.closest('[data-ggr11-back]')) { if(practice)persistActivePractice(); view='roadmap'; practice=null; theory=null; render(); setNavActive(true); return; }
-    if (event.target.closest('[data-ggr11-resume]') && activePractice) { practice={task:activePractice.task,queue:activePractice.queue,index:Number(activePractice.index||0),selected:activePractice.selected===undefined?null:activePractice.selected,hits:Number(activePractice.hits||0),date:activePractice.date||selectedDate}; view='practice'; renderPractice(); return; }
+    if (event.target.closest('[data-ggr11-resume]') && activePractice) { practice={task:activePractice.task,queue:activePractice.queue,index:Number(activePractice.index||0),selected:activePractice.selected===undefined?null:activePractice.selected,hits:Number(activePractice.hits||0),answers:activePractice.answers||{},date:activePractice.date||selectedDate}; view='practice'; renderPractice(); return; }
     if (event.target.closest('[data-ggr11-discard]')) { activePractice=null; practice=null; save(); render(); return; }
     const weekButton = event.target.closest('[data-ggr11-week]');
     if (weekButton) {
@@ -531,9 +532,8 @@
     if (answer && practice && practice.selected===null) {
       const q=practice.queue[practice.index], selected=Number(answer.dataset.ggr11Answer), right=selected===normaliseAnswer(q);
       practice.selected=selected;
+      practice.answers=practice.answers||{};practice.answers[q.id]=selected;
       if (right) practice.hits++;
-      const record={...q,answer:normaliseAnswer(q)};
-      api()?.recordPracticeAttempt?.(record,selected,{lessonId:'roadmap-'+(plan?.name||'concurso'),reviewMode:false});
       persistActivePractice();
       renderPractice();
     }
