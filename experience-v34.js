@@ -154,7 +154,7 @@ function openAcademyFromTopbar(forceReload=false){
  if(active)return;
  const script=document.createElement('script');
  script.dataset.academyV43Loader='1';
- script.src='/academy-v3.js?v=48.0.0'+(forceReload?'&retry=1':'');
+ script.src='/academy-v3.js?v=49.0.0'+(forceReload?'&retry=1':'');
  script.onload=()=>{
   script.remove();
   try{if(!run())showAcademyBootError('O arquivo academy-v3.js foi carregado, mas não registrou GameGuessAcademyV3. Verifique o erro JavaScript no console.');}
