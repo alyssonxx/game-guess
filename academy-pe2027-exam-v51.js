@@ -57,7 +57,7 @@ function getPool(){return core()?.getQuestions?.()||window.GameGuessAcademyConte
 function sourceLabel(q){return q.source||q.bank||q.banca||'Origem não informada'}
 function beginExam(id,duration){
  const built=buildExam(id,getPool());if(!built.complete)return {ok:false,built};
- const api=core(),items=built.questions.map(q=>api?.randomizeQuestion?api.randomizeQuestion(q):q),minutes=Number(duration)||0,now=Date.now();
+ const api=core(),items=api?.randomizeQuestionBatch?api.randomizeQuestionBatch(built.questions):(api?.randomizeQuestion?built.questions.map(q=>api.randomizeQuestion(q)):built.questions),minutes=Number(duration)||0,now=Date.now();
  active={id:'pe27-exam-'+now+'-'+id,profileId:id,profileName:built.profile.name,items,answers:{},flags:{},index:0,startedAt:now,durationMinutes:minutes,deadlineAt:minutes?now+minutes*60000:0,updatedAt:now};
  profileId=id;reviewResult=null;persist();return {ok:true,built};
 }
