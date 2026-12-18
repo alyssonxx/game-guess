@@ -214,22 +214,26 @@
     const maxDay = days.length ? Math.max.apply(null, days) : 6;
     const weeklyMock = weekday === maxDay && remaining !== 0 && remaining !== null;
     const tasks = [];
+    const allocateMinutes = (total, portions) => {
+      const values = portions.map(weight => Math.floor(total * weight));
+      let remainder = total - values.reduce((sum, value) => sum + value, 0);
+      for (let i = 0; remainder > 0; i = (i + 1) % values.length, remainder--) values[i]++;
+      return values;
+    };
     function add(kind, title, subject, mins, description, count) {
-      tasks.push({id:key + ':' + kind + ':' + norm(subject).replace(/[^a-z0-9]+/g,'-'), kind:kind, title:title, subject:subject, minutes:Math.max(5,mins), description:description, count:count || 0});
+      tasks.push({id:key + ':' + kind + ':' + norm(subject).replace(/[^a-z0-9]+/g,'-'), kind:kind, title:title, subject:subject, minutes:Math.max(1,mins), description:description, count:count || 0});
     }
     if (weeklyMock) {
-      add('mock', 'Simulado semanal no estilo ' + (target.bank || 'da banca'), 'Todas as matérias', Math.round(minutes * 0.55), 'Prova mista com questões do concurso-alvo e das disciplinas do edital.', Math.max(10, Math.min(40, Math.round(minutes / 4))));
-      add('review', 'Correção comentada do simulado', 'Todas as matérias', Math.round(minutes * 0.25), 'Entenda cada resposta, registre os assuntos fracos e retome as questões erradas.', 0);
-      add('revision', 'Revisão dos pontos críticos', primary.name, Math.max(5, minutes - tasks.reduce((n,x)=>n+x.minutes,0)), 'Revise fórmulas, legislação, conceitos e flashcards dos temas com menor aproveitamento.', 0);
+      const [mockMinutes, correctionMinutes, revisionMinutes] = allocateMinutes(minutes, [0.55,0.25,0.20]);
+      add('mock', 'Simulado semanal no estilo ' + (target.bank || 'da banca'), 'Todas as matérias', mockMinutes, 'Prova mista com questões do concurso-alvo e das disciplinas do edital.', Math.max(5, Math.min(40, Math.round(mockMinutes / 4))));
+      add('review', 'Correção comentada do simulado', 'Todas as matérias', correctionMinutes, 'Entenda cada resposta, registre os assuntos fracos e retome as questões erradas.', 0);
+      add('revision', 'Revisão dos pontos críticos', primary.name, revisionMinutes, 'Revise fórmulas, legislação, conceitos e flashcards dos temas com menor aproveitamento.', 0);
     } else {
       const portions = remaining !== null && remaining <= 14 ? [0.25,0.10,0.40,0.25] : remaining !== null && remaining <= 45 ? [0.15,0.20,0.50,0.15] : [0.15,0.30,0.40,0.15];
-      const reviewMinutes = Math.max(5, Math.round(minutes * portions[0]));
-      const theoryMinutes = Math.max(5, Math.round(minutes * portions[1]));
-      const practiceMinutes = Math.max(5, Math.round(minutes * portions[2]));
-      const flashMinutes = Math.max(5, minutes - reviewMinutes - theoryMinutes - practiceMinutes);
+      const [reviewMinutes, theoryMinutes, practiceMinutes, flashMinutes] = allocateMinutes(minutes, portions);
       add('review', 'Revisão espaçada do caderno de erros', primary.name, reviewMinutes, 'Revisar erros anteriores e reforçar os fundamentos que ainda não foram consolidados.', 0);
       add('theory', 'Aula e resumo dirigido', primary.name, theoryMinutes, 'Estude a teoria do assunto prioritário e confira exemplos comentados.', 0);
-      add('practice', 'Questões comentadas', secondary.name, practiceMinutes, 'Resolva questões reais ou identificadas como autorais, sempre com gabarito e explicação cadastrados.', Math.max(5, Math.min(25, Math.round(practiceMinutes / 3))));
+      add('practice', 'Questões comentadas', secondary.name, practiceMinutes, 'Resolva questões reais ou identificadas como autorais, sempre com gabarito e explicação cadastrados.', Math.max(1, Math.min(25, Math.round(practiceMinutes / 3))));
       add('flash', 'Flashcards e recuperação ativa', secondary.name, flashMinutes, 'Recupere conceitos sem consultar o material e revise os cartões vencidos.', 0);
     }
     return {date:key, weekday:weekday, phase:phase, remaining:remaining, rest:false, weeklyMock:weeklyMock, tasks:tasks};
