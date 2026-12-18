@@ -29,6 +29,12 @@ assert.deepEqual(Array.from(cro.annulled),[14]);
 const petrolina2019=api.curated.find(x=>x.id==='petrolina-2019-assistente-administrativo');
 assert.equal(petrolina2019.examDate,'2019-02-03');
 assert.equal(petrolina2019.answerStatus,'official_final');
+assert.equal(petrolina2019.resolutionItems.length,20,'the Petrolina 2019 medium-level exam has a stored explanation for every question');
+for(const item of petrolina2019.resolutionItems){
+  assert.equal(item.answer,petrolina2019.answerKey[item.number-1],'stored resolution matches the definitive key for question '+item.number);
+  assert.ok(item.explanation.length>60,'question '+item.number+' has a substantive explanation');
+  assert.equal(item.optionExplanations.length,4,'question '+item.number+' explains all four options');
+}
 const camara2019=api.curated.find(x=>x.id==='petrolina-2019-camara-agente-administrativo');
 assert.ok(api.normaliseKey(camara2019));
 assert.deepEqual(Array.from(camara2019.annulled),[12,14,16,20]);
