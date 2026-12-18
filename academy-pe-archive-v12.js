@@ -99,7 +99,7 @@
     (Array.isArray(items)?items:[]).forEach(q=>{
       if(!q||q.origin!=='prova-anterior')return;
       const locationText=[q.orgao,q.contest,q.cargo,q.source,q.sourceUrl,q.bank].join(' ');
-      const isPernambuco=/Pernambuco|(?:\\(|\\b)PE(?:\\)|\\b)|PCPE|PMPE|CBMPE|TJPE|TRE-?PE|TCE-?PE|MPPE|SEFAZ-?PE|SEE-?PE|SERES-?PE|COMPESA|COPERG[AÁ]S|IFPE|UFPE|UPE|UFRPE|UFAPE|Petrolina|Recife|Olinda|Jaboat[aã]o|Camaragibe|Caruaru|Salgueiro|Garanhuns|Goiana|Ipojuca|Surubim|Timba[uú]ba|Ouricuri|Araripina|Afogados|Bu[ií]que|Escada|Limoeiro|Belo Jardim|Paulista|Cabo de Santo Agostinho|Serra Talhada|Vit[oó]ria de Santo Ant[aã]o|Igarassu|Toritama/i.test(locationText);
+      const isPernambuco=/Pernambuco|(?:\(|\b)PE(?:\)|\b)|PCPE|PMPE|CBMPE|TJPE|TRE-?PE|TCE-?PE|MPPE|SEFAZ-?PE|SEE-?PE|SERES-?PE|COMPESA|COPERG[AÁ]S|IFPE|UFPE|UPE|UFRPE|UFAPE|Petrolina|Recife|Olinda|Jaboat[aã]o|Camaragibe|Caruaru|Salgueiro|Garanhuns|Goiana|Ipojuca|Surubim|Timba[uú]ba|Ouricuri|Araripina|Afogados|Bu[ií]que|Escada|Limoeiro|Belo Jardim|Paulista|Cabo de Santo Agostinho|Serra Talhada|Vit[oó]ria de Santo Ant[aã]o|Igarassu|Toritama/i.test(locationText);
       if(!isPernambuco)return;
       const year=Number(q.ano||q.year||String(q.source||'').match(/20\d{2}/)?.[0]||0);
       if(year<2016||year>2026)return;
