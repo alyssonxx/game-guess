@@ -53,7 +53,7 @@ assert.ok(ui.includes('generalContent().lessons')&&ui.includes('generalContent()
 assert.ok(ui.includes('function dailyTargets(minutes)')&&ui.includes('questions:45'),'daily study can schedule 45 questions in a 180-minute block');
 assert.ok(ui.includes("old.id==='ti-support-infra'"),'legacy TI-only focus is migrated to the broader V7 track');
 assert.ok(html.indexOf('/academy-v7-content.js?v=7.0.0')<html.indexOf('/academy-v5-ui.js?v=8.0.0'),'V7 pack loads before the Academy UI');
-assert.ok(pkg.version==='49.0.0'&&pkg.scripts.test.includes('academy-v7-content.cjs'),'V7 checks run in npm test');
+assert.ok(pkg.version==='50.0.0'&&pkg.scripts.test.includes('academy-v7-content.cjs'),'V7 checks run in npm test');
 
 const advancedContext={window:{}};
 vm.runInNewContext(read('academy-v8-content.js'),advancedContext,{filename:'academy-v8-content.js'});
@@ -121,7 +121,7 @@ const watcher=ui.split(String.fromCharCode(10)).find(line=>line.startsWith('func
 assert.ok(watcher&&watcher.includes('A tela atual foi preservada.')&&!watcher.includes('renderPrimary()'),'realtime sync preserves the currently opened secondary screen');
 assert.ok(html.indexOf('/academy-v8-content.js?v=8.0.0')<html.indexOf('/academy-v5-ui.js?v=8.0.0'));
 assert.ok(html.includes('/academy-v3.js?v=48.0.0')&&html.includes('/academy-v6.css?v=8.0.0'));
-assert.ok(pkg.version==='49.0.0'&&pkg.scripts.test.includes('academy-v7-content.cjs'));
+assert.ok(pkg.version==='50.0.0'&&pkg.scripts.test.includes('academy-v7-content.cjs'));
 console.log('Academia V8: 51 lessons, 225 authorial questions, five career profiles, OAB archive/preset and stable navigation passed.');
 
 console.log('Academia V7: 29 lessons, 300 questions, ten subjects, explanations, flashcards and daily study integration passed.');
