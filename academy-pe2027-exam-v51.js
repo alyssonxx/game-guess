@@ -43,6 +43,7 @@ function buildExam(id,pool,options={}){
   const ranked=candidates.map((q,i)=>({q,i,score:relevance(id,section.id,q)}));ranked.sort((a,b)=>b.score-a.score||a.i-b.i);
   const top=ranked.length?ranked[0].score:0,priority=ranked.filter(x=>x.score>=top-25),rest=ranked.filter(x=>x.score<top-25);
   const chosen=shuffle(priority).concat(shuffle(rest)).slice(0,section.count).map(x=>x.q);
+  if((id==='crc-suporte'||id==='crc-ti')&&section.id==='basicos'&&!chosen.some(isEnglish)){const english=shuffle(candidates.filter(q=>isEnglish(q)&&!chosen.some(x=>String(x.id)===String(q.id))))[0];if(english){if(chosen.length>=section.count)chosen[chosen.length-1]=english;else chosen.push(english)}}
   chosen.forEach(q=>used.add(String(q.id)));questions.push(...chosen);
   sections.push({...section,available:candidates.length,selected:chosen.length,complete:chosen.length===section.count,questions:chosen});
  }
