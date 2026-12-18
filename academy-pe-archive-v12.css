@@ -40,3 +40,12 @@
  #academyScreen .gpep12-toolbar{grid-template-columns:1fr}
  #academyScreen .gpep12-year-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+
+#academyScreen .gpep12-resolution{margin:10px 0;padding:11px;border-radius:10px;background:#0b1729;border:1px solid rgba(114,208,229,.18)}
+#academyScreen .gpep12-resolution>summary{cursor:pointer;color:#91e7f3;font-size:.8rem;font-weight:900}
+#academyScreen .gpep12-resolution>article{margin:12px 0;padding:12px;border-radius:10px;background:#14223a;border:1px solid rgba(255,255,255,.08)}
+#academyScreen .gpep12-resolution>article>small{color:#8fe1ef;font-size:.69rem;font-weight:900}
+#academyScreen .gpep12-resolution>article>p{color:#c7d6e8;font-size:.8rem;line-height:1.6}
+#academyScreen .gpep12-resolution>article>details{padding:9px;border-radius:8px;background:#0e192b}
+#academyScreen .gpep12-resolution>article>details>summary{cursor:pointer;color:#a8c9e1;font-size:.75rem;font-weight:800}
+#academyScreen .gpep12-resolution li{margin:7px 0;color:#c0d0e3;font-size:.76rem;line-height:1.55}
