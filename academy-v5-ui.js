@@ -171,7 +171,7 @@ function addDashboardObserver(){
 function patchOpen(){
  const api=window.GameGuessAcademyV3;if(!api||typeof api.open!=='function'||api.__gga5Patched)return;
  const original=api.open;
- api.open=function(...args){const result=original.apply(this,args);load();mountTabs();addDashboardObserver();currentTab='today';showTab('today');return result};
+ api.open=function(...args){const wasOpen=Boolean(document.querySelector('#academyScreen.active')),previousTab=currentTab||'today';const result=original.apply(this,args);load();mountTabs();addDashboardObserver();currentTab=wasOpen?previousTab:'today';showTab(currentTab);return result};
  api.__gga5Patched=true;
  if(document.querySelector('#academyScreen.active')){load();mountTabs();addDashboardObserver()}
 }
