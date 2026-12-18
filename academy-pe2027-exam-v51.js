@@ -96,7 +96,7 @@ function finishExam(){
  const history=Array.isArray(learning().pe27ExamHistory)?learning().pe27ExamHistory:[];
  const historyItem={id:attempt.id,profileId:attempt.profileId,profileName:attempt.profileName,date:attempt.date,total:60,correct,wrong,blank,percent:attempt.percent,durationMinutes:attempt.durationMinutes};
  saveLearning({pe27ExamActive:null,pe27ExamHistory:[historyItem,...history].slice(0,20)});
- active=null;reviewResult=attempt;renderResult();
+ active=null;reviewResult=attempt;if(document.querySelector('[data-pe51-tab].active'))renderResult();
 }
 function renderResult(){
  const r=reviewResult;if(!r)return;
