@@ -73,7 +73,8 @@
   function isReadyQuestion(q) {
     if (!q || !q.id || !String(q.question || '').trim() || !Array.isArray(q.options) || q.options.length < 2) return false;
     if (normaliseAnswer(q) === null) return false;
-    if (q.status === 'annulled' || q.answerStatus === 'annulled' || q.reviewStatus === 'pending_review' || q.reviewStatus === 'pending_resolution') return false;
+    if (q.status === 'annulled' || q.answerStatus === 'annulled' || q.answerStatus === 'needs_resolution' || q.answerStatus === 'needs_explanation' || q.reviewStatus === 'pending_review' || q.reviewStatus === 'pending_resolution') return false;
+    if (!String(q.explanation || '').trim()) return false;
     return true;
   }
   function profileDefaults(area) {
@@ -301,7 +302,7 @@
     const week = plan ? buildWeek(plan,weekOffset,{performance:p}) : [];
     const day = week.find(x=>x && x.date===selectedDate) || buildDay(plan,selectedDate,{performance:p});
     const yearHtml = Array.from({length:11},(_,i)=>2016+i).map(year=>'<div class="ggr11-year"><b>'+year+'</b><span>'+(stats.byYear[year]||0)+' questões</span></div>').join('');
-    const taskHtml = day && !day.rest ? day.tasks.map(taskHtmlItem=>taskHtml(taskHtmlItem)).join('') : '<div class="ggr11-rest">'+(day && day.pastExam?'A data da prova já passou. Atualize o objetivo para continuar.':'Dia reservado para descanso. Retome no próximo dia programado.')+'</div>';
+    const tasksHtml = day && !day.rest ? day.tasks.map(taskHtmlItem=>taskHtml(taskHtmlItem)).join('') : '<div class="ggr11-rest">'+(day && day.pastExam?'A data da prova já passou. Atualize o objetivo para continuar.':'Dia reservado para descanso. Retome no próximo dia programado.')+'</div>';
     const planHeader = '<section class="ggr11-hero"><div><span class="ggr11-kicker">PREPARAÇÃO PERSONALIZADA</span><h2>'+esc(plan.name||plan.contest)+'</h2><p>'+esc(plan.role||'Cargo não informado')+' • '+esc(plan.area)+' • '+esc(plan.level)+' • '+esc(plan.bank||'Banca não informada')+'</p><strong>'+(daysLeft===null?'Data da prova não informada':daysLeft<0?'Prova em '+Math.abs(daysLeft)+' dias atrás':daysLeft===0?'A prova é hoje':daysLeft+' dias até a prova')+'</strong><small>Fase atual: '+esc(phaseFor(daysLeft).name)+' • '+Number(plan.dailyMinutes)+' minutos por dia</small></div><button type="button" data-ggr11-edit>Editar objetivo</button></section>';
     const weekHtml = '<section class="ggr11-calendar"><div class="ggr11-calendar-head"><div><span class="ggr11-kicker">CALENDÁRIO DE ESTUDO</span><h3>Plano diário</h3><p>Semana de '+formatDate(week[0]?.date)+' a '+formatDate(week[6]?.date)+'</p></div><div><button type="button" data-ggr11-week="-1" aria-label="Semana anterior">‹</button><button type="button" data-ggr11-week="1" aria-label="Próxima semana">›</button></div></div><div class="ggr11-week">'+week.map(dayCard).join('')+'</div><label class="ggr11-jump">Ir para uma data<input id="ggr11Jump" type="date" value="'+esc(selectedDate)+'"></label></section>';
     const dayHtml = '<section class="ggr11-day-plan"><div class="ggr11-day-head"><div><span class="ggr11-kicker">ROTINA DO DIA</span><h3>'+formatDate(selectedDate)+'</h3><p>'+esc(day?.phase?.label||'')+'</p></div><span class="ggr11-progress">'+(day?day.tasks.filter(t=>completions[t.id]).length:0)+'/'+(day?day.tasks.length:0)+' concluídas</span></div><div class="ggr11-task-grid">'+taskHtml+'</div></section>';
@@ -444,7 +445,6 @@
       studyDays:days, subjects:subjects, noticeUrl:String($('ggr11Notice')?.value||'').trim(),
       updatedAt:Date.now()
     };
-    completions = {};
     weekOffset = 0;
     selectedDate = localDate(new Date());
     editOpen = false;
@@ -531,6 +531,16 @@
     button.dataset.ggr11Tab='roadmap';
     button.innerHTML='<span>🗓️</span> Cronograma';
     nav.appendChild(button);
+    const mainNav = document.querySelector('#academyScreen #gga6Nav');
+    if (mainNav && !mainNav.__ggr11Observer) {
+      mainNav.__ggr11Observer = true;
+      new MutationObserver(() => {
+        if (mainNav.querySelector('[data-gga6-tab].active')) {
+          const own = mainNav.querySelector('[data-ggr11-tab]');
+          if (own) own.classList.remove('active');
+        }
+      }).observe(mainNav,{subtree:true,attributes:true,attributeFilter:['class']});
+    }
   }
   function boot() {
     load();
