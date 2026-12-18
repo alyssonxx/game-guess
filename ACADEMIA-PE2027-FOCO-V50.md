@@ -40,7 +40,7 @@ Conteúdo V50: Windows e Linux, diagnóstico, DNS/DHCP, TCP/UDP, IPv4, Active Di
 ### Analista de Tecnologia da Informação
 Conteúdo V50: servidores, diretório, virtualização, containers, VLAN, VPN, firewall, RPO/RTO, NAS/SAN, RAID, APIs, Git, scripts e planejamento de contratação de TI.
 
-**Atenção aos cargos de TI:** o edital coloca Inglês no bloco básico desses cargos. O bloco específico não deve ser substituído por Informática genérica. A nova trilha V50 ainda não criou uma bateria de Inglês; a recomendação é incluí-la na próxima extensão do conteúdo CRC.
+**Atenção aos cargos de TI:** o edital coloca Inglês no bloco básico desses cargos. O bloco específico não deve ser substituído por Informática genérica. A trilha V50 inclui uma aula de leitura técnica e três questões autorais de Inglês por cargo de TI, com foco em instruções, modal verbs, vocabulário de infraestrutura e segurança e conectivos.
 
 ## Como usar na Academia
 

@@ -45,4 +45,4 @@ assert.ok(html.indexOf('/academy-pe2027-batch30.js')<html.indexOf('/academy-pe20
 assert.ok(css.includes('.pe27f-summary')&&css.includes('@media'));
 assert.ok(pkg.version==='50.0.0');
 assert.ok(pkg.scripts.test.includes('academy-pe2027-focus-v50.cjs'));
-console.log('Academia PE 2027 Focus V50: 20 lessons, 48 authorial questions, four role-specific tracks, discursive formats, answer rationales and shared question-pool registration passed.');
+console.log('Academia PE 2027 Focus V50: 22 lessons, 54 authorial questions, four role-specific tracks, English for TI, discursive formats, answer rationales and shared question-pool registration passed.');
