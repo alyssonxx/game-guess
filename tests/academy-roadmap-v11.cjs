@@ -72,7 +72,7 @@ assert.ok(index.includes('/academy-roadmap-v11.css?v=11.0.0'), 'roadmap styleshe
 assert.ok(index.includes('/academy-roadmap-v11.js?v=11.0.0'), 'roadmap module is loaded');
 assert.ok(rules.rules.academyProgress.$uid['.read'].includes('auth.uid === $uid'), 'study progress stays private to each account');
 assert.ok(rules.rules.academyProgress.$uid['.write'].includes('auth.uid === $uid'), 'only the owner can update their study progress');
-assert.equal(pkg.version, '49.0.0');
+assert.equal(pkg.version, '50.0.0');
 assert.ok(pkg.scripts.test.includes('academy-roadmap-v11.cjs'), 'roadmap regression test runs in npm test');
 
 console.log('Academia V11 roadmap, personalized calendar, question resolution safeguards and Firebase ownership checks passed.');
