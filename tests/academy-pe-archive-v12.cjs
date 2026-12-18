@@ -41,6 +41,7 @@ const loaded=api.extractLoadedExams([
 assert.equal(loaded.length,1,'only Pernambuco exams are included in the PE archive');
 assert.equal(loaded[0].questionCount,2);
 assert.deepEqual(api.summary(loaded,api.curated).byYear[2021],{year:2021,loadedExams:0,loadedQuestions:0,referenceExams:5,referenceQuestions:180});
+assert.deepEqual(api.summary([],api.curated).byYear[2019],{year:2019,loadedExams:0,loadedQuestions:0,referenceExams:2,referenceQuestions:60});
 const core=fs.readFileSync('index.html','utf8');
 const pkg=JSON.parse(fs.readFileSync('package.json','utf8'));
 assert.ok(core.includes('/academy-pe-archive-v12.js?v=12.0.0'),'PE archive script is loaded');
