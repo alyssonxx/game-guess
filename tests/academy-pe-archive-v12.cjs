@@ -30,6 +30,7 @@ const petrolina2019=api.curated.find(x=>x.id==='petrolina-2019-assistente-admini
 assert.equal(petrolina2019.examDate,'2019-02-03');
 assert.equal(petrolina2019.answerStatus,'official_final');
 assert.equal(petrolina2019.resolutionItems.length,20,'the Petrolina 2019 medium-level exam has a stored explanation for every question');
+assert.ok(petrolina2019.resolutionSource.includes('Comentários didáticos originais'),'the Academia does not present its explanations as official board commentary');
 for(const item of petrolina2019.resolutionItems){
   assert.equal(item.answer,petrolina2019.answerKey[item.number-1],'stored resolution matches the definitive key for question '+item.number);
   assert.ok(item.explanation.length>60,'question '+item.number+' has a substantive explanation');
@@ -51,6 +52,7 @@ assert.equal(JSON.stringify(api.summary([],api.curated).byYear[2019]),JSON.strin
 const core=fs.readFileSync('index.html','utf8');
 const pkg=JSON.parse(fs.readFileSync('package.json','utf8'));
 assert.ok(core.includes('/academy-pe-archive-v12.js?v=12.0.0'),'PE archive script is loaded');
+assert.ok(fs.readFileSync('academy-pe-archive-v12.js','utf8').includes('gpep12-provenance'),'authored explanations are identified separately from official answer keys');
 assert.ok(core.includes('/academy-pe-archive-v12.css?v=12.0.0'),'PE archive CSS is loaded');
 assert.equal(pkg.version,'50.0.0');
 assert.ok(pkg.scripts.test.includes('academy-pe-archive-v12.cjs'),'PE archive tests run in npm test');
