@@ -29,6 +29,7 @@
   let selectedDate = localDate(new Date());
   let view = 'roadmap';
   let practice = null;
+  let activePractice = null;
   let theory = null;
   let editOpen = false;
 
@@ -135,6 +136,8 @@
       noticeUrl: focus.noticeUrl || ''
     } : null);
     completions = saved.completions && typeof saved.completions === 'object' ? saved.completions : {};
+    activePractice = saved.activePractice && Array.isArray(saved.activePractice.queue) ? saved.activePractice : null;
+    practice = null;
   }
   function save() {
     const learning = getLearning();
@@ -154,7 +157,8 @@
       noticeUrl: plan.noticeUrl,
       updatedAt: Date.now()
     } : learning.focusContest;
-    const roadmap = {version:VERSION, plan:plan, completions:completions, updatedAt:Date.now()};
+    const practiceSnapshot = practice ? {task:practice.task,queue:practice.queue,index:practice.index,selected:practice.selected,hits:practice.hits,date:practice.date} : activePractice;
+    const roadmap = {version:VERSION, plan:plan, completions:completions, activePractice:practiceSnapshot, updatedAt:Date.now()};
     if (api() && api().setSettings) api().setSettings({dailyMinutes:plan ? plan.dailyMinutes : 90});
     if (api() && api().setLearningData) api().setLearningData({...learning, [STORE]:roadmap, focusContest:focus});
   }
@@ -309,9 +313,10 @@
     const weekHtml = '<section class="ggr11-calendar"><div class="ggr11-calendar-head"><div><span class="ggr11-kicker">CALENDÁRIO DE ESTUDO</span><h3>Plano diário</h3><p>Semana de '+formatDate(week[0]?.date)+' a '+formatDate(week[6]?.date)+'</p></div><div><button type="button" data-ggr11-week="-1" aria-label="Semana anterior">‹</button><button type="button" data-ggr11-week="1" aria-label="Próxima semana">›</button></div></div><div class="ggr11-week">'+week.map(dayCard).join('')+'</div><label class="ggr11-jump">Ir para uma data<input id="ggr11Jump" type="date" value="'+esc(selectedDate)+'"></label></section>';
     const dayHtml = '<section class="ggr11-day-plan"><div class="ggr11-day-head"><div><span class="ggr11-kicker">ROTINA DO DIA</span><h3>'+formatDate(selectedDate)+'</h3><p>'+esc(day?.phase?.label||'')+'</p></div><span class="ggr11-progress">'+(day?day.tasks.filter(t=>completions[t.id]).length:0)+'/'+(day?day.tasks.length:0)+' concluídas</span></div><div class="ggr11-task-grid">'+tasksHtml+'</div></section>';
     const statsHtml = '<section class="ggr11-stats"><article><small>QUESTÕES RESPONDIDAS</small><b>'+answered+'</b></article><article><small>APROVEITAMENTO</small><b>'+(answered?Math.round(correct/answered*100):0)+'%</b></article><article><small>PROVAS PE NO ACERVO</small><b>'+stats.total+'</b></article><article><small>DIAS ATÉ A PROVA</small><b>'+Math.max(0,daysLeft===null?0:daysLeft+1)+'</b></article></section>';
+    const resumeHtml = activePractice ? '<section class="ggr11-resume"><b>Sessão interrompida</b><p>'+esc(activePractice.task?.title||'Treino de questões')+' • questão '+(Number(activePractice.index||0)+1)+' de '+activePractice.queue.length+'. Sua seleção e a ordem das alternativas foram preservadas.</p><div class="ggr11-task-actions"><button type="button" data-ggr11-resume>Retomar sessão</button><button type="button" data-ggr11-discard>Descartar sessão</button></div></section>' : '';
     const bankHtml = '<details class="ggr11-bank"><summary>Acervo de provas de Pernambuco • 2016–2026</summary><p>Questões já cadastradas no banco, identificadas como provas anteriores e vinculadas a órgãos, bancas ou municípios pernambucanos. A contagem reflete somente o conteúdo presente neste projeto.</p><div class="ggr11-years">'+yearHtml+'</div><small>'+stats.contests.length+' órgãos / concursos identificados. Questões sem resposta ou explicação cadastrada não entram nos treinos.</small></details>';
     const editHtml = editOpen ? formHtml() : '';
-    return planHeader + statsHtml + weekHtml + dayHtml + bankHtml + editHtml + (learning.roadmap?.updatedAt?'<p class="ggr11-saved">Plano salvo e vinculado à sua conta quando a sincronização Firebase está ativa.</p>':'');
+    return planHeader + statsHtml + resumeHtml + weekHtml + dayHtml + bankHtml + editHtml + (learning.roadmap?.updatedAt?'<p class="ggr11-saved">Plano salvo e vinculado à sua conta quando a sincronização Firebase está ativa.</p>':'');
   }
   function taskHtmlItem(task) {
     return taskHtml(task);
@@ -362,6 +367,11 @@
     }
     return pool;
   }
+  function persistActivePractice() {
+    if (!practice) return;
+    activePractice = {task:practice.task,queue:practice.queue,index:practice.index,selected:practice.selected,hits:practice.hits,date:practice.date};
+    save();
+  }
   function startPractice(task) {
     const pool = validQuestionsFor(task);
     if (!pool.length) {
@@ -376,6 +386,7 @@
     });
     practice = {task:task, queue:queue, index:0, selected:null, hits:0, date:selectedDate};
     view = 'practice';
+    persistActivePractice();
     renderPractice();
   }
   function explanationFor(q, index) {
@@ -401,10 +412,11 @@
     if (!q) {
       const total = practice.queue.length;
       if (practice.task && practice.task.id) completions[practice.task.id] = true;
+      activePractice = null;
+      practice = null;
       save();
       view = 'roadmap';
       c.innerHTML = '<section class="ggr11-study"><span class="ggr11-kicker">SESSÃO FINALIZADA</span><h2>'+practice.hits+' de '+total+' acertos</h2><p>'+Math.round(practice.hits/Math.max(1,total)*100)+'% de aproveitamento. As respostas foram registradas no histórico e os erros foram enviados ao caderno de erros.</p><button type="button" class="ggr11-primary" data-ggr11-back>Voltar ao cronograma</button></section>';
-      practice = null;
       return;
     }
     const answer = normaliseAnswer(q);
@@ -480,7 +492,9 @@
     if (saveButton) { event.preventDefault(); event.stopPropagation(); event.stopImmediatePropagation(); saveForm(); return; }
     if (event.target.closest('[data-ggr11-edit]')) { editOpen=true; render(); return; }
     if (event.target.closest('[data-ggr11-cancel]')) { editOpen=false; render(); return; }
-    if (event.target.closest('[data-ggr11-back]')) { view='roadmap'; practice=null; theory=null; render(); setNavActive(true); return; }
+    if (event.target.closest('[data-ggr11-back]')) { if(practice)persistActivePractice(); view='roadmap'; practice=null; theory=null; render(); setNavActive(true); return; }
+    if (event.target.closest('[data-ggr11-resume]') && activePractice) { practice={task:activePractice.task,queue:activePractice.queue,index:Number(activePractice.index||0),selected:activePractice.selected===undefined?null:activePractice.selected,hits:Number(activePractice.hits||0),date:activePractice.date||selectedDate}; view='practice'; renderPractice(); return; }
+    if (event.target.closest('[data-ggr11-discard]')) { activePractice=null; practice=null; save(); render(); return; }
     const weekButton = event.target.closest('[data-ggr11-week]');
     if (weekButton) {
       weekOffset += Number(weekButton.dataset.ggr11Week)||0;
@@ -503,8 +517,8 @@
       if (task.kind==='revision') { startTheory(task); return; }
     }
     if (event.target.closest('[data-ggr11-next]') && practice) {
-      if (practice.index < practice.queue.length-1) { practice.index++; practice.selected=null; renderPractice(); }
-      else { practice.index++; renderPractice(); }
+      if (practice.index < practice.queue.length-1) { practice.index++; practice.selected=null; persistActivePractice(); renderPractice(); }
+      else { practice.index++; persistActivePractice(); renderPractice(); }
       return;
     }
     const answer = event.target.closest('[data-ggr11-answer]');
@@ -514,6 +528,7 @@
       if (right) practice.hits++;
       const record={...q,answer:normaliseAnswer(q)};
       api()?.recordPracticeAttempt?.(record,selected,{lessonId:'roadmap-'+(plan?.name||'concurso'),reviewMode:false});
+      persistActivePractice();
       renderPractice();
     }
   }
