@@ -1,0 +1,32 @@
+name: Game Guess Academia V11 checks
+
+on:
+  push:
+    branches:
+      - feature/academia-mega-update-2026
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  academy-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Run full regression suite
+        run: npm test
+      - name: Check updated Academia modules
+        run: |
+          node --check academy-v3.js
+          node --check academy-v5-ui.js
+          node --check academy-questions-v9.js
+          node --check academy-plan-v10.js
+          node --check academy-roadmap-v11.js
