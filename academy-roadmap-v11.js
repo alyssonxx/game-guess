@@ -292,7 +292,8 @@
     if (!day) return '';
     const current = day.date === selectedDate;
     const done = day.tasks.filter(t=>completions[t.id]).length;
-    return '<button type="button" class="ggr11-day '+(current?'selected ':'')+(day.rest?'rest':'')+'" data-ggr11-date="'+day.date+'"><small>'+DAY_NAMES[day.weekday-1]+'</small><b>'+day.date.slice(8,10)+'</b><span>'+(day.rest?'Descanso':done+'/'+day.tasks.length+' tarefas')+'</span></button>';
+    const label = day.examDay ? 'Dia da prova' : day.pastExam ? 'Encerrado' : day.rest ? 'Descanso' : done+'/'+day.tasks.length+' tarefas';
+    return '<button type="button" class="ggr11-day '+(current?'selected ':'')+(day.rest?'rest':'')+'" data-ggr11-date="'+day.date+'"><small>'+DAY_NAMES[day.weekday-1]+'</small><b>'+day.date.slice(8,10)+'</b><span>'+label+'</span></button>';
   }
   function taskHtml(task) {
     const done = Boolean(completions[task.id]);
@@ -411,12 +412,13 @@
     const q = practice.queue[practice.index];
     if (!q) {
       const total = practice.queue.length;
+      const hits = practice.hits;
       if (practice.task && practice.task.id) completions[practice.task.id] = true;
       activePractice = null;
       practice = null;
       save();
       view = 'roadmap';
-      c.innerHTML = '<section class="ggr11-study"><span class="ggr11-kicker">SESSÃO FINALIZADA</span><h2>'+practice.hits+' de '+total+' acertos</h2><p>'+Math.round(practice.hits/Math.max(1,total)*100)+'% de aproveitamento. As respostas foram registradas no histórico e os erros foram enviados ao caderno de erros.</p><button type="button" class="ggr11-primary" data-ggr11-back>Voltar ao cronograma</button></section>';
+      c.innerHTML = '<section class="ggr11-study"><span class="ggr11-kicker">SESSÃO FINALIZADA</span><h2>'+hits+' de '+total+' acertos</h2><p>'+Math.round(hits/Math.max(1,total)*100)+'% de aproveitamento. As respostas foram registradas no histórico e os erros foram enviados ao caderno de erros.</p><button type="button" class="ggr11-primary" data-ggr11-back>Voltar ao cronograma</button></section>';
       return;
     }
     const answer = normaliseAnswer(q);
