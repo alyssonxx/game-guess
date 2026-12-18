@@ -49,3 +49,5 @@
 #academyScreen .gpep12-resolution>article>details{padding:9px;border-radius:8px;background:#0e192b}
 #academyScreen .gpep12-resolution>article>details>summary{cursor:pointer;color:#a8c9e1;font-size:.75rem;font-weight:800}
 #academyScreen .gpep12-resolution li{margin:7px 0;color:#c0d0e3;font-size:.76rem;line-height:1.55}
+
+#academyScreen .gpep12-provenance{color:#d6c69f;font-size:.72rem;line-height:1.5;margin:9px 0}
