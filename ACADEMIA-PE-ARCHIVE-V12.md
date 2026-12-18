@@ -4,25 +4,26 @@
 
 A aba **Provas PE** separa:
 - provas cujo conteúdo e questões já estão efetivamente carregados no banco da Academia;
-- provas catalogadas com link externo para o caderno e para o gabarito, sem afirmar que o texto integral está no banco.
+- provas catalogadas com link externo para o caderno e para o gabarito, sem afirmar que o texto integral está dentro do banco.
 
-O painel agrupa dinamicamente questões com `origin: "prova-anterior"` por ano, órgão, cargo e banca, usando os dados já carregados em `GameGuessAcademyV3.getQuestions()`.
+O painel agrupa dinamicamente questões com `origin: "prova-anterior"` por ano, órgão, cargo e banca, usando os dados já carregados em `GameGuessAcademyV3.getQuestions()`. O filtro de metadados restringe essa contagem a concursos e órgãos pernambucanos.
 
 ## Novos registros verificados
 
-- Petrolina 2019 — Assistente Administrativo (ADM&TEC): 20 questões; gabarito definitivo após recursos.
-- Petrolina 2021 — Pedagogo (AEVSF/FACAPE): 30 questões; anuladas 2 e 10.
-- Petrolina 2021 — Professor substituto, anos iniciais (AEVSF/FACAPE): 30 questões; anulada 8.
-- Petrolina 2021 — Professor substituto, História (AEVSF/FACAPE): 30 questões; anulada 19.
+- Câmara Municipal de Petrolina 2019 — Agente Administrativo (IDIB): 40 questões; gabarito definitivo; anuladas 12, 14, 16 e 20.
+- Prefeitura de Petrolina 2019 — Assistente Administrativo (ADM&TEC): 20 questões; gabarito definitivo após recursos.
+- Prefeitura de Petrolina 2021 — Pedagogo (AEVSF/FACAPE): 30 questões; anuladas 2 e 10.
+- Prefeitura de Petrolina 2021 — Professor substituto, anos iniciais (AEVSF/FACAPE): 30 questões; anulada 8.
+- Prefeitura de Petrolina 2021 — Professor substituto, História (AEVSF/FACAPE): 30 questões; anulada 19.
 - CREMEPE 2021 — Assistente Técnico, Agente Fiscal (IDIB): 40 questões; gabarito definitivo retificado; anuladas 14 e 20.
 - CRO-PE 2021 — Auxiliar de Administração (IDIB): 50 questões; gabarito definitivo; anulada 14.
 
-Os gabaritos foram armazenados como arrays estáticos no catálogo, preservando os marcadores de anulação. O código não copia integralmente os cadernos de terceiros quando não há licença de reprodução confirmada; os links diretos abrem os documentos originais.
+Os sete cadernos/catalog entries somam **240 questões referenciadas em PDFs**: 60 de 2019 e 180 de 2021. Os gabaritos estão armazenados como sequências estáticas com `X` para anuladas. O código não copia integralmente os cadernos de terceiros quando não há licença de reprodução confirmada; os links diretos abrem os documentos originais.
 
 ## Regra de pontuação
 
-O marcador `X` no gabarito significa questão anulada. Ela não deve ser contabilizada como erro nem como acerto; a pontuação do simulado precisa excluí-la do denominador, conforme regras do exame.
+O marcador `X` no gabarito significa questão anulada. Ela não possui alternativa correta a ser marcada. Quando o caderno for convertido em questões da Academia, a questão anulada deve ser excluída da pontuação e da porcentagem da prova, em vez de contabilizada como erro ou acerto.
 
 ## Contagem
 
-O número de “questões importadas” mostra somente questões cujo conteúdo já está no banco. Os seis registros novos somam 200 questões referenciadas em PDFs, não 200 itens já disponíveis para responder dentro dos simulados.
+O número de “questões importadas” mostra somente questões cujo conteúdo já está carregado no banco. As 240 questões acima são referências externas a PDFs/gabaritos; **não são 240 enunciados já digitados no banco de treino** e não aumentam artificialmente o volume dos simulados.
