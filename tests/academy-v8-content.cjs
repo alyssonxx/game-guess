@@ -77,5 +77,5 @@ assert.ok(ui.includes('A tela atual foi preservada.')&&!ui.split(String.fromChar
 assert.ok(engine.includes('lastPracticeCorrectAt')&&engine.includes('lastReviewCorrectAt'),'normal practice and spaced reviews are tracked separately');
 assert.ok(html.indexOf('/academy-v8-content.js?v=8.0.0')<html.indexOf('/academy-v5-ui.js?v=8.0.0'),'V8 pack loads before the Academia UI');
 assert.ok(html.includes('/academy-v3.js?v=47.0.0')&&html.includes('/academy-v6.css?v=8.0.0'),'new core and styles bypass stale caches');
-assert.ok(pkg.version==='47.0.0'&&pkg.scripts.test.includes('academy-v8-content.cjs'),'V8 checks are part of npm test');
+assert.ok(pkg.version==='50.0.0'&&pkg.scripts.test.includes('academy-v8-content.cjs'),'V8 checks are part of npm test');
 console.log('Academia V8: 51 lessons, 225 original questions, five career profiles, OAB archive/preset and stable secondary navigation passed.');
