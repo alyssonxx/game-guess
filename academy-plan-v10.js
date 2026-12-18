@@ -110,7 +110,7 @@
   }
 
   function startSim(subject) {
-    let list = pool();
+    let list = pool().filter(q=>q&&q.answer!==null&&q.answer!==undefined&&Number.isInteger(Number(q.answer))&&Number(q.answer)>=0&&Number(q.answer)<(q.options||[]).length&&String(q.explanation||'').trim()&&q.reviewStatus!=='pending_review'&&q.answerStatus!=='needs_resolution'&&q.answerStatus!=='needs_explanation'&&q.answerStatus!=='annulled');
     if (subject) list = list.filter(q => q.subject === subject);
     else if (plan) {
       const subjects = (AREAS[plan.area] || []).map(([n]) => n);
