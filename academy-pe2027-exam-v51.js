@@ -91,7 +91,7 @@ function finishExam(){
  if(!active)return;stopClock();
  const review=active.items.map(q=>({id:q.id,question:q,selected:Object.prototype.hasOwnProperty.call(active.answers,q.id)?active.answers[q.id]:null,correct:Object.prototype.hasOwnProperty.call(active.answers,q.id)&&Number(active.answers[q.id])===Number(q.answer)}));
  const correct=review.filter(x=>x.correct).length,wrong=review.filter(x=>x.selected!==null&&!x.correct).length,blank=review.filter(x=>x.selected===null).length;
- review.forEach(x=>core()?.recordPracticeAttempt?.(x.question,x.selected===null?undefined:x.selected,{mode:'Simulado completo PE 2027'}));
+ review.filter(x=>!x.correct).forEach(x=>core()?.recordPracticeAttempt?.(x.question,x.selected===null?undefined:x.selected,{mode:'Simulado completo PE 2027'}));
  const attempt={id:active.id,profileId:active.profileId,profileName:active.profileName,date:Date.now(),total:60,correct,wrong,blank,percent:Math.round(correct/60*100),durationMinutes:active.durationMinutes,review};
  const history=Array.isArray(learning().pe27ExamHistory)?learning().pe27ExamHistory:[];
  const historyItem={id:attempt.id,profileId:attempt.profileId,profileName:attempt.profileName,date:attempt.date,total:60,correct,wrong,blank,percent:attempt.percent,durationMinutes:attempt.durationMinutes};
