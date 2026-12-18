@@ -8,7 +8,7 @@ vm.runInContext(fs.readFileSync('academy-pe-archive-v12.js','utf8'),context);
 const api=context.window.GameGuessAcademyPEArchiveV12;
 assert.ok(api,'PE archive v12 exports its API');
 assert.equal(api.version,'12.0.0');
-assert.equal(api.curated.length,6,'six verified external PE exam records are catalogued');
+assert.equal(api.curated.length,7,'seven verified external PE exam records are catalogued');
 for(const exam of api.curated){
   assert.ok(exam.proofUrl&&/^https:\/\//.test(exam.proofUrl),'proof URL is present: '+exam.id);
   assert.ok(exam.answerUrl&&/^https:\/\//.test(exam.answerUrl),'answer-key URL is present: '+exam.id);
@@ -29,12 +29,16 @@ assert.deepEqual(cro.annulled,[14]);
 const petrolina2019=api.curated.find(x=>x.id==='petrolina-2019-assistente-administrativo');
 assert.equal(petrolina2019.examDate,'2019-02-03');
 assert.equal(petrolina2019.answerStatus,'official_final');
+const camara2019=api.curated.find(x=>x.id==='petrolina-2019-camara-agente-administrativo');
+assert.ok(api.normaliseKey(camara2019));
+assert.deepEqual(camara2019.annulled,[12,14,16,20]);
 const loaded=api.extractLoadedExams([
  {id:'a',origin:'prova-anterior',ano:2018,orgao:'COMPESA',cargo:'Técnico',banca:'FGV',sourceUrl:'https://example.org/prova.pdf'},
  {id:'b',origin:'prova-anterior',ano:2018,orgao:'COMPESA',cargo:'Técnico',banca:'FGV',sourceUrl:'https://example.org/prova.pdf'},
- {id:'c',origin:'autoral',ano:2024,orgao:'PE fictício',cargo:'Cargo',banca:'Autoral'}
+ {id:'c',origin:'autoral',ano:2024,orgao:'PE fictício',cargo:'Cargo',banca:'Autoral'},
+ {id:'d',origin:'prova-anterior',ano:2024,orgao:'Prefeitura de São Paulo',cargo:'Cargo',banca:'Vunesp',sourceUrl:'https://example.org/sp.pdf'}
 ]);
-assert.equal(loaded.length,1);
+assert.equal(loaded.length,1,'only Pernambuco exams are included in the PE archive');
 assert.equal(loaded[0].questionCount,2);
 assert.deepEqual(api.summary(loaded,api.curated).byYear[2021],{year:2021,loadedExams:0,loadedQuestions:0,referenceExams:5,referenceQuestions:180});
 const core=fs.readFileSync('index.html','utf8');
