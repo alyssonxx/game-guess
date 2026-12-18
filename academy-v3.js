@@ -35,7 +35,7 @@ function randomizeQuestionBatch(items,rng){
   const target=group.slots[group.index++],others=shuffle(q.options.map((_,i)=>i).filter(i=>i!==answer)),order=[];
   for(let i=0,j=0;i<size;i++)order.push(i===target?answer:others[j++]);
   const result={...q,options:order.map(i=>q.options[i]),answer:target};
-  if(Array.isArray(q.optionExplanations))result.optionExplanations=order.map(i=>q.optionExplanations[i]||'');
+  if(Array.isArray(q.optionExplanations)&&q.optionExplanations.some(x=>String(x||'').trim()))result.optionExplanations=order.map(i=>q.optionExplanations[i]||'');else result.optionExplanations=Array.isArray(q.optionExplanations)?[]:undefined;
   return result;
  });
 }
