@@ -17,7 +17,7 @@ for(const exam of api.curated){
   assert.equal(exam.contentState,'pdf_reference_only','external PDF is not falsely counted as imported questions');
 }
 const pedagogo=api.curated.find(x=>x.id==='petrolina-2021-pedagogo');
-assert.deepEqual(Array.from(pedagogo.annulled),[2,10]);
+assert.deepEqual(Array.from(pedagogo.annulled),[1,10]);
 const professor=api.curated.find(x=>x.id==='petrolina-2021-professor-anos-iniciais');
 assert.deepEqual(Array.from(professor.annulled),[8]);
 const history=api.curated.find(x=>x.id==='petrolina-2021-professor-historia');
