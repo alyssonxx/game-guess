@@ -12,7 +12,7 @@ O painel agrupa dinamicamente questões com `origin: "prova-anterior"` por ano, 
 
 - Câmara Municipal de Petrolina 2019 — Agente Administrativo (IDIB): 40 questões; gabarito definitivo; anuladas 12, 14, 16 e 20.
 - Prefeitura de Petrolina 2019 — Assistente Administrativo (ADM&TEC): 20 questões; gabarito definitivo após recursos.
-- Prefeitura de Petrolina 2021 — Pedagogo (AEVSF/FACAPE): 30 questões; anuladas 2 e 10.
+- Prefeitura de Petrolina 2021 — Pedagogo (AEVSF/FACAPE): 30 questões; anuladas 1 e 10.
 - Prefeitura de Petrolina 2021 — Professor substituto, anos iniciais (AEVSF/FACAPE): 30 questões; anulada 8.
 - Prefeitura de Petrolina 2021 — Professor substituto, História (AEVSF/FACAPE): 30 questões; anulada 19.
 - CREMEPE 2021 — Assistente Técnico, Agente Fiscal (IDIB): 40 questões; gabarito definitivo retificado; anuladas 14 e 20.
