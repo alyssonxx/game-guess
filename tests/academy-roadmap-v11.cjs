@@ -61,6 +61,11 @@ assert.ok(core.includes("answerStatus:validAnswer?(explanation?"), 'importer lab
 assert.ok(core.includes(":'needs_resolution'"), 'importer accepts a blank answer as unresolved');
 assert.ok(core.includes('Gabarito não cadastrado — aguardando resolução'), 'bank makes unresolved answers visible');
 assert.ok(core.includes('q.answer!==null&&q.answer!==undefined'), 'simulator refuses questions with missing keys');
+assert.ok(core.includes('function recordPracticeSession') && core.includes('recordPracticeSession,reportQuestionIssue'),
+  'guided sessions record correct and incorrect answers in the learner history');
+const roadmapSource = read('academy-roadmap-v11.js');
+assert.ok(roadmapSource.includes('answers:practice.answers||{}') && roadmapSource.includes('api()?.recordPracticeSession?.'),
+  'daily practice answers persist across reloads and are recorded once when the session finishes');
 assert.ok(v5.includes("q.answer!==null&&q.answer!==undefined"), 'daily sessions and lesson practice require an answer key');
 assert.ok(qv9.includes('answer: answerIndex(q)'), 'question catalog preserves null instead of defaulting to zero');
 assert.ok(index.includes('/academy-roadmap-v11.css?v=11.0.0'), 'roadmap stylesheet is loaded');
