@@ -1,0 +1,11 @@
+.pe27-area{margin:22px 0 10px;font-size:1.15rem}
+.pe27-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px}
+.pe27-card h4{margin:6px 0 8px;font-size:1.05rem}
+.pe27-card p{margin:6px 0;line-height:1.45}
+.pe27-days{color:#4ad7ff}
+.pe27-subjects{opacity:.8;font-size:.9rem}
+.pe27-checklist{margin-top:12px;border-top:1px solid rgba(140,160,200,.25);padding-top:10px;display:grid;gap:7px}
+.pe27-checklist h5{margin:0 0 4px}
+.pe27-item{display:flex;gap:8px;align-items:center;font-weight:600}
+.pe27-item small{opacity:.65}
+.pe27-item input{width:18px;height:18px;accent-color:#2a9f67}
