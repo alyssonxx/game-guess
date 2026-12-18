@@ -5,6 +5,18 @@
   const academy=()=>window.GameGuessAcademyV3;
   const curated=[
     {
+      id:'petrolina-2019-camara-agente-administrativo',year:2019,examDate:'2019-06-02',noticeYear:2019,
+      title:'Câmara Municipal de Petrolina — Agente Administrativo',orgao:'Câmara Municipal de Petrolina (PE)',
+      cargo:'Agente Administrativo',level:'Médio',bank:'IDIB',examType:'Concurso público',
+      questionCount:40,
+      proofUrl:'https://www.eticaconcursos.com.br/provas/arquivos/prova/idib-2019-camara-de-petrolina-pe-agente-administrativo-prova.pdf',
+      answerUrl:'https://www.eticaconcursos.com.br/provas/arquivos/gabarito/idib-2019-camara-de-petrolina-pe-agente-administrativo-gabarito.pdf',
+      answerStatus:'official_final',
+      answerKey:'CDBDAAADBBBXCXBXACBXACDCBBCDADAABCAACDBB',annulled:[12,14,16,20],
+      note:'Gabarito definitivo publicado pela banca; questões 12, 14, 16 e 20 anuladas.',
+      contentState:'pdf_reference_only'
+    },
+    {
       id:'petrolina-2019-assistente-administrativo',year:2019,examDate:'2019-02-03',noticeYear:2019,
       title:'Prefeitura de Petrolina — Assistente Administrativo',orgao:'Prefeitura Municipal de Petrolina (PE)',
       cargo:'Assistente Administrativo',level:'Médio',bank:'ADM&TEC',examType:'Seleção pública simplificada',
@@ -32,7 +44,7 @@
       questionCount:30,
       proofUrl:'https://www.eticaconcursos.com.br/provas/arquivos/prova/aevsf-facape-2021-prefeitura-de-petrolina-pe-professor-substituto-ensino-fundamental-anos-iniciais-prova.pdf',
       answerUrl:'https://www.eticaconcursos.com.br/provas/arquivos/gabarito/aevsf-facape-2021-prefeitura-de-petrolina-pe-professor-substituto-ensino-fundamental-anos-iniciais-gabarito.pdf',
-      answerStatus:'official_final',answerKey:'BDADADCXBCDEABBC DCEACCBBC EEDAB'.replace(/\s/g,''),annulled:[8],
+      answerStatus:'official_final',answerKey:'BDADADCXBCDEABBCDCEACCBBCEEDAB',annulled:[8],
       note:'Gabarito definitivo da FACAPE. Questão 8 anulada.',
       contentState:'pdf_reference_only'
     },
@@ -43,7 +55,7 @@
       questionCount:30,
       proofUrl:'https://www.eticaconcursos.com.br/provas/arquivos/prova/aevsf-facape-2021-prefeitura-de-petrolina-pe-professor-substituto-ensino-fundamental-anos-finais-historia-prova.pdf',
       answerUrl:'https://www.eticaconcursos.com.br/provas/arquivos/gabarito/aevsf-facape-2021-prefeitura-de-petrolina-pe-professor-substituto-ensino-fundamental-anos-finais-historia-gabarito.pdf',
-      answerStatus:'official_final',answerKey:'EBBDCC DABEBEB CDEBCXEA DDBAECDDE'.replace(/\s/g,''),annulled:[19],
+      answerStatus:'official_final',answerKey:'EBBDCCDABEBEBCDEBCXEADDBAECDDE',annulled:[19],
       note:'Gabarito definitivo da FACAPE. Questão 19 anulada.',
       contentState:'pdf_reference_only'
     },
@@ -55,7 +67,7 @@
       proofUrl:'https://www.eticaconcursos.com.br/provas/arquivos/prova/idib-2021-cremepe-assistente-tecnico-agente-fiscal-prova.pdf',
       answerUrl:'https://www.eticaconcursos.com.br/provas/arquivos/gabarito/idib-2021-cremepe-assistente-tecnico-agente-fiscal-gabarito.pdf',
       answerStatus:'official_final_retified',
-      answerKey:'ACBDBD BABCBCA*BBACD*CBADBADCB CADBDDBDC'.replace(/\s/g,''),
+      answerKey:'ACBDBDBABCBCAXBBACDXCBADBADCBCADACDBBDAC',
       annulled:[14,20],
       note:'Gabarito definitivo retificado do IDIB. Questões 14 e 20 anuladas.',
       contentState:'pdf_reference_only'
@@ -67,7 +79,7 @@
       questionCount:50,
       proofUrl:'https://eticaconcursos.com.br/provas/arquivos/prova/idib-2021-cro-pe-auxiliar-de-administracao-prova.pdf',
       answerUrl:'https://eticaconcursos.com.br/provas/arquivos/gabarito/idib-2021-cro-pe-auxiliar-de-administracao-gabarito.pdf',
-      answerStatus:'official_final',answerKey:'DAB CDBACADBA*BCCDBAB BD CABAB ADCA C D BACD'.replace(/\s/g,''),
+      answerStatus:'official_final',answerKey:'DABCDBACACDBAXBCCDBABDCABADCDBACBACDBACDCDBAADBCCA',
       annulled:[14],
       note:'Gabarito definitivo do IDIB. Questão 14 anulada.',
       contentState:'pdf_reference_only'
@@ -86,6 +98,9 @@
     const groups=new Map();
     (Array.isArray(items)?items:[]).forEach(q=>{
       if(!q||q.origin!=='prova-anterior')return;
+      const locationText=[q.orgao,q.contest,q.cargo,q.source,q.sourceUrl,q.bank].join(' ');
+      const isPernambuco=/Pernambuco|(?:\\(|\\b)PE(?:\\)|\\b)|PCPE|PMPE|CBMPE|TJPE|TRE-?PE|TCE-?PE|MPPE|SEFAZ-?PE|SEE-?PE|SERES-?PE|COMPESA|COPERG[AÁ]S|IFPE|UFPE|UPE|UFRPE|UFAPE|Petrolina|Recife|Olinda|Jaboat[aã]o|Camaragibe|Caruaru|Salgueiro|Garanhuns|Goiana|Ipojuca|Surubim|Timba[uú]ba|Ouricuri|Araripina|Afogados|Bu[ií]que|Escada|Limoeiro|Belo Jardim|Paulista|Cabo de Santo Agostinho|Serra Talhada|Vit[oó]ria de Santo Ant[aã]o|Igarassu|Toritama/i.test(locationText);
+      if(!isPernambuco)return;
       const year=Number(q.ano||q.year||String(q.source||'').match(/20\d{2}/)?.[0]||0);
       if(year<2016||year>2026)return;
       const org=String(q.orgao||q.contest||'Órgão não informado');
