@@ -18,7 +18,7 @@ O painel agrupa dinamicamente questões com `origin: "prova-anterior"` por ano, 
 - CREMEPE 2021 — Assistente Técnico, Agente Fiscal (IDIB): 40 questões; gabarito definitivo retificado; anuladas 14 e 20.
 - CRO-PE 2021 — Auxiliar de Administração (IDIB): 50 questões; gabarito definitivo; anulada 14.
 
-Os sete cadernos/catalog entries somam **240 questões referenciadas em PDFs**: 60 de 2019 e 180 de 2021. Os gabaritos estão armazenados como sequências estáticas com `X` para anuladas. O código não copia integralmente os cadernos de terceiros quando não há licença de reprodução confirmada; os links diretos abrem os documentos originais.
+Os sete cadernos/catalog entries somam **240 questões referenciadas em PDFs**: 60 de 2019 e 180 de 2021. A prova de Assistente Administrativo de Petrolina (2019) também possui 20 resoluções próprias armazenadas, com análise das afirmações e justificativa das quatro alternativas em cada questão. Os gabaritos estão armazenados como sequências estáticas com `X` para anuladas. O código não copia integralmente os cadernos de terceiros quando não há licença de reprodução confirmada; os links diretos abrem os documentos originais.
 
 ## Regra de pontuação
 
