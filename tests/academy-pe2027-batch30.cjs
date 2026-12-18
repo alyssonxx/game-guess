@@ -10,6 +10,8 @@ assert.equal(api.version,'1.0.0');
 assert.equal(api.exams.length,30,'the study batch contains exactly 30 exams');
 assert.equal(new Set(api.exams.map(x=>x.id)).size,30,'exam IDs are unique');
 assert.equal(new Set(api.exams.map(x=>x.prefix)).size,30,'question ID prefixes are unique');
+const targetIds=new Set(api.targets.map(x=>x.id));
+for(const exam of api.exams)for(const id of exam.targets)assert.ok(targetIds.has(id),'all exam target links resolve: '+exam.id+' -> '+id);
 assert.ok(api.targets.some(x=>x.id==='ufpe-assistente'&&x.date==='2027-01-17'));
 assert.ok(api.targets.some(x=>x.id==='crcpe-assistente'&&x.date==='2027-04-04'));
 assert.ok(api.targets.some(x=>x.id==='pppe'&&x.date==='2027-03-21'));
