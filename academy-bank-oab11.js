@@ -1,0 +1,2466 @@
+// Banco OAB 11º Exame (XI), 1ª fase, FGV, 2013 — 79 questões reais da prova
+// oficial aplicada em 18/08/2013 (numeração do caderno tipo 1/branca), com
+// gabarito definitivo de 06/09/2013 (JurisWay: caderno tipo 1, gabarito
+// definitivo). A questão 31 do tipo 1 (Direito Administrativo, desapropriação/
+// tredestinação) foi anulada conforme comunicado oficial da Coordenação
+// Nacional do Exame de Ordem/FGV de 06/09/2013 e ficou fora do banco; nenhuma
+// outra questão foi anulada. Textos conferidos também na reprodução integral
+// da prova em oabnamedida.com.br/simulado-oab-gratis/exame-11/imprimir
+// (ordem das alternativas dessa reprodução). Explicações próprias.
+(() => {
+  'use strict';
+  const questions = [
+  {
+    "id": "oab11-001",
+    "subject": "Ética Profissional",
+    "topic": "Efetivo exercício da advocacia",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 1) Christiana, advogada recém-formada, está em dúvida quanto ao seu futuro profissional, porque, embora possua habilidade para a advocacia privada, teme a natural instabilidade da profissão. Por força dessas circunstâncias, pretende obter um emprego ou cargo público que lhe permita o exercício concomitante da profissão que abraçou. Por força disso, necessita, diante dos requisitos usualmente exigidos, comprovar sua efetiva atividade na advocacia. Diante desse contexto, de acordo com as normas do Regulamento Geral do Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+    "options": [
+      "O advogado deve comprovar, anualmente, a atuação em atos privativos, mediante declaração do Juiz onde atue, de três atos judiciais.",
+      "A atividade efetiva da advocacia, como representante judicial ou extrajudicial, cinge-se a dois atos por ano.",
+      "O efetivo exercício da advocacia comprova-se pela atuação em um processo por ano, desde que o advogado subscreva uma peça privativa de advogado.",
+      "O efetivo exercício da advocacia exige a atuação anual mínima em cinco causas distintas, que devem ser comprovadas por cópia autenticada de atos privativos."
+    ],
+    "answer": 3,
+    "explanation": "O Regulamento Geral (art. 5º) considera efetivo exercício a participação anual mínima em cinco causas distintas, comprovada por certidões ou cópias autenticadas de atos privativos.",
+    "optionExplanations": [
+      "Errada: não são três atos declarados pelo juiz.",
+      "Errada: o mínimo não é de dois atos.",
+      "Errada: um processo por ano é insuficiente.",
+      "Correta: cinco causas distintas por ano, com cópia autenticada de atos privativos."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-002",
+    "subject": "Ética Profissional",
+    "topic": "Renúncia ao mandato",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 2) Cláudio, advogado com vasta experiência profissional, é contratado pela sociedade LK Ltda. para gerenciar a carteira de devedores duvidosos, propondo acordos e, em último caso, as devidas ações judiciais. Após um ano de sucesso na empreitada, Cláudio postula aumento nos seus honorários, o que vem a ser recusado pelos representantes legais da sociedade. Insatisfeito com o desenrolar dos fatos, Cláudio comunica que irá renunciar aos mandatos que lhe foram conferidos, notificando pessoalmente os representantes legais da sociedade que apuseram o seu ciente no ato de comunicação. Dez dias após, a sociedade contratou novos advogados, que assumiram os processos em curso. Observado tal relato, baseado nas normas do Regulamento Geral do Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+    "options": [
+      "A renúncia ao mandato deve ser comunicada ao cliente, preferencialmente mediante carta com aviso de recepção.",
+      "A comunicação da renúncia do mandato não pode ser pessoal, para evitar conflitos com o cliente.",
+      "O advogado deve comunicar a renúncia ao mandato diretamente ao Juízo da causa, que deverá intimar a parte.",
+      "O advogado não tem o dever de comunicar à parte a renúncia ao mandato judicial ou extrajudicial."
+    ],
+    "answer": 0,
+    "explanation": "O art. 6º do Regulamento Geral prevê a comunicação da renúncia ao cliente, preferencialmente por carta com aviso de recepção; a ciência pessoal também comprova a comunicação.",
+    "optionExplanations": [
+      "Correta: é a forma preferencial prevista no Regulamento Geral.",
+      "Errada: a comunicação pessoal não é vedada.",
+      "Errada: o destinatário da comunicação é o cliente.",
+      "Errada: comunicar o cliente é dever do advogado."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-003",
+    "subject": "Ética Profissional",
+    "topic": "Honorários e precatório",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 3) Deise, advogada renomada, com longos anos de experiência na profissão, obtém sentença condenatória favorável contra o município “X”. Após o trânsito em julgado, inicia a execução, apurando vultoso valor a receber para o seu cliente, bem como honorários advocatícios de sucumbência correspondente a dez por cento do principal. Além disso, a ilustre advogada possui contrato de honorários escrito, fixando outros dez por cento em decorrência do resultado final do processo, a título de honorários de êxito. No entanto, para manter cordial a sua relação com o cliente, não apresenta o contrato em Juízo, esperando o cumprimento espontâneo do mesmo, o que não veio a ocorrer. Assim, antes do pagamento do precatório, mas tendo sido o mesmo expedido, requer a advogada o bloqueio do valor correspondente ao seu contrato de honorários. Observado tal relato, segundo as regras do Estatuto da Advocacia, assinale a afirmativa correta.",
+    "options": [
+      "O destaque correspondente aos honorários advocatícios definidos em contrato escrito pode ocorrer a qualquer momento antes do pagamento do precatório.",
+      "O advogado, ocorrendo a existência de honorários advocatícios contratuais fixados por escrito, deve requerer o seu pagamento com a dedução do valor devido ao cliente antes da expedição do precatório.",
+      "O pagamento dos honorários contratuais fixados em documento escrito deve ser realizado pelo cliente ou em ação judicial sem que possa ocorrer desconto no valor do precatório expedido em favor do cliente.",
+      "O Juiz fazendário da condenação, em se tratando de acerto privado, não possui competência para definir se tal valor é ou não devido, sendo inviável o desconto no valor do precatório."
+    ],
+    "answer": 1,
+    "explanation": "O art. 22, §4º, do Estatuto da OAB permite o pagamento direto dos honorários contratuais por dedução da quantia a receber pelo cliente, desde que o contrato seja juntado antes da expedição do mandado de levantamento ou precatório.",
+    "optionExplanations": [
+      "Errada: o marco é a expedição do precatório, não o pagamento.",
+      "Correta: o requerimento deve preceder a expedição do precatório.",
+      "Errada: a dedução é expressamente admitida.",
+      "Errada: o juízo da execução pode determinar a dedução prevista em lei."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-004",
+    "subject": "Ética Profissional",
+    "topic": "Sigilo do processo disciplinar",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 4) O advogado Caio solicitou vista de autos de processo disciplinar instaurado na OAB contra seu desafeto, o advogado Tício. Caio justificou seu pedido afirmando que juntaria às informações contidas no processo disciplinar em questão as de um determinado processo judicial no qual ambos atuaram, visando, com isso, demonstrar que Tício costumava ter comportamento aético. Com relação à hipótese sugerida, assinale a afirmativa correta.",
+    "options": [
+      "Caio poderá ter acesso aos autos do processo disciplinar instaurado contra Tício, desde que assine termo pelo qual se compromete a não divulgar a terceiros as informações nele contidas.",
+      "Caio não poderá ter acesso aos autos do processo disciplinar instaurado contra Tício, uma vez que os processos disciplinares instaurados na OAB contra advogados tramitam em sigilo, até o seu término, só tendo acesso às suas informações as partes, seus defensores e a autoridade judiciária competente.",
+      "Caio não poderá ter acesso aos autos do processo disciplinar instaurado contra Tício, porque demonstrou que juntaria às informações nele contidas as de um processo judicial em que ambos atuavam, prejudicando, assim, a boa administração da justiça.",
+      "Caio poderá ter acesso irrestrito aos autos do processo disciplinar instaurado contra Tício, uma vez que processos disciplinares instaurados na OAB contra advogados não tramitam em sigilo."
+    ],
+    "answer": 1,
+    "explanation": "O art. 72, §2º, do Estatuto da OAB impõe sigilo ao processo disciplinar até seu término, com acesso restrito às partes, defensores e autoridade judiciária competente.",
+    "optionExplanations": [
+      "Errada: termo de compromisso não afasta o sigilo legal.",
+      "Correta: reproduz a regra de sigilo do Estatuto.",
+      "Errada: o fundamento é o sigilo, não a finalidade alegada.",
+      "Errada: há sigilo expresso em lei."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-005",
+    "subject": "Ética Profissional",
+    "topic": "Sociedade de advogados e conflito de interesses",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 5) Os advogados Roberto e Alfredo, integrantes da sociedade Roberto & Alfredo Advogados Associados, há muito atuavam em causas trabalhistas em favor da sociedade empresária “X”. A certa altura, o advogado Armando ingressou na sociedade de advogados. Armando, no entanto, já representava os interesses de ex-empregado da sociedade empresária “X”. Em razão disso, Armando não foi constituído para atuar nas causas do escritório envolvendo a sociedade empresária “X”, continuando, assim, a atuar em favor do ex-empregado. Por outro lado, Roberto e Alfredo não foram constituídos para advogar pelo ex-empregado. A partir do caso apresentado, assinale a afirmativa correta.",
+    "options": [
+      "Roberto, Alfredo e Armando não agiram correta e eticamente, pois os advogados sócios de uma mesma sociedade profissional não podem representar, em juízo, clientes com interesses opostos.",
+      "Roberto, Alfredo e Armando não poderiam ter constituído a sociedade em questão, ainda que Armando deixasse de atuar na causa em favor do ex-empregado.",
+      "Roberto, Alfredo e Armando não agiram corretamente, pois, em causas trabalhistas, os advogados de partes com interesses opostos não podem ter qualquer tipo de relação profissional ou pessoal.",
+      "Roberto, Alfredo e Armando agiram correta e eticamente, pois dividiram os clientes, de forma que nenhum deles advogasse, ao mesmo tempo, para clientes com interesses opostos."
+    ],
+    "answer": 0,
+    "explanation": "O art. 17 do Estatuto da OAB veda que sócios de uma mesma sociedade representem em juízo clientes com interesses opostos; a divisão interna de clientes não sana o conflito.",
+    "optionExplanations": [
+      "Correta: a vedação atinge os sócios da mesma sociedade.",
+      "Errada: a sociedade poderia existir sem a representação simultânea de interesses opostos.",
+      "Errada: a proibição não é específica das causas trabalhistas nem alcança qualquer relação pessoal.",
+      "Errada: repartir os clientes entre sócios não elimina a vedação."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-006",
+    "subject": "Ética Profissional",
+    "topic": "Honorários e moderação",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 6) O advogado Mário celebrou contrato de honorários com seu cliente, para atuar em reclamação trabalhista. No contrato restou estabelecido que, em caso de êxito, ele receberia, a título de honorários contratuais, o valor de 60% do que fosse recebido pelo cliente, que havia sido dispensado pelo empregador e encontra-se em situação econômica desfavorável. A respeito do caso apresentado, assinale a afirmativa correta.",
+    "options": [
+      "Mário não cometeu infração disciplinar, pois causas trabalhistas são muito complexas, justificando-se, assim, a cobrança de honorários elevados.",
+      "Mário violou dispositivo do Código de Ética e Disciplina da OAB, que veda a cobrança de honorários profissionais com base em percentual do valor a ser recebido pela parte.",
+      "Mário violou dispositivo do Código de Ética e Disciplina da OAB, segundo o qual os honorários profissionais devem ser fixados com moderação.",
+      "Mário não cometeu infração disciplinar, uma vez que tendo celebrado contrato de honorários, ele pode cobrar de seu cliente o valor que entender compatível com o trabalho desenvolvido."
+    ],
+    "answer": 2,
+    "explanation": "O Código de Ética então vigente exigia moderação na fixação dos honorários; reter 60% do êxito de cliente em situação desfavorável extrapola esse parâmetro.",
+    "optionExplanations": [
+      "Errada: a complexidade não justifica percentual desmoderado.",
+      "Errada: honorários por percentual do êxito não são vedados em si.",
+      "Correta: o vício está na falta de moderação.",
+      "Errada: a liberdade contratual é limitada pelas normas éticas."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-007",
+    "subject": "Ética Profissional",
+    "topic": "Relação com a parte adversa",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 7) José é advogado de João em processo judicial que este promove contra Matheus. Encantado com as sucessivas campanhas de conciliação, busca obter o apoio do réu para um acordo, sem consultar previamente o patrono da parte contrária, Valter. Nos termos do Código de Ética, deve o advogado",
+    "options": [
+      "abster-se de entender-se diretamente com a parte adversa que tenha patrono constituído, sem o assentimento deste.",
+      "entender-se com as partes na presença de autoridade sem necessidade de comunicação ao ex adverso.",
+      "participar de campanhas de conciliação e, caso infrutíferas, tentar o acordo extrajudicial diretamente com a parte contrária.",
+      "buscar a conciliação a qualquer preço por ser um objetivo da moderna Jurisdição."
+    ],
+    "answer": 0,
+    "explanation": "O Código de Ética veda entender-se diretamente com a parte adversa que tenha patrono constituído, sem o assentimento deste, ainda que com finalidade conciliatória.",
+    "optionExplanations": [
+      "Correta: é a regra ética aplicável.",
+      "Errada: a presença de autoridade não dispensa o assentimento.",
+      "Errada: a conciliação não autoriza contornar o patrono constituído.",
+      "Errada: a busca de acordo observa os deveres éticos."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-008",
+    "subject": "Ética Profissional",
+    "topic": "Prisão de advogado",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 8) Walter é advogado com atuação no Estado W e foi surpreendido pela acusação de participar de evento criminoso, tendo sido decretada sua prisão cautelar, por ordem judicial. Com relação ao caso relatado, nos termos do Estatuto da Advocacia, assinale a afirmativa correta.",
+    "options": [
+      "O advogado ficará restrito à sua residência, em prisão domiciliar, até reunião da seccional da OAB.",
+      "O advogado deve ser apresentado ao Presidente da Seccional da OAB ou ao seu representante.",
+      "O advogado sofrerá punição disciplinar pelo fato de estar respondendo a processo criminal.",
+      "O advogado ficará preso em sala de Estado-Maior ou equivalente até o final do processo."
+    ],
+    "answer": 1,
+    "explanation": "O art. 7º, V, do Estatuto assegura ao advogado, em caso de prisão em flagrante por motivo ligado ao exercício da advocacia, a presença de representante da OAB; fora dessa hipótese, a comunicação à Seccional é a garantia prevista, e a sala de Estado-Maior vale antes da sentença transitada em julgado.",
+    "optionExplanations": [
+      "Errada: não há prisão domiciliar automática até reunião da Seccional.",
+      "Correta: a apresentação/comunicação ao Presidente da Seccional ou representante é a garantia do Estatuto.",
+      "Errada: responder a processo criminal não gera punição disciplinar automática.",
+      "Errada: a sala de Estado-Maior é assegurada antes do trânsito em julgado, não até o final de qualquer processo."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-009",
+    "subject": "Ética Profissional",
+    "topic": "Retirada de autos findos",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 9) Úrsula, advogada com larga experiência profissional, necessita atualizar o seu arquivo de causas. Assim, requer o desarquivamento de determinados autos processuais de processo findo de um cliente, que tramitou sob sigilo, mas de época anterior à sua atuação. Ao dirigir-se ao cartório judicial, é surpreendida pela exigência de procuração com poderes especiais para retirar os autos. Nos termos do Estatuto da Advocacia, é direito do advogado retirar autos de processos findos",
+    "options": [
+      "com procuração, com poderes especiais, pelo prazo de quinze dias.",
+      "sem procuração, com autorização do escrivão do cartório, pelo prazo de dez dias.",
+      "sem procuração, pelo prazo de dez dias.",
+      "com procuração, inseridos poderes gerais, pelo prazo de cinco dias."
+    ],
+    "answer": 2,
+    "explanation": "O art. 7º, XVI, do Estatuto garante retirar autos de processos findos, mesmo sem procuração, pelo prazo de dez dias.",
+    "optionExplanations": [
+      "Errada: não se exige procuração com poderes especiais nem o prazo é de quinze dias.",
+      "Errada: não depende de autorização do escrivão.",
+      "Correta: sem procuração, por dez dias.",
+      "Errada: procuração e prazo de cinco dias não correspondem à lei."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-010",
+    "subject": "Ética Profissional",
+    "topic": "Atuação do estagiário",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 10) Ferrari é aluno destacado no curso de Direito, tendo, no decorrer dos anos, conseguido vários títulos universitários, dentre eles, medalhas e certificados. Indicado para representar a Universidade em que estudou, foi premiado em evento internacional sobre arbitragem. A repercussão desse fato aumentou seu prestígio e, por isso, recebeu numerosos convites para trabalhar em diversos escritórios de advocacia. Aceito o convite de um deles, passou a redigir minutas de contratos, sempre com supervisão de um advogado. Após um ano de estágio, conquistou a confiança dos advogados do seu setor e passou a ter autonomia cada vez maior. Diante dessas circunstâncias, passou a chancelar contratos sem a interferência de advogado. Nos termos do Estatuto da Advocacia, o estagiário deve atuar",
+    "options": [
+      "conjuntamente com um advogado, em todos os atos da advocacia.",
+      "vinculado ao advogado em atos judiciais, mas não em atos contratuais.",
+      "autonomamente, após um ano de estágio.",
+      "autonomamente, em alguns atos permitidos pelo advogado."
+    ],
+    "answer": 0,
+    "explanation": "O art. 3º, §2º, do Estatuto determina que o estagiário atue conjuntamente com advogado e sob sua responsabilidade, sem autonomia pelo decurso do estágio.",
+    "optionExplanations": [
+      "Correta: atuação conjunta com advogado em todos os atos.",
+      "Errada: atos contratuais privativos também exigem o advogado.",
+      "Errada: um ano de estágio não confere autonomia.",
+      "Errada: o advogado não pode delegar autonomia ao estagiário."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-011",
+    "subject": "Filosofia do Direito",
+    "topic": "Justiça em Aristóteles",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 11) Considere a seguinte afirmação de Aristóteles: “Temos pois definido o justo e o injusto. Após distingui-los assim um do outro, é evidente que a ação justa é intermediária entre o agir injustamente e o ser vítima da injustiça; pois um deles é ter demais e o outro é ter demasiado pouco.” (Aristóteles. Ética a Nicômaco. Coleção Os Pensadores. São Paulo: Abril Cultural, 1973, p. 329.) De efeito, é correto concluir que para Aristóteles a justiça deve sempre ser entendida como",
+    "options": [
+      "relação de igualdade aritmética.",
+      "espécie de meio termo.",
+      "produto da legalidade, pois o homem probo é o homem justo.",
+      "ação natural imutável."
+    ],
+    "answer": 1,
+    "explanation": "Na Ética a Nicômaco, a justiça é virtude situada no meio-termo entre o excesso (ter demais) e a falta (ter de menos).",
+    "optionExplanations": [
+      "Errada: a igualdade aritmética é só uma espécie de justiça corretiva.",
+      "Correta: justiça como meio-termo.",
+      "Errada: reduz a justiça à legalidade.",
+      "Errada: Aristóteles distingue o justo natural do convencional."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-012",
+    "subject": "Filosofia do Direito",
+    "topic": "Razão prática",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 12) Boa parte da doutrina jusfilosófica contemporânea associa a ideia de Direito ao conceito de razão prática ou sabedoria prática. Assinale a alternativa que apresenta o conceito correto de razão prática.",
+    "options": [
+      "A capacidade de bem deliberar (phronesis) a respeito de bens ou questões humanas.",
+      "Uma forma de conhecimento científico (episteme) capaz de distinguir entre o verdadeiro e o falso.",
+      "A manifestação de uma opinião (doxa) qualificada ou ponto de vista específico de um agente diante de um tema específico.",
+      "Uma técnica (techné) capaz de produzir resultados universalmente corretos e desejados."
+    ],
+    "answer": 0,
+    "explanation": "Razão prática é a phronesis aristotélica: capacidade de deliberar bem sobre o que é bom e conveniente para a ação humana.",
+    "optionExplanations": [
+      "Correta: phronesis, deliberar bem sobre questões humanas.",
+      "Errada: episteme é conhecimento teórico/científico.",
+      "Errada: doxa é opinião, não sabedoria prática.",
+      "Errada: techné é saber produtivo, voltado a fazer coisas."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-013",
+    "subject": "Direito Constitucional",
+    "topic": "Direito à educação",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 13) Acerca da disciplina constitucional do direito à educação, assinale a afirmativa correta.",
+    "options": [
+      "Na prestação do ensino fundamental, além da utilização obrigatória da língua portuguesa, é assegurada às comunidades indígenas a utilização de suas línguas maternas.",
+      "O ensino é livre à iniciativa privada, independente de autorização e da avaliação de sua qualidade pelo Poder Público.",
+      "É permitido às universidades admitir professores estrangeiros, na forma da lei, mas é expressamente vedada a admissão de técnicos e de pesquisadores estrangeiros.",
+      "Os municípios atuarão prioritariamente na prestação do ensino fundamental e médio."
+    ],
+    "answer": 0,
+    "explanation": "O art. 210, §2º, da CF assegura às comunidades indígenas o uso de suas línguas maternas e processos próprios de aprendizagem no ensino fundamental.",
+    "optionExplanations": [
+      "Correta: art. 210, §2º, da CF.",
+      "Errada: o art. 209 exige autorização e avaliação de qualidade.",
+      "Errada: o art. 207, §1º, permite professores, técnicos e pesquisadores estrangeiros.",
+      "Errada: municípios atuam prioritariamente no ensino fundamental e na educação infantil (art. 211, §2º)."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-014",
+    "subject": "Direito Constitucional",
+    "topic": "Desapropriação para reforma agrária",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 14) Assinale a alternativa que completa corretamente o fragmento a seguir. A desapropriação para fins de reforma agrária ocorre mediante prévia e justa indenização",
+    "options": [
+      "em dinheiro, incluindo-se as benfeitorias úteis e necessárias.",
+      "em títulos da dívida agrária, mas as benfeitorias úteis e necessárias serão indenizadas em dinheiro.",
+      "em dinheiro, mas as benfeitorias não são passíveis de indenização.",
+      "em títulos da dívida agrária, incluindo-se as benfeitorias úteis e necessárias."
+    ],
+    "answer": 1,
+    "explanation": "O art. 184 da CF prevê indenização em títulos da dívida agrária, ressalvadas as benfeitorias úteis e necessárias, indenizadas em dinheiro.",
+    "optionExplanations": [
+      "Errada: a terra nua não é paga em dinheiro.",
+      "Correta: títulos da dívida agrária e benfeitorias em dinheiro.",
+      "Errada: benfeitorias úteis e necessárias são indenizáveis.",
+      "Errada: as benfeitorias não vão em títulos."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-015",
+    "subject": "Direito Constitucional",
+    "topic": "Súmula vinculante",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 15) Após reiteradas decisões sobre determinada matéria, o Supremo Tribunal Federal (STF) aprovou enunciado de Súmula Vinculante determinando que “é inconstitucional lei ou ato normativo estadual ou distrital que disponha sobre sistemas de consórcios e sorteios, inclusive bingos e loterias”. O Estado X, contudo, não concordando com a posição do Supremo Tribunal Federal (STF), edita lei dispondo exatamente sobre os sistemas de consórcios e sorteios em seu território. A partir da situação apresentada, assinale a afirmativa correta.",
+    "options": [
+      "É cabível reclamação perante o Supremo Tribunal Federal (STF) para questionar a validade da lei do Estado X que dispõe sobre os sistemas de consórcios e sorteios em seu território.",
+      "O Supremo Tribunal Federal (STF) poderá, de ofício, declarar a inconstitucionalidade da norma estadual produzida em desconformidade com a Súmula.",
+      "A súmula possui efeitos vinculantes em relação aos órgãos do Poder Judiciário e à Administração Pública direta e indireta, nas esferas federal, estadual e municipal, mas não vincula o Poder Legislativo na sua atividade legiferante.",
+      "Qualquer cidadão poderá propor a revisão ou o cancelamento de súmula vinculante que, nesse caso, será declarada mediante a decisão de dois terços dos membros do Supremo Tribunal Federal (STF)."
+    ],
+    "answer": 2,
+    "explanation": "O art. 103-A da CF vincula Judiciário e Administração Pública, mas não o Legislativo em sua função de legislar; a lei contrária pode ser impugnada por controle de constitucionalidade.",
+    "optionExplanations": [
+      "Errada: reclamação não serve para impugnar lei em tese.",
+      "Errada: o STF não declara inconstitucionalidade de ofício.",
+      "Correta: a súmula vinculante não vincula o legislador.",
+      "Errada: cidadão não é legitimado para propor revisão/cancelamento."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-016",
+    "subject": "Direito Constitucional",
+    "topic": "Política urbana",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 16) “M” vem desrespeitando o zoneamento estipulado pelo Município X em seu plano diretor, uma vez que mantém, com nítido caráter de especulação, terreno não utilizado em área residencial. Assinale a alternativa que indica medida que o Município X pode tomar para que “M” utilize adequadamente seu terreno.",
+    "options": [
+      "Determinar edificação compulsória naquele terreno.",
+      "Desapropriar o terreno, sem que haja pagamento de indenização.",
+      "Instituir multa administrativa no patamar de até 100% do valor no IPTU do imóvel.",
+      "Desapropriar o terreno, mediante pagamento de indenização justa, prévia e em dinheiro."
+    ],
+    "answer": 0,
+    "explanation": "O art. 182, §4º, da CF autoriza o município a exigir parcelamento ou edificação compulsórios do solo urbano não utilizado, antes do IPTU progressivo e da desapropriação-sanção.",
+    "optionExplanations": [
+      "Correta: edificação compulsória é o primeiro instrumento do art. 182, §4º.",
+      "Errada: não há desapropriação sem indenização nessa hipótese.",
+      "Errada: o instrumento é o IPTU progressivo no tempo, não multa de 100%.",
+      "Errada: a desapropriação-sanção paga em títulos da dívida pública, após as etapas anteriores."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-017",
+    "subject": "Direito Constitucional",
+    "topic": "Reclamação constitucional",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 17) No que concerne à reclamação constitucional, assinale a afirmativa correta.",
+    "options": [
+      "A reclamação pode ser utilizada tanto para a preservação da competência do Supremo Tribunal Federal quanto do Superior Tribunal de Justiça.",
+      "A Súmula do Supremo Tribunal Federal despida de eficácia vinculante é paradigma apto a dar ensejo ao conhecimento da reclamação.",
+      "A reclamação é cabível, ainda que já tenha ocorrido o trânsito em julgado do ato judicial que se alega tenha desrespeitado decisão do Supremo Tribunal Federal.",
+      "A reclamação pode ser utilizada como sucedâneo de recurso, segundo a jurisprudência pacífica do Supremo Tribunal Federal."
+    ],
+    "answer": 0,
+    "explanation": "Os arts. 102, I, l, e 105, I, f, da CF preveem reclamação para preservar a competência e garantir a autoridade das decisões do STF e do STJ, respectivamente.",
+    "optionExplanations": [
+      "Correta: há reclamação perante STF e STJ.",
+      "Errada: súmula sem efeito vinculante não é paradigma de reclamação.",
+      "Errada: não cabe reclamação contra decisão transitada em julgado.",
+      "Errada: reclamação não é sucedâneo de recurso."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-018",
+    "subject": "Direito Constitucional",
+    "topic": "Ação popular",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 18) Em atenção às recentes manifestações populares, fora noticiado na TV que determinados deputados estaduais de dado Estado da Federação estavam utilizando a verba do orçamento destinada à saúde para proveito próprio. Marcos, cidadão brasileiro, insatisfeito com a notícia e de posse de documentação que denota indícios de lesão ao patrimônio de seu Estado, ajuíza Ação Popular no Juízo competente em face dos aludidos deputados e do Estado. Em atenção ao disciplinado na Lei n. 4.717/65, que trata da Ação Popular, assinale a alternativa incorreta.",
+    "options": [
+      "Marta, cidadã brasileira, residente e domiciliada no mesmo Estado, pode habilitar-se como litisconsorte de Marcos.",
+      "O Estado, a juízo de seu representante legal, em se afigurando útil ao interesse público, poderá atuar ao lado de Marcos na condução da ação.",
+      "Na mesma linha da ação de Mandado de Segurança, o direito de ajuizá-la decai em 5 (cinco) anos.",
+      "Sendo julgada improcedente a ação movida por Marcos, poderá este recorrer, além do Ministério Público e qualquer outro cidadão."
+    ],
+    "answer": 2,
+    "explanation": "A Lei 4.717/65, art. 21, prevê prescrição de cinco anos para a ação popular, instituto diverso da decadência de 120 dias do mandado de segurança.",
+    "optionExplanations": [
+      "Correta como afirmação: qualquer cidadão pode habilitar-se como litisconsorte (art. 6º, §5º).",
+      "Correta como afirmação: a pessoa jurídica pode atuar ao lado do autor se útil ao interesse público.",
+      "Incorreta: é prescrição quinquenal, não decadência nos moldes do mandado de segurança.",
+      "Correta como afirmação: autor, Ministério Público e qualquer cidadão podem recorrer da improcedência."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-019",
+    "subject": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 19) A Ação Direta de Inconstitucionalidade, a Ação Declaratória de Constitucionalidade e a Ação Direta de Inconstitucionalidade por Omissão estão regulamentadas no âmbito infraconstitucional pela lei 9.868/99, que dispõe sobre o processo e julgamento destas ações perante o Supremo Tribunal Federal. Tomando por base o constante na referida lei, assinale a alternativa incorreta.",
+    "options": [
+      "As decisões proferidas em Ação Direta de Inconstitucionalidade e em Ação Declaratória de Constitucionalidade possuem o chamado efeito dúplice.",
+      "Enquanto a Ação Direta de Inconstitucionalidade e a Ação Declaratória de Constitucionalidade não admitem desistência, a Ação Direta de Inconstitucionalidade por Omissão admite a desistência a qualquer tempo.",
+      "Podem propor a Ação Direta de Inconstitucionalidade por Omissão os mesmos legitimados para propositura da Ação Direta de Inconstitucionalidade e da Ação Declaratória de Constitucionalidade.",
+      "Cabe no âmbito da Ação Declaratória de Constitucionalidade a concessão de medida cautelar."
+    ],
+    "answer": 1,
+    "explanation": "A Lei 9.868/99 veda a desistência também na ADO (art. 12-D); ADI e ADC têm efeito dúplice e admitem cautelar.",
+    "optionExplanations": [
+      "Correta como afirmação: há efeito dúplice.",
+      "Incorreta: a ADO também não admite desistência.",
+      "Correta como afirmação: os legitimados são os do art. 103 da CF.",
+      "Correta como afirmação: cabe cautelar na ADC."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-020",
+    "subject": "Direitos Humanos",
+    "topic": "Comissão Interamericana",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 20) Após interpor uma denúncia por violação de direitos humanos contra um Estado membro da Organização dos Estados Americanos, o cidadão “X” espera que, dentre outras possibilidades, a Comissão Interamericana de Direitos Humanos recomende",
+    "options": [
+      "a introdução de mudanças no ordenamento jurídico, podendo cumular tal ato com outras medidas, tais como a reparação dos danos sofridos por “X”.",
+      "a investigação e a punição dos responsáveis pela violação, mas não poderá tentar uma solução amistosa com o Estado, uma vez que protocolada a denúncia, ela deverá ser investigada e, caso comprovada, a punição será necessariamente imposta pela Comissão.",
+      "o pagamento de indenização por danos materiais e morais ao cidadão “X”, mas não poderá recomendar a introdução de mudanças em seu ordenamento jurídico.",
+      "a suspensão imediata dos atos que causam violação de direitos humanos, mas não poderá exigir que “X” receba indenização pecuniária pelos danos sofridos."
+    ],
+    "answer": 0,
+    "explanation": "A Comissão Interamericana pode recomendar medidas como mudanças legislativas, investigação, reparação e solução amistosa, nos termos da Convenção Americana.",
+    "optionExplanations": [
+      "Correta: recomendações podem cumular reforma normativa e reparação.",
+      "Errada: a solução amistosa é prevista e a Comissão não impõe punição.",
+      "Errada: pode recomendar mudanças no ordenamento.",
+      "Errada: a reparação pecuniária pode ser recomendada."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-021",
+    "subject": "Direitos Humanos",
+    "topic": "Universalidade e relativismo cultural",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 21) Em 11 de abril de 2011 passou a vigorar na França uma lei que proíbe o uso, nos espaços públicos, da burca e do niqab, véus que cobrem totalmente os rostos das mulheres e que, para algumas correntes da cultura muçulmana, são de uso obrigatório. Essa situação se insere no polêmico debate acerca da universalidade ou da relatividade cultural dos direitos humanos. Em relação a esse debate, assinale a afirmativa correta.",
+    "options": [
+      "Os defensores da universalidade dos direitos humanos são a favor da lei com o argumento de que todas as culturas devem preservar a igualdade entre os sexos e a burca e o niqab são instrumentos de opressão da mulher.",
+      "Os defensores do relativismo cultural são contra a lei porque ela viola o princípio básico de que os direitos humanos se aplicam igualmente a todas as culturas.",
+      "Os defensores da universalidade dos direitos humanos são contra a lei, alegando que ela viola o direito à liberdade religiosa.",
+      "Os defensores do relativismo cultural são a favor da lei uma vez que ela, ao proibir o uso da burca e do niqab, permite a livre manifestação de todas as religiões."
+    ],
+    "answer": 0,
+    "explanation": "A posição universalista sustenta padrões comuns, como a igualdade entre os sexos, acima de práticas culturais consideradas opressivas; o relativismo tenderia a criticar a imposição da lei à cultura muçulmana.",
+    "optionExplanations": [
+      "Correta: universalismo invoca a igualdade de gênero como padrão comum.",
+      "Errada: aplicar-se igualmente a todas as culturas é tese universalista.",
+      "Errada: a objeção fundada na liberdade religiosa aproxima-se da crítica relativista à lei.",
+      "Errada: o relativismo não apoiaria a proibição estatal da prática cultural."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-022",
+    "subject": "Direitos Humanos",
+    "topic": "Magna Carta e devido processo legal",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 22) “Ninguém poderá ser detido, preso ou despojado dos seus bens, costumes e liberdades, senão em virtude de julgamento de seus pares, segundo as leis do país.” O texto transcrito é um trecho da Magna Carta, proclamada na Inglaterra, no ano de 1215. Esse importante documento é apontado como um marco na afirmação histórica dos direitos humanos, dentre outras razões, porque",
+    "options": [
+      "institui e oficializa o direito ao habeas corpus.",
+      "representa um marco jurídico político que estabeleceu uma nova ordem social na Inglaterra, tendo sido respeitada por todos os governos seguintes.",
+      "consolida os direitos civis e políticos e os econômicos e sociais.",
+      "é origem daquilo que na modernidade ficou conhecido como devido processo legal."
+    ],
+    "answer": 3,
+    "explanation": "A cláusula do julgamento pelos pares segundo as leis do país é reconhecida como antecedente histórico do devido processo legal.",
+    "optionExplanations": [
+      "Errada: o habeas corpus foi consolidado depois, notadamente em 1679.",
+      "Errada: a Magna Carta foi reiteradamente descumprida e renegociada.",
+      "Errada: direitos econômicos e sociais são de geração posterior.",
+      "Correta: origem histórica do devido processo legal."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-023",
+    "subject": "Direito Internacional",
+    "topic": "Corte Interamericana",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 23) Diante de uma sentença desfavorável não unânime da Corte Interamericana de Direitos Humanos, que lhe condenou ao pagamento de determinada quantia em dinheiro, pretende a República Federativa do Brasil insurgir-se contra a mesma. A partir da hipótese sugerida, assinale a afirmativa correta.",
+    "options": [
+      "A sentença da Corte é definitiva e inapelável.",
+      "A sentença da Corte somente pode ser modificada por intermédio de uma ação rescisória.",
+      "A sentença da Corte pode ser modificada mediante recurso de embargos infringentes, diante da falta de unanimidade da decisão a ser hostilizada.",
+      "A sentença da Corte pode ser modificada graças a um recurso de apelação."
+    ],
+    "answer": 0,
+    "explanation": "O art. 67 da Convenção Americana dispõe que a sentença da Corte Interamericana é definitiva e inapelável, cabendo apenas pedido de interpretação.",
+    "optionExplanations": [
+      "Correta: sentença definitiva e inapelável.",
+      "Errada: não há ação rescisória perante a Corte.",
+      "Errada: a falta de unanimidade não gera embargos infringentes.",
+      "Errada: não cabe apelação."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-024",
+    "subject": "Direito Internacional",
+    "topic": "Solução pacífica de controvérsias",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 24) A respeito dos mecanismos de solução pacífica de controvérsias no sistema internacional, assinale a afirmativa correta.",
+    "options": [
+      "A Organização Mundial do Comércio (OMC) não abre a possibilidade de participação de atores privados no contencioso, como amici curiae.",
+      "O Tribunal Permanente de Revisão do MERCOSUL tem como base jurídica o Protocolo de Olivos e tem como competência resolver litígios dentro do sistema regional de integração, proferir pareceres consultivos e editar medidas excepcionais e de urgência.",
+      "Os Estados possuem capacidade postulatória para solicitar pareceres consultivos perante a Corte Internacional de Justiça (CIJ).",
+      "Apenas os Estados que fazem parte da ONU e ratificaram o Estatuto da Corte Internacional de Justiça (CIJ) podem apresentar seus contenciosos à mesma."
+    ],
+    "answer": 1,
+    "explanation": "O Protocolo de Olivos criou o Tribunal Permanente de Revisão do Mercosul, com funções de revisão de laudos, opiniões consultivas e medidas excepcionais e de urgência.",
+    "optionExplanations": [
+      "Errada: a OMC admite memoriais de amici curiae.",
+      "Correta: base e competências do TPR no Protocolo de Olivos.",
+      "Errada: pareceres consultivos da CIJ são pedidos por órgãos da ONU e agências autorizadas, não por Estados.",
+      "Errada: Estados não membros podem ser partes no Estatuto em condições próprias."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-025",
+    "subject": "Direito Tributário",
+    "topic": "Alíquotas por ato do Executivo",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 25) Assinale a alternativa que indica os impostos cujas alíquotas podem ser majoradas por ato do Poder Executivo, observados os parâmetros legais.",
+    "options": [
+      "Imposto sobre a Importação (II), Imposto sobre a Exportação (IE) e Imposto sobre Grandes Fortunas (IGF).",
+      "Imposto sobre Produtos Industrializados (IPI), Imposto sobre Operações Financeiras (IOF) e Imposto sobre a Importação (II).",
+      "Imposto de Renda (IR), Imposto sobre Operações Financeiras (IOF) e Imposto sobre a Propriedade Territorial Rural (ITR).",
+      "Imposto de Renda (IR) Imposto sobre a Propriedade Territorial Rural (ITR) e Imposto sobre Grandes Fortunas (IGF)."
+    ],
+    "answer": 1,
+    "explanation": "O art. 153, §1º, da CF permite ao Executivo alterar alíquotas de II, IE, IPI e IOF nos limites legais; IR, ITR e IGF não estão nessa lista.",
+    "optionExplanations": [
+      "Errada: IGF não admite essa majoração pelo Executivo.",
+      "Correta: IPI, IOF e II estão no art. 153, §1º.",
+      "Errada: IR e ITR não estão na exceção.",
+      "Errada: nenhum dos três está na exceção constitucional."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-026",
+    "subject": "Direito Tributário",
+    "topic": "Imunidade tributária e álbum de figurinhas",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 26) Determinada editora de livros, revistas e outras publicações foi autuada pela fiscalização de certo Estado, onde mantém a sede da sua indústria gráfica, pela falta de recolhimento de ICMS incidente sobre álbum de figurinhas. Nessa linha, à luz do entendimento do STF sobre a matéria em pauta, tal cobrança é",
+    "options": [
+      "inconstitucional, por força da aplicação da imunidade tributária.",
+      "inconstitucional, por força da aplicação da isenção tributária.",
+      "inconstitucional, por estar o referido tributo adstrito à competência tributária da União Federal.",
+      "constitucional, por força da inaplicabilidade da imunidade tributária."
+    ],
+    "answer": 0,
+    "explanation": "O STF estende a imunidade do art. 150, VI, d, da CF (livros, jornais, periódicos e papel destinado à impressão) aos álbuns de figurinhas.",
+    "optionExplanations": [
+      "Correta: imunidade tributária reconhecida pelo STF.",
+      "Errada: trata-se de imunidade constitucional, não isenção legal.",
+      "Errada: o ICMS é estadual; o vício é a imunidade.",
+      "Errada: a imunidade é aplicável."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-027",
+    "subject": "Direito Tributário",
+    "topic": "Repartição do IR retido na fonte",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 27) A remuneração que os Municípios pagam a seus servidores está sujeita à incidência do Imposto sobre a Renda retido na fonte (IR-Fonte). Assinale a alternativa que indica o ente público ao qual pertence o produto da arrecadação do IR-Fonte nesse caso específico.",
+    "options": [
+      "Metade à União e metade ao Município que efetua o pagamento da remuneração.",
+      "Ao Estado em que está situado o Município que efetua o pagamento da remuneração.",
+      "Ao Município que efetua o pagamento da remuneração.",
+      "À União."
+    ],
+    "answer": 2,
+    "explanation": "O art. 158, I, da CF atribui aos Municípios o produto da arrecadação do IR retido na fonte sobre rendimentos pagos por eles.",
+    "optionExplanations": [
+      "Errada: não há divisão pela metade.",
+      "Errada: o Estado não fica com esse produto.",
+      "Correta: pertence ao Município pagador.",
+      "Errada: embora o IR seja federal, a Constituição destina esse produto ao Município."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-028",
+    "subject": "Direito Tributário",
+    "topic": "IPVA",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 28) Com relação ao Imposto sobre a Propriedade de Veículos Automotores (IPVA), assinale a afirmativa correta.",
+    "options": [
+      "É instituído pelo Município em que tenha sido licenciado o veículo, que ficará com a integralidade do produto da arrecadação.",
+      "É instituído pelo Estado e repartido com o Município em que tenha sido licenciado o veículo.",
+      "É instituído pela União e repartido com o Estado em que tenha sido licenciado o veículo.",
+      "É instituído pelo Estado em que tenha sido licenciado o veículo, que ficará com a integralidade do produto da arrecadação."
+    ],
+    "answer": 1,
+    "explanation": "O IPVA é imposto estadual (art. 155, III, da CF) e 50% do produto pertence ao Município onde o veículo foi licenciado (art. 158, III).",
+    "optionExplanations": [
+      "Errada: o Município não institui o IPVA.",
+      "Correta: instituição estadual com repartição municipal.",
+      "Errada: não é imposto da União.",
+      "Errada: o Estado não fica com a integralidade."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-029",
+    "subject": "Direito Administrativo",
+    "topic": "Sistema S e licitação",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 29) Determinada entidade de formação profissional, integrante dos chamados Serviços Sociais Autônomos (também conhecidos como “Sistema S”), foi, recentemente, questionada sobre a realização de uma compra sem prévia licitação. Assinale a alternativa que indica a razão do questionamento.",
+    "options": [
+      "Tais entidades são custeadas, em parte, com contribuições compulsórias cobradas sobre a folha de salários.",
+      "Tais entidades, vinculadas aos chamados serviços sociais autônomos, integram a Administração Pública.",
+      "Tais entidades desempenham, por concessão, serviço público de interesse coletivo.",
+      "Tais entidades, apesar de não integrarem a Administração Pública, são dotadas de personalidade jurídica de direito público."
+    ],
+    "answer": 0,
+    "explanation": "Os serviços sociais autônomos são pessoas privadas que gerem recursos oriundos de contribuições compulsórias sobre a folha de salários, o que atrai controle e regras próprias de contratação.",
+    "optionExplanations": [
+      "Correta: o custeio por contribuições compulsórias fundamenta o questionamento.",
+      "Errada: não integram a Administração Pública.",
+      "Errada: não atuam por concessão de serviço público.",
+      "Errada: têm personalidade jurídica de direito privado."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-030",
+    "subject": "Direito Administrativo",
+    "topic": "Pregão presencial",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 30) Em um pregão presencial promovido pela União, foram abertas as propostas de preço, constatando-se que o licitante “M” ofereceu preço de R$ 10.000,00; “N”, o preço de R$ 10.001,00; “O” ofertou R$ 10.150,00; “P”, o preço de R$ 10.500,00; “Q” apresentou proposta de R$ 10.999,99 e “R”, por fim, ofereceu R$ 12.000,00. Diante da hipótese sugerida, assinale a afirmativa correta.",
+    "options": [
+      "Para a fase de lances verbais, somente devem ser classificados os licitantes “M”, “N”, “O” e “P”, uma vez que ofereceram a proposta mais baixa e as três outras melhores propostas.",
+      "A Administração deve realizar média de todos os preços ofertados e poderão participar da fase seguinte os licitantes com propostas inferiores a esta média e aqueles que aceitarem reduzir seu preço para este limite.",
+      "Todos os licitantes devem ser classificados para a próxima fase, uma vez que restringir a participação de algum deles significaria ofensa ao caráter competitivo da licitação.",
+      "Devem ser classificados para a fase de lances verbais os licitantes “M”, “N”, “O”, “P” e “Q”, uma vez que ofereceram a proposta mais baixa e as propostas com preço até dez por cento superiores àquela."
+    ],
+    "answer": 3,
+    "explanation": "Na Lei 10.520/2002, art. 4º, VIII e IX, participam dos lances o autor da menor proposta e os de propostas até 10% superiores; até R$ 11.000,00 entram M, N, O, P e Q, ficando R de fora.",
+    "optionExplanations": [
+      "Errada: Q, dentro dos 10%, também participa.",
+      "Errada: não há regra de média dos preços.",
+      "Errada: R está acima do limite de 10%.",
+      "Correta: M a Q estão dentro da faixa legal."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-031",
+    "subject": "Direito Administrativo",
+    "topic": "Poder de polícia",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 32) Atendendo a uma série de denúncias feitas por particulares, a Delegacia de Defesa do Consumidor (DECON) deflagra uma operação, visando a apurar as condições dos alimentos fornecidos em restaurantes da região central da capital. Logo na primeira inspeção, os fiscais constataram que o estoque de um restaurante tinha produtos com a validade vencida. Na inspeção das instalações da cozinha, apuraram que o espaço não tinha condições sanitárias mínimas para o manejo de alimentos e o preparo de refeições. Os produtos vencidos foram apreendidos e o estabelecimento foi interditado, sem qualquer decisão prévia do Poder Judiciário. Assinale a alternativa que indica o atributo do poder de polícia que justifica as medidas tomadas pela DECON.",
+    "options": [
+      "Coercibilidade.",
+      "Inexigibilidade.",
+      "Autoexecutoriedade.",
+      "Discricionariedade."
+    ],
+    "answer": 2,
+    "explanation": "A autoexecutoriedade permite à Administração executar diretamente suas decisões de polícia, como apreender produtos vencidos e interditar estabelecimento, sem prévia ordem judicial.",
+    "optionExplanations": [
+      "Errada: coercibilidade é a imposição coativa, não a execução direta sem juiz.",
+      "Errada: inexigibilidade não é atributo do poder de polícia.",
+      "Correta: autoexecutoriedade.",
+      "Errada: discricionariedade diz respeito à margem de escolha, não à execução imediata."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-032",
+    "subject": "Direito Administrativo",
+    "topic": "Teto remuneratório",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 33) Um empregado público de uma sociedade de economia mista ajuizou uma ação para garantir o recebimento de valores acima do teto remuneratório constitucional, que tem como limite máximo os subsídios pagos aos Ministros do STF. Nesse caso, é correto afirmar que",
+    "options": [
+      "o empregado pode receber acima do teto, caso a sociedade de economia mista não receba recursos de nenhum ente federativo para despesas de pessoal ou de custeio em geral.",
+      "o empregado tem direito a receber acima do teto, pois somente a administração pública direta está sujeita à referida limitação.",
+      "o empregado não tem direito a receber acima do teto, pois toda a administração direta e indireta está sujeita à referida limitação.",
+      "o empregado tem direito a receber acima do teto, pois somente a administração pública direta e as autarquias estão sujeitas à referida limitação."
+    ],
+    "answer": 0,
+    "explanation": "O art. 37, §9º, da CF estende o teto às empresas públicas e sociedades de economia mista que recebam recursos do ente controlador para pessoal ou custeio em geral; sem esse repasse, o teto não se aplica.",
+    "optionExplanations": [
+      "Correta: sem recursos públicos para pessoal/custeio, não incide o teto.",
+      "Errada: a limitação alcança também a indireta, nas hipóteses constitucionais.",
+      "Errada: não é toda a administração indireta, indistintamente.",
+      "Errada: a exceção não se resume a autarquias."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-033",
+    "subject": "Direito Administrativo",
+    "topic": "Alteração de contrato administrativo",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 34) Determinada construtora sagra-se vencedora numa licitação para a reforma do hall de acesso de uma autarquia estadual. O contrato foi assinado no dia 30 de abril, com duração até 30 de outubro daquele mesmo ano. Iniciada a execução do contrato, a Administração constata a necessidade de alteração no projeto original, a fim de incluir uma rampa de acesso para deficientes físicos. Com base na hipótese sugerida, assinale a afirmativa correta.",
+    "options": [
+      "Os concorrentes que perderam a licitação podem questionar a validade da alteração, exigindo a realização de novo procedimento licitatório para a construção da rampa de acesso para deficientes físicos.",
+      "Os concorrentes que perderam a licitação podem questionar a validade da alteração, exigindo a realização de novo procedimento licitatório para a totalidade da obra.",
+      "A alteração do projeto, pela Administração, autoriza a recomposição do equilíbrio econômico-financeiro, mas não a prorrogação do prazo de entrega da obra.",
+      "A alteração do projeto, pela Administração, autoriza a recomposição do equilíbrio econômico-financeiro e também a prorrogação do prazo de entrega da obra."
+    ],
+    "answer": 3,
+    "explanation": "A alteração unilateral do projeto (Lei 8.666/93, art. 65) obriga a Administração a restabelecer o equilíbrio econômico-financeiro e pode justificar prorrogação do prazo de execução.",
+    "optionExplanations": [
+      "Errada: alteração dentro dos limites legais não exige nova licitação.",
+      "Errada: tampouco se refaz a licitação de toda a obra.",
+      "Errada: a prorrogação do prazo também é possível.",
+      "Correta: recomposição do equilíbrio e prorrogação do prazo."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-034",
+    "subject": "Direito Ambiental",
+    "topic": "Licenciamento e fiscalização",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 35) Técnicos do IBAMA, autarquia federal, verificaram que determinada unidade industrial, licenciada pelo Estado no qual está localizada, está causando degradação ambiental significativa, vindo a lavrar auto de infração pelos danos cometidos. Sobre o caso apresentado e aplicando as regras de licenciamento e fiscalização ambiental previstas na Lei Complementar n. 140/2011, assinale a afirmativa correta.",
+    "options": [
+      "Há irregularidade no licenciamento ambiental, uma vez que em se tratando de atividade que cause degradação ambiental significativa, o mesmo deveria ser realizado pela União.",
+      "É ilegal a fiscalização realizada pelo IBAMA, que só pode exercer poder de polícia de atividades licenciadas pela União, em sendo a atividade regularmente licenciada pelo Estado.",
+      "É possível a fiscalização do IBAMA o qual pode, inclusive, lavrar auto de infração, que, porém, não prevalecerá caso o órgão estadual de fiscalização também lavre auto de infração.",
+      "Cabe somente à União, no exercício da competência de fiscalização, adotar medidas para evitar danos ambientais iminentes, comunicando imediatamente ao órgão competente, em sendo a atividade licenciada pelo Estado."
+    ],
+    "answer": 2,
+    "explanation": "A LC 140/2011, art. 17, permite a fiscalização por ente diverso do licenciador, prevalecendo o auto de infração do órgão competente para licenciar; medidas urgentes para evitar dano podem ser adotadas por qualquer ente.",
+    "optionExplanations": [
+      "Errada: degradação significativa, por si, não transfere o licenciamento à União.",
+      "Errada: o IBAMA pode fiscalizar atividade licenciada pelo Estado.",
+      "Correta: fiscalização possível, com prevalência do auto do órgão licenciador.",
+      "Errada: qualquer ente pode adotar medidas urgentes, comunicando o competente."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-035",
+    "subject": "Direito Ambiental",
+    "topic": "Estudo de impacto ambiental",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 36) Em determinado Estado da federação é proposta emenda à Constituição, no sentido de submeter todos os Relatório de Impacto Ambiental à comissão permanente da Assembleia Legislativa. Com relação ao caso proposto, assinale a afirmativa correta.",
+    "options": [
+      "A emenda é constitucional, desde que seja de iniciativa do Governador do Estado, que detém competência privativa para iniciativa de emendas sobre organização administrativa, judiciária, tributária e ambiental do Estado.",
+      "Os Relatórios e os Estudos de Impacto Ambiental são realizados exclusivamente pela União, de modo que a Assembleia Legislativa não é competente para analisar os Relatórios.",
+      "A emenda é constitucional, desde que de iniciativa parlamentar, uma vez que incumbe ao Poder Legislativo a direção superior da Administração Pública, incluindo a análise e a aprovação de atividades potencialmente poluidoras.",
+      "A análise e a aprovação de atividade potencialmente causadora de risco ambiental são consubstanciadas no poder de polícia, não sendo possível a análise do Relatório de Impacto Ambiental pelo Poder Legislativo."
+    ],
+    "answer": 3,
+    "explanation": "O STF considera inconstitucional submeter o EIA/RIMA à aprovação legislativa, pois a análise técnica integra o poder de polícia ambiental exercido pelo Executivo, com violação da separação de poderes.",
+    "optionExplanations": [
+      "Errada: a iniciativa do governador não sana o vício.",
+      "Errada: Estados e Municípios também licenciam e analisam estudos.",
+      "Errada: o Legislativo não dirige a Administração nem aprova licenças.",
+      "Correta: análise do RIMA é função administrativa de polícia ambiental."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-036",
+    "subject": "Direito Civil",
+    "topic": "Estipulação em favor de terceiro",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 37) Visando ampliar sua linha de comércio, Mac Geral & Companhia adquiriu de AC Industrial S.A. mil unidades do equipamento destinado à fabricação de churros. Dentre as cláusulas contratuais firmadas pelas partes, fez-se inserir a obrigação de Mac Geral & Companhia realizar o transporte dos equipamentos, exclusivamente e ao preço de R$ 100,00 por equipamento, por meio de Rota Transportes Ltda., pessoa estranha ao instrumento contratual assinado. Com relação aos contratos civis, assinale a afirmativa incorreta.",
+    "options": [
+      "Ao exigir o cumprimento da obrigação, Rota Transportes Ltda. deverá efetuar o transporte ao preço previamente ajustado pelas partes contratantes.",
+      "AC Industrial S/A poderá reservar-se o direito de substituir Rota Transportes Ltda., independentemente de sua anuência ou de Mac Geral & Companhia.",
+      "AC Industrial S.A. poderá exigir de Mac Geral & Companhia o cumprimento da obrigação firmada em favor de Rota Transportes Ltda.",
+      "Somente Rota Transportes Ltda. poderá exigir o cumprimento da obrigação."
+    ],
+    "answer": 3,
+    "explanation": "Na estipulação em favor de terceiro (arts. 436 a 438 do CC), tanto o terceiro beneficiário quanto o estipulante podem exigir o cumprimento; por isso é incorreto dizer que só a Rota Transportes pode fazê-lo.",
+    "optionExplanations": [
+      "Correta como afirmação: o beneficiário se sujeita às condições estipuladas.",
+      "Correta como afirmação: o estipulante pode reservar-se o direito de substituir o beneficiário (art. 438).",
+      "Correta como afirmação: o estipulante também pode exigir o cumprimento.",
+      "Incorreta: não é só o terceiro quem pode exigir."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-037",
+    "subject": "Direito Civil",
+    "topic": "Gestão de negócios",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 38) Diante de chuva forte e inesperada, Márcio constatou a inundação parcial da residência de sua vizinha Bianca, fato este que o levou a contratar serviços de chaveiro, bombeamento d’água e vigilância, de modo a evitar maiores prejuízos materiais até a chegada de Bianca. Utilizando-se do quadro fático fornecido pelo enunciado, assinale a afirmativa correta.",
+    "options": [
+      "Se Márcio se fizer substituir por terceiro até a chegada de Bianca, promoverá a cessação de sua responsabilidade transferindo-a ao terceiro substituto.",
+      "A falta de autorização expressa de Bianca a Márcio para a prática dos atos de preservação dos bens autoriza aquela a exigir reparação civil deste.",
+      "Bianca não estará obrigada a adimplir os serviços contratados por Márcio, cabendo a este a quitação dos contratados.",
+      "Os atos de solidariedade e espontaneidade de Márcio na proteção dos bens de Bianca são capazes de gerar a responsabilidade desta em reembolsar as despesas necessárias efetivadas, acrescidas de juros legais."
+    ],
+    "answer": 3,
+    "explanation": "Há gestão de negócios (arts. 861 e seguintes do CC): quem administra espontaneamente negócio alheio para evitar prejuízo tem direito ao reembolso das despesas necessárias, com juros legais.",
+    "optionExplanations": [
+      "Errada: a substituição não transfere automaticamente a responsabilidade do gestor.",
+      "Errada: a gestão útil dispensa autorização prévia.",
+      "Errada: a dona do negócio deve reembolsar as despesas necessárias.",
+      "Correta: reembolso das despesas necessárias acrescidas de juros."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-038",
+    "subject": "Direito Civil",
+    "topic": "Fiança",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 39) A Lanchonete Mirim celebrou contrato de fornecimento de bebidas com a Distribuidora Céu Azul, ficando ajustada a entrega mensal de 200 latas de refrigerante, com pagamento em 30 dias após a entrega. Para tanto, Luciana, mãe de uma das sócias da lanchonete, sem o conhecimento das sócias da sociedade e de seu marido, celebrou contrato de fiança, por prazo indeterminado, com a distribuidora, a fim de garantir o cumprimento das obrigações assumidas pela lanchonete. Diante desse quadro, assinale a afirmativa correta.",
+    "options": [
+      "Pode-se estipular a fiança, ainda que sem o consentimento do devedor ou mesmo contra a sua vontade, sendo sempre por escrito e não se admitindo interpretação extensiva.",
+      "Luciana não poderá se exonerar, quando lhe convier, da fiança que tiver assinado, ficando obrigada por todos os efeitos da fiança até a extinção do contrato de fornecimento de bebidas.",
+      "Em caso de dação em pagamento, se a distribuidora vier a perder, por evicção, o bem dado pela lanchonete para pagar o débito, remanesce a obrigação do fiador.",
+      "Luciana não carece da autorização do cônjuge para celebrar o contrato de fiança com a sociedade Céu Azul, qualquer que seja o regime de bens."
+    ],
+    "answer": 0,
+    "explanation": "O art. 820 do CC admite fiança sem consentimento do devedor ou contra sua vontade; o art. 819 exige forma escrita e veda interpretação extensiva.",
+    "optionExplanations": [
+      "Correta: reproduz os arts. 819 e 820 do CC.",
+      "Errada: na fiança por prazo indeterminado o fiador pode exonerar-se (art. 835).",
+      "Errada: perdida a coisa por evicção na dação, não se restabelece a obrigação do fiador (art. 838, III).",
+      "Errada: a outorga conjugal é exigida para fiança, salvo separação absoluta (art. 1.647, III)."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-039",
+    "subject": "Direito Civil",
+    "topic": "Escritura pública",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 40) A escritura pública, lavrada em notas de tabelião, é documento dotado de fé pública, notadamente no que tange ao fato de o ato de declaração ter sido praticado na presença do tabelião e ter sido feita sua regular anotação em assentos próprios, o que não importa na veracidade quanto ao conteúdo declarado. A respeito desse tema, assinale a afirmativa correta.",
+    "options": [
+      "A partilha amigável entre herdeiros capazes será feita por termo nos autos do inventário ou por escritura pública, não se admitindo escrito particular, ainda que homologado pelo Juiz.",
+      "A doação será realizada por meio de escritura pública ou instrumento particular, não tendo validade a doação verbal, tendo em vista ser expressamente vedada pela norma.",
+      "A escritura pública é essencial para a validade do pacto antenupcial, devendo ser declarado nulo se não atender à forma exigida por lei.",
+      "Aos cônjuges ou à entidade familiar é vedado destinar parte do seu patrimônio para instituir bem de família por escritura pública, cuja forma legal exige testamento."
+    ],
+    "answer": 2,
+    "explanation": "O art. 1.653 do CC exige escritura pública para o pacto antenupcial, sob pena de nulidade.",
+    "optionExplanations": [
+      "Errada: admite-se escrito particular homologado pelo juiz (art. 2.015).",
+      "Errada: a doação verbal de bem móvel de pequeno valor, com tradição, é válida (art. 541, parágrafo único).",
+      "Correta: escritura pública é essencial ao pacto antenupcial.",
+      "Errada: o bem de família voluntário pode ser instituído por escritura pública (art. 1.711)."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-040",
+    "subject": "Direito Civil",
+    "topic": "Meios de prova",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 41) O legislador estabeleceu que, salvo se o negócio jurídico impuser forma especial, o fato jurídico poderá ser provado por meio de testemunhas, perícia, confissão, documento e presunção. Partindo do tema meios de provas, e tendo o Código Civil como aporte, assinale a afirmativa correta.",
+    "options": [
+      "A confissão é pessoal e, portanto, não se admite seja feita por um representante, ainda que respeitados os limites em que este possa vincular o representado.",
+      "Na escritura pública admite-se que, caso o comparecente não saiba escrever, outra pessoa capaz e a seu rogo poderá assiná-la.",
+      "A confissão é revogável mesmo que não decorra de coação e é anulável se resultante de erro de fato.",
+      "A prova exclusivamente testemunhal é admitida, sem exceção, qualquer que seja o valor do negócio jurídico."
+    ],
+    "answer": 1,
+    "explanation": "O art. 215, §2º, do CC admite que, não sabendo ou não podendo escrever o comparecente, outra pessoa capaz assine a escritura a seu rogo.",
+    "optionExplanations": [
+      "Errada: a confissão pode ser feita por representante nos limites de seus poderes (art. 213).",
+      "Correta: assinatura a rogo na escritura pública.",
+      "Errada: a confissão é irrevogável, anulável só por erro de fato ou coação (art. 214).",
+      "Errada: a prova só testemunhal tinha limite de valor no CC então vigente (art. 227)."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-041",
+    "subject": "Direito Civil",
+    "topic": "Alimentos e revisão",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 42) Fernanda, mãe da menor Joana, celebrou um acordo na presença do Juiz de Direito para que Arnaldo, pai de Joana, pague, mensalmente, 20% (vinte por cento) de 01 (um) salário mínimo a título de alimentos para a menor. O Juiz homologou por sentença tal acordo, apesar de a necessidade de Joana ser maior do que a verba fixada, pois não existiam condições materiais para a majoração da pensão em face das possibilidades do devedor. Após um mês, Fernanda tomou conhecimento que Arnaldo trocou seu emprego por outro com salário maior e procurou seu advogado para saber da possibilidade de rever o valor dos alimentos fixados em sentença transitada em julgado. Analisando o caso concreto, assinale a afirmativa correta.",
+    "options": [
+      "É possível rever o valor dos alimentos, pois no caso concreto houve mudança do binômio “necessidade x possibilidade”.",
+      "Não é possível rever o valor dos alimentos fixados, pois o mesmo já foi decidido em sentença com trânsito em julgado formal.",
+      "Não é possível rever o valor dos alimentos fixados, pois o mesmo é fruto de acordo celebrado entre as partes e homologado por juiz de direito.",
+      "É possível rever o valor dos alimentos, pois o acordo celebrado entre as partes e homologado pelo juiz de direito está abaixo do limite mínimo de 30% (trinta por cento) de 01 (um) salário mínimo, fixado em lei, como mínimo indispensável que uma pessoa deve receber de alimentos."
+    ],
+    "answer": 0,
+    "explanation": "Alimentos são fixados conforme necessidade e possibilidade (art. 1.694, §1º, do CC) e podem ser revistos se mudar a situação financeira (art. 1.699), mesmo após sentença homologatória.",
+    "optionExplanations": [
+      "Correta: mudou a possibilidade do devedor, cabe revisão.",
+      "Errada: a sentença de alimentos não faz coisa julgada material imutável.",
+      "Errada: acordo homologado também pode ser revisto.",
+      "Errada: não existe mínimo legal de 30% do salário mínimo."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-042",
+    "subject": "Direito Civil",
+    "topic": "Abuso de direito",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 43) Pedro, engenheiro elétrico, mora na cidade do Rio de Janeiro e trabalha na Concessionária Iluminação S.A.. Ele é viúvo e pai de Bruno, de sete anos de idade, que estuda no colégio particular Amarelinho. Há três meses, Pedro celebrou contrato de financiamento para aquisição de um veículo importado, o que comprometeu bastante seu orçamento e, a partir de então, deixou de arcar com o pagamento das mensalidades escolares de Bruno. Por razões de trabalho, Pedro será transferido para uma cidade serrana, no interior do Estado e solicitou ao estabelecimento de ensino o histórico escolar de seu filho, a fim de transferi-lo para outra escola. Contudo, teve seu pedido negado pelo Colégio Amarelinho, sendo a negativa justificada pelo colégio como consequência da sua inadimplência com o pagamento das mensalidades escolares. Para surpresa de Pedro, na mesma semana da negativa, é informado pela diretora do Colégio Amarelinho que seu filho não mais participaria das atividades recreativas diuturnas do colégio, enquanto Pedro não quitar o débito das mensalidades vencidas e não pagas. Com base no caso narrado, assinale a afirmativa correta.",
+    "options": [
+      "Para existir obrigação de indenizar do Colégio Amarelinho, com fundamento no abuso de direito, é imprescindível a presença de dolo ou culpa, requisito necessário para caracterizar o comportamento abusivo e o ilícito indenizável.",
+      "As condutas adotadas pelo Colégio Amarelinho configuram abuso de direito, pois são eticamente reprováveis, mas não configuram atos ilícitos indenizáveis.",
+      "Tanto a retenção do histórico escolar de Bruno, quanto a negativa de participação do aluno nas atividades recreativas do colégio, configuram atos ilícitos objetivos e abusivos, independente da necessidade de provar a intenção dolosa ou culposa na conduta adotada pela diretora do Colégio Amarelinho.",
+      "O Colégio Amarelinho atua no exercício regular do seu direito de cobrança e, portanto, não age com abuso de direito ao reter o histórico escolar de Bruno, haja vista a comprovada e imotivada inadimplência de Pedro."
+    ],
+    "answer": 2,
+    "explanation": "Reter documentos escolares e excluir o aluno de atividades por inadimplência são sanções pedagógicas vedadas (Lei 9.870/99) e configuram abuso de direito (art. 187 do CC), ilícito de natureza objetiva.",
+    "optionExplanations": [
+      "Errada: o abuso de direito é ilícito objetivo, sem exigência de dolo ou culpa.",
+      "Errada: abuso de direito é ato ilícito indenizável.",
+      "Correta: ambas as condutas são abusivas e ilícitas objetivamente.",
+      "Errada: cobrar é lícito, mas reter histórico e excluir o aluno não é exercício regular."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-043",
+    "subject": "Estatuto da Criança e do Adolescente",
+    "topic": "Medidas de proteção",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 44) A interpretação e aplicação da Lei n. 8.069/90 (Estatuto da Criança e do Adolescente – ECA) deve perseguir os objetivos de proteção integral e prioritária dos direitos das crianças e dos adolescentes, que deles são titulares. Sobre o tema, assinale a afirmativa correta.",
+    "options": [
+      "Se Júlio, que tem 09 anos, tiver seus direitos violados por abuso ou omissão dos pais, não serão aplicáveis as medidas específicas de proteção, mas, sim, medidas destinadas aos pais ou responsável, previstas pelo ECA.",
+      "As medidas específicas de proteção previstas pelo ECA devem ser aplicadas de modo a afastar uma intervenção precoce, efetuada logo que a situação de perigo seja conhecida, sob pena de responsabilidade primária e solidária do poder público.",
+      "Se Joana, que tem 09 anos, tiver seus direitos violados por ação ou omissão do Estado, serão cabíveis as medidas específicas de proteção previstas pelo ECA que, dependendo das circunstâncias, não deverão ser aplicadas ao mesmo tempo.",
+      "A aplicação das medidas específicas de proteção previstas pelo ECA pode se dar cumulativamente, devendo a autoridade competente escolher a mais adequada diante das necessidades específicas do destinatário."
+    ],
+    "answer": 3,
+    "explanation": "O art. 99 do ECA permite aplicar as medidas de proteção isolada ou cumulativamente, escolhida a mais adequada às necessidades da criança ou adolescente.",
+    "optionExplanations": [
+      "Errada: violação pelos pais também enseja medidas de proteção à criança (art. 98, II).",
+      "Errada: um dos princípios é justamente a intervenção precoce (art. 100, parágrafo único, VI).",
+      "Errada: as medidas podem ser aplicadas ao mesmo tempo, cumulativamente.",
+      "Correta: cumulação possível, conforme a necessidade do destinatário."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-044",
+    "subject": "Estatuto da Criança e do Adolescente",
+    "topic": "Recursos no ECA",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 45) No que se refere aos procedimentos afetos à Justiça da Infância e da Juventude, inclusive os relativos à execução das medidas socioeducativas, assinale a afirmativa correta.",
+    "options": [
+      "É exigido o preparo para a interposição dos recursos.",
+      "Será adotado o sistema recursal do Código de Processo Civil.",
+      "Em todos os recursos, salvo nos embargos de declaração, o prazo para o Ministério Público e para a defesa será sempre de 30 (trinta) dias.",
+      "Os recursos não terão preferência de julgamento, nem dispensarão revisor."
+    ],
+    "answer": 1,
+    "explanation": "O art. 198 do ECA adota o sistema recursal do CPC, com adaptações: prazo de 10 dias, sem preparo e com preferência de julgamento.",
+    "optionExplanations": [
+      "Errada: os recursos independem de preparo.",
+      "Correta: sistema recursal do CPC.",
+      "Errada: o prazo é de 10 dias, salvo embargos de declaração.",
+      "Errada: há preferência de julgamento e dispensa de revisor."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-045",
+    "subject": "Direito do Consumidor",
+    "topic": "Vício do produto e solidariedade",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 46) O Mercado A comercializa o produto desinfetante W, fabricado por “W.Industrial”. O proprietário do Mercado B, que adquiriu tal produto para uso na higienização das partes comuns das suas instalações, verifica que o volume contido no frasco está em desacordo com as informações do rótulo do produto. Em razão disso, o Mercado B propõe ação judicial em face do Mercado A, invocando a Lei n. 8.078/90 (CDC), arguindo vícios decorrentes de tal disparidade. O Mercado A, em defesa, apontou que se tratava de responsabilidade do fabricante e requereu a extinção do processo. A respeito do caso sugerido, assinale a alternativa correta.",
+    "options": [
+      "Trata-se de vício do produto, logo o réu e o fabricante são solidariamente responsáveis.",
+      "O processo merece ser extinto por ilegitimidade passiva.",
+      "O caso versa sobre fato do produto, logo a responsabilidade do réu é subsidiária.",
+      "O processo deve ser extinto, pois o autor não se enquadra na condição de consumidor."
+    ],
+    "answer": 0,
+    "explanation": "Disparidade de quantidade é vício do produto (art. 18 do CDC), pelo qual fornecedores da cadeia, inclusive o comerciante, respondem solidariamente; o Mercado B é consumidor final do desinfetante.",
+    "optionExplanations": [
+      "Correta: vício do produto com responsabilidade solidária.",
+      "Errada: o comerciante é parte legítima.",
+      "Errada: não há acidente de consumo (fato do produto) nem subsidiariedade.",
+      "Errada: o Mercado B adquiriu como destinatário final."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-046",
+    "subject": "Direito do Consumidor",
+    "topic": "Profissional liberal",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 47) Carla ajuizou ação de indenização por danos materiais, morais e estéticos em face do dentista Pedro, lastreada em prova pericial que constatou falha, durante um tratamento de canal, na prestação do serviço odontológico. O referido laudo comprovou a inadequação da terapia dentária adotada, o que resultou na necessidade de extração de três dentes da paciente, sendo que na execução da extração ocorreu fratura da mandíbula de Carla, o que gerou redução óssea e sequelas permanentes, que incluíram assimetria facial. Com base no caso concreto, à luz do Código de Defesa do Consumidor, assinale a afirmativa correta.",
+    "options": [
+      "Inexiste relação de consumo no caso em questão, pois é uma relação privada, que encerra obrigação de meio pelo profissional liberal, aplicando-se o Código Civil.",
+      "A obrigação de indenizar por parte de Pedro é subjetiva e fica condicionada à comprovação de dolo ou culpa.",
+      "Haverá responsabilidade de Pedro, independentemente de dolo ou culpa, diante da constatação do vício do serviço, no prazo decadencial de noventa dias.",
+      "O dentista Pedro responderá objetivamente pelos danos causados à paciente Carla, em razão do comprovado fato do serviço, no prazo prescricional de cinco anos."
+    ],
+    "answer": 1,
+    "explanation": "O art. 14, §4º, do CDC estabelece responsabilidade subjetiva dos profissionais liberais, dependente de verificação de culpa, ainda que haja relação de consumo.",
+    "optionExplanations": [
+      "Errada: há relação de consumo, regulada pelo CDC.",
+      "Correta: responsabilidade subjetiva do profissional liberal.",
+      "Errada: não é responsabilidade objetiva nem prazo decadencial de vício.",
+      "Errada: o prazo de cinco anos não afasta a exigência de culpa do profissional liberal."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-047",
+    "subject": "Direito Empresarial",
+    "topic": "Capital autorizado",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 48) A respeito do capital autorizado, assinale a afirmativa correta.",
+    "options": [
+      "O estatuto pode prever a emissão de partes beneficiárias ou bônus de subscrição, dentro do limite do capital autorizado.",
+      "O estatuto pode prever os casos ou as condições em que os acionistas não terão direito de preferência para subscrição.",
+      "Somente os estatutos de companhias fechadas podem conter autorização para aumento de capital social, independentemente de reforma estatutária.",
+      "A autorização para aumento do capital social pode ser conferida à diretoria da companhia, que pode ser competente para deliberar sobre as emissões."
+    ],
+    "answer": 3,
+    "explanation": "Na Lei 6.404/76, art. 168, o estatuto pode autorizar aumento de capital até limite fixado, e a deliberação sobre as emissões pode caber à assembleia ou ao conselho de administração/diretoria conforme previsão estatutária.",
+    "optionExplanations": [
+      "Errada: partes beneficiárias e bônus não se emitem dentro do limite do capital autorizado dessa forma.",
+      "Errada: a exclusão do direito de preferência segue hipóteses legais específicas.",
+      "Errada: companhias abertas também podem ter capital autorizado.",
+      "Correta: a emissão pode ser deliberada pelo órgão indicado no estatuto."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-048",
+    "subject": "Direito Empresarial",
+    "topic": "Sociedade cooperativa",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 49) Cinco pessoas naturais residentes no município X decidiram constituir uma sociedade cooperativa e procuraram uma advogada para a elaboração do estatuto social. Com base nas disposições para esta espécie societária previstas no Código Civil, é correto afirmar que",
+    "options": [
+      "os sócios responderão sempre de forma solidária, ilimitada e subsidiária pelas obrigações sociais, por ser a cooperativa uma sociedade de pessoas.",
+      "o estatuto deverá conter cláusula indicativa do valor do capital social, que será fixo durante toda a existência da sociedade.",
+      "aplicam-se às cooperativas as disposições do Código Civil referentes às sociedades anônimas, na omissão da legislação especial.",
+      "se a cooperativa possuir capital social, as quotas serão intransferíveis a terceiros estranhos à sociedade, ainda que por direito hereditário."
+    ],
+    "answer": 3,
+    "explanation": "O art. 1.094, IV, do CC prevê a intransferibilidade das quotas a terceiros estranhos à sociedade, ainda que por herança, como característica da cooperativa.",
+    "optionExplanations": [
+      "Errada: a responsabilidade pode ser limitada, conforme o estatuto.",
+      "Errada: o capital social da cooperativa é variável.",
+      "Errada: na omissão aplica-se a disciplina da sociedade simples, ressalvada a legislação especial.",
+      "Correta: quotas intransferíveis a estranhos, mesmo por herança."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-049",
+    "subject": "Direito Empresarial",
+    "topic": "Registro de empresário e MEI",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 50) Vanderlei de Assis pretende iniciar uma atividade empresarial na cidade de Novo Repartimento. Consulta um advogado para receber esclarecimentos sobre o registro de empresário e os efeitos dele decorrentes, informando que a receita bruta anual prevista para a futura atividade será inferior a R$ 60.000,00 (sessenta mil reais). As informações prestadas abaixo estão corretas, à exceção de uma. Assinale-a.",
+    "options": [
+      "A inscrição do empresário obedecerá ao número de ordem contínuo para todos os empresários inscritos e quaisquer modificações nela ocorrentes serão averbadas à margem, com as mesmas formalidades.",
+      "Se no curso da atividade empresarial Vanderlei de Assis vier a admitir algum sócio, poderá solicitar ao Registro Público de Empresas Mercantis a transformação de seu registro de empresário para registro de sociedade empresária.",
+      "A inscrição de empresário no Registro Público de Empresas Mercantis, embora obrigatória, não é constitutiva para fins de sua caracterização, mas permite usufruir das prerrogativas legais concedidas aos empresários regulares.",
+      "Em razão de sua receita bruta anual prevista, Vanderlei poderá solicitar seu enquadramento como microempreendedor individual – MEI, devendo indicar no requerimento a firma individual com a assinatura autógrafa."
+    ],
+    "answer": 3,
+    "explanation": "O enquadramento como MEI é simplificado e dispensa a firma individual com assinatura autógrafa nos moldes do empresário comum; as demais afirmações reproduzem os arts. 967 a 971 do CC.",
+    "optionExplanations": [
+      "Correta como afirmação: número de ordem contínuo e averbações à margem.",
+      "Correta como afirmação: admissão de sócio permite transformar o registro em sociedade empresária.",
+      "Correta como afirmação: o registro é declaratório, não constitutivo da qualidade de empresário.",
+      "Exceção: o MEI não precisa indicar firma individual com assinatura autógrafa."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-050",
+    "subject": "Direito Empresarial",
+    "topic": "Recuperação judicial e voto de credor",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 51) Uma sociedade empresária atuante no mercado imobiliário, com sede e principal estabelecimento na cidade de Pedro Afonso, obteve concessão de sua recuperação judicial. Diante da necessidade de alienação de bens do ativo permanente, não relacionados previamente no plano de recuperação, foi convocada assembleia geral de credores. A proposta de alienação foi aprovada em razão do voto decisivo da credora Tuntum Imperatriz Representações Ltda., cujo sócio majoritário tem participação de 25% no capital da sociedade recuperanda. Com base nas disposições da Lei n. 11.101/2005 (Lei de Falências e Recuperação Judicial de Empresas), assinale a afirmativa correta.",
+    "options": [
+      "A decisão assemblear é anulável, pois a sociedade Tuntum Imperatriz Representações Ltda. como credora, não poderia ter participado da assembleia geral.",
+      "O voto de Tuntum Imperatriz Representações Ltda. não poderia ter sido considerado para fins de verificação do quorum de instalação e de deliberação da assembleia geral.",
+      "A decisão é nula de pleno direito, pois a pretensão de alienação de bens do ativo permanente, não relacionados no plano, enseja a convolação da recuperação judicial em falência.",
+      "A autorização para a alienação de bens do ativo permanente, não relacionados no plano de recuperação judicial, é uma prerrogativa exclusiva do administrador judicial."
+    ],
+    "answer": 1,
+    "explanation": "O art. 43 da Lei 11.101/2005 impede o voto de credor sócio com participação superior a 10% do capital da devedora, desconsiderando-o para quórum de instalação e deliberação, embora possa participar da assembleia.",
+    "optionExplanations": [
+      "Errada: ela pode participar, apenas não votar.",
+      "Correta: o voto não conta para os quóruns.",
+      "Errada: alienar ativo permanente fora do plano exige autorização judicial após ouvir o comitê, não convola automaticamente em falência.",
+      "Errada: não é prerrogativa exclusiva do administrador judicial."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-051",
+    "subject": "Direito Empresarial",
+    "topic": "Cheque",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 52) Um cheque no valor de R$ 3.000,00 (três mil reais) foi sacado em 15 de agosto de 2012, na praça de Santana, Estado do Amapá, para pagamento no mesmo local de emissão. Dez dias após o saque, o beneficiário endossou o título para Ferreira Gomes. Este, no mesmo dia, apresentou o cheque ao sacado para pagamento, mas houve devolução ao apresentante por insuficiência de fundos, mediante declaração do sacado no verso do cheque. Com base nas informações contidas no enunciado e nas disposições da Lei n. 7.357/85 (Lei do Cheque), assinale a afirmativa incorreta.",
+    "options": [
+      "O apresentante, diante da devolução do cheque, deverá levar o título a protesto por falta de pagamento, requisito essencial à propositura da ação executiva em face do endossante.",
+      "O portador, apresentado o cheque e não realizado seu pagamento, deverá promover a ação executiva em face do emitente em até 6 (seis) meses após a expiração do prazo de apresentação.",
+      "O emitente do cheque, durante ou após o prazo de apresentação, poderá fazer sustar seu pagamento mediante aviso escrito dirigido ao sacado, fundado em relevante razão de direito.",
+      "O prazo de apresentação do cheque ao sacado para pagamento é de 30 (trinta) dias, contados da data de emissão, quando o lugar de emissão for o mesmo do de pagamento."
+    ],
+    "answer": 0,
+    "explanation": "A declaração do sacado no verso, datada, supre o protesto para a execução contra endossantes e avalistas (art. 47, II, da Lei do Cheque); logo, o protesto não é requisito essencial no caso.",
+    "optionExplanations": [
+      "Incorreta: a declaração do sacado dispensa o protesto.",
+      "Correta como afirmação: prescrição executiva de seis meses após o prazo de apresentação.",
+      "Correta como afirmação: sustação por relevante razão de direito.",
+      "Correta como afirmação: prazo de apresentação de 30 dias na mesma praça."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-052",
+    "subject": "Direito Processual Civil",
+    "topic": "Arresto e sequestro",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 53) O arresto e o sequestro constituem procedimentos cautelares específicos. Portanto, constituem medidas concedidas mediante cognição sumária, nas quais o juiz, para a sua concessão, deve verificar a existência de fumus boni iuris e periculum in mora. No que tange a estas medidas cautelares, assinale a afirmativa incorreta.",
+    "options": [
+      "O sequestro tem por objetivo assegurar a eficácia de futura execução para a entrega de coisa, consistindo na busca e apreensão de determinado bem do patrimônio do requerido.",
+      "A futura execução garantida pelo sequestro não precisa ser desenvolvida, necessariamente, por meio de processo autônomo, sendo admitida que esta seja desenvolvida através de mera fase procedimental (cumprimento de sentença).",
+      "No sequestro, considerando que o objetivo é assegurar a entrega de coisa, sempre haverá certeza sobre quem é o dono da coisa. Ou seja, no sequestro a coisa não é e nunca será litigiosa.",
+      "O arresto busca garantir a efetividade da futura execução de pagar quantia certa, consistindo na apreensão de bens indeterminados do patrimônio do devedor."
+    ],
+    "answer": 2,
+    "explanation": "O sequestro recai justamente sobre bem determinado e litigioso, para assegurar futura entrega de coisa; não há certeza prévia sobre a titularidade.",
+    "optionExplanations": [
+      "Correta como afirmação: sequestro assegura execução para entrega de coisa certa.",
+      "Correta como afirmação: pode garantir cumprimento de sentença.",
+      "Incorreta: a coisa sequestrada é litigiosa.",
+      "Correta como afirmação: arresto garante execução por quantia certa com bens indeterminados."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-053",
+    "subject": "Direito Processual Civil",
+    "topic": "Litisconsórcio",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 54) A respeito do fenômeno processual do litisconsórcio, que consiste na pluralidade de sujeitos ocupando um ou ambos os polos da relação jurídica para litigar em conjunto no mesmo processo, assinale a afirmativa correta.",
+    "options": [
+      "Na sistemática dos Juizados Especiais Cíveis não se admitirá a formação de litisconsórcio como forma de prestigiar uma prestação jurisdicional mais célere e simplificada.",
+      "Quando os litisconsortes tiverem diferentes procuradores, ser-lhes-ão contados em dobro os prazos para contestar, para recorrer e, de modo geral, para falar nos autos.",
+      "O juiz poderá limitar o litisconsórcio necessário quanto ao número de litigantes quando este comprometer a rápida solução do litígio ou dificultar a defesa.",
+      "Não constitui fundamento para a formação de litisconsórcio a ocorrência de afinidade de questões por um ponto em comum de fato ou de direito."
+    ],
+    "answer": 1,
+    "explanation": "O CPC então vigente (art. 191) contava em dobro os prazos para litisconsortes com procuradores diferentes.",
+    "optionExplanations": [
+      "Errada: litisconsórcio é admitido nos Juizados Especiais.",
+      "Correta: prazos em dobro com procuradores distintos.",
+      "Errada: a limitação alcança o litisconsórcio facultativo multitudinário, não o necessário.",
+      "Errada: afinidade por ponto comum de fato ou direito fundamenta litisconsórcio facultativo."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-054",
+    "subject": "Direito Processual Civil",
+    "topic": "Execução por quantia certa",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 55) No processo de execução, cabe ao credor instruir a petição inicial com o título extrajudicial, com o demonstrativo do crédito atualizado, comprovando tratar-se de crédito líquido, e a prova de que se operou a condição ou termo, tornando-o exigível. Sobre a temática, assinale a afirmativa correta.",
+    "options": [
+      "Na execução por quantia certa com devedor solvente, cabe ao executado indicar os bens a serem penhorados.",
+      "A expropriação segue, necessariamente, a seguinte ordem legal: alienação em hasta pública, alienação por iniciativa particular e adjudicação em favor do exequente.",
+      "O juiz pode determinar de ofício, e a qualquer momento, a intimação do executado para indicar bens passíveis de penhora.",
+      "Se admite, no processo de execução, a citação pelo correio, por oficial de justiça e por edital."
+    ],
+    "answer": 3,
+    "explanation": "Na execução admitiam-se as formas gerais de citação, inclusive pelo correio, por oficial de justiça e por edital, observados os requisitos de cada uma.",
+    "optionExplanations": [
+      "Errada: após a reforma, quem indica bens é o exequente.",
+      "Errada: a adjudicação tinha preferência sobre a alienação.",
+      "Errada: a intimação para indicar bens dependia de requerimento do exequente.",
+      "Correta: são formas admitidas de citação na execução."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-055",
+    "subject": "Direito Processual Civil",
+    "topic": "Apelação e prazo em dobro",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 56) Maria e Pedro, demandados em ação em trâmite sob o rito sumário, são intimados, por seus respectivos procuradores, da sentença de procedência do pedido. No 23º dia seguinte à intimação, Maria ingressa com recurso de apelação. Considerando os critérios quanto à tempestividade e efeitos, é correto afirmar que o recurso será",
+    "options": [
+      "declarado intempestivo pelo juízo a quo, que deixará de intimar o recorrido a apresentar suas contrarrazões.",
+      "admitido por restar tempestivo e recebido no duplo efeito, em regra, face à natureza do recurso, salvo exceções legais.",
+      "inadmitido por restar extemporâneo e a decisão competirá ao juízo ad quem.",
+      "recebido apenas no efeito devolutivo, já que incabível a atribuição do duplo efeito para o recurso em tela, tempestivo."
+    ],
+    "answer": 1,
+    "explanation": "Litisconsortes com procuradores distintos tinham prazo em dobro (30 dias para apelar), de modo que o 23º dia é tempestivo; a apelação, em regra, tinha duplo efeito.",
+    "optionExplanations": [
+      "Errada: o recurso é tempestivo pelo prazo em dobro.",
+      "Correta: tempestivo e, em regra, com duplo efeito.",
+      "Errada: não é extemporâneo.",
+      "Errada: o rito sumário não afastava o efeito suspensivo da apelação."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-056",
+    "subject": "Direito Processual Civil",
+    "topic": "Capacidade e curador especial",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 57) “Toda pessoa que se acha no exercício dos seus direitos tem capacidade para estar em juízo”, estabelece o Código de Processo Civil, e os incapazes serão assistidos ou representados por seus pais, tutores ou curadores. A respeito do tema estão corretas as afirmativas a seguir, à exceção de uma. Assinale-a.",
+    "options": [
+      "O curador especial, nomeado em caso de executado citado com hora certa revel, tem legitimidade para opor embargos à execução.",
+      "O juiz dará curador especial ao réu revel citado por edital, mas não àquele citado com hora certa.",
+      "O juiz dará curador especial ao incapaz, ainda que tenha representante legal, quando houver colisão de interesses entre este e o representado.",
+      "Ao curador especial não se aplica o ônus da impugnação especificada dos fatos articulados pelo autor."
+    ],
+    "answer": 1,
+    "explanation": "O art. 9º, II, do CPC então vigente mandava dar curador especial tanto ao réu revel citado por edital quanto ao citado com hora certa.",
+    "optionExplanations": [
+      "Correta como afirmação: o curador especial pode opor embargos.",
+      "Exceção: também se dá curador especial ao citado com hora certa revel.",
+      "Correta como afirmação: colisão de interesses gera curador especial.",
+      "Correta como afirmação: o curador especial pode contestar por negação geral."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-057",
+    "subject": "Direito Processual Civil",
+    "topic": "Continência",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 58) Os critérios relativos de fixação de competência podem ser alterados pela ocorrência de alguns fenômenos processuais. Uma das situações que pode levar à modificação da competência, quando fixada com base em critérios relativos, é a ocorrência da chamada continência. Assinale a alternativa que descreve, corretamente, continência.",
+    "options": [
+      "Fenômeno que ocorre entre duas ou mais ações quando há entre elas identidade de partes, de causa de pedir e de pedido e todas tramitam em diferentes juízos simultaneamente.",
+      "Fenômeno que ocorre entre duas ou mais ações quando possuem pedidos que, somados, não ultrapassam o valor de sessenta salários mínimos.",
+      "Fenômeno que ocorre entre duas ou mais ações quando há identidade quanto às partes e à causa de pedir, mas o objeto de uma, por ser mais amplo, abrange o das outras.",
+      "Fenômeno que ocorre entre duas ou mais ações, quando lhes for comum o objeto ou a causa de pedir."
+    ],
+    "answer": 2,
+    "explanation": "Continência ocorre quando há identidade de partes e causa de pedir, mas o pedido de uma ação, mais amplo, abrange o da outra.",
+    "optionExplanations": [
+      "Errada: identidade completa de elementos caracteriza litispendência.",
+      "Errada: valor da causa não define continência.",
+      "Correta: objeto mais amplo que abrange o das outras.",
+      "Errada: objeto ou causa de pedir comum define conexão."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-058",
+    "subject": "Direito Penal",
+    "topic": "Norma penal em branco",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 59) O Art. 33 da Lei n. 11.343/06 (Lei Antidrogas) diz: “Importar, exportar, remeter, preparar, produzir, fabricar, adquirir, vender, expor à venda, oferecer, ter em depósito, transportar, trazer consigo, guardar, prescrever, ministrar, entregar a consumo ou fornecer drogas, ainda que gratuitamente, sem autorização ou em desacordo com determinação legal ou regulamentar. Pena – reclusão de 5 (cinco) a 15 (quinze) anos e pagamento de 500 (quinhentos) a 1.500 (mil e quinhentos) dias-multa.” Analisando o dispositivo acima, pode-se perceber que nele não estão inseridas as espécies de drogas não autorizadas ou que se encontram em desacordo com determinação legal ou regulamentar. Dessa forma, é correto afirmar que se trata de uma norma penal",
+    "options": [
+      "em branco homogênea.",
+      "em branco inversa (ou ao avesso).",
+      "em branco heterogênea.",
+      "incompleta (ou secundariamente remetida)."
+    ],
+    "answer": 2,
+    "explanation": "É norma penal em branco heterogênea: o complemento (lista de substâncias) vem de fonte normativa diversa, ato administrativo do Ministério da Saúde/ANVISA.",
+    "optionExplanations": [
+      "Errada: homogênea é complementada pela mesma fonte legislativa.",
+      "Errada: inversa é quando o complemento está na sanção.",
+      "Correta: complemento de fonte diversa, heterogênea.",
+      "Errada: não é a classificação do tipo do art. 33."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-059",
+    "subject": "Direito Penal",
+    "topic": "Inimputabilidade",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 60) Para aferição da inimputabilidade por doença mental ou desenvolvimento mental incompleto ou retardado, assinale a alternativa que indica o critério adotado pelo Código Penal vigente.",
+    "options": [
+      "Psicológico.",
+      "Biológico.",
+      "Psiquiátrico.",
+      "Biopsicológico."
+    ],
+    "answer": 3,
+    "explanation": "O art. 26 do CP adota o critério biopsicológico: exige causa biológica (doença mental ou desenvolvimento incompleto/retardado) e efeito psicológico (incapacidade de entender o caráter ilícito ou de se determinar).",
+    "optionExplanations": [
+      "Errada: o critério psicológico isolado não basta.",
+      "Errada: o critério biológico isolado é o da menoridade.",
+      "Errada: psiquiátrico não é a denominação do critério legal.",
+      "Correta: biopsicológico."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-060",
+    "subject": "Direito Penal",
+    "topic": "Doença mental superveniente na execução",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 61) Helena, condenada a pena privativa de liberdade, sofre, no curso da execução da referida pena, superveniência de doença mental. Nesse caso, o juiz da execução, verificando que a enfermidade mental tem caráter permanente, deverá",
+    "options": [
+      "aplicar o Art. 183 da LEP (Lei n. 7.210/84), que assim dispõe, verbis: “Quando, no curso da execução da pena privativa de liberdade, sobrevier doença mental ou perturbação da saúde mental, o Juiz, de ofício, a requerimento do Ministério Público, da Defensoria Pública ou da autoridade administrativa, poderá determinar a substituição da pena por medida de segurança.”",
+      "aplicar o Art. 97, do CP, que assim dispõe, verbis: “Se o agente for inimputável, o juiz determinará sua internação (Art. 26). Se, todavia, o fato previsto como crime for punível com detenção, poderá o juiz submetê-lo a tratamento ambulatorial.”",
+      "aplicar o Art. 41, do CP, que assim dispõe, verbis: “O condenado a quem sobrevém doença mental deve ser recolhido a hospital de custódia e tratamento psiquiátrico ou, à falta, a outro estabelecimento adequado.”",
+      "aplicar o Art. 108 da LEP (Lei n. 7.210/84), que assim dispõe, verbis: “O condenado a quem sobrevier doença mental será internado em Hospital de Custódia e Tratamento Psiquiátrico”."
+    ],
+    "answer": 0,
+    "explanation": "Sendo permanente a doença mental superveniente na execução, o art. 183 da LEP autoriza substituir a pena privativa de liberdade por medida de segurança.",
+    "optionExplanations": [
+      "Correta: substituição da pena por medida de segurança.",
+      "Errada: o art. 97 do CP trata do inimputável ao tempo do fato.",
+      "Errada: o recolhimento do art. 41 é para a doença transitória, com retorno à pena.",
+      "Errada: o dispositivo citado não regula a substituição no caso de doença permanente."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-061",
+    "subject": "Direito Penal",
+    "topic": "Lesão corporal e violenta emoção",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 62) Débora estava em uma festa com seu namorado Eduardo e algumas amigas quando percebeu que Camila, colega de faculdade, insinuava-se para Eduardo. Cega de raiva, Débora esperou que Camila fosse ao banheiro e a seguiu. Chegando lá e percebendo que estavam sozinhas no recinto, Débora desferiu vários tapas no rosto de Camila, causando-lhe lesões corporais de natureza leve. Camila, por sua vez, atordoada com o acontecido, somente deu por si quando Débora já estava saindo do banheiro, vangloriando-se da surra dada. Neste momento, com ódio de sua algoz, Camila levanta-se do chão, agarra Débora pelos cabelos e a golpeia com uma tesourinha de unha que carregava na bolsa, causando-lhe lesões de natureza grave. Com relação à conduta de Camila, assinale a afirmativa correta.",
+    "options": [
+      "Agiu em legítima defesa.",
+      "Ficará isenta de pena por inexigibilidade de conduta diversa.",
+      "Agiu em legítima defesa, mas deverá responder pelo excesso doloso.",
+      "Praticou crime de lesão corporal de natureza grave, mas poderá ter a pena diminuída."
+    ],
+    "answer": 3,
+    "explanation": "A agressão já havia cessado, afastando a legítima defesa; mas a reação sob domínio de violenta emoção, logo após injusta provocação, permite reduzir a pena da lesão corporal (art. 129, §4º, do CP).",
+    "optionExplanations": [
+      "Errada: não havia agressão atual ou iminente a repelir.",
+      "Errada: não há inexigibilidade de conduta diversa.",
+      "Errada: sem legítima defesa, não se fala em seu excesso.",
+      "Correta: lesão grave com possível diminuição de pena."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-062",
+    "subject": "Direito Penal",
+    "topic": "Extraterritorialidade",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 63) No ano de 2005, Pierre, jovem francês residente na Bulgária, atentou contra a vida do então presidente do Brasil que, na ocasião, visitava o referido país. Devidamente processado, segundo as leis locais, Pierre foi absolvido. Considerando apenas os dados descritos, assinale a afirmativa correta.",
+    "options": [
+      "É aplicável a lei penal brasileira, pois o caso narrado traz hipótese de extraterritorialidade incondicionada, exigindo-se, apenas, que o fato não tenha sido alcançado por nenhuma causa extintiva de punibilidade no estrangeiro.",
+      "Não é aplicável a lei penal brasileira, pois como Pierre foi absolvido no estrangeiro, não ficou satisfeita uma das exigências previstas à hipótese de extraterritorialidade condicionada.",
+      "Não é aplicável a lei penal brasileira, pois como o agente é estrangeiro e a conduta foi praticada em território também estrangeiro, as exigências relativas à extraterritorialidade condicionada não foram satisfeitas.",
+      "É aplicável a lei penal brasileira, pois o caso narrado traz hipótese de extraterritorialidade incondicionada, sendo irrelevante o fato de ter sido o agente absolvido no estrangeiro."
+    ],
+    "answer": 3,
+    "explanation": "Crime contra a vida do Presidente da República é hipótese de extraterritorialidade incondicionada (art. 7º, I, a, do CP), aplicável ainda que o agente tenha sido absolvido no estrangeiro, apenas computando-se pena eventualmente cumprida.",
+    "optionExplanations": [
+      "Errada: na incondicionada não se exige ausência de causa extintiva no estrangeiro.",
+      "Errada: não é hipótese condicionada.",
+      "Errada: nacionalidade do agente e local do fato não afastam a incondicionada.",
+      "Correta: extraterritorialidade incondicionada, irrelevante a absolvição estrangeira."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-063",
+    "subject": "Direito Penal",
+    "topic": "Autoria e participação",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 64) Sofia decide matar sua mãe. Para tanto, pede ajuda a Lara, amiga de longa data, com quem debate a melhor maneira de executar o crime, o melhor horário, local etc. Após longas discussões de como poderia executar seu intento da forma mais eficiente possível, a fim de não deixar nenhuma pista, Sofia pede emprestado a Lara um facão. A amiga prontamente atende ao pedido. Sofia despede-se agradecendo a ajuda e diz que, se tudo correr conforme o planejado, executará o homicídio naquele mesmo dia e assim o faz. No entanto, apesar dos cuidados, tudo é descoberto pela polícia. A respeito do caso narrado e de acordo com a teoria restritiva da autoria, assinale a afirmativa correta.",
+    "options": [
+      "Sofia e Lara devem ser consideradas coautoras do crime de homicídio. Todavia, a agravante de ter sido, o crime, praticado contra ascendente somente incide em relação à Sofia.",
+      "Sofia e Lara devem ser consideradas coautoras do crime de homicídio, incidindo, para ambas, a circunstância agravante de ter sido, o crime, praticado contra ascendente.",
+      "Sofia é a autora do delito e deve responder por homicídio com a agravante de ter sido, o crime, praticado contra ascendente. Lara, por sua vez, é apenas partícipe do crime, mas a agravante também lhe será aplicada.",
+      "Sofia é a autora do delito e deve responder por homicídio com a agravante de o crime ter sido praticado contra ascendente. Lara, por sua vez, é apenas partícipe do crime e deve responder por homicídio, sem a presença da circunstância agravante."
+    ],
+    "answer": 3,
+    "explanation": "Pela teoria restritiva, autora é quem executa o núcleo do tipo (Sofia); Lara, que emprestou o instrumento e auxiliou, é partícipe. A agravante de crime contra ascendente é circunstância pessoal e não se comunica (art. 30 do CP).",
+    "optionExplanations": [
+      "Errada: Lara não executou o núcleo do homicídio.",
+      "Errada: Lara não é coautora e a agravante não se comunica.",
+      "Errada: a agravante pessoal não alcança a partícipe.",
+      "Correta: Sofia autora com agravante; Lara partícipe sem a agravante."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-064",
+    "subject": "Direito Processual Penal",
+    "topic": "Tribunal do Júri",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 65) Quanto ao julgamento pelo Tribunal do Júri, assinale a afirmativa incorreta.",
+    "options": [
+      "Durante os debates em Plenário, os jurados poderão solicitar ao orador, por intermédio do juiz-presidente do Tribunal do Júri, que esclareça algum fato por ele alegado em sua tese.",
+      "Se a verificação de qualquer fato, reconhecida como essencial para o julgamento da causa, não puder ser realizada imediatamente, o juiz-presidente determinará que o Conselho de Sentença se recolha à sala secreta, ordenando a realização das diligências entendidas necessárias.",
+      "As partes não poderão fazer referência, em plenário, à decisão de pronúncia, às decisões posteriores que julgaram admissível a acusação ou à determinação do uso de algemas como argumento de autoridade que beneficiem ou prejudiquem o acusado.",
+      "Durante o julgamento, não será permitida a leitura de documento ou a exibição de objeto que não tiver sido juntado aos autos com a antecedência mínima de três dias úteis, dando-se ciência à outra parte."
+    ],
+    "answer": 1,
+    "explanation": "Se a verificação de fato essencial não puder ser feita imediatamente, o juiz-presidente dissolve o Conselho de Sentença e ordena as diligências (art. 481 do CPP), e não o recolhe à sala secreta.",
+    "optionExplanations": [
+      "Correta como afirmação: jurados podem pedir esclarecimentos por intermédio do juiz-presidente.",
+      "Incorreta: dissolve-se o Conselho de Sentença.",
+      "Correta como afirmação: vedação do art. 478 do CPP.",
+      "Correta como afirmação: regra dos três dias úteis do art. 479 do CPP."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-065",
+    "subject": "Direito Processual Penal",
+    "topic": "Revisão criminal",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 66) Frida foi condenada pela prática de determinado crime. Como nenhuma das partes interpôs recurso da sentença condenatória, tal decisão transitou em julgado, definitivamente, dentro de pouco tempo. Pablo, esposo de Frida, sempre soube da inocência de sua consorte, mas somente após a condenação definitiva é que conseguiu reunir as provas necessárias para inocentá-la. Ocorre que Frida não deseja vivenciar novamente a angústia de estar perante o Judiciário, preferindo encarar sua condenação injusta como um meio de tornar-se uma pessoa melhor. Nesse sentido, tomando-se por base o caso apresentado e a medida cabível à espécie, assinale a afirmativa correta.",
+    "options": [
+      "Caso Frida tivesse sido absolvida com base em falta de provas, seria possível ingressar com revisão criminal para pedir a mudança do fundamento da absolvição.",
+      "Pablo pode ingressar com revisão criminal em favor de Frida, ainda que sem a concordância desta.",
+      "Caso a sentença dada à Frida, no caso concreto, a tivesse condenado mas, ao mesmo tempo, reconhecido a prescrição da pretensão executória, seria incabível revisão criminal.",
+      "Da decisão que julga a revisão criminal são cabíveis, por exemplo, embargos de declaração, mas não cabe apelação."
+    ],
+    "answer": 3,
+    "explanation": "A revisão criminal é julgada por tribunal; contra seu acórdão cabem embargos de declaração e recursos aos tribunais superiores, não apelação. Em vida, só o condenado (ou procurador) pode requerê-la.",
+    "optionExplanations": [
+      "Errada: revisão criminal não serve para mudar fundamento de absolvição em favor do absolvido.",
+      "Errada: o cônjuge só pode requerer após a morte do condenado.",
+      "Errada: mesmo com prescrição executória, a revisão pode afastar os efeitos da condenação.",
+      "Correta: cabem embargos de declaração, não apelação."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-066",
+    "subject": "Direito Processual Penal",
+    "topic": "Renúncia ao recurso",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 67) De acordo com a doutrina, recurso é todo meio voluntário de impugnação apto a propiciar ao recorrente resultado mais vantajoso. Em alguns casos, fenômenos processuais impedem o caminho natural de um recurso. Quando a parte se manifesta, esclarecendo que não deseja recorrer, estamos diante do fenômeno processual conhecido como",
+    "options": [
+      "deserção.",
+      "renúncia.",
+      "desistência.",
+      "preclusão."
+    ],
+    "answer": 1,
+    "explanation": "Manifestar que não deseja recorrer, antes de interpor o recurso, é renúncia; desistência pressupõe recurso já interposto.",
+    "optionExplanations": [
+      "Errada: deserção é o não recolhimento do preparo, quando exigido.",
+      "Correta: renúncia ao direito de recorrer.",
+      "Errada: desistência ocorre após a interposição.",
+      "Errada: preclusão é gênero, não o fenômeno descrito."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-067",
+    "subject": "Direito Processual Penal",
+    "topic": "Lei processual penal no tempo",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 68) A Lei n. 9.099/95 modificou a espécie de ação penal para os crimes de lesão corporal leve e culposa. De acordo com o Art. 88 da referida lei, tais delitos passaram a ser de ação penal pública condicionada à representação. Tratando-se de questão relativa à Lei Processual Penal no Tempo, assinale a alternativa que corretamente expõe a regra a ser aplicada para processos em curso que não haviam transitado em julgado quando da alteração legislativa.",
+    "options": [
+      "Aplica-se a regra do Direito Penal de irretroatividade da lei, por ser norma mais gravosa.",
+      "Aplica-se a regra do Direito Penal de retroagir a lei, por ser norma mais benigna.",
+      "Aplica-se a regra do Direito Processual de imediatidade, em que a lei é aplicada no momento em que entra em vigor, devendo-se questionar se a novatio legis é mais gravosa ou não.",
+      "Aplica-se a regra do Direito Processual de imediatidade, em que a lei é aplicada no momento em que entra em vigor, sem que se questione se mais gravosa ou não."
+    ],
+    "answer": 1,
+    "explanation": "A exigência de representação é norma processual de conteúdo material mais benéfica ao réu, pois pode extinguir a punibilidade; por isso retroage aos processos sem trânsito em julgado.",
+    "optionExplanations": [
+      "Errada: a norma nova é mais benéfica, não mais gravosa.",
+      "Correta: retroatividade da lei mais benigna.",
+      "Errada: não é simples imediatidade processual.",
+      "Errada: tratando-se de norma mista benéfica, ela retroage."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-068",
+    "subject": "Direito Processual Penal",
+    "topic": "Lei processual penal no espaço",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 69) Em um processo em que se apura a prática dos delitos de supressão de tributo e evasão de divisas, o Juiz Federal da 4ª Vara Federal Criminal de Arroizinho determina a expedição de carta rogatória para os Estados Unidos da América, a fim de que seja interrogado o réu Mário. Em cumprimento à carta, o tribunal americano realiza o interrogatório do réu e devolve o procedimento à Justiça Brasileira, a 4ª Vara Federal Criminal. O advogado de defesa de Mário, ao se deparar com o teor do ato praticado, requer que o mesmo seja declarado nulo, tendo em vista que não foram obedecidas as garantias processuais brasileiras para o réu. Exclusivamente sobre o ponto de vista da Lei Processual no Espaço, a alegação do advogado está correta?",
+    "options": [
+      "Não, pois no processo penal vigora o princípio da extraterritorialidade, já que as normas processuais brasileiras podem ser aplicadas fora do território nacional.",
+      "Sim, pois no processo penal vigora o princípio da territorialidade, já que as normas processuais brasileiras podem ser aplicadas em qualquer território.",
+      "Sim, pois no processo penal vigora o princípio da extraterritorialidade, já que as normas processuais brasileiras podem ser aplicadas fora do território nacional.",
+      "Não, pois no processo penal vigora o princípio da territorialidade, já que as normas processuais brasileiras só se aplicam no território nacional."
+    ],
+    "answer": 3,
+    "explanation": "Pelo art. 1º do CPP, a lei processual penal brasileira aplica-se no território nacional (territorialidade); ato praticado no exterior por rogatória segue a lei do lugar da prática.",
+    "optionExplanations": [
+      "Errada: não vigora extraterritorialidade processual.",
+      "Errada: a conclusão e o fundamento estão invertidos.",
+      "Errada: não há extraterritorialidade das normas processuais.",
+      "Correta: territorialidade da lei processual penal."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-069",
+    "subject": "Direito do Trabalho",
+    "topic": "Acidente de trabalho e contrato de experiência",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 70) Rodrigo foi admitido pela empresa Dona Confecções, a título de experiência, por 45 dias. No 35º dia após a admissão, Rodrigo foi vítima de um acidente do trabalho de média proporção, que o obrigou ao afastamento por 18 dias. De acordo com o entendimento do TST:",
+    "options": [
+      "O contrato poderá ser rompido porque foi realizado por prazo determinado, de forma que nenhum fator, por mais relevante que seja, poderá elastecê-lo.",
+      "Rodrigo poderá ser desligado porque a natureza jurídica da ruptura não será resilição unilateral, mas caducidade contratual, que é outra modalidade de rompimento.",
+      "Rodrigo não pode ter o contrato rompido no termo final, pois em razão do acidente do trabalho sofrido, terá garantia no emprego até 5 meses após o retorno, conforme Lei previdenciária.",
+      "Rodrigo não poderá ser dispensado pois, em razão do acidente do trabalho, possui garantia no emprego, mesmo no caso de contrato a termo."
+    ],
+    "answer": 3,
+    "explanation": "A Súmula 378, III, do TST reconhece a estabilidade acidentária do art. 118 da Lei 8.213/91 também nos contratos por prazo determinado, inclusive de experiência.",
+    "optionExplanations": [
+      "Errada: o acidente de trabalho projeta a garantia mesmo no contrato a termo.",
+      "Errada: a natureza da ruptura não afasta a estabilidade.",
+      "Errada: a garantia é de 12 meses após a cessação do auxílio-doença acidentário, não de 5 meses.",
+      "Correta: garantia de emprego mesmo no contrato a termo."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-070",
+    "subject": "Direito do Trabalho",
+    "topic": "Aprendiz com deficiência",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 71) A empresa Gomes Sardinha Móveis Ltda. é procurada por um jovem portador de deficiência, que tem 30 anos, e deseja ser contratado como aprendiz de marceneiro. A empresa tem dúvida sobre a possibilidade legal dessa contratação. A partir do caso relatado, assinale a afirmativa correta.",
+    "options": [
+      "Não se aplica a idade máxima ao aprendiz portador de deficiência, de modo que a contratação é possível.",
+      "Não existe idade máxima para a contratação de aprendizes, daí porque, em qualquer hipótese, a admissão é possível.",
+      "A idade máxima do aprendiz é de 24 anos, não havendo exceção, pelo que não é possível a contratação.",
+      "Havendo autorização da Superintendência Regional do Trabalho, o jovem poderá ser contratado como aprendiz, haja vista sua situação especial."
+    ],
+    "answer": 0,
+    "explanation": "O art. 428, §5º, da CLT dispensa a idade máxima de 24 anos para o aprendiz com deficiência, permitindo a contratação aos 30 anos.",
+    "optionExplanations": [
+      "Correta: não se aplica a idade máxima ao aprendiz com deficiência.",
+      "Errada: em regra há idade máxima de 24 anos.",
+      "Errada: a lei prevê exatamente essa exceção.",
+      "Errada: não depende de autorização da Superintendência."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-071",
+    "subject": "Direito do Trabalho",
+    "topic": "Desconto salarial por dano culposo",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 72) Paulo, motorista de ônibus, mantém contrato de trabalho com a empresa Transporte Seguro S/A, no qual há estipulação escrita de que o motorista envolvido em acidente de trânsito será descontado pelas avarias e prejuízos causados. Em um dia comum, Paulo ultrapassou o sinal vermelho e colidiu com veículo que vinha do outro lado do cruzamento. Não houve vítimas, mas os veículos ficaram impedidos de trafegar em razão das avarias e o coletivo foi multado por avanço de sinal. A empresa entendeu por bem descontar do salário de Paulo o conserto do ônibus, bem como as despesas com o conserto do veículo de passeio. Diante disso, assinale a afirmativa correta.",
+    "options": [
+      "A empresa agiu corretamente, pois Paulo agiu com culpa e havia previsão contratual para tanto.",
+      "A empresa agiu de forma incorreta, pois só poderia descontar um dos danos, pois todos os descontos acarretaram bis in idem.",
+      "A empresa agiu de forma incorreta, pois não poderia descontar nada de Paulo, dado o princípio da intangibilidade salarial.",
+      "A empresa agiu de forma incorreta, pois não houve dolo por parte do empregado e é dela o risco do negócio. Logo, o desconto é descabido."
+    ],
+    "answer": 0,
+    "explanation": "O art. 462, §1º, da CLT permite desconto por dano causado pelo empregado quando houver acordo prévio (dano culposo) ou dolo; havia estipulação escrita e culpa ao avançar o sinal.",
+    "optionExplanations": [
+      "Correta: culpa mais previsão contratual autorizam o desconto.",
+      "Errada: os dois prejuízos decorrem do mesmo fato culposo e são descontáveis.",
+      "Errada: a intangibilidade salarial admite a exceção do art. 462, §1º.",
+      "Errada: com acordo prévio, basta a culpa, sem necessidade de dolo."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-072",
+    "subject": "Direito do Trabalho",
+    "topic": "Advogado empregado e adicional noturno",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 73) Marco Aurélio é advogado empregado em um escritório de advocacia, com CTPS assinada, tendo acertado na contratação a dedicação exclusiva. Num determinado mês, Marco cumpriu jornada de 2ª a 6ª feira das 12:00 às 21:00 h com intervalo de uma hora para refeição. Com base no caso apresentado, assinale a afirmativa correta.",
+    "options": [
+      "Não haverá pagamento de adicional noturno porque a jornada não ultrapassou as 22:00 h",
+      "Marco tem direito ao adicional noturno de 20% sobre a jornada compreendida entre 20:00 e 21:00 h",
+      "Marco tem direito a horas extra, sendo assim reputadas as que ultrapassam a 4ª hora diária, com acréscimo de 50%.",
+      "Marco tem direito ao adicional noturno de 25% sobre a jornada compreendida entre 20:00 e 21:00 h"
+    ],
+    "answer": 3,
+    "explanation": "Para o advogado empregado, o Estatuto da OAB (art. 20, §3º) fixa adicional noturno de 25% pelo trabalho entre 20h e 5h; com dedicação exclusiva, a jornada de 8 horas não gera horas extras além da 4ª hora.",
+    "optionExplanations": [
+      "Errada: para advogado, a hora noturna começa às 20h.",
+      "Errada: o percentual do advogado é de 25%, não 20%.",
+      "Errada: com dedicação exclusiva, a jornada normal pode ser de 8 horas.",
+      "Correta: adicional de 25% entre 20h e 21h."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-073",
+    "subject": "Direito do Trabalho",
+    "topic": "Prescrição e comissão de conciliação prévia",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 74) Félix trabalhou na empresa Só Patinhas Pet Shop de 03.01.2011 a 15.06.2011, quando recebeu aviso prévio indenizado. Em 10.07.2013 procurou a comissão de conciliação prévia de sua categoria, reclamando contra a ausência de pagamento de algumas horas extras. A sessão foi designada para 20.07.2013, mas a empresa não compareceu. Munido de declaração neste sentido, Félix ajuizou reclamação trabalhista em 22.07.2013 postulando as referidas horas extraordinárias. Em defesa, a ré arguiu prescrição bienal. A partir dessa situação, assinale a afirmativa correta.",
+    "options": [
+      "Está prescrito porque o período do aviso prévio não é computado para a contagem de prescrição, pois foi indenizado, e a apresentação de demanda na Comissão de Conciliação Prévia não gera qualquer efeito.",
+      "Não se cogita de prescrição no caso apresentado, pois com o ajuizamento da demanda perante a Comissão de Conciliação Prévia, o prazo foi interrompido.",
+      "Não se cogita de prescrição no caso apresentado, pois com o ajuizamento da demanda perante a Comissão de Conciliação Prévia, o prazo prescricional foi suspenso.",
+      "Ocorreu prescrição porque a ação foi ajuizada após dois anos do rompimento do contrato."
+    ],
+    "answer": 2,
+    "explanation": "O aviso prévio indenizado projeta o término do contrato para 15.07.2011; a demanda à Comissão de Conciliação Prévia em 10.07.2013 suspendeu a prescrição (art. 625-G da CLT), retomada após a sessão frustrada, de modo que a ação de 22.07.2013 é tempestiva.",
+    "optionExplanations": [
+      "Errada: o aviso prévio indenizado integra o tempo de serviço e a CCP suspende a prescrição.",
+      "Errada: o efeito é suspensão, não interrupção.",
+      "Correta: suspensão do prazo pela demanda à CCP.",
+      "Errada: computados aviso prévio e suspensão, não houve prescrição bienal."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-074",
+    "subject": "Direito do Trabalho",
+    "topic": "Contrato de experiência com cláusula assecuratória",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 75) Bernardo é contratado a título de experiência para exercer a função de auxiliar de almoxarife, com prazo de 60 dias. Em seu contrato consta uma cláusula assecuratória do direito recíproco de rescisão. Quarenta dias depois do início do contrato, a empresa manifesta desejo de não mais permanecer com Bernardo em seus quadros. Diante disso, e considerando a legislação de regência, assinale a afirmativa correta.",
+    "options": [
+      "Bernardo não terá direito a qualquer indenização por tratar-se de contrato de experiência, de modo que sabia que a qualquer momento poderia ter o pacto rompido.",
+      "Bernardo terá direito de receber aviso prévio e sua integração para todos os fins, além dos proporcionais de 13º salário, férias acrescidas de 1/3, saque do FGTS e indenização de 40% sobre o FGTS.",
+      "A empresa será obrigada a ressarcir Bernardo dos prejuízos que a este deu causa, além de ser obrigada a pagar, pela metade, todos os direitos como se fosse uma dispensa sem justa causa – aviso prévio, 13º proporcional, férias proporcionais acrescidas de 1/3 e 20% sobre o FGTS.",
+      "Bernardo receberá como indenização metade dos dias que faltavam para o término do contrato – 20 dias -, além dos proporcionais de 13º salário e férias acrescidas de 1/3. Poderá ainda sacar o FGTS, mas sem direito à indenização de 40%."
+    ],
+    "answer": 1,
+    "explanation": "Com cláusula assecuratória do direito recíproco de rescisão antecipada (art. 481 da CLT), aplicam-se as regras da rescisão dos contratos por prazo indeterminado, com aviso prévio e verbas de dispensa sem justa causa.",
+    "optionExplanations": [
+      "Errada: a cláusula assecuratória gera direitos rescisórios plenos.",
+      "Correta: direitos de dispensa sem justa causa.",
+      "Errada: não há pagamento pela metade nessa hipótese.",
+      "Errada: a indenização da metade do período restante vale sem cláusula assecuratória (art. 479)."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-075",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Perempção trabalhista",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 76) Um determinado trabalhador ajuizou uma reclamação trabalhista e, na data designada, faltou injustificadamente à audiência. Seu advogado requereu o desentranhamento dos documentos, no que foi atendido. Dois meses depois, apresentou a mesma reclamação, mas posteriormente resolve desistir dela em mesa de audiência, o que foi homologado pelo magistrado, sendo extinto o processo sem resolução do mérito. Caso queira ajuizar uma nova ação, o trabalhador",
+    "options": [
+      "poderá ajuizar a nova ação de imediato, contanto que pague o valor de uma multa que será arbitrada pelo juiz.",
+      "deverá aguardar seis meses para ajuizar ação contra aquele empregador, mas não para outros que porventura venha a ter.",
+      "terá de aguardar o prazo de seis meses, pois contra ele será aplicada a pena de perempção.",
+      "não precisará aguardar nenhum prazo para ajuizar nova ação."
+    ],
+    "answer": 2,
+    "explanation": "O art. 732 da CLT impõe perempção de seis meses a quem, por duas vezes, der causa ao arquivamento/extinção da reclamação por ausência ou desistência nas hipóteses legais.",
+    "optionExplanations": [
+      "Errada: não basta pagar multa para ajuizar de imediato.",
+      "Errada: a perempção impede nova reclamação pelo prazo legal, sem a ressalva formulada.",
+      "Correta: aguardar seis meses por perempção.",
+      "Errada: há prazo de seis meses a cumprir."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-076",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Ônus da prova e confissão ficta",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 77) Após trabalhar como empregado durante 6 meses, Paulo ajuizou reclamação trabalhista em face de sua exempregadora, a empresa Alfa Beta Ltda., pretendendo horas extras, nulidade do pedido de demissão por coação, além de adicional de insalubridade. Na primeira audiência o feito foi contestado, negando a ré o trabalho extraordinário, a coação e a atividade insalubre. Foram juntados controles de ponto e carta de próprio punho de Paulo pedindo demissão, documentos estes que foram impugnados pelo autor. Não foi produzida a prova técnica (perícia). Para a audiência de prosseguimento, as partes estavam intimadas pessoalmente para depoimentos pessoais, sob pena de confissão, mas não compareceram, estando presentes apenas os advogados. Declarando as partes que não têm outras provas a produzir, o Juiz encerrou a fase de instrução, seguindo o processo concluso para sentença. Com base nestas considerações, analise a distribuição do ônus da prova e assinale a afirmativa correta.",
+    "options": [
+      "A ausência das partes gera a confissão ficta recíproca, devendo ser aplicada a regra de que para os fatos constitutivos cabe o ônus da prova ao autor, e para os extintivos, modificativos e impeditivos, o ônus será do réu. Assim, todos os pedidos deverão ser julgados improcedentes.",
+      "Não há confissão em razão da presença dos advogados. Mas não havendo outras provas, os pedidos deverão ser julgados improcedentes.",
+      "Em razão da confissão, presumem-se verdadeiros os fatos alegados. Tal aliado ao princípio da proteção ao hipossuficiente leva à presunção de que Paulo foi coagido a pedir demissão, trabalhava extraordinariamente e faz jus ao adicional de insalubridade. Logo, os pedidos procedem.",
+      "Em razão da confissão, os pedidos de horas extras e nulidade do pedido de demissão procedem. Porém, improcede o de adicional de insalubridade, pois necessária a prova pericial para configurar o grau de insalubridade. Logo, este pleito improcede."
+    ],
+    "answer": 0,
+    "explanation": "Ausentes ambas as partes intimadas sob pena de confissão, há confissão ficta recíproca, que se neutraliza; decide-se pelo ônus da prova, e, sem prova dos fatos constitutivos (horas extras, coação e insalubridade, esta dependente de perícia), os pedidos improcedem.",
+    "optionExplanations": [
+      "Correta: confissão recíproca e julgamento pelo ônus da prova.",
+      "Errada: a presença dos advogados não afasta a confissão ficta das partes ausentes.",
+      "Errada: a confissão recíproca não presume verdadeiros só os fatos do autor.",
+      "Errada: também improcedem horas extras e nulidade do pedido de demissão, sem prova do autor."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-077",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Representação em audiência",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 78) Ícaro, piloto de avião, foi empregado da empresa VoeAlto Linhas Aéreas S/A de 12 de maio de 2010 a 20 de abril de 2012. Ao ser dispensado, deixou de receber parte de seus haveres trabalhistas da extinção, razão pela qual ajuizou reclamação trabalhista. A audiência foi designada para 10/10/2013. Porém, nessa data Ícaro estaria fora do país, já que necessitado de emprego e com a escassez do mercado nacional, empregou-se como piloto na China, onde reside, e não faz voos para o Brasil. Você é o advogado de Ícaro que, naturalmente, tem pressa em receber seus direitos sonegados. Assinale a alternativa que indica a medida legal a ser adotada para o mais rápido desenrolar do processo.",
+    "options": [
+      "Deverá ser requerido o adiamento da audiência sem data posterior e, tão logo Ícaro informe quando poderá estar no Brasil, será requerido ao juiz a designação da realização da audiência.",
+      "Como advogado de Ícaro você deverá ter procuração com poderes especiais para representá-lo e assisti-lo em audiência suprindo assim a ausência.",
+      "Tendo em vista tratar-se de motivo relevante, e estar devidamente comprovado, Ícaro poderá fazer-se representar por outro empregado de mesma profissão ou por seu sindicato de classe.",
+      "Tendo em vista tratar-se de motivo poderoso, e estar devidamente comprovado, Ícaro poderá fazer-se representar por membro de sua família ou outro empregado da mesma empresa empregadora."
+    ],
+    "answer": 2,
+    "explanation": "O art. 843, §2º, da CLT permite que, por motivo poderoso devidamente comprovado, o empregado se faça representar em audiência por outro empregado da mesma profissão ou pelo sindicato.",
+    "optionExplanations": [
+      "Errada: adiar sem data não é a medida legal mais rápida.",
+      "Errada: o advogado não supre a presença pessoal da parte para esse fim.",
+      "Correta: representação por empregado da mesma profissão ou sindicato.",
+      "Errada: a lei não prevê representação por familiar ou empregado da mesma empresa."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-078",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Dissídio coletivo de greve",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 11º Exame, questão 79) Tendo em vista a proximidade de realização de grande evento na área de esportes, a cidade de Tribobó do Oeste decidiu reformar seu estádio de futebol. Para tanto, após licitação, contratou a empresa Alfa Ltda. para executar a reforma no prazo de um ano. Faltando dois meses para a conclusão da obra e a realização do mega evento, os operários entraram em greve paralisando os trabalhos integralmente. Diante destes fatos, assinale a afirmativa que se coaduna com a legitimidade ativa para instauração do dissídio coletivo.",
+    "options": [
+      "Tanto a empresa Alfa Ltda. como o Sindicato da categoria dos empregados poderá instaurar a instância, sendo o ato privativo das partes litigantes.",
+      "Por haver interesse público a legitimidade ativa é exclusiva da empresa e do sindicato, bem como do Ministério Público do Trabalho, em caráter excepcional.",
+      "Apenas o Sindicado dos Empregados poderá requerer a instauração do dissídio coletivo, já que se trata do sujeito ativo no caso de greve, sendo a empresa Alfa ré no processo.",
+      "O dissídio poderá ser instaurado pelas partes por representação escrita ao Presidente do Tribunal; bem como por iniciativa do próprio Presidente e, ainda, por requerimento do Ministério Público do Trabalho."
+    ],
+    "answer": 3,
+    "explanation": "O art. 856 da CLT prevê instauração do dissídio coletivo por representação escrita das partes ao Presidente do Tribunal, por iniciativa deste ou a requerimento do Ministério Público do Trabalho.",
+    "optionExplanations": [
+      "Errada: não é ato privativo das partes.",
+      "Errada: a legitimidade não é exclusiva nos termos descritos.",
+      "Errada: a empresa e o MPT também podem instaurar.",
+      "Correta: reproduz o art. 856 da CLT."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab11-079",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Ação de cumprimento",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Média",
+    "question": "(OAB 11º Exame, questão 80) No acordo coletivo em vigor firmado pela empresa Pluma Comércio de Óculos Ltda. existe uma cláusula na qual os seus empregados podem adquirir as mercadorias lá produzidas a preço de custo. Emerson, empregado desta firma, pretendia comprar um par de óculos, mas o empregador exigiu que ele pagasse também o valor da margem mínima de lucro do comércio local. Diante do ocorrido, assinale a alternativa que contempla a ação que, de acordo com a CLT, deverá ser ajuizada por Emerson para fazer prevalecer o seu direito.",
+    "options": [
+      "Ação de Cumprimento.",
+      "Ação Monitória.",
+      "Execução de Título Extrajudicial.",
+      "Mandado de Segurança."
+    ],
+    "answer": 0,
+    "explanation": "Para exigir o cumprimento de cláusula de acordo coletivo, a CLT prevê a ação de cumprimento (art. 872), cabível também ao empregado individualmente.",
+    "optionExplanations": [
+      "Correta: ação de cumprimento do acordo coletivo.",
+      "Errada: monitória não é a via prevista para cláusula coletiva.",
+      "Errada: não se executa diretamente a cláusula como título extrajudicial.",
+      "Errada: não há direito líquido e certo a proteger por mandado de segurança contra o empregador."
+    ],
+    "ano": 2013,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 11",
+    "source": "Prova oficial OAB 11º Exame — FGV",
+    "sourceUrl": "https://jurisway.org.br/provas/oab/eou/11",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  }
+];
+  window.GameGuessAcademyBankOAB11 = { questions };
+  const v5 = window.GameGuessAcademyContentV5;
+  if (v5 && Array.isArray(v5.questions)) v5.questions.push(...questions);
+})();
