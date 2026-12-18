@@ -52,7 +52,7 @@ assert.ok(core.includes("q.bank==='Game Guess — Banco V7'||q.bank==='Game Gues
 assert.ok(ui.includes('generalContent().lessons')&&ui.includes('generalContent().questions'),'Academia UI includes V7 lessons, flashcards and questions');
 assert.ok(ui.includes('function dailyTargets(minutes)')&&ui.includes('questions:45'),'daily study can schedule 45 questions in a 180-minute block');
 assert.ok(ui.includes("old.id==='ti-support-infra'"),'legacy TI-only focus is migrated to the broader V7 track');
-assert.ok(html.indexOf('/academy-v7-content.js?v=7.0.0')<html.indexOf('/academy-v5-ui.js?v=8.0.0'),'V7 pack loads before the Academy UI');
+assert.ok(html.indexOf('/academy-v7-content.js?v=7.0.0')<html.indexOf('/academy-v5-ui.js?v=9.0.0'),'V7 pack loads before the Academy UI');
 assert.ok(pkg.version==='50.0.0'&&pkg.scripts.test.includes('academy-v7-content.cjs'),'V7 checks run in npm test');
 
 const advancedContext={window:{}};
