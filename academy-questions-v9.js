@@ -13,6 +13,17 @@
     dificuldades: ['Fácil', 'Média', 'Alta']
   };
 
+  function answerIndex(q) {
+    if (!q || q.answer === null || q.answer === undefined || q.answer === '') return null;
+    if (Number.isInteger(q.answer)) return q.answer >= 0 && q.answer < (q.options || []).length ? q.answer : null;
+    const value = String(q.answer).trim().toUpperCase();
+    if (/^[A-F]$/.test(value)) { const index=value.charCodeAt(0)-65; return index < (q.options||[]).length ? index : null; }
+    const n=Number(value); return Number.isInteger(n)&&n>=0&&n<(q.options||[]).length?n:null;
+  }
+  function practiceable(q) {
+    return answerIndex(q)!==null && q.reviewStatus!=='pending_review' && q.answerStatus!=='needs_resolution' && q.answerStatus!=='needs_explanation' && q.answerStatus!=='annulled' && String(q.explanation||'').trim().length>0;
+  }
+
   function rawPool() {
     const pools = [
       window.GameGuessAcademyContentV5?.questions,
@@ -36,7 +47,14 @@
         ano: q.ano || q.year || null,
         question: q.question || '',
         options: Array.isArray(q.options) ? q.options : [],
-        answer: Number(q.answer) || 0,
+        answer: answerIndex(q),
+        answerStatus: q.answerStatus || (q.answer===null||q.answer===undefined?'needs_resolution':'provided_unverified'),
+        optionExplanations: Array.isArray(q.optionExplanations) ? q.optionExplanations : [],
+        reviewStatus: q.reviewStatus || '',
+        origin: q.origin || '',
+        contest: q.contest || '',
+        year: q.year || q.ano || null,
+        bank: q.bank || '',
         explanation: q.explanation || '',
         source: q.source || '',
         sourceUrl: q.sourceUrl || ''
@@ -73,9 +91,11 @@
   function render() {
     const c = $('gga3Content'); if (!c) return;
     const pool = rawPool(), f = facets(pool), list = applyFilters(pool);
+    const practiceList = list.filter(practiceable);
+    const pendingCount = list.length - practiceList.length;
     const topics = state.filters.subject ? [...new Set(pool.filter(q => q.subject === state.filters.subject).map(q => q.topic))].sort() : f.topics;
     let html = `<section class="gga9">
-      <header class="gga9-head"><h3>🧠 Banco de questões</h3><p>${list.length} de ${pool.length} questões com os filtros atuais.</p></header>
+      <header class="gga9-head"><h3>🧠 Banco de questões</h3><p>${list.length} de ${pool.length} questões com os filtros atuais. ${practiceList.length} prontas para treino; ${pendingCount} aguardam gabarito, explicação ou revisão.</p></header>
       <div class="gga9-filters">
         ${selectHtml('gga9Subject', 'Matéria', f.subjects, state.filters.subject)}
         ${selectHtml('gga9Topic', 'Assunto', topics, state.filters.topic)}
@@ -86,7 +106,7 @@
         <label class="gga9-field gga9-search"><span>Buscar no enunciado</span><input id="gga9Search" type="search" value="${esc(state.filters.search)}" placeholder="Ex.: crase, DHCP, licitação"></label>
       </div>
       <div class="gga9-actions">
-        <button type="button" class="gga9-btn primary" id="gga9Start" ${list.length ? '' : 'disabled'}>Treinar com ${Math.min(list.length, 10)} questões</button>
+        <button type="button" class="gga9-btn primary" id="gga9Start" ${practiceList.length ? '' : 'disabled'}>Treinar com ${Math.min(practiceList.length, 10)} questões</button>
         <button type="button" class="gga9-btn" id="gga9Clear">Limpar filtros</button>
         <span class="gga9-score">${state.done ? `Sessão: ${state.hits}/${state.done} acertos` : ''}</span>
       </div>
@@ -99,7 +119,7 @@
   function stageHtml(list) {
     if (!state.queue.length) {
       return list.length
-        ? `<div class="gga9-list">${list.slice(0, 20).map(q => `<article class="gga9-card"><small>${esc(q.subject)} • ${esc(q.topic)} • ${esc(q.banca)} • ${esc(q.level)}${q.ano ? ' • ' + q.ano : ''}</small><p>${esc(q.question)}</p></article>`).join('')}${list.length > 20 ? `<p class="gga9-more">Mostrando 20 de ${list.length}. Use os filtros ou inicie o treino.</p>` : ''}</div>`
+        ? `<div class="gga9-list">${list.slice(0, 20).map(q => `<article class="gga9-card"><small>${esc(q.subject)} • ${esc(q.topic)} • ${esc(q.banca)} • ${esc(q.level)}${q.ano ? ' • ' + q.ano : ''}</small><p>${esc(q.question)}</p>${practiceable(q)?'':'<b class="gga9-pending-key">Gabarito / explicação pendente — não entra nos simulados</b>'}</article>`).join('')}${list.length > 20 ? `<p class="gga9-more">Mostrando 20 de ${list.length}. Use os filtros ou inicie o treino.</p>` : ''}</div>`
         : '<p class="gga9-empty">Nenhuma questão com esses filtros ainda. Limpe um filtro ou aguarde novas questões dessa banca/curso.</p>';
     }
     const q = state.queue[state.index];
@@ -129,7 +149,7 @@
     $('gga9Search')?.addEventListener('input', e => { state.filters.search = e.target.value; state.queue = []; render(); const s = $('gga9Search'); s.focus(); s.setSelectionRange(s.value.length, s.value.length); });
     $('gga9Clear')?.addEventListener('click', () => { state.filters = { subject: '', topic: '', banca: '', level: '', curso: '', difficulty: '', search: '' }; state.queue = []; render(); });
     $('gga9Start')?.addEventListener('click', () => {
-      state.queue = [...list].sort(() => Math.random() - 0.5).slice(0, 10);
+      state.queue = [...list.filter(practiceable)].sort(() => Math.random() - 0.5).slice(0, 10);
       state.index = 0; state.picked = null; state.hits = 0; state.done = 0;
       render();
     });
