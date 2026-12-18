@@ -221,7 +221,7 @@
       return values;
     };
     function add(kind, title, subject, mins, description, count) {
-      tasks.push({id:key + ':' + kind + ':' + norm(subject).replace(/[^a-z0-9]+/g,'-'), kind:kind, title:title, subject:subject, minutes:Math.max(1,mins), description:description, count:count || 0});
+      tasks.push({id:norm(target.name||target.contest||'target').replace(/[^a-z0-9]+/g,'-') + ':' + key + ':' + kind + ':' + norm(subject).replace(/[^a-z0-9]+/g,'-'), kind:kind, title:title, subject:subject, minutes:Math.max(1,mins), description:description, count:count || 0});
     }
     if (weeklyMock) {
       const [mockMinutes, correctionMinutes, revisionMinutes] = allocateMinutes(minutes, [0.55,0.25,0.20]);
