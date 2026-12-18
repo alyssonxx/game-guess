@@ -33,7 +33,7 @@
       questionCount:30,
       proofUrl:'https://www.eticaconcursos.com.br/provas/arquivos/prova/aevsf-facape-2021-prefeitura-de-petrolina-pe-pedagogo-prova.pdf',
       answerUrl:'https://www.eticaconcursos.com.br/provas/arquivos/gabarito/aevsf-facape-2021-prefeitura-de-petrolina-pe-pedagogo-gabarito.pdf',
-      answerStatus:'official_final',answerKey:'XDCCEBCADXBDCEEBDAACDDCBABBCEA',annulled:[2,10],
+      answerStatus:'official_final',answerKey:'XDCCEBCADXBDCEEBDAACDDCBABBCEA',annulled:[1,10],
       note:'Gabarito definitivo da FACAPE. Questões 2 e 10 anuladas.',
       contentState:'pdf_reference_only'
     },
