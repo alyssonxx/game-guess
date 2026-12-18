@@ -86,6 +86,98 @@
     }
   ];
 
+  function makeResolutionOptions(item){
+    if(item.checks.length===2){
+      const specs=[
+        {letter:'A',values:[true,true],label:'As duas afirmativas verdadeiras'},
+        {letter:'B',values:[true,false],label:'I verdadeira e II falsa'},
+        {letter:'C',values:[false,true],label:'I falsa e II verdadeira'},
+        {letter:'D',values:[false,false],label:'As duas afirmativas falsas'}
+      ];
+      return specs.map(spec=>{
+        const correct=spec.values.every((value,index)=>value===item.checks[index].correct);
+        return spec.letter+': '+(correct?'Correta. ':'Incorreta. ')+spec.label+'. '+item.checks.map(x=>x.label+': '+(x.correct?'verdadeira':'falsa')+'. '+x.reason).join(' ');
+      });
+    }
+    const count=item.checks.filter(x=>x.correct).length;
+    const labels=['Nenhuma afirmativa correta','Apenas uma afirmativa correta','Apenas duas afirmativas corretas','Todas as afirmativas corretas'];
+    return labels.map((label,index)=>String.fromCharCode(65+index)+': '+(index===count?'Correta. ':'Incorreta. ')+label+'. '+item.checks.map(x=>x.label+': '+(x.correct?'verdadeira':'falsa')+'. '+x.reason).join(' '));
+  }
+  const petrolina2019ResolutionItems=[
+    {number:1,topic:'Gestão de projetos — PDCA e portfólio',answer:'C',checks:[
+      {label:'I',correct:false,reason:'Identificar o problema, definir metas e planejar ações pertencem à etapa Plan (planejar), não à etapa Do (executar) do ciclo PDCA.'},
+      {label:'II',correct:true,reason:'Um portfólio pode reunir projetos e programas sem relação direta entre si, gerenciados em conjunto para atingir objetivos estratégicos.'}]},
+    {number:2,topic:'Ética no serviço público e administração por objetivos',answer:'B',checks:[
+      {label:'I',correct:true,reason:'A atuação diligente exige atenção às ordens legais da chefia e cumprimento cuidadoso, evitando negligência.'},
+      {label:'II',correct:false,reason:'A administração por objetivos desdobra metas e promove alinhamento entre níveis organizacionais; não impede a participação de diferentes níveis.'}]},
+    {number:3,topic:'Excel — função SOMA e princípios administrativos',answer:'A',checks:[
+      {label:'I',correct:true,reason:'A função SOMA aplicada ao intervalo A1:A2 adiciona os valores numéricos dessas células.'},
+      {label:'II',correct:true,reason:'O artigo 37 da Constituição Federal submete a administração pública direta e indireta aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência.'}]},
+    {number:4,topic:'Gestão de projetos — caminho crítico e orçamento',answer:'A',checks:[
+      {label:'I',correct:true,reason:'O caminho crítico é a sequência de maior duração na rede de atividades e determina a menor duração possível do projeto, dadas as dependências.'},
+      {label:'II',correct:true,reason:'A estimativa orçamentária considera os custos dos pacotes de trabalho que compõem o escopo do projeto.'}]},
+    {number:5,topic:'Gestão de projetos — cronograma e EAP',answer:'D',checks:[
+      {label:'I',correct:false,reason:'O cronograma organiza atividades, marcos, entregas e datas para acompanhar prazos; sua finalidade é permitir controle, não elevar o risco de atrasos.'},
+      {label:'II',correct:false,reason:'A estrutura analítica do projeto (EAP) decompõe hierarquicamente o escopo em entregas e pacotes de trabalho; não é uma representação dos recursos humanos.'}]},
+    {number:6,topic:'Gestão da qualidade e Excel — texto em maiúsculas',answer:'D',checks:[
+      {label:'I',correct:false,reason:'O controle da qualidade verifica resultados contra critérios, requisitos e padrões aplicáveis; a palavra “apenas” restringe indevidamente esses critérios às especificações do patrocinador.'},
+      {label:'II',correct:false,reason:'MINÚSCULA converte texto para letras minúsculas. Para converter para maiúsculas, a função adequada é MAIÚSCULA.'}]},
+    {number:7,topic:'Contabilidade básica e Excel — soma',answer:'A',checks:[
+      {label:'I',correct:true,reason:'Na equação patrimonial, o patrimônio líquido corresponde à diferença entre ativo e passivo exigível.'},
+      {label:'II',correct:true,reason:'A fórmula =A1+A2 realiza a adição dos valores das duas células.'}]},
+    {number:8,topic:'Fluxogramas e Balanced Scorecard',answer:'D',checks:[
+      {label:'I',correct:false,reason:'Fluxogramas representam etapas e decisões de processos por símbolos conectados por linhas ou setas; não são gráficos de dispersão.'},
+      {label:'II',correct:false,reason:'O Balanced Scorecard traduz e acompanha a estratégia, alinhando objetivos, indicadores e iniciativas; não impede que os esforços sejam direcionados à missão e à visão.'}]},
+    {number:9,topic:'Matemática — operações e comparação de valores',answer:'C',checks:[
+      {label:'I',correct:true,reason:'751 + 99 + 147 = 997, valor superior a 907.'},
+      {label:'II',correct:false,reason:'Dez garrafas de 0,5 litro totalizam 5 litros, não 12 litros.'},
+      {label:'III',correct:true,reason:'212 × R$ 35 = R$ 7.420, valor superior a R$ 7.000.'}]},
+    {number:10,topic:'Matemática — divisão, subtração e multiplicação',answer:'C',checks:[
+      {label:'I',correct:true,reason:'612 ÷ 12 = 51, que é inferior a 64.'},
+      {label:'II',correct:false,reason:'799 − 91 − 137 = 571, que não é superior a 597.'},
+      {label:'III',correct:true,reason:'180 × R$ 30 = R$ 5.400, valor superior a R$ 5.000.'}]},
+    {number:11,topic:'Matemática — expressões e operações',answer:'B',checks:[
+      {label:'I',correct:false,reason:'A expressão resulta em 18, que não é superior a 22.'},
+      {label:'II',correct:false,reason:'471 − 381 = 90, que não é superior a 98.'},
+      {label:'III',correct:true,reason:'439 + 71 = 510, que é inferior a 535.'}]},
+    {number:12,topic:'Matemática — adição, divisão e multiplicação',answer:'C',checks:[
+      {label:'I',correct:false,reason:'712 + 107 + 177 = 996, que não é superior a 999.'},
+      {label:'II',correct:true,reason:'35 alunos divididos em 7 grupos resultam em 5 alunos por grupo.'},
+      {label:'III',correct:true,reason:'560 × R$ 9 = R$ 5.040, valor superior a R$ 5.000.'}]},
+    {number:13,topic:'Matemática — subtração, divisão e sinais',answer:'B',checks:[
+      {label:'I',correct:true,reason:'831 − 85 − 123 = 623, valor superior a 616.'},
+      {label:'II',correct:false,reason:'589 ÷ 19 = 31, que não é inferior a 27.'},
+      {label:'III',correct:false,reason:'−[−12 − (−5 + 3)] = −[−12 − (−2)] = 10, que não é superior a 12.'}]},
+    {number:14,topic:'Matemática — divisão e proporcionalidade',answer:'B',checks:[
+      {label:'I',correct:true,reason:'49 ÷ 7 = 7 alunos por grupo.'},
+      {label:'II',correct:false,reason:'188 kg ÷ 4 escolas = 47 kg por escola, não 57 kg.'},
+      {label:'III',correct:false,reason:'10 × 0,6 kg = 6 kg, não 8 kg.'}]},
+    {number:15,topic:'Interpretação de texto — Educação de Jovens e Adultos',answer:'A',checks:[
+      {label:'I',correct:true,reason:'O texto informa que a idade mínima para matrícula no Ensino Médio do CEJA é 18 anos.'},
+      {label:'II',correct:true,reason:'O CEJA é uma modalidade de educação voltada a jovens e adultos, conforme a própria descrição do texto-base.'}]},
+    {number:16,topic:'Interpretação de texto — identificação de informação',answer:'D',checks:[
+      {label:'I',correct:false,reason:'O texto trata da abertura de matrículas no CEJA e não menciona campanha de conscientização sobre reciclagem.'},
+      {label:'II',correct:false,reason:'O texto não anuncia Curso de Educadores Ambientais; informa vagas para Ensino Fundamental II e Ensino Médio no CEJA.'}]},
+    {number:17,topic:'Interpretação de texto — vagas e requisito etário',answer:'B',checks:[
+      {label:'I',correct:true,reason:'O texto informa vagas distribuídas nos turnos da manhã, tarde e noite.'},
+      {label:'II',correct:false,reason:'A idade mínima indicada para o Ensino Fundamental II é 15 anos, não 18.'}]},
+    {number:18,topic:'Interpretação de texto — inferência e finalidade',answer:'D',checks:[
+      {label:'I',correct:false,reason:'O texto menciona vagas para Ensino Fundamental II e Ensino Médio; portanto, não se limita ao Ensino Médio.'},
+      {label:'II',correct:false,reason:'O texto não apresenta curso de segurança no trânsito; essa finalidade não aparece no material-base.'}]},
+    {number:19,topic:'Interpretação de texto — público-alvo e faixa etária',answer:'A',checks:[
+      {label:'I',correct:true,reason:'As modalidades citadas atendem pessoas a partir de 15 anos, considerando o requisito do Ensino Fundamental II e o requisito superior do Ensino Médio.'},
+      {label:'II',correct:true,reason:'O texto estabelece idade mínima de 15 anos para matrícula no Ensino Fundamental II.'}]},
+    {number:20,topic:'Interpretação de texto — leitura de dados e inferência',answer:'C',checks:[
+      {label:'I',correct:false,reason:'O texto informa 600 vagas no total, distribuídas em 200 por turno; não são mais de 600 vagas pela manhã.'},
+      {label:'II',correct:true,reason:'O texto informa que o Ensino Médio do CEJA é destinado a pessoas com idade mínima de 18 anos, permitindo a matrícula de adultos.'}]}
+  ].map(item=>({
+    ...item,
+    explanation:item.checks.map(check=>check.label+': '+(check.correct?'verdadeira. ':'falsa. ')+check.reason).join(' '),
+    optionExplanations:makeResolutionOptions(item)
+  }));
+  const petrolina2019Assistant=curated.find(item=>item.id==='petrolina-2019-assistente-administrativo');
+  if(petrolina2019Assistant)petrolina2019Assistant.resolutionItems=petrolina2019ResolutionItems;
+
   function normaliseKey(record){
     const key=String(record.answerKey||'').replace(/\s/g,'').toUpperCase();
     const count=Number(record.questionCount||0);
