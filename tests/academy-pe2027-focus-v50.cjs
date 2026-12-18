@@ -31,7 +31,7 @@ for(const lesson of api.lessons){
   assert.ok(lesson.parts.every(x=>x.length>70),'substantive lesson sections: '+lesson.id);
   assert.ok(lesson.source.startsWith('https://'));
 }
-assert.equal(context.window.GameGuessAcademyContentV5.questions.length,48,'author questions are registered in the shared V5 content pool');
+assert.equal(context.window.GameGuessAcademyContentV5.questions.length,54,'author questions are registered in the shared V5 content pool');
 assert.ok(api.profiles.find(x=>x.id==='ufpe-assistente').format.includes('15 a 20 linhas'));
 assert.ok(api.profiles.filter(x=>x.id.startsWith('crc-')).every(x=>x.disc.includes('20 a 30 linhas')));
 assert.ok(api.profiles.find(x=>x.id==='crc-suporte').format.includes('Inglês'));
