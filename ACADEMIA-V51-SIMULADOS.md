@@ -8,6 +8,8 @@ A V51 parte da versão atual da branch principal e adiciona uma ferramenta de si
 - CRC-PE Analista de Suporte: 20 Básicos (incluindo Inglês), 10 Complementares e 30 Específicos de TI.
 - CRC-PE Analista de TI: 20 Básicos (incluindo Inglês), 10 Complementares e 30 Específicos de TI.
 
+Nos dois cargos de TI, o construtor reserva ao menos uma questão de Inglês no bloco básico sempre que houver itens elegíveis no banco. Isso assegura cobertura do assunto sem inventar um percentual ou subquota não especificado no edital.
+
 O construtor utiliza o banco carregado na Academia, elimina duplicatas, ignora questões pendentes de revisão e exige a quantidade exata em cada seção antes de habilitar a prova. Questões históricas de outros concursos são fontes de treino; cada item exibe a origem disponível. O simulado não é apresentado como caderno oficial de 2027.
 
 ## Uso e persistência
