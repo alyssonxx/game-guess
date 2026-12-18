@@ -35,6 +35,8 @@ const randomizedFive=api.randomizeQuestionBatch(q5,()=>0.19);
 const fiveCounts=[0,0,0,0,0];
 randomizedFive.forEach((q,i)=>{fiveCounts[q.answer]++;assert.equal(q.options[q.answer],q5[i].options[4])});
 assert.deepEqual(fiveCounts,[5,5,5,5,5],'five-option questions distribute correct positions evenly');
+const withoutAlternatives=api.randomizeQuestionBatch([{id:'no-explanations',question:'Q',options:['A','B','C','D'],answer:0,optionExplanations:[]}],()=>0.2)[0];
+assert.equal(withoutAlternatives.optionExplanations.length,0,'empty explanation arrays must not become empty per-option explanation panels');
 const blankQ={id:'blank-answer-a',subject:'Português',question:'Item em branco',options:['Correta','Errada'],answer:0,explanation:'Explicação da resposta A.'};
 const blankResult=api.recordPracticeAttempt(blankQ,null,{mode:'Teste de regressão'});
 assert.equal(blankResult.correct,false,'null must not be coerced into answer index zero');
