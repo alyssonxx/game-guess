@@ -17,21 +17,21 @@ for(const exam of api.curated){
   assert.equal(exam.contentState,'pdf_reference_only','external PDF is not falsely counted as imported questions');
 }
 const pedagogo=api.curated.find(x=>x.id==='petrolina-2021-pedagogo');
-assert.deepEqual(pedagogo.annulled,[2,10]);
+assert.deepEqual(Array.from(pedagogo.annulled),[2,10]);
 const professor=api.curated.find(x=>x.id==='petrolina-2021-professor-anos-iniciais');
-assert.deepEqual(professor.annulled,[8]);
+assert.deepEqual(Array.from(professor.annulled),[8]);
 const history=api.curated.find(x=>x.id==='petrolina-2021-professor-historia');
-assert.deepEqual(history.annulled,[19]);
+assert.deepEqual(Array.from(history.annulled),[19]);
 const cremepe=api.curated.find(x=>x.id==='cremepe-2021-agente-fiscal');
-assert.deepEqual(cremepe.annulled,[14,20]);
+assert.deepEqual(Array.from(cremepe.annulled),[14,20]);
 const cro=api.curated.find(x=>x.id==='cro-pe-2021-auxiliar-administracao');
-assert.deepEqual(cro.annulled,[14]);
+assert.deepEqual(Array.from(cro.annulled),[14]);
 const petrolina2019=api.curated.find(x=>x.id==='petrolina-2019-assistente-administrativo');
 assert.equal(petrolina2019.examDate,'2019-02-03');
 assert.equal(petrolina2019.answerStatus,'official_final');
 const camara2019=api.curated.find(x=>x.id==='petrolina-2019-camara-agente-administrativo');
 assert.ok(api.normaliseKey(camara2019));
-assert.deepEqual(camara2019.annulled,[12,14,16,20]);
+assert.deepEqual(Array.from(camara2019.annulled),[12,14,16,20]);
 const loaded=api.extractLoadedExams([
  {id:'a',origin:'prova-anterior',ano:2018,orgao:'COMPESA',cargo:'Técnico',banca:'FGV',sourceUrl:'https://example.org/prova.pdf'},
  {id:'b',origin:'prova-anterior',ano:2018,orgao:'COMPESA',cargo:'Técnico',banca:'FGV',sourceUrl:'https://example.org/prova.pdf'},
@@ -40,8 +40,8 @@ const loaded=api.extractLoadedExams([
 ]);
 assert.equal(loaded.length,1,'only Pernambuco exams are included in the PE archive');
 assert.equal(loaded[0].questionCount,2);
-assert.deepEqual(api.summary(loaded,api.curated).byYear[2021],{year:2021,loadedExams:0,loadedQuestions:0,referenceExams:5,referenceQuestions:180});
-assert.deepEqual(api.summary([],api.curated).byYear[2019],{year:2019,loadedExams:0,loadedQuestions:0,referenceExams:2,referenceQuestions:60});
+assert.equal(JSON.stringify(api.summary(loaded,api.curated).byYear[2021]),JSON.stringify({year:2021,loadedExams:0,loadedQuestions:0,referenceExams:5,referenceQuestions:180}));
+assert.equal(JSON.stringify(api.summary([],api.curated).byYear[2019]),JSON.stringify({year:2019,loadedExams:0,loadedQuestions:0,referenceExams:2,referenceQuestions:60}));
 const core=fs.readFileSync('index.html','utf8');
 const pkg=JSON.parse(fs.readFileSync('package.json','utf8'));
 assert.ok(core.includes('/academy-pe-archive-v12.js?v=12.0.0'),'PE archive script is loaded');
