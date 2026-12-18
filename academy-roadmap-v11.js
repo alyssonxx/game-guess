@@ -201,6 +201,7 @@
     const phase = phaseFor(remaining);
     const minutes = Math.max(20, Math.min(600, Number(target.dailyMinutes) || 90));
     if (remaining !== null && remaining < 0) return {date:key, weekday:weekday, phase:phase, rest:true, pastExam:true, tasks:[]};
+    if (remaining === 0) return {date:key, weekday:weekday, phase:phase, rest:true, examDay:true, tasks:[]};
     if (!days.includes(weekday)) return {date:key, weekday:weekday, phase:phase, rest:true, tasks:[]};
     const stats = context && context.performance ? context.performance : performance();
     const ordered = prioritySubjects(target, stats, Math.floor((date.getTime()/86400000) % 100000));
@@ -217,9 +218,10 @@
       add('review', 'Correção comentada do simulado', 'Todas as matérias', Math.round(minutes * 0.25), 'Entenda cada resposta, registre os assuntos fracos e retome as questões erradas.', 0);
       add('revision', 'Revisão dos pontos críticos', primary.name, Math.max(5, minutes - tasks.reduce((n,x)=>n+x.minutes,0)), 'Revise fórmulas, legislação, conceitos e flashcards dos temas com menor aproveitamento.', 0);
     } else {
-      const reviewMinutes = Math.max(5, Math.round(minutes * 0.15));
-      const theoryMinutes = Math.max(5, Math.round(minutes * 0.30));
-      const practiceMinutes = Math.max(5, Math.round(minutes * 0.40));
+      const portions = remaining !== null && remaining <= 14 ? [0.25,0.10,0.40,0.25] : remaining !== null && remaining <= 45 ? [0.15,0.20,0.50,0.15] : [0.15,0.30,0.40,0.15];
+      const reviewMinutes = Math.max(5, Math.round(minutes * portions[0]));
+      const theoryMinutes = Math.max(5, Math.round(minutes * portions[1]));
+      const practiceMinutes = Math.max(5, Math.round(minutes * portions[2]));
       const flashMinutes = Math.max(5, minutes - reviewMinutes - theoryMinutes - practiceMinutes);
       add('review', 'Revisão espaçada do caderno de erros', primary.name, reviewMinutes, 'Revisar erros anteriores e reforçar os fundamentos que ainda não foram consolidados.', 0);
       add('theory', 'Aula e resumo dirigido', primary.name, theoryMinutes, 'Estude a teoria do assunto prioritário e confira exemplos comentados.', 0);
@@ -302,11 +304,11 @@
     const week = plan ? buildWeek(plan,weekOffset,{performance:p}) : [];
     const day = week.find(x=>x && x.date===selectedDate) || buildDay(plan,selectedDate,{performance:p});
     const yearHtml = Array.from({length:11},(_,i)=>2016+i).map(year=>'<div class="ggr11-year"><b>'+year+'</b><span>'+(stats.byYear[year]||0)+' questões</span></div>').join('');
-    const tasksHtml = day && !day.rest ? day.tasks.map(taskHtmlItem=>taskHtml(taskHtmlItem)).join('') : '<div class="ggr11-rest">'+(day && day.pastExam?'A data da prova já passou. Atualize o objetivo para continuar.':'Dia reservado para descanso. Retome no próximo dia programado.')+'</div>';
+    const tasksHtml = day && !day.rest ? day.tasks.map(taskHtmlItem=>taskHtml(taskHtmlItem)).join('') : '<div class="ggr11-rest">'+(day && day.pastExam?'A data da prova já passou. Atualize o objetivo para continuar.':day && day.examDay?'Hoje é o dia da prova. Priorize descanso e organização.':'Dia reservado para descanso. Retome no próximo dia programado.')+'</div>';
     const planHeader = '<section class="ggr11-hero"><div><span class="ggr11-kicker">PREPARAÇÃO PERSONALIZADA</span><h2>'+esc(plan.name||plan.contest)+'</h2><p>'+esc(plan.role||'Cargo não informado')+' • '+esc(plan.area)+' • '+esc(plan.level)+' • '+esc(plan.bank||'Banca não informada')+'</p><strong>'+(daysLeft===null?'Data da prova não informada':daysLeft<0?'Prova em '+Math.abs(daysLeft)+' dias atrás':daysLeft===0?'A prova é hoje':daysLeft+' dias até a prova')+'</strong><small>Fase atual: '+esc(phaseFor(daysLeft).name)+' • '+Number(plan.dailyMinutes)+' minutos por dia</small></div><button type="button" data-ggr11-edit>Editar objetivo</button></section>';
     const weekHtml = '<section class="ggr11-calendar"><div class="ggr11-calendar-head"><div><span class="ggr11-kicker">CALENDÁRIO DE ESTUDO</span><h3>Plano diário</h3><p>Semana de '+formatDate(week[0]?.date)+' a '+formatDate(week[6]?.date)+'</p></div><div><button type="button" data-ggr11-week="-1" aria-label="Semana anterior">‹</button><button type="button" data-ggr11-week="1" aria-label="Próxima semana">›</button></div></div><div class="ggr11-week">'+week.map(dayCard).join('')+'</div><label class="ggr11-jump">Ir para uma data<input id="ggr11Jump" type="date" value="'+esc(selectedDate)+'"></label></section>';
     const dayHtml = '<section class="ggr11-day-plan"><div class="ggr11-day-head"><div><span class="ggr11-kicker">ROTINA DO DIA</span><h3>'+formatDate(selectedDate)+'</h3><p>'+esc(day?.phase?.label||'')+'</p></div><span class="ggr11-progress">'+(day?day.tasks.filter(t=>completions[t.id]).length:0)+'/'+(day?day.tasks.length:0)+' concluídas</span></div><div class="ggr11-task-grid">'+tasksHtml+'</div></section>';
-    const statsHtml = '<section class="ggr11-stats"><article><small>QUESTÕES RESPONDIDAS</small><b>'+answered+'</b></article><article><small>APROVEITAMENTO</small><b>'+(answered?Math.round(correct/answered*100):0)+'%</b></article><article><small>PROVAS PE NO ACERVO</small><b>'+stats.total+'</b></article><article><small>DIAS DE ESTUDO</small><b>'+Math.max(0,daysLeft===null?0:daysLeft+1)+'</b></article></section>';
+    const statsHtml = '<section class="ggr11-stats"><article><small>QUESTÕES RESPONDIDAS</small><b>'+answered+'</b></article><article><small>APROVEITAMENTO</small><b>'+(answered?Math.round(correct/answered*100):0)+'%</b></article><article><small>PROVAS PE NO ACERVO</small><b>'+stats.total+'</b></article><article><small>DIAS ATÉ A PROVA</small><b>'+Math.max(0,daysLeft===null?0:daysLeft+1)+'</b></article></section>';
     const bankHtml = '<details class="ggr11-bank"><summary>Acervo de provas de Pernambuco • 2016–2026</summary><p>Questões já cadastradas no banco, identificadas como provas anteriores e vinculadas a órgãos, bancas ou municípios pernambucanos. A contagem reflete somente o conteúdo presente neste projeto.</p><div class="ggr11-years">'+yearHtml+'</div><small>'+stats.contests.length+' órgãos / concursos identificados. Questões sem resposta ou explicação cadastrada não entram nos treinos.</small></details>';
     const editHtml = editOpen ? formHtml() : '';
     return planHeader + statsHtml + weekHtml + dayHtml + bankHtml + editHtml + (learning.roadmap?.updatedAt?'<p class="ggr11-saved">Plano salvo e vinculado à sua conta quando a sincronização Firebase está ativa.</p>':'');
@@ -380,7 +382,17 @@
     const detail = Array.isArray(q.optionExplanations) ? q.optionExplanations[index] : '';
     if (detail) return detail;
     if (index === normaliseAnswer(q)) return q.explanation || 'Alternativa indicada pelo gabarito cadastrado.';
-    return 'Esta alternativa não corresponde à resposta registrada. Compare o conceito cobrado com a justificativa da alternativa correta e revise o assunto indicado.';
+    return 'A justificativa individual desta alternativa ainda não foi cadastrada. A referência segura disponível é a explicação da alternativa correta: ' + (q.explanation || 'consulte a fonte original e a revisão da questão.');
+  }
+  function answerProvenance(q) {
+    if (q.answerStatus === 'official_final') return 'Gabarito oficial definitivo';
+    if (q.answerStatus === 'official_provisional') return 'Gabarito oficial provisório';
+    if (q.answerStatus === 'ai_solved') return 'Resolução proposta pelo modelo — não é gabarito oficial';
+    if (q.answerStatus === 'annulled') return 'Questão anulada';
+    if (q.answerStatus === 'needs_resolution') return 'Aguardando resolução';
+    if (q.answerStatus === 'provided_unverified') return 'Resposta cadastrada; origem a conferir';
+    if (q.origin === 'prova-anterior' && /gabarito oficial definitivo|gabarito definitivo|pós-recursos|após recursos/i.test(String(q.source || ''))) return 'Gabarito definitivo indicado na fonte cadastrada';
+    return 'Resposta cadastrada no banco; confira o documento de origem';
   }
   function renderPractice() {
     const c = $('gga3Content');
@@ -400,7 +412,7 @@
     const letters = ['A','B','C','D','E','F'];
     const selected = practice.selected;
     const right = selected === answer;
-    const feedback = isAnswered ? '<section class="ggr11-feedback '+(right?'right':'wrong')+'"><b>'+(right?'Resposta correta':'Resposta incorreta')+'</b><p><b>Gabarito: '+letters[answer]+'.</b> '+esc(q.explanation || 'A explicação ainda não foi cadastrada para esta questão.')+'</p>'+(right?'':'<p><b>Seu erro:</b> você marcou '+letters[selected]+'. '+esc(explanationFor(q,selected))+'</p>')+'<details open><summary>Entenda todas as alternativas</summary><ul>'+q.options.map((option,i)=>'<li><b>'+letters[i]+'. '+esc(option)+'</b><br>'+esc(explanationFor(q,i))+'</li>').join('')+'</ul></details><small>Tipo de gabarito: '+esc(q.answerStatus || (q.origin==='prova-anterior'?'Resposta cadastrada a partir de prova anterior':'Resposta cadastrada no banco'))+'</small></section>' : '';
+    const feedback = isAnswered ? '<section class="ggr11-feedback '+(right?'right':'wrong')+'"><b>'+(right?'Resposta correta':'Resposta incorreta')+'</b><p><b>Gabarito: '+letters[answer]+'.</b> '+esc(q.explanation || 'A explicação ainda não foi cadastrada para esta questão.')+'</p>'+(right?'':'<p><b>Seu erro:</b> você marcou '+letters[selected]+'. '+esc(explanationFor(q,selected))+'</p>')+'<details open><summary>Entenda todas as alternativas</summary><ul>'+q.options.map((option,i)=>'<li><b>'+letters[i]+'. '+esc(option)+'</b><br>'+esc(explanationFor(q,i))+'</li>').join('')+'</ul></details><small>Tipo de gabarito: '+esc(answerProvenance(q))+'</small></section>' : '';
     c.innerHTML = '<section class="ggr11-study"><div class="ggr11-practice-head"><button type="button" data-ggr11-back>← Sair da sessão</button><span>'+esc(practice.task.title)+'</span><b>Questão '+(practice.index+1)+' de '+practice.queue.length+'</b></div><article class="ggr11-practice-question"><small>'+esc(q.orgao||q.contest||q.bank||q.banca||'Banco Game Guess')+' • '+esc(q.cargo||q.level||'')+' • '+esc(q.ano||q.year||'')+' • '+esc(q.subject)+' / '+esc(q.topic||'')+'</small><h2>'+esc(q.question)+'</h2><div class="ggr11-options">'+q.options.map((option,i)=>'<button type="button" data-ggr11-answer="'+i+'" class="'+(isAnswered?(i===answer?'right':i===selected?'wrong':''):'')+'" '+(isAnswered?'disabled':'')+'><b>'+letters[i]+'.</b> '+esc(option)+'</button>').join('')+'</div>'+feedback+'<div class="ggr11-task-actions">'+(isAnswered?'<button type="button" class="ggr11-primary" data-ggr11-next>'+(practice.index===practice.queue.length-1?'Finalizar sessão':'Próxima questão')+'</button>':'<small>Escolha uma alternativa para receber a correção comentada.</small>')+'</div>'+(q.sourceUrl?'<a href="'+esc(q.sourceUrl)+'" target="_blank" rel="noopener">Fonte da questão ↗</a>':'')+'</article></section>';
   }
   function render() {
