@@ -4,8 +4,8 @@ Atualizado em 18/12/2026. Esta atualização amplia o acervo didático para os c
 
 ## Conteúdo incluído
 
-- 20 aulas estruturadas, cinco por trilha.
-- 48 questões novas de múltipla escolha, 12 por trilha, cada uma com explicação e análise individual das cinco alternativas.
+- 22 aulas estruturadas: cinco para UFPE, cinco para CRC Assistente, seis para CRC Analista de Suporte e seis para CRC Analista de TI.
+- 54 questões novas de múltipla escolha: 12 para UFPE, 12 para CRC Assistente, 15 para CRC Analista de Suporte e 15 para CRC Analista de TI. Cada uma inclui explicação e análise individual das cinco alternativas.
 - Simulado do módulo inteiro e treino rápido de oito questões.
 - Registro das respostas na rotina de tentativas/caderno de erros da Academia.
 - Marcação de aula concluída usando o armazenamento de aprendizagem já utilizado pela Academia.
@@ -70,6 +70,6 @@ A contagem de linhas é uma aproximação baseada nas quebras de linha digitadas
 
 ## Limites desta atualização
 
-Esta etapa adiciona aulas e questões autorais para os quatro perfis descritos; não é uma transcrição de novas provas oficiais. A UFPE tem uma trilha de revisão final compatível com a proximidade da prova. As trilhas CRC cobrem uma seleção de tópicos do edital, mas ainda não são um curso completo de todo o programa, especialmente Inglês para cargos de TI, legislação/regimento interno detalhado, e os tópicos avançados de infraestrutura e contratação.
+Esta etapa adiciona aulas e questões autorais para os quatro perfis descritos; não é uma transcrição de novas provas oficiais. A UFPE tem uma trilha de revisão final compatível com a proximidade da prova. As trilhas CRC cobrem uma seleção de tópicos do edital, mas ainda não são um curso completo de todo o programa, especialmente o detalhamento integral de legislação e regimento interno e tópicos avançados de infraestrutura e contratação. As trilhas de inglês desta rodada são introdutórias e devem ser ampliadas com novas baterias.
 
 A atualização foi feita numa branch separada. Não houve merge na \`main\` nem publicação na Vercel.

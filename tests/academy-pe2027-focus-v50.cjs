@@ -8,12 +8,12 @@ const api=context.window.GameGuessAcademyPE2027Focus;
 assert.ok(api,'focus module exports');
 assert.equal(api.version,'1.0.0');
 assert.equal(api.profiles.length,4);
-assert.equal(api.lessons.length,20);
-assert.equal(api.questions.length,48);
-assert.equal(new Set(api.questions.map(q=>q.id)).size,48);
+assert.equal(api.lessons.length,22);
+assert.equal(api.questions.length,54);
+assert.equal(new Set(api.questions.map(q=>q.id)).size,54);
 for(const profile of api.profiles){
-  assert.equal(api.lessons.filter(x=>x.p===profile.id).length,5,'five lessons per profile: '+profile.id);
-  assert.equal(api.questions.filter(x=>x.profile===profile.id).length,12,'twelve questions per profile: '+profile.id);
+  assert.equal(api.lessons.filter(x=>x.p===profile.id).length,profile.id==='crc-suporte'||profile.id==='crc-ti'?6:5,'lesson count per profile: '+profile.id);
+  assert.equal(api.questions.filter(x=>x.profile===profile.id).length,profile.id==='crc-suporte'||profile.id==='crc-ti'?15:12,'question count per profile: '+profile.id);
 }
 for(const q of api.questions){
   assert.ok(q.id&&q.question&&q.explanation);
