@@ -42,5 +42,5 @@ for(const profile of api.profiles){
 }
 const incomplete=api.buildExam('ufpe-assistente',pool.slice(0,1),{random:rng});
 assert.equal(incomplete.complete,false,'incomplete source pool must never be presented as a complete mock');
-assert.ok(incomplete.sections.some(s=>s.selected<s.needed));
+assert.ok(incomplete.sections.some(s=>s.selected<s.count));
 console.log('Academia PE 2027 V51: all four edital profiles assemble distinct, section-balanced 60-question mocks; insufficient pools are safely blocked.');
