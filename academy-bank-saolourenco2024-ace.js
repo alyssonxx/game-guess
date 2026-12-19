@@ -1,0 +1,1525 @@
+// Banco São Lourenço da Mata (PE) 2024 — UPENET/IAUPE,
+// Seleção Pública da Prefeitura de São Lourenço da Mata (PE)
+// para ACS/ACE (edital de 2023, prova objetiva em 17/03/2024),
+// cargo Agente de Combate às Endemias — ACE (nível médio,
+// 32 vagas + cadastro reserva), Caderno 01 (manhã), prova de
+// 50 questões de múltipla escolha (A-E): 20 Língua Portuguesa
+// + 10 Raciocínio Lógico + 20 Conhecimentos Específicos.
+// ACE/ACS são cargos frequentes nos concursos municipais de
+// Pernambuco previstos para 2027, com núcleo de Português,
+// Lógica e saúde coletiva/vigilância.
+// GABARITO: DEFINITIVO oficial da UPENET/IAUPE (ACE/manhã,
+// divulgado em 05/04/2024 após recursos), conferido questão a
+// questão contra o Caderno 01. Exclusões (5): questões 9 e 32
+// ANULADAS no gabarito definitivo; 25 e 26 dependentes de
+// gráfico (figura não reproduzível fielmente em texto); 11
+// com gabarito indefensável (todas as lacunas — extensão,
+// fuligem, inchaço, paralisia, extrapolar — são preenchidas
+// corretamente pela letra destacada, sem alternativa
+// incorreta). Entraram 45 questões. A questão 19 traz frase
+// em imagem no caderno; o texto da frase foi transcrito
+// integralmente no enunciado (a imagem é só ilustrativa).
+// Ressalvas de conteúdo (mantido o gabarito da banca): 12 — a
+// alternativa D (vírgulas facultativas em I e II) admite
+// leitura gramatical discutível, mas a justificativa direta
+// é a da alternativa C; 43 — redação confusa sobre perfis de
+// acesso aos sistemas do SUS, mantida a letra do gabarito
+// definitivo. DUPLICIDADE: nenhum banco de São Lourenço da
+// Mata existia na main; o outro cargo da mesma seleção (ACS,
+// tarde) não foi importado, sem núcleo comum importado; busca
+// por enunciados-chave nos bancos da main não encontrou
+// reutilização. Explicações próprias do Game Guess.
+
+(() => {
+  'use strict';
+  const questions = [
+{
+  "id": "saolourenco2024-ace-001",
+  "subject": "Língua Portuguesa",
+  "topic": "Interpretação de texto",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 1 do Caderno 01) Texto 01: “Apesar dos nossos defeitos, precisamos enxergar que somos pérolas únicas no teatro da vida e entender que não existem pessoas de sucesso ou pessoas fracassadas. O que existe são pessoas que lutam pelos seus sonhos ou desistem deles.” (Augusto Cury)\n\nDe acordo com o texto 01,",
+  "options": [
+    "o sucesso não é para todos.",
+    "apenas uma pequena fatia de pessoas luta pelo sucesso.",
+    "há pessoas que lutam pelos sonhos e outras desistem deles.",
+    "há no mundo um percentual elevado de pessoas fracassadas.",
+    "no teatro da vida, somos uma multidão de iguais."
+  ],
+  "answer": 2,
+  "explanation": "O fecho do texto é literal: existem pessoas que lutam pelos sonhos ou desistem deles; o autor nega a divisão entre pessoas de sucesso e fracassadas.",
+  "optionExplanations": [
+    "Errada: o texto não limita o sucesso a alguns; nega a própria categoria de fracassados.",
+    "Errada: não há quantificação de “pequena fatia”.",
+    "Correta: reproduz a afirmação final do texto.",
+    "Errada: o texto diz que não existem pessoas fracassadas.",
+    "Errada: somos “pérolas únicas”, não iguais."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-002",
+  "subject": "Língua Portuguesa",
+  "topic": "Interpretação de texto",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 2 do Caderno 01) Texto 01: “Apesar dos nossos defeitos, precisamos enxergar que somos pérolas únicas no teatro da vida e entender que não existem pessoas de sucesso ou pessoas fracassadas. O que existe são pessoas que lutam pelos seus sonhos ou desistem deles.” (Augusto Cury)\n\nEm: “Apesar dos nossos defeitos, precisamos enxergar que somos pérolas únicas...”, Augusto Cury",
+  "options": [
+    "nos incita a valorizar o próximo sempre.",
+    "afirma que os nossos defeitos não nos impedem de nos valorizarmos.",
+    "declara que os nosso defeitos se sobrepõem às virtudes.",
+    "revela que as pessoas têm uma tendência a serem arrogantes.",
+    "nos ajuda a caminharmos na vaidade."
+  ],
+  "answer": 1,
+  "explanation": "A concessiva “apesar dos defeitos” indica que eles não anulam o valor da pessoa, metaforizado nas “pérolas únicas”.",
+  "optionExplanations": [
+    "Errada: o foco é o autovalor, não valorizar o próximo.",
+    "Correta: os defeitos coexistem com o valor pessoal.",
+    "Errada: os defeitos não se sobrepõem ao valor.",
+    "Errada: não há menção a arrogância.",
+    "Errada: reconhecer valor não é vaidade no texto."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-003",
+  "subject": "Língua Portuguesa",
+  "topic": "Verbo haver impessoal",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 3 do Caderno 01) Texto 01: “Apesar dos nossos defeitos, precisamos enxergar que somos pérolas únicas no teatro da vida e entender que não existem pessoas de sucesso ou pessoas fracassadas. O que existe são pessoas que lutam pelos seus sonhos ou desistem deles.” (Augusto Cury)\n\nEm “...e entender que não EXISTEM pessoas de sucesso...”, se o verbo destacado em maiúscula for substituído por “haver”, mantendo-se o tempo verbal do texto original, está CORRETO o que se indica na alternativa",
+  "options": [
+    "E entender que não havia pessoas de sucesso.",
+    "E entender que não haverão pessoas de sucesso.",
+    "E entender que não haveriam pessoas de sucesso.",
+    "E entender que não há pessoas de sucesso.",
+    "E entender que não houveram pessoas de sucesso."
+  ],
+  "answer": 3,
+  "explanation": "“Existem” está no presente; o haver existencial é impessoal e fica na 3ª pessoa do singular do presente: “não há”.",
+  "optionExplanations": [
+    "Errada: “havia” é pretérito imperfeito, muda o tempo.",
+    "Errada: futuro e plural indevidos para o haver impessoal.",
+    "Errada: futuro do pretérito e plural indevidos.",
+    "Correta: presente do indicativo, singular, como manda o haver impessoal.",
+    "Errada: pretérito perfeito e plural indevidos."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-004",
+  "subject": "Língua Portuguesa",
+  "topic": "Concordância e flexão verbal",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 4 do Caderno 01) Texto 01: “Apesar dos nossos defeitos, precisamos enxergar que somos pérolas únicas no teatro da vida e entender que não existem pessoas de sucesso ou pessoas fracassadas. O que existe são pessoas que lutam pelos seus sonhos ou desistem deles.” (Augusto Cury)\n\nObserve o fragmento: “Apesar dos nossos defeitos, precisamos enxergar que somos pérolas únicas no teatro da vida...” Se o termo “defeitos” for substituído por “virtudes” e o termo “pérolas” por “talentos”, mantendo-se o verbo nos tempos verbais do texto original, está CORRETO o que se indica na alternativa",
+  "options": [
+    "Apesar das nossas virtudes, precisávamos enxergar que somos talentos únicos no teatro da vida.",
+    "Apesar das nossas virtudes, precisamos enxergar que éramos talentos único no teatro da vida.",
+    "Apesar das nossa virtudes, precisaríamos enxergar que fomos talentos únicos no teatro da vida.",
+    "Apesar das nossas virtudes, precisaremos enxergar que somos talento único no teatro da vida.",
+    "Apesar das nossas virtudes, precisamos enxergar que somos talentos únicos no teatro da vida."
+  ],
+  "answer": 4,
+  "explanation": "Só mudam os substantivos e suas concordâncias (das nossas virtudes; talentos únicos); os verbos permanecem no presente: precisamos, somos.",
+  "optionExplanations": [
+    "Errada: “precisávamos” muda o tempo verbal.",
+    "Errada: “éramos” muda o tempo e “único” quebra a concordância.",
+    "Errada: “nossa virtudes” e os verbos no futuro do pretérito/perfeito estão errados.",
+    "Errada: “precisaremos” é futuro e “talento único” não concorda com “somos”.",
+    "Correta: mantém tempos verbais e concordâncias."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-005",
+  "subject": "Língua Portuguesa",
+  "topic": "Pronome de tratamento",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 5 do Caderno 01) Texto 02: “Se você não é capaz de cuidar de uma rosa e chega ao ponto de deixá-la morrer, cultive apenas os cactos e seja feliz com os espinhos.” (Augusto Branco)\n\nEm uma das alternativas abaixo, existe um pronome de tratamento. Assinale a alternativa que o indica.",
+  "options": [
+    "Você",
+    "E",
+    "Uma",
+    "Com",
+    "Não"
+  ],
+  "answer": 0,
+  "explanation": "“Você” é pronome de tratamento (2ª pessoa indireta); as demais são conjunção, artigo, preposição e advérbio.",
+  "optionExplanations": [
+    "Correta: você é pronome de tratamento.",
+    "Errada: “e” é conjunção aditiva.",
+    "Errada: “uma” é artigo indefinido.",
+    "Errada: “com” é preposição.",
+    "Errada: “não” é advérbio de negação."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-006",
+  "subject": "Língua Portuguesa",
+  "topic": "Regência verbal — transitividade",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 6 do Caderno 01) Texto 02: “Se você não é capaz de cuidar de uma rosa e chega ao ponto de deixá-la morrer, cultive apenas os cactos e seja feliz com os espinhos.” (Augusto Branco)\n\nObserve os itens abaixo:\nI. “...e chega ao ponto de DEIXÁ-la morrer...”\nII. “Se você não é capaz de CUIDAR de uma rosa...”\nIII. “...CULTIVE apenas os cactos.”\nEm que item(ns) o verbo destacado em maiúscula exige apenas um complemento e este vem regido de preposição?",
+  "options": [
+    "Apenas em I.",
+    "Apenas em II.",
+    "Apenas em III.",
+    "Apenas em II e III.",
+    "Apenas em I e II."
+  ],
+  "answer": 1,
+  "explanation": "“Cuidar de” é transitivo indireto: um só complemento, regido pela preposição de. “Deixar” (deixá-la) e “cultivar” (os cactos) são transitivos diretos.",
+  "optionExplanations": [
+    "Errada: em I, “deixá-la” traz objeto direto, sem preposição.",
+    "Correta: só em II há complemento único preposicionado.",
+    "Errada: em III, “os cactos” é objeto direto.",
+    "Errada: III é transitivo direto.",
+    "Errada: I é transitivo direto."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-007",
+  "subject": "Língua Portuguesa",
+  "topic": "Interpretação de texto",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 7 do Caderno 01) Texto 03: Garantir a segurança escolar é um dos grandes desafios das instituições de ensino de todo o planeta. Infelizmente, todos os anos, a sociedade é impactada por notícias de ataques a colégios, entre outras questões delicadas. Diante de tantos fatos, o receio deixa pais, alunos, professores e demais profissionais da educação em estado de alerta. O bem-estar de crianças e adolescentes em sala de aula depende da segurança no ambiente escolar. A adoção de medidas preventivas nas mais variadas esferas também deixa os pais e responsáveis bastante tranquilos. Enfim, todas essas iniciativas são essenciais para assegurar o êxito da relação ensino e aprendizagem. Vale a pena lembrar que a segurança escolar vai muito além de evitar a violência e o acesso de pessoas estranhas ao local de ensino. Ela deve ser vista como sinônimo de acolhimento e de liberdade nesse espaço com o objetivo de permitir um desenvolvimento saudável a todos os estudantes. A escola é peça-chave na formação de meninos e meninas. Trata-se do local em que passam a maior parte do dia em diferentes fases da vida, tornando-se também o ambiente em que ocorrem as primeiras experiências de socialização de muitos deles.\n\nApós a leitura do texto 03, conclui-se que",
+  "options": [
+    "os fatos de violência vividos nas escolas deixam os pais bem tranquilos.",
+    "a segurança no ambiente escolar não interfere no bem-estar das crianças em sala de aula.",
+    "a escola não promove a socialização entre os alunos.",
+    "a escola deve ser concebida como espaço de acolhimento e de liberdade.",
+    "em sua maioria, as escolas não permitem um desenvolvimento saudável aos alunos."
+  ],
+  "answer": 3,
+  "explanation": "O texto afirma que a segurança escolar deve ser vista como sinônimo de acolhimento e de liberdade, para um desenvolvimento saudável.",
+  "optionExplanations": [
+    "Errada: a violência deixa os pais em alerta, não tranquilos.",
+    "Errada: o bem-estar depende da segurança escolar.",
+    "Errada: a escola é onde ocorrem as primeiras socializações.",
+    "Correta: reproduz a tese do terceiro parágrafo.",
+    "Errada: o texto defende o desenvolvimento saudável, sem essa generalização."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-008",
+  "subject": "Língua Portuguesa",
+  "topic": "Sílaba tônica — oxítonas",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 8 do Caderno 01) Texto 03: Garantir a segurança escolar é um dos grandes desafios das instituições de ensino de todo o planeta. Infelizmente, todos os anos, a sociedade é impactada por notícias de ataques a colégios, entre outras questões delicadas. Diante de tantos fatos, o receio deixa pais, alunos, professores e demais profissionais da educação em estado de alerta. O bem-estar de crianças e adolescentes em sala de aula depende da segurança no ambiente escolar. A adoção de medidas preventivas nas mais variadas esferas também deixa os pais e responsáveis bastante tranquilos. Enfim, todas essas iniciativas são essenciais para assegurar o êxito da relação ensino e aprendizagem. Vale a pena lembrar que a segurança escolar vai muito além de evitar a violência e o acesso de pessoas estranhas ao local de ensino. Ela deve ser vista como sinônimo de acolhimento e de liberdade nesse espaço com o objetivo de permitir um desenvolvimento saudável a todos os estudantes. A escola é peça-chave na formação de meninos e meninas. Trata-se do local em que passam a maior parte do dia em diferentes fases da vida, tornando-se também o ambiente em que ocorrem as primeiras experiências de socialização de muitos deles.\n\nEm qual das alternativas abaixo, a tonicidade do termo destacado em maiúscula recai na última sílaba?",
+  "options": [
+    "“...a sociedade é impactada por NOTÍCIAS de ataques a colégios...”",
+    "“...deixa os pais e RESPONSÁVEIS bastante tranquilos.”",
+    "“A adoção de medidas preventivas nas mais variadas esferas TAMBÉM deixa os pais...”",
+    "“Ela deve ser vista como SINÔNIMO de acolhimento...”",
+    "“...em que ocorrem as primeiras EXPERIÊNCIAS de socialização de muitos deles.”"
+  ],
+  "answer": 2,
+  "explanation": "“Também” (tam-BÉM) é oxítona; notícias, responsáveis e experiências são paroxítonas e sinônimo é proparoxítona.",
+  "optionExplanations": [
+    "Errada: no-TÍ-cias, paroxítona.",
+    "Errada: res-pon-SÁ-veis, paroxítona.",
+    "Correta: tam-BÉM, tônica na última sílaba.",
+    "Errada: si-NÔ-ni-mo, proparoxítona.",
+    "Errada: ex-pe-ri-ÊN-cias, paroxítona."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-010",
+  "subject": "Língua Portuguesa",
+  "topic": "Concordância verbal",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 10 do Caderno 01) Texto 03: Garantir a segurança escolar é um dos grandes desafios das instituições de ensino de todo o planeta. Infelizmente, todos os anos, a sociedade é impactada por notícias de ataques a colégios, entre outras questões delicadas. Diante de tantos fatos, o receio deixa pais, alunos, professores e demais profissionais da educação em estado de alerta. O bem-estar de crianças e adolescentes em sala de aula depende da segurança no ambiente escolar. A adoção de medidas preventivas nas mais variadas esferas também deixa os pais e responsáveis bastante tranquilos. Enfim, todas essas iniciativas são essenciais para assegurar o êxito da relação ensino e aprendizagem. Vale a pena lembrar que a segurança escolar vai muito além de evitar a violência e o acesso de pessoas estranhas ao local de ensino. Ela deve ser vista como sinônimo de acolhimento e de liberdade nesse espaço com o objetivo de permitir um desenvolvimento saudável a todos os estudantes. A escola é peça-chave na formação de meninos e meninas. Trata-se do local em que passam a maior parte do dia em diferentes fases da vida, tornando-se também o ambiente em que ocorrem as primeiras experiências de socialização de muitos deles.\n\nSobre Concordância Verbal, assinale a alternativa CORRETA.",
+  "options": [
+    "“...a sociedade é impactada por notícias de ataques a colégios.” – se o termo “sociedade” estivesse no plural, mantendo o verbo “ser” no tempo do texto original, estaria correto: as sociedades estavam impactadas por notícias de ataques a colégios.",
+    "“Trata-se do local em que PASSAM a maior parte do dia...” – o verbo destacado em maiúscula tem como sujeito “meninos e meninas”.",
+    "“Ela deve ser vista como sinônimo de acolhimento...” – se o sujeito fosse permutado por “eles”, mantendo-se o verbo “dever” no mesmo tempo, estaria correto: Eles deveriam ser vistos como sinônimo de acolhimento.",
+    "“O bem-estar de crianças e adolescentes em sala de aula depende da segurança no ambiente escolar.” – se o termo “bem-estar” fosse substituído por “conforto e tranquilidade”, estaria correto: O conforto e a tranquilidade de crianças e adolescentes em sala de aula depende da segurança no ambiente escolar.",
+    "“Trata-se do local em que passam a maior parte do dia...” – se o termo “local” estivesse no plural, estaria correto: Tratam-se dos locais em que passam a maior parte do dia."
+  ],
+  "answer": 1,
+  "explanation": "Quem passa a maior parte do dia no local são meninos e meninas: esse é o sujeito de “passam”, no plural.",
+  "optionExplanations": [
+    "Errada: mantido o presente, seria “as sociedades são impactadas”, não “estavam”.",
+    "Correta: o sujeito de “passam” é “meninos e meninas”.",
+    "Errada: mantido o tempo, seria “eles devem ser vistos”, não “deveriam”.",
+    "Errada: sujeito composto anteposto exige “dependem”.",
+    "Errada: “trata-se” é impessoal e não vai ao plural."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-012",
+  "subject": "Língua Portuguesa",
+  "topic": "Pontuação — vírgula",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 12 do Caderno 01) Texto 03: Garantir a segurança escolar é um dos grandes desafios das instituições de ensino de todo o planeta. Infelizmente, todos os anos, a sociedade é impactada por notícias de ataques a colégios, entre outras questões delicadas. Diante de tantos fatos, o receio deixa pais, alunos, professores e demais profissionais da educação em estado de alerta. O bem-estar de crianças e adolescentes em sala de aula depende da segurança no ambiente escolar. A adoção de medidas preventivas nas mais variadas esferas também deixa os pais e responsáveis bastante tranquilos. Enfim, todas essas iniciativas são essenciais para assegurar o êxito da relação ensino e aprendizagem. Vale a pena lembrar que a segurança escolar vai muito além de evitar a violência e o acesso de pessoas estranhas ao local de ensino. Ela deve ser vista como sinônimo de acolhimento e de liberdade nesse espaço com o objetivo de permitir um desenvolvimento saudável a todos os estudantes. A escola é peça-chave na formação de meninos e meninas. Trata-se do local em que passam a maior parte do dia em diferentes fases da vida, tornando-se também o ambiente em que ocorrem as primeiras experiências de socialização de muitos deles.\n\nSobre Pontuação, analise os itens abaixo:\nI. “Infelizmente, todos os anos, a sociedade é impactada por notícias de ataques.”\nII. “Enfim, todas essas iniciativas são essenciais...”\nIII. “...o receio deixa pais, alunos, professores e demais profissionais da educação em estado de alerta.”\nAssinale a alternativa que indica a justificativa CORRETA sobre o emprego das vírgulas nos textos acima.",
+  "options": [
+    "No item I, a segunda vírgula poderia ser substituída por um ponto-e-vírgula, e isso não caracterizaria desobediência às normas gramaticais de pontuação.",
+    "No item II, a vírgula separa oração subordinada.",
+    "No item III, as vírgulas separam elementos de mesma função sintática.",
+    "Nos itens I e II, as vírgulas são facultativas.",
+    "Nos itens II e III, as vírgulas separam elementos de mesma função sintática."
+  ],
+  "answer": 2,
+  "explanation": "Em III, pais, alunos, professores e demais profissionais formam enumeração de termos com a mesma função (objetos de “deixa”), separados por vírgula.",
+  "optionExplanations": [
+    "Errada: ponto-e-vírgula não substitui a vírgula que fecha o adjunto deslocado.",
+    "Errada: em II, a vírgula isola o advérbio “enfim”, sem oração subordinada.",
+    "Correta: enumeração de elementos de mesma função sintática.",
+    "Errada: a banca não aceita tratar todas essas vírgulas como facultativas; a justificativa segura é a do item III.",
+    "Errada: em II não há enumeração de elementos equivalentes."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-013",
+  "subject": "Língua Portuguesa",
+  "topic": "Sílaba tônica — paroxítonas",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 13 do Caderno 01) Texto 03: Garantir a segurança escolar é um dos grandes desafios das instituições de ensino de todo o planeta. Infelizmente, todos os anos, a sociedade é impactada por notícias de ataques a colégios, entre outras questões delicadas. Diante de tantos fatos, o receio deixa pais, alunos, professores e demais profissionais da educação em estado de alerta. O bem-estar de crianças e adolescentes em sala de aula depende da segurança no ambiente escolar. A adoção de medidas preventivas nas mais variadas esferas também deixa os pais e responsáveis bastante tranquilos. Enfim, todas essas iniciativas são essenciais para assegurar o êxito da relação ensino e aprendizagem. Vale a pena lembrar que a segurança escolar vai muito além de evitar a violência e o acesso de pessoas estranhas ao local de ensino. Ela deve ser vista como sinônimo de acolhimento e de liberdade nesse espaço com o objetivo de permitir um desenvolvimento saudável a todos os estudantes. A escola é peça-chave na formação de meninos e meninas. Trata-se do local em que passam a maior parte do dia em diferentes fases da vida, tornando-se também o ambiente em que ocorrem as primeiras experiências de socialização de muitos deles.\n\nEm qual das alternativas abaixo, a tonicidade do termo destacado em maiúscula recai na penúltima sílaba?",
+  "options": [
+    "“...é um dos grandes desafios das INSTITUIÇÕES de ensino...”",
+    "“Vale a pena lembrar que a segurança escolar vai muito ALÉM...”",
+    "“...entre outras QUESTÕES delicadas...”",
+    "“...de permitir um desenvolvimento SAUDÁVEL a todos os estudantes.”",
+    "“para assegurar o ÊXITO da relação ensino e aprendizagem.”"
+  ],
+  "answer": 3,
+  "explanation": "“Saudável” (sau-DÁ-vel) é paroxítona; instituições, além e questões são oxítonas e êxito é proparoxítona.",
+  "optionExplanations": [
+    "Errada: ins-ti-tui-ÇÕES, oxítona.",
+    "Errada: a-LÉM, oxítona.",
+    "Errada: ques-TÕES, oxítona.",
+    "Correta: sau-DÁ-vel, tônica na penúltima sílaba.",
+    "Errada: Ê-xi-to, proparoxítona."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-014",
+  "subject": "Língua Portuguesa",
+  "topic": "Regência verbal — preferir",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 14 do Caderno 01) Texto 04: “Apesar de todos os medos, escolho a ousadia. Apesar dos ferros, construo a dura liberdade. Prefiro a loucura à realidade e um par de asas tortas aos limites da comprovação e da segurança. Eu, (..........), sou assim. Pelo menos assim quero fazer: a que explode o ponto e arqueia a linha e traça o contorno que ela mesma há de romper. A máscara do Arlequim não serve apenas para o proteger quando espreita a vida, mas concede-lhe o espaço de a reinventar. Desculpem, mas preciso lhes dizer: EU quero o delírio.” (Lya Luft)\n\nSobre o fragmento: “Prefiro a loucura à realidade e um par de asas tortas aos limites da comprovação da segurança.” Em termos da regência do verbo “Preferir”, é CORRETO afirmar que admite",
+  "options": [
+    "também a construção Prefiro a loucura do que a realidade e um par de asas tortas do que os limites da comprovação da segurança.",
+    "a seguinte construção: Prefiro antes a loucura do que a realidade e um par de asas tortas que os limites da comprovação da segurança.",
+    "a construção Prefiro mil vezes a loucura do que a realidade e um par de asas tortas do que os limites da comprovação da segurança.",
+    "a seguinte construção: Prefiro muito mais a loucura do que a realidade e um par de asas tortas do que os limites da comprovação da segurança.",
+    "apenas a construção “Prefiro a loucura à realidade e um par de asas tortas aos limites da comprovação da segurança."
+  ],
+  "answer": 4,
+  "explanation": "“Preferir” é transitivo direto e indireto: prefere-se algo a outra coisa, sem “do que” nem intensificadores como “mil vezes/mais/antes”.",
+  "optionExplanations": [
+    "Errada: “preferir... do que” é construção condenada pela norma.",
+    "Errada: “antes... do que” também é indevido com preferir.",
+    "Errada: “mil vezes... do que” mantém o erro de regência.",
+    "Errada: “muito mais... do que” idem.",
+    "Correta: preferir algo a algo, como no texto."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-015",
+  "subject": "Língua Portuguesa",
+  "topic": "Interpretação de texto",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 15 do Caderno 01) Texto 04: “Apesar de todos os medos, escolho a ousadia. Apesar dos ferros, construo a dura liberdade. Prefiro a loucura à realidade e um par de asas tortas aos limites da comprovação e da segurança. Eu, (..........), sou assim. Pelo menos assim quero fazer: a que explode o ponto e arqueia a linha e traça o contorno que ela mesma há de romper. A máscara do Arlequim não serve apenas para o proteger quando espreita a vida, mas concede-lhe o espaço de a reinventar. Desculpem, mas preciso lhes dizer: EU quero o delírio.” (Lya Luft)\n\nDe acordo com o texto, percebe-se que a personagem do texto",
+  "options": [
+    "é alguém de espírito ousado e cheio de determinação.",
+    "é uma pessoa que não aprecia desafios.",
+    "não gosta de promover mudanças.",
+    "valoriza as pessoas e coisas monótonas.",
+    "usa máscaras como forma de protestar sempre as situações da vida."
+  ],
+  "answer": 0,
+  "explanation": "Ela escolhe a ousadia, constrói a liberdade e quer o delírio: perfil ousado e determinado.",
+  "optionExplanations": [
+    "Correta: ousadia e determinação marcam a voz do texto.",
+    "Errada: ela busca desafios e ruptura.",
+    "Errada: ela quer romper o contorno, promover mudança.",
+    "Errada: rejeita limites e monotonia.",
+    "Errada: a máscara é espaço de reinvenção, não protesto permanente."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-016",
+  "subject": "Língua Portuguesa",
+  "topic": "Flexão verbal — pessoa e tempo",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 16 do Caderno 01) Texto 04: “Apesar de todos os medos, escolho a ousadia. Apesar dos ferros, construo a dura liberdade. Prefiro a loucura à realidade e um par de asas tortas aos limites da comprovação e da segurança. Eu, (..........), sou assim. Pelo menos assim quero fazer: a que explode o ponto e arqueia a linha e traça o contorno que ela mesma há de romper. A máscara do Arlequim não serve apenas para o proteger quando espreita a vida, mas concede-lhe o espaço de a reinventar. Desculpem, mas preciso lhes dizer: EU quero o delírio.” (Lya Luft)\n\nObserve o fragmento: “Apesar de todos os medos, escolho a ousadia. Apesar dos ferros, construo a dura liberdade.” Se esse fragmento fosse escrito na 1ª pessoa do plural, mantendo-se os verbos no tempo do texto original, estaria CORRETO o que se indica na alternativa",
+  "options": [
+    "Apesar de todos os medos, escolhíamos a ousadia. Apesar dos ferros, construíamos a dura liberdade.",
+    "Apesar de todos os medos, escolhemos a ousadia. Apesar dos ferros, construímos a dura liberdade.",
+    "Apesar de todos os medos, escolheremos a ousadia. Apesar dos ferros, construiremos a dura liberdade.",
+    "Apesar de todos os medos, escolheríamos a ousada. Apesar dos ferros, construiríamos a dura liberdade.",
+    "Apesar de todos os medos, escolha a ousadia. Apesar dos ferros, construa a dura liberdade."
+  ],
+  "answer": 1,
+  "explanation": "No presente do indicativo, 1ª pessoa do plural: escolhemos e construímos, mantendo o tempo original.",
+  "optionExplanations": [
+    "Errada: pretérito imperfeito, muda o tempo.",
+    "Correta: presente, 1ª pessoa do plural.",
+    "Errada: futuro do presente.",
+    "Errada: futuro do pretérito e troca de “ousadia” por “ousada”.",
+    "Errada: imperativo/subjuntivo na 3ª pessoa."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-017",
+  "subject": "Língua Portuguesa",
+  "topic": "Acentuação gráfica",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 17 do Caderno 01) Texto 04: “Apesar de todos os medos, escolho a ousadia. Apesar dos ferros, construo a dura liberdade. Prefiro a loucura à realidade e um par de asas tortas aos limites da comprovação e da segurança. Eu, (..........), sou assim. Pelo menos assim quero fazer: a que explode o ponto e arqueia a linha e traça o contorno que ela mesma há de romper. A máscara do Arlequim não serve apenas para o proteger quando espreita a vida, mas concede-lhe o espaço de a reinventar. Desculpem, mas preciso lhes dizer: EU quero o delírio.” (Lya Luft)\n\nObserve os itens abaixo:\nI. “...que ela mesma HÁ de romper...”\nII. “A MÁSCARA do Arlequim não serve apenas...”\nIII. “EU quero o DELÍRIO.”\nSobre os termos destacados em maiúscula e negrito, em relação aos acentos nele existentes, está CORRETO o que se afirma em",
+  "options": [
+    "No item I, o acento se justifica por se trata de um monossílabo átono.",
+    "No item II, a tonicidade do termo destacado recai na penúltima sílaba, daí ser acentuado.",
+    "No item III, acentua-se o termo destacado pelo fato de ser uma paroxítona terminada em ditongo crescente.",
+    "Os termos destacados nos itens II e III seguem a mesma regra de acentuação.",
+    "O termo destacado do item III é acentuado por ser proparoxítona terminada em ditongo."
+  ],
+  "answer": 2,
+  "explanation": "“Delírio” (de-LÍ-rio) é paroxítona terminada em ditongo crescente, por isso acentuada; “há” é monossílabo tônico e “máscara” é proparoxítona.",
+  "optionExplanations": [
+    "Errada: “há” é monossílabo tônico.",
+    "Errada: MÁS-ca-ra tem tônica na antepenúltima sílaba.",
+    "Correta: paroxítona terminada em ditongo crescente.",
+    "Errada: máscara é proparoxítona; delírio, paroxítona em ditongo.",
+    "Errada: delírio não é proparoxítona."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-018",
+  "subject": "Língua Portuguesa",
+  "topic": "Ortografia",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 18 do Caderno 01) Texto 04: “Apesar de todos os medos, escolho a ousadia. Apesar dos ferros, construo a dura liberdade. Prefiro a loucura à realidade e um par de asas tortas aos limites da comprovação e da segurança. Eu, (..........), sou assim. Pelo menos assim quero fazer: a que explode o ponto e arqueia a linha e traça o contorno que ela mesma há de romper. A máscara do Arlequim não serve apenas para o proteger quando espreita a vida, mas concede-lhe o espaço de a reinventar. Desculpem, mas preciso lhes dizer: EU quero o delírio.” (Lya Luft)\n\nSobre Ortografia, assinale a alternativa CORRETA. (Termos em negrito no caderno indicados em maiúsculas.)",
+  "options": [
+    "“APESAR dos ferros, construo a dura liberdade.” – como o termo em negrito, grafa-se também “Abalisar”.",
+    "“...aos limites da comprovação e da SEGURANÇA...” – como o termo em negrito, também se grafa “inçana”.",
+    "“...a que EXPLODE o ponto e arqueia a linha...” – como o termo em negrito, também se escreve “extancar”.",
+    "“...não serve apenas para o PROTEGER quando espreita a vida...” – como o termo em negrito, escreve-se também “abranger”.",
+    "“Desculpem, mas preciso lhes DIZER...” – como o termo em negrito, grafa-se também “alizar”"
+  ],
+  "answer": 3,
+  "explanation": "Proteger e abranger grafam-se com g antes de e; as demais trocam a letra correta: abalizar (z), insana (s), estancar (s) e alisar (s).",
+  "optionExplanations": [
+    "Errada: apesar tem s, mas o correto é “abalizar”, com z.",
+    "Errada: segurança tem ç, mas “insana” grafa-se com s.",
+    "Errada: explode tem x, mas “estancar” grafa-se com s.",
+    "Correta: proteger e abranger, ambos com g.",
+    "Errada: dizer tem z, mas “alisar” grafa-se com s."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-019",
+  "subject": "Língua Portuguesa",
+  "topic": "Concordância e tempo verbal",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 19 do Caderno 01) Texto 05 (frase da imagem do caderno, provérbio chinês): “Jamais se desespere em meio às sombrias aflições de sua vida, pois das nuvens mais negras cai água límpida e fecunda.”\n\nSe no texto 05 os termos “aflições”, “nuvens” e “água” fossem substituídos, respectivamente, por “contratempos”, “pontos” e “águas”, mantendo-se os tempos verbais, o texto CORRETO está indicado na alternativa",
+  "options": [
+    "Jamais se desespere em meio aos sombrios contratempos de sua vida, pois dos pontos mais negros caíram águas límpidas e fecundas.",
+    "Jamais se desespere em meio aos sombrios contratempos de sua vida, pois dos pontos mais negros cairiam águas límpidas e fecundas.",
+    "Jamais se desespere em meio aos sombrios contratempos de sua vida, pois dos pontos mais negros cairão águas límpida e fecunda.",
+    "Jamais se desespere em meio aos sombrios contratempos de sua vida, pois dos pontos mais negros caíam águas límpidas e fecundas.",
+    "Jamais se desespere em meio aos sombrios contratempos de sua vida, pois dos pontos mais negros caem águas límpidas e fecundas."
+  ],
+  "answer": 4,
+  "explanation": "O verbo original “cai” está no presente; com sujeito plural “águas”, vai para “caem”, e os adjetivos concordam no plural: límpidas e fecundas.",
+  "optionExplanations": [
+    "Errada: “caíram” é pretérito perfeito.",
+    "Errada: “cairiam” é futuro do pretérito.",
+    "Errada: “cairão” é futuro e os adjetivos ficaram no singular.",
+    "Errada: “caíam” é pretérito imperfeito.",
+    "Correta: presente do indicativo com concordância plural."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-020",
+  "subject": "Língua Portuguesa",
+  "topic": "Regência nominal",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 20 do Caderno 01) Observe o texto: “Tu te tornas responsável POR AQUILO que cativas” (Saint-Exupéry, grafado “Saint-Exupérgy” no caderno). Em relação aos termos destacados em maiúscula, é CORRETO afirmar que são exemplo de",
+  "options": [
+    "Regência Verbal.",
+    "Regência Nominal.",
+    "Concordância Nominal.",
+    "Concordância Verbal.",
+    "Pontuação."
+  ],
+  "answer": 1,
+  "explanation": "Quem rege a preposição “por” é o adjetivo “responsável” (responsável por aquilo): regência nominal.",
+  "optionExplanations": [
+    "Errada: não é o verbo que exige a preposição.",
+    "Correta: o nome “responsável” rege o complemento com “por”.",
+    "Errada: não se trata de concordância de gênero/número.",
+    "Errada: não se trata de concordância do verbo com o sujeito.",
+    "Errada: não há questão de pontuação."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-021",
+  "subject": "Raciocínio Lógico",
+  "topic": "Lógica proposicional — condicional",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 21 do Caderno 01) Se “p → q” é falso, então:",
+  "options": [
+    "p é verdadeiro e q é verdadeiro",
+    "p é falso e q é falso",
+    "p é verdadeiro e q é falso",
+    "p é falso e q é verdadeiro",
+    "p e q são indefinidos"
+  ],
+  "answer": 2,
+  "explanation": "A condicional só é falsa num caso: antecedente verdadeiro e consequente falso (V → F).",
+  "optionExplanations": [
+    "Errada: V → V é verdadeira.",
+    "Errada: F → F é verdadeira.",
+    "Correta: é o único caso de condicional falsa.",
+    "Errada: F → V é verdadeira.",
+    "Errada: os valores são determinados."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-022",
+  "subject": "Raciocínio Lógico",
+  "topic": "Relações de ordem temporal",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 22 do Caderno 01) Em uma estrutura lógica de relações entre eventos, se “Evento X ocorre antes do Evento Y” e “Evento Y ocorre depois do Evento Z”, então podemos afirmar que:",
+  "options": [
+    "Evento X ocorre depois do Evento Z",
+    "Evento X ocorre antes do Evento Z",
+    "Evento X ocorre ao mesmo tempo em que o Evento Z",
+    "Evento Y ocorre ao mesmo tempo em que o Evento Z",
+    "Não é possível determinar a relação temporal entre X e Z"
+  ],
+  "answer": 4,
+  "explanation": "Sabe-se que X e Z são ambos anteriores a Y, mas nada ordena X em relação a Z: qualquer das três relações é possível.",
+  "optionExplanations": [
+    "Errada: X pode ser anterior a Z.",
+    "Errada: X pode ser posterior a Z.",
+    "Errada: podem não ser simultâneos.",
+    "Errada: Y é depois de Z, não ao mesmo tempo.",
+    "Correta: a relação entre X e Z é indeterminada."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-023",
+  "subject": "Raciocínio Lógico",
+  "topic": "Leitura de tabela — IMC",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 23 do Caderno 01) Em uma triagem com cinco pacientes, os IMC calculados foram: Maria 22,04; João 23,67; Ana 21,48; Pedro 26,12; Carla 26,72. A classificação usada é: Abaixo do peso (menos de 18,5); Peso normal (18,5–24,9); Sobrepeso (25,0–29,9); Obesidade Classe 1 (30,0–34,9); Classe 2 (35,0–39,9); Classe 3 (40,0 ou mais). É CORRETO afirmar que",
+  "options": [
+    "algum dos pacientes acima é classificado nas Classes 1, 2 ou 3 de Obesidade.",
+    "nenhum dos pacientes acima é classificado nas Classes 1, 2 ou 3 de Obesidade.",
+    "todos os pacientes acima são classificados nas Classes 1, 2 ou 3 de Obesidade.",
+    "todos os pacientes acima são classificados com Sobrepeso ou em alguma das Classes de Obesidade.",
+    "não é possível a classificação apenas com base nos dados fornecidos acima."
+  ],
+  "answer": 1,
+  "explanation": "O maior IMC é 26,72 (sobrepeso); nenhum chega a 30,0, limiar da Obesidade Classe 1.",
+  "optionExplanations": [
+    "Errada: nenhum IMC atinge 30,0.",
+    "Correta: todos estão abaixo de 30,0.",
+    "Errada: três estão com peso normal.",
+    "Errada: Maria, João e Ana têm peso normal.",
+    "Errada: os IMC e as faixas permitem classificar."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-024",
+  "subject": "Raciocínio Lógico",
+  "topic": "Leitura de tabela — diferença",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 24 do Caderno 01) Na mesma triagem, as alturas (cm) foram: Maria 165; João 178; Ana 160; Pedro 175; Carla 162. A diferença entre a maior e a menor altura é chamada de linha de extensão. É CORRETO afirmar sobre a linha de extensão que",
+  "options": [
+    "é menor que 5 centímetros.",
+    "é maior ou igual que 5, mas é menor que 10 centímetros.",
+    "é maior ou igual que 10, mas é menor que 15 centímetros.",
+    "é maior ou igual que 15, mas é menor que 20 centímetros.",
+    "é maior ou igual a 20 centímetros."
+  ],
+  "answer": 3,
+  "explanation": "Maior altura 178 cm (João) menos menor 160 cm (Ana) = 18 cm, faixa de 15 a menos de 20.",
+  "optionExplanations": [
+    "Errada: a diferença é 18 cm.",
+    "Errada: 18 não está entre 5 e 10.",
+    "Errada: 18 não está entre 10 e 15.",
+    "Correta: 18 cm está entre 15 e 20.",
+    "Errada: 18 é menor que 20."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-027",
+  "subject": "Raciocínio Lógico",
+  "topic": "Leis de De Morgan",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 27 do Caderno 01) Qual das seguintes alternativas corresponde à negação de “p ∨ q”?",
+  "options": [
+    "¬p ∧ ¬q",
+    "¬(p ∧ q)",
+    "p ∧ q",
+    "¬p ∨ ¬q",
+    "¬p → ¬q"
+  ],
+  "answer": 0,
+  "explanation": "Pela lei de De Morgan, negar a disjunção troca o conectivo e nega cada termo: ¬(p ∨ q) ≡ ¬p ∧ ¬q.",
+  "optionExplanations": [
+    "Correta: aplicação direta de De Morgan.",
+    "Errada: isso equivale a ¬p ∨ ¬q.",
+    "Errada: falta negar os termos.",
+    "Errada: mantém a disjunção, sem trocar o conectivo.",
+    "Errada: condicional não é a negação da disjunção."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-028",
+  "subject": "Raciocínio Lógico",
+  "topic": "Negação de proposição quantificada",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 28 do Caderno 01) Qual das seguintes afirmações é a negativa da proposição “Existe urso branco que mora fora do Ártico e fora das montanhas nevadas”?",
+  "options": [
+    "Todos os ursos brancos moram no Ártico ou nas montanhas nevadas.",
+    "Existe pelo menos um urso branco que mora fora do Ártico ou das montanhas nevadas.",
+    "Nenhum urso branco mora no Ártico ou nas montanhas nevadas.",
+    "Os ursos brancos só podem ser encontrados no Ártico, mas não nas montanhas nevadas.",
+    "Os ursos brancos só podem ser encontrados nas montanhas nevadas, mas não no Ártico."
+  ],
+  "answer": 0,
+  "explanation": "Negar “existe um que está fora de A e fora de B” dá “todos estão em A ou em B” (quantificador universal e De Morgan no predicado).",
+  "optionExplanations": [
+    "Correta: negação completa do existencial com conjunção.",
+    "Errada: mantém o existencial.",
+    "Errada: afirma o contrário do necessário.",
+    "Errada: exclui as montanhas nevadas sem base.",
+    "Errada: exclui o Ártico sem base."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-029",
+  "subject": "Raciocínio Lógico",
+  "topic": "Raciocínio lógico — controles",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 29 do Caderno 01) Em um sistema de emergência, luz de alerta e buzina são acionados exclusivamente pelos controles 1, 2 e 3, independentes. Regras: I. Se o controle 1 for acionado, a luz acende e a buzina toca. II. Se o controle 2 for acionado, a luz acende, mas a buzina não toca. III. Se o controle 3 for acionado, a luz não acende, mas a buzina toca. IV. Se nenhum controle for acionado, nem luz nem buzina. Um funcionário ouviu a buzina, mas não soube dizer se a luz acendeu. Nessas condições, é CORRETO afirmar que necessariamente",
+  "options": [
+    "todos os controles foram acionados.",
+    "nenhum controle foi acionado.",
+    "algum controle foi acionado.",
+    "algum controle não foi acionado.",
+    "não há conclusão lógica possível apenas com base nas informações fornecidas."
+  ],
+  "answer": 2,
+  "explanation": "A buzina só toca com o controle 1 ou o 3 acionado; logo, algum controle foi acionado. Pode ter sido um só, ou todos, por isso as demais não são necessárias.",
+  "optionExplanations": [
+    "Errada: basta o controle 3 sozinho.",
+    "Errada: sem controle, a buzina não tocaria.",
+    "Correta: 1 ou 3 foi acionado.",
+    "Errada: os três podem ter sido acionados.",
+    "Errada: há conclusão necessária, a da alternativa C."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-030",
+  "subject": "Raciocínio Lógico",
+  "topic": "Contraexemplo",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 30 do Caderno 01) Um contraexemplo é um exemplo específico que refuta uma afirmação. Considere a afirmação “Todos os homens bons possuem código moral”. Assinale a alternativa que representa um contraexemplo para essa afirmação.",
+  "options": [
+    "Um homem sem código moral.",
+    "Um homem que não é bom porém com código moral.",
+    "Um homem que não é bom e que também é sem código moral.",
+    "Um homem com código moral mas que é bom.",
+    "Um homem sem código moral mas que é bom."
+  ],
+  "answer": 4,
+  "explanation": "Para refutar “todo bom tem código moral”, basta um homem bom sem código moral.",
+  "optionExplanations": [
+    "Errada: sem saber se é bom, não refuta.",
+    "Errada: quem não é bom está fora da afirmação.",
+    "Errada: idem, fora do escopo.",
+    "Errada: confirma a afirmação.",
+    "Correta: bom e sem código moral é o contraexemplo."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-031",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Conceitos epidemiológicos — epidemia",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 31 do Caderno 01) Os aglomerados do Recife não são tão diferentes de outras áreas brasileiras. Existem as moradias distintas, mas ajustadas para acolher famílias que moram próximas, nas vizinhanças. Nesses locais o Agente de Combate a Endemias vivenciará algumas doenças e terá que aplicar o conceito CORRETO para",
+  "options": [
+    "endemias, catalogadas quantitativamente devido à sua tipicidade em várias localidades e regiões.",
+    "a dengue, atualmente, preocupa muito, por ser em várias regiões brasileiras, sendo considerada uma epidemia e não um surto isolado.",
+    "cachorros de rua não vacinados e contaminados com o vírus da raiva, sendo considerados como um surto epidêmico para as pessoas.",
+    "vários casos de gripes virais isolados são considerados uma pandemia generalizada, por notificação nas regiões comunitárias.",
+    "a imunização é muito necessária para a saúde humana, mas só é efetivada em casos de pandemias, como na COVID 19 e na malária."
+  ],
+  "answer": 1,
+  "explanation": "A dengue disseminada por várias regiões, acima do esperado, configura epidemia, e não um surto localizado; é o conceito aplicado corretamente.",
+  "optionExplanations": [
+    "Errada: endemia é a presença habitual numa área, não mera catalogação quantitativa.",
+    "Correta: disseminação ampla caracteriza epidemia.",
+    "Errada: cães contaminados não configuram, por si, surto epidêmico humano.",
+    "Errada: casos isolados não são pandemia.",
+    "Errada: imunização é rotina, e malária não é pandemia."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-033",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Poliomielite",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 33 do Caderno 01) A imunização das crianças na primeira infância auxilia no combate da poliomielite, a paralisia infantil. Uma doença que deixa sequelas irreversíveis no indivíduo, reduzindo a sua capacidade deambulatória normal cotidiana. O vírus afeta, especialmente, o sistema",
+  "options": [
+    "nervoso central, alguns nervos medulares.",
+    "circulatório, disseminando para os órgãos.",
+    "nervoso autônomo, comprometendo as funções vegetativas.",
+    "de defesa, inibindo a produção geral de anticorpos.",
+    "muscular geral, bloqueando todos os músculos."
+  ],
+  "answer": 0,
+  "explanation": "O poliovírus atinge neurônios motores da medula espinhal (sistema nervoso central), causando paralisia flácida.",
+  "optionExplanations": [
+    "Correta: lesão de neurônios motores medulares.",
+    "Errada: não é doença primária do sistema circulatório.",
+    "Errada: o alvo não é o sistema autônomo.",
+    "Errada: não inibe a produção geral de anticorpos.",
+    "Errada: a paralisia decorre da lesão nervosa, não de bloqueio muscular geral."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-034",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Epidemiologia — papel do ACE",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 34 do Caderno 01) A epidemiologia é uma ciência que norteia o trabalho do agente de combate às endemias no campo de atuação. O ACE deverá tomar medidas necessárias para",
+  "options": [
+    "evitar todas as doenças transmissíveis e não transmissíveis mais comuns.",
+    "selecionar os doentes mais afetados, isolando-os para evitar a propagação das doenças infectocontagiosas.",
+    "enumerar as pessoas afetadas e alertar a comunidade da(s) doença(s) de intenso contágio.",
+    "conscientizar as pessoas da imunização imediata na saúde coletiva, evitando vários óbitos.",
+    "avaliar a propagação e pontos mais propensos, que levam a doenças ou enfermidades coletivas."
+  ],
+  "answer": 4,
+  "explanation": "A epidemiologia estuda distribuição e determinantes dos agravos; cabe ao ACE avaliar propagação e áreas/pontos de maior risco para orientar o controle.",
+  "optionExplanations": [
+    "Errada: evitar todas as doenças é inviável e não é a função descrita.",
+    "Errada: isolamento de doentes não é atribuição do ACE.",
+    "Errada: enumerar e alertar é parte, mas não o núcleo epidemiológico pedido.",
+    "Errada: imunização é uma ação, não a medida epidemiológica central.",
+    "Correta: avaliar propagação e pontos propensos."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-035",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Doenças bacterianas — tuberculose",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 35 do Caderno 01) Dentre as doenças citadas abaixo, uma tida como bacteriana e que está mais associada à higienização domiciliar, à educação sanitária e à falta de alimentação, que, ainda hoje, tem sido muito negligenciada e disseminada pessoa a pessoa no ambiente. Essa doença é, especialmente, a",
+  "options": [
+    "hanseníase.",
+    "leptospirose.",
+    "tuberculose.",
+    "AIDS.",
+    "sífilis."
+  ],
+  "answer": 2,
+  "explanation": "A tuberculose, bacteriana e transmitida pessoa a pessoa pelo ar, é doença negligenciada ligada a condições de moradia, ventilação e alimentação.",
+  "optionExplanations": [
+    "Errada: hanseníase também é bacteriana, mas o quadro descrito é o da tuberculose.",
+    "Errada: leptospirose é ligada à água/urina de roedores.",
+    "Correta: tuberculose reúne transmissão aérea, negligência e vínculo social.",
+    "Errada: AIDS é viral.",
+    "Errada: sífilis é IST bacteriana, sem esse perfil domiciliar."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-036",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Indicadores de saúde",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 36 do Caderno 01) Nas áreas de atuação existem variadas expectativas de vida entre as pessoas, numa comunidade assistida pela saúde coletiva associada à municipalidade. Dentre os fatores considerados como indicadores de saúde, citamos os recursos; a cobertura; a integração demográfica; as questões sócioeconomicas; os fatores de risco, assim como a morbidade e a mortalidade. Contanto, o agente de combate de endemias deverá focar intensamente nos(as)",
+  "options": [
+    "recursos disponíveis.",
+    "fatores de risco.",
+    "óbitos mais evidentes.",
+    "questões sócioambientais.",
+    "variações demográficas."
+  ],
+  "answer": 1,
+  "explanation": "Para prevenir endemias no território, o foco operacional do ACE são os fatores de risco (criadouros, saneamento, exposição), que ele pode identificar e ajudar a eliminar.",
+  "optionExplanations": [
+    "Errada: recursos são meio, não foco de campo.",
+    "Correta: fatores de risco orientam a ação preventiva.",
+    "Errada: óbitos são desfecho, não foco preventivo.",
+    "Errada: questões socioambientais importam, mas a banca aponta os fatores de risco.",
+    "Errada: variações demográficas são contexto, não foco."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-037",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Prevenção — higiene das mãos",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 37 do Caderno 01) Para o controle e o combate de doenças numa localidade comunitária atendida no programa de saúde familiar e coletiva, as pessoas devem, especialmente, ser mais orientadas em",
+  "options": [
+    "nunca tocar nas mucosas da boca, dos olhos e do nariz.",
+    "só compartilhar alimentos e objetos de higienização com familiares.",
+    "tomar vários banhos e trocar sempre as roupas usadas diariamente.",
+    "higienizar as mãos antes de fazer as refeições.",
+    "não espirrar, nem tossir em ambientes abertos."
+  ],
+  "answer": 3,
+  "explanation": "A higienização das mãos, sobretudo antes das refeições, é a medida básica e mais orientada para interromper a transmissão de doenças.",
+  "optionExplanations": [
+    "Errada: evitar tocar mucosas ajuda, mas não é a orientação central pedida.",
+    "Errada: compartilhar objetos de higiene deve ser evitado, mesmo entre familiares.",
+    "Errada: exagero sem base como orientação principal.",
+    "Correta: lavar as mãos antes de comer.",
+    "Errada: o cuidado é cobrir boca/nariz ao tossir ou espirrar, não proibir em ambiente aberto."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-038",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Doenças de veiculação hídrica",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 38 do Caderno 01) As doenças propagadas por águas contaminadas são citadas na alternativa",
+  "options": [
+    "cólera e doenças diarréicas.",
+    "leishmanioses e esquistossomose mansônica.",
+    "meningites e doenças meningocócicas.",
+    "dengue e doença de Chagas.",
+    "hepatites virais, tétano e leptospirose."
+  ],
+  "answer": 0,
+  "explanation": "Cólera e doenças diarreicas são clássicas doenças de veiculação hídrica, por ingestão de água contaminada.",
+  "optionExplanations": [
+    "Correta: ambas transmitidas por água contaminada.",
+    "Errada: leishmaniose é por flebotomíneo; esquistossomose, por contato com água com caramujos, não o par pedido.",
+    "Errada: meningites têm transmissão respiratória/contato.",
+    "Errada: dengue e Chagas são transmitidas por vetores.",
+    "Errada: tétano é por ferimentos; o conjunto não é de veiculação hídrica."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-039",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Urgência — animal peçonhento",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 39 do Caderno 01) O ACE irá conviver com doenças e agravos à saúde coletiva no cenário de atuação. Uma intervenção imediata e que deve ser atendida em curto tempo em ambiente hospitalar, por ser um caso de",
+  "options": [
+    "câncer reincidente.",
+    "arbovirose contagiosa.",
+    "acidente com animal peçonhento.",
+    "neurológico degenerativo.",
+    "rubéola e/ou sarampo propagado."
+  ],
+  "answer": 2,
+  "explanation": "Acidente com animal peçonhento exige atendimento hospitalar imediato, inclusive para avaliar soro antiveneno.",
+  "optionExplanations": [
+    "Errada: câncer reincidente não é urgência desse tipo.",
+    "Errada: arbovirose em geral é acompanhada ambulatorialmente, salvo sinais de alarme.",
+    "Correta: urgência hospitalar clássica.",
+    "Errada: quadro degenerativo é crônico.",
+    "Errada: rubéola/sarampo pedem notificação e isolamento, não a intervenção imediata descrita."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-040",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Coeficiente de mortalidade geral",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 40 do Caderno 01) Os índices de mortalidades obtidos pelo coeficiente geral com base no número de habitantes na região investigada são expressos, normalmente, por mil habitantes na população em um determinado",
+  "options": [
+    "momento.",
+    "tempo.",
+    "grupamento.",
+    "local.",
+    "período."
+  ],
+  "answer": 4,
+  "explanation": "O coeficiente de mortalidade geral relaciona óbitos e população num determinado período (em geral um ano), expresso por mil habitantes.",
+  "optionExplanations": [
+    "Errada: não é um instante isolado.",
+    "Errada: “tempo” é genérico; o termo técnico é período.",
+    "Errada: grupamento não completa a definição.",
+    "Errada: local já está na região investigada.",
+    "Correta: óbitos por mil habitantes em um período."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-041",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Vacinas — anticorpos",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 41 do Caderno 01) Vivenciamos a pandemia da COVID 19 e fomos imunizados através das vacinas produzidas em tempo recorde. Hoje, existem menos casos de morte por essa enfermidade. Sobre a imunização por vacinas, principalmente sobre a COVID 19, é CORRETO afirmar que essa vacina",
+  "options": [
+    "não teve a eficácia desejada.",
+    "deixou sequelas irreversíveis.",
+    "creditou as pessoas mais à política.",
+    "ativou a produção de anticorpos.",
+    "fez a diferença em relação a todos os medicamentos."
+  ],
+  "answer": 3,
+  "explanation": "Vacinas estimulam o sistema imune a produzir anticorpos (e memória imunológica) contra o agente.",
+  "optionExplanations": [
+    "Errada: as vacinas reduziram casos graves e mortes.",
+    "Errada: não é o efeito característico da vacinação.",
+    "Errada: afirmação sem relação com imunização.",
+    "Correta: ativação da produção de anticorpos.",
+    "Errada: comparação genérica e incorreta com medicamentos."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-042",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Água não tratada — helmintíases",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 42 do Caderno 01) Para o ACE, os indicadores de doenças são importantes. Na região de São Lourenço da Mata, se houver baixo índice de saneamento básico e descuido na sanidade domiciliar e corporal, principalmente com o tratamento da água consumida, sobre essa água não clorada, a enfermidade que pode assolar algumas pessoas assistidas pelo ACE é a",
+  "options": [
+    "helmintíase intestinal.",
+    "malária sanguínea.",
+    "esquistossomose hepática.",
+    "leishmaniose vascular.",
+    "doença de Chagas miocárdica."
+  ],
+  "answer": 0,
+  "explanation": "Água de consumo sem tratamento/cloração veicula ovos e larvas de helmintos, causando helmintíases intestinais.",
+  "optionExplanations": [
+    "Correta: verminoses intestinais ligadas à água contaminada.",
+    "Errada: malária é transmitida por mosquito Anopheles.",
+    "Errada: esquistossomose é por contato da pele com água com cercárias, não pela água bebida não clorada.",
+    "Errada: leishmaniose é por flebotomíneo.",
+    "Errada: Chagas é pelo triatomíneo (ou via oral específica), não o quadro descrito."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-043",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Sistemas de informação em saúde",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Difícil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 43 do Caderno 01) Existem indicadores de doenças que serão usados no dia a dia na comunidade, assim como o processo de informação em saúde e vigilância epidemiológica e vigilância sanitária. Para o ACE se faz necessário, seguir pelo SUS os perfis de acesso com",
+  "options": [
+    "autoconfiança e seguir os valores da política municipal",
+    "autocrítica com a sapiência de dosar os atendimentos.",
+    "autocadastro, gestores: municipal, estadual e federal.",
+    "autoresolução de problemas diferenciados na comunidade.",
+    "autoindução e aceitar as opiniões das variadas pessoas assistidas."
+  ],
+  "answer": 2,
+  "explanation": "No gabarito da banca, o acesso aos sistemas de informação do SUS se dá por cadastro/perfis vinculados aos gestores municipal, estadual e federal.",
+  "optionExplanations": [
+    "Errada: autoconfiança não é perfil de acesso a sistema.",
+    "Errada: autocrítica não define perfil de acesso.",
+    "Correta: cadastro e perfis por esfera de gestão, conforme a banca.",
+    "Errada: autoresolução não é perfil de acesso.",
+    "Errada: autoindução não se aplica."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-044",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Escorpiões — prevenção",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 44 do Caderno 01) Na atuação do ACE, destacamos os ataques com serpentes venenosas e a inoculação de veneno existente no telso, ferrão na cauda do escorpião, que poderá causar necroses ou até a morte. Sobre esse artrópode, os locais que deverão ser evitados, especialmente, são:",
+  "options": [
+    "as roupas sujas, sem uso e guardadas diariamente.",
+    "os entulhos de lixos, folhas e restos de construção.",
+    "os telhados sem manutenção adequada para o inverno.",
+    "as malas fechadas por muito tempo e com vários compartimentos.",
+    "as áreas descampadas e sem proteção vegetal ensolarada."
+  ],
+  "answer": 1,
+  "explanation": "Escorpiões abrigam-se em entulhos, lixo, folhas e restos de construção; eliminar esses abrigos é a prevenção orientada à comunidade.",
+  "optionExplanations": [
+    "Errada: roupas guardadas pedem sacudir antes do uso, mas o abrigo típico é o entulho.",
+    "Correta: entulhos são abrigo clássico de escorpiões.",
+    "Errada: telhado não é o local típico destacado.",
+    "Errada: malas fechadas não são o foco da orientação.",
+    "Errada: áreas descampadas ensolaradas não são abrigo preferencial."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-045",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Atribuições do ACE",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 45 do Caderno 01) O agente de combate às endemias é um profissional muito importante para a comunidade assistida. Entre as atividades e atribuições relevantes para o ideal trabalho do ACE, destaca-se",
+  "options": [
+    "a resolução imediata de todos os problemas de saúde familiar e/ou comunitária que irá enfrentar.",
+    "capacidade de tomar decisões diferenciadas e isoladas para cada público alvo, mesmo que existam vários casos isolados na comunidade.",
+    "decidir sobre o isolamento das pessoas com enfermidades infectocontagiosas que possam causar propagação.",
+    "disseminar para a comunidade, divulgando informações assertivas sobre os sinais, os sintomas e os possíveis riscos sobre os prováveis agentes patológicos, tomando medidas preventivas.",
+    "enumerar as doenças mais intrigantes e contagiosas na comunidade e realizar o percentual da quantidade de pessoas que tiveram e estão enfermas."
+  ],
+  "answer": 3,
+  "explanation": "Educação em saúde e prevenção são atribuições centrais do ACE: informar sobre sinais, sintomas, riscos e medidas preventivas.",
+  "optionExplanations": [
+    "Errada: resolver todos os problemas está fora do alcance e da atribuição.",
+    "Errada: decisões isoladas contrariam o trabalho em equipe e os protocolos.",
+    "Errada: decidir isolamento não é atribuição do ACE.",
+    "Correta: disseminar informação e prevenção.",
+    "Errada: enumerar doenças não é a atribuição destacada."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-046",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Tétano — soroterapia",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 46 do Caderno 01) O tétano acidental ocorre pela invasão da bactéria Clostridium tetani em ferimentos, presente principalmente em resíduos de fezes de animais. Com base na imunização, quando a doença já está em curso no organismo, no leito hospitalar, o tratamento deve ser por",
+  "options": [
+    "isolamento total do paciente, evitando a contaminação das pessoas.",
+    "transfusões de sangues compatíveis, mas de pessoas que foram tratadas.",
+    "uso de soro específico, com anticorpos, para diminuir e bloquear a doença.",
+    "hidratar o paciente, evitando um colapso das células nas células sanguíneas.",
+    "vacinas que vão imunizar o indivíduo por tempo longo e indeterminado."
+  ],
+  "answer": 2,
+  "explanation": "Com a doença instalada, usa-se soro antitetânico (anticorpos prontos) para neutralizar a toxina circulante, além do suporte hospitalar.",
+  "optionExplanations": [
+    "Errada: tétano não se transmite pessoa a pessoa; isolamento não trata.",
+    "Errada: transfusão não é o tratamento.",
+    "Correta: soroterapia com anticorpos específicos.",
+    "Errada: hidratação é suporte, não o tratamento específico.",
+    "Errada: vacina previne e é aplicada no esquema, mas não neutraliza a toxina já em curso."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-047",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Dengue — saneamento básico",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 47 do Caderno 01) Estamos diante de uma epidemia da dengue, ocorrendo em diversas áreas brasileiras. A população deve evitar o acúmulo de água parada. Mas essa preocupação deveria ser evitada se em algumas cidades os gestores municipais adotassem e implementassem mais",
+  "options": [
+    "telas de proteção nas casas, evitando a invasão do mosquito Aedes aegypti.",
+    "uso frequentes de fumaçês para espantar e matar o mosquito transmissor.",
+    "e recomendassem aos ACEs distribuir remédios que amenizem as febre e dores.",
+    "e distribuíssem depósitos com tampas, para o armazenamento de água.",
+    "a construção de saneamento básico e fazer reparos nos que existem."
+  ],
+  "answer": 4,
+  "explanation": "Saneamento básico (água tratada, esgoto, coleta) reduz criadouros estruturais do Aedes; é a medida de gestão apontada pela banca.",
+  "optionExplanations": [
+    "Errada: telas ajudam, mas não resolvem a causa estrutural.",
+    "Errada: fumacê é medida emergencial e temporária.",
+    "Errada: distribuir remédios não é atribuição do ACE nem prevenção.",
+    "Errada: tampas ajudam no domicílio, mas a medida estrutural é o saneamento.",
+    "Correta: saneamento básico e manutenção."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-048",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Princípios do combate a endemias",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Média",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 48 do Caderno 01) Dentre os princípios adotados para o combate de endemias numa comunidade assistida na saúde básica e coletiva, por parte dos ACEs em suas habilidades, NÃO devem adotar",
+  "options": [
+    "o controle de todos os reservatórios de animais e vetores causadores de doenças.",
+    "identificações e informações às ocorrências e agravos, notificando-os.",
+    "mapeamento e delimitação nas áreas consideradas de fácil lastro nos agravos.",
+    "avaliação e análise sobre a situação de saúde, para a elaboração de plano operacional.",
+    "o monitoramento no ambiente, assim como os fatores de risco à saúde comunitária."
+  ],
+  "answer": 0,
+  "explanation": "Notificar, mapear, avaliar e monitorar são princípios do trabalho; já “controlar todos os reservatórios de animais e vetores” é pretensão inviável e fora do princípio adotado, conforme a banca.",
+  "optionExplanations": [
+    "Correta: é o que NÃO devem adotar, nos termos absolutos da alternativa.",
+    "Errada: notificar ocorrências é dever do ACE.",
+    "Errada: mapear áreas de risco é princípio do trabalho.",
+    "Errada: avaliar a situação para planejar é princípio.",
+    "Errada: monitorar ambiente e fatores de risco é princípio."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-049",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Visita domiciliar — vínculo",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 49 do Caderno 01) O trabalho do ACE, de forma coletiva, envolve a comunidade e outros colegas. O atendimento pode ser individual ou coletivo no âmbito familiar, casa a casa. Em relação ao atendimento da saúde comunitária, o agente de endemias deverá primar sempre por adotar",
+  "options": [
+    "ações que acelerem o tratamento dos enfermos com informações médicas.",
+    "a diferenciação no atendimento das pessoas com menos recurso financeiro.",
+    "todas as informações sobre doenças, deixando a comunidade mais segura.",
+    "a confiabilidade e a segurança por parte do público assistido na residência.",
+    "resolver os conflitos de moradia, assim como as discórdias entre vizinhos."
+  ],
+  "answer": 3,
+  "explanation": "Na visita domiciliar, vínculo, confiabilidade e segurança do morador são condição para o trabalho do ACE ser aceito e eficaz.",
+  "optionExplanations": [
+    "Errada: informações médicas e tratamento são da equipe clínica.",
+    "Errada: atendimento deve ser equânime, sem diferenciação indevida.",
+    "Errada: informar é importante, mas a primazia pedida é a confiança no atendimento domiciliar.",
+    "Correta: confiabilidade e segurança do público assistido.",
+    "Errada: resolver conflitos de moradia não é atribuição do ACE."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+},
+{
+  "id": "saolourenco2024-ace-050",
+  "subject": "Saúde Coletiva / SUS",
+  "topic": "Sífilis — notificação e encaminhamento",
+  "banca": "UPENET/IAUPE",
+  "level": "Médio",
+  "curso": "Saúde",
+  "difficulty": "Fácil",
+  "question": "(São Lourenço da Mata-PE 2024 — Agente de Combate às Endemias, UPENET/IAUPE, questão 50 do Caderno 01) A sífilis é uma infecção sexualmente transmissível. Na gravidez, ela pode provocar abortos inesperados e até má formação fetal. Trata-se de uma doença progressiva, quando não tratada. Para o ACE enfrentar tal situação, deverá",
+  "options": [
+    "informar que não tem cura e que pode, também, levar ao óbito do contaminado.",
+    "notificar os casos e recomendar a procura ao atendimento médico no posto de saúde.",
+    "fazer com que o contaminado evite manter relações sexuais com outras pessoas.",
+    "ter cuidado para não ser contaminado diretamente com a pessoa infectada.",
+    "noticiar em outros atendimentos residenciais sobre o risco que as pessoas vivem."
+  ],
+  "answer": 1,
+  "explanation": "Sífilis tem cura com tratamento; cabe ao ACE notificar/encaminhar para atendimento na unidade de saúde, preservando o sigilo.",
+  "optionExplanations": [
+    "Errada: sífilis tem cura.",
+    "Correta: notificação e encaminhamento ao posto de saúde.",
+    "Errada: orientação sexual é do atendimento clínico; não é a conduta central do ACE.",
+    "Errada: não há contaminação por contato casual no atendimento.",
+    "Errada: expor o caso a vizinhos viola o sigilo."
+  ],
+  "ano": 2024,
+  "orgao": "Prefeitura de São Lourenço da Mata-PE",
+  "cargo": "Agente de Combate às Endemias (ACE)",
+  "source": "UPENET/IAUPE — Prefeitura de São Lourenço da Mata-PE, Seleção Pública ACS/ACE (edital 2023, prova em 17/03/2024), ACE Caderno 01 (manhã) e gabarito definitivo",
+  "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/106056/upenet-iaupe-2024-prefeitura-de-sao-lourenco-da-mata-pe-agente-de-combate-as-endemias-ace-gabarito.pdf",
+  "license": "Prova pública oficial",
+  "origin": "prova-anterior"
+}
+  ];
+  window.GameGuessAcademyBankSaoLourenco2024Ace = { questions };
+  const v5 = window.GameGuessAcademyContentV5;
+  if (v5 && Array.isArray(v5.questions)) v5.questions.push(...questions);
+})();
