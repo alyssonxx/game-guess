@@ -1,0 +1,38 @@
+/* Academia V11 — Estudar (mobile-first) */
+.gga11-hero{display:grid;gap:12px;border:1px solid rgba(74,215,255,.35);border-radius:18px;padding:16px;margin-bottom:14px;background:linear-gradient(135deg,rgba(20,40,80,.65),rgba(14,22,40,.55))}
+.gga11-hero small{opacity:.75;font-weight:700}
+.gga11-hero h4{margin:6px 0 4px;font-size:1.35rem;line-height:1.2}
+.gga11-hero p{margin:0;opacity:.85}
+.gga11-progress{display:flex;align-items:center;gap:10px}
+.gga11-progress b{font-size:1.6rem;color:#4ad7ff}
+.gga11-progress small{opacity:.75;line-height:1.25}
+.gga11-bar{flex:1;height:10px;border-radius:99px;background:rgba(140,160,200,.22);overflow:hidden;margin:8px 0}
+.gga11-bar i{display:block;height:100%;background:#2a9f67;border-radius:99px;transition:width .3s}
+.gga11-form{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+.gga11-wide{grid-column:1/-1}
+.gga11-form select,.gga11-form input{min-height:48px;font-size:1rem}
+.gga11-hint{opacity:.8;font-size:.9rem;line-height:1.45;margin:4px 0}
+.gga11-h{margin:20px 0 10px;font-size:1.1rem}
+.gga11-week{display:grid;grid-template-columns:1fr;gap:12px;margin-bottom:16px}
+.gga11-day{border:1px solid rgba(140,160,200,.28);border-radius:16px;padding:14px;background:rgba(14,22,40,.55)}
+.gga11-day.today{border-color:#2a9f67;box-shadow:0 0 0 1px #2a9f67 inset}
+.gga11-day header{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.gga11-day header span{opacity:.7;font-size:.85rem;font-weight:700}
+.gga11-day h5{margin:8px 0 4px;font-size:1.05rem;line-height:1.35}
+.gga11-meta{margin:4px 0 10px;opacity:.85;font-size:.92rem}
+.gga11-tasks{display:grid;gap:6px}
+.gga11-task{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-radius:10px;background:rgba(10,16,30,.55);cursor:pointer;font-weight:600;line-height:1.35}
+.gga11-task input{width:22px;height:22px;flex:0 0 auto;accent-color:#2a9f67;margin-top:1px}
+.gga11-task:has(input:checked) span{opacity:.55;text-decoration:line-through}
+.gga11-now{display:block;width:100%;min-height:54px;margin-top:12px;padding:14px 18px;border:0;border-radius:14px;background:#2a9f67;color:#fff;font:inherit;font-weight:900;font-size:1.05rem;cursor:pointer}
+.gga11-now:active{transform:scale(.99)}
+.gga11-all{margin:10px 0 16px}
+.gga11-all summary{cursor:pointer;font-weight:800;padding:14px;border:1px solid rgba(140,160,200,.35);border-radius:14px;min-height:48px}
+.gga11 .gga9-option{min-height:52px}
+@media(min-width:720px){
+  .gga11-hero{grid-template-columns:1fr auto;align-items:center}
+  .gga11-progress{min-width:240px}
+  .gga11-form{grid-template-columns:repeat(4,1fr)}
+  .gga11-week{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .gga11-now{width:auto;min-width:280px}
+}
