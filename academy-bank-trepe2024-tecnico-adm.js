@@ -159,7 +159,7 @@
       "Errado"
     ],
     "answer": 0,
-    "explanation": "A oração é intercalada/explicativa em relação a ‘a eleição’; sem as vírgulas, a estrutura fica gramaticalmente comprometida e o sentido se embaralha.",
+    "explanation": "Sem as vírgulas, a oração “a que parece Rui ter concorrido” passa a funcionar como adjetiva restritiva de “a eleição” (“a eleição a que parece Rui ter concorrido foi em 10 de janeiro...”), construção gramaticalmente regular. A referência continua clara e o sentido global do período se mantém, por isso a correção gramatical e a coerência são preservadas.",
     "optionExplanations": [
       "Correta. Sem as vírgulas, “a eleição a que parece Rui ter concorrido foi em 10 de janeiro” continua gramatical, com oração adjetiva restritiva ligada a “eleição”, e o sentido global se mantém.",
       "Errada. Considerar o item errado supõe que a supressão quebraria a sintaxe, mas a construção sem isolamento é regular e coerente no período."
@@ -267,7 +267,7 @@
       "Errado"
     ],
     "answer": 0,
-    "explanation": "A oração reduzida de gerúndio tem valor explicativo/causal (porque não havia suplentes); a condicional ‘se não houvesse’ mudaria o sentido para hipótese.",
+    "explanation": "A oração reduzida de gerúndio “não havendo suplentes” tem, nesse contexto de regra geral, valor condicional: é a hipótese de não existirem suplentes que desencadeia a nova eleição. Por isso ela pode ser desenvolvida como “se não houvesse suplentes”, com o imperfeito do subjuntivo, mantendo a correção gramatical e a coerência do texto.",
     "optionExplanations": [
       "Correta. A oração reduzida “não havendo suplentes” admite leitura condicional no contexto da regra enunciada, de modo que “se não houvesse suplentes” mantém correção e coerência do período.",
       "Errada. Julgar o item errado pressupõe valor apenas causal para o gerúndio, mas a hipótese da ausência de suplentes é justamente a condição da nova eleição descrita."
@@ -348,9 +348,9 @@
       "Errado"
     ],
     "answer": 0,
-    "explanation": "O narrador quis protestar e argumenta contra a proibição de trocar a cédula; ele é, sim, desfavorável à lei nova. A ironia está em outro ponto, não em aprovação da lei.",
+    "explanation": "A ironia está na justificativa: o narrador diz querer protestar contra a lei “opressiva”, mas o motivo que apresenta é fútil e pessoal — poder abrir a cédula no caminho, numa loja, para trocar o voto se mudar de ideia. Ao expor uma razão tão fraca, o próprio texto desmonta o protesto e mostra que não há oposição séria ou de princípio à “lei nova”; a queixa é encenada para ser ridicularizada.",
     "optionExplanations": [
-      "Correta. Conforme o gabarito, a justificativa do narrador — querer trocar o voto no caminho — expõe motivo fútil e pessoal, de modo que a queixa contra a “lei nova” não se sustenta como oposição séria a ela.",
+      "Correta. A justificativa do narrador — querer trocar o voto no caminho, ao mudar de ideia — é fútil e pessoal e expõe o protesto como encenação irônica, não como oposição séria à “lei nova”.",
       "Errada. Marcar “Errado” tomaria a reclamação ao pé da letra, sem considerar o tom irônico com que o próprio narrador desmonta o protesto anunciado."
     ],
     "ano": 2024,
@@ -725,11 +725,11 @@
       "Certo",
       "Errado"
     ],
-    "answer": 0,
-    "explanation": "Na Resolução TSE 23.659/2021, cabe ao interessado instruir o pedido com a documentação comprobatória da cessação da restrição; não é atribuição da Corregedoria-Geral Eleitoral levantá-la.",
+    "answer": 1,
+    "explanation": "Pelo art. 19, § 2º, da Resolução TSE nº 23.659/2021, é a pessoa interessada quem preenche o requerimento e instrui o pedido com a declaração de situação de direitos políticos e com a documentação comprobatória da cessação da restrição. O item erra ao atribuir o levantamento dessa documentação à Corregedoria-Geral Eleitoral.",
     "optionExplanations": [
-      "Correta. Conforme o gabarito, no pedido de regularização por cessação de restrição de direitos políticos, o interessado apresenta requerimento com declaração de situação, e o levantamento da documentação comprobatória cabe à Corregedoria-Geral Eleitoral.",
-      "Errada. Marcar “Errado” deslocaria para o interessado uma providência que, pelo gabarito gravado, é atribuída à Corregedoria-Geral Eleitoral."
+      "Errada. Atribuir à Corregedoria-Geral Eleitoral o levantamento da documentação comprobatória contraria o art. 19, § 2º, da Resolução TSE nº 23.659/2021, que impõe esse ônus à pessoa interessada.",
+      "Correta. O item está errado porque a documentação comprobatória da cessação da restrição deve acompanhar o pedido do interessado, junto com a declaração de situação de direitos políticos; não cabe à Corregedoria-Geral Eleitoral levantá-la."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -752,11 +752,11 @@
       "Certo",
       "Errado"
     ],
-    "answer": 1,
-    "explanation": "A Resolução TSE 23.659/2021 inclui, entre as diretrizes de gestão do cadastro eleitoral, o respeito à privacidade e à proteção de dados pessoais dos cidadãos.",
+    "answer": 0,
+    "explanation": "O art. 1º, II, da Resolução TSE nº 23.659/2021 inclui entre as diretrizes de gestão do Cadastro Eleitoral a conformidade do tratamento de dados aos princípios e regras da LGPD (Lei nº 13.709/2018), que tem o respeito à privacidade entre seus fundamentos. Logo, o respeito ao direito dos cidadãos à privacidade integra, sim, o conjunto dessas diretrizes.",
     "optionExplanations": [
-      "Errada. Aceitar o item sem ressalvas contrariaria o gabarito definitivo registrado para essa assertiva sobre as diretrizes do cadastro eleitoral.",
-      "Correta. Conforme o gabarito gravado, o item não se sustenta nos termos em que foi formulado quanto às diretrizes de gestão do cadastro eleitoral da Resolução TSE nº 23.659/2021."
+      "Correta. O art. 1º, II, da Resolução TSE nº 23.659/2021 põe a conformidade do tratamento de dados à LGPD entre as diretrizes do Cadastro Eleitoral, o que abrange o respeito à privacidade dos cidadãos.",
+      "Errada. Negar o item ignoraria a diretriz do art. 1º, II, da Resolução: gerir o Cadastro Eleitoral em conformidade com a LGPD implica respeitar a privacidade e proteger os dados pessoais."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
