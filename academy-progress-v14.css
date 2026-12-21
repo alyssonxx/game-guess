@@ -1,0 +1,48 @@
+/* Academia V14 — Desempenho, caderno de erros e simulado (mobile-first) */
+.gga14-subnav{margin-bottom:12px}
+.gga14-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.gga14-tabs button{flex:1 1 auto;min-height:48px;padding:11px 14px;border-radius:12px;border:1px solid rgba(140,160,200,.4);background:transparent;color:inherit;font:inherit;font-weight:800;cursor:pointer}
+.gga14-tabs button.active{background:#2a9f67;border-color:#2a9f67;color:#fff}
+.gga14-badge{display:inline-block;min-width:20px;padding:1px 6px;border-radius:99px;background:#c14b5a;color:#fff;font-style:normal;font-size:.72rem;font-weight:900}
+.gga14-kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.gga14-kpis article{border:1px solid rgba(140,160,200,.28);border-radius:16px;padding:14px;background:rgba(14,22,40,.55);display:grid;gap:2px}
+.gga14-kpis small{opacity:.7;font-weight:800;font-size:.72rem;letter-spacing:.04em}
+.gga14-kpis b{font-size:1.7rem;color:#4ad7ff;line-height:1.1}
+.gga14-kpis span{opacity:.85;font-size:.88rem}
+.gga14-cards{display:grid;gap:10px;margin-bottom:14px}
+.gga14-card{text-align:left;border:1px solid rgba(74,215,255,.35);border-radius:16px;padding:16px;background:rgba(14,22,40,.55);color:inherit;font:inherit;cursor:pointer;display:grid;gap:5px;min-height:64px}
+.gga14-card b{font-size:1.05rem}
+.gga14-card span{opacity:.85;line-height:1.4}
+.gga14-h{margin:20px 0 10px;font-size:1.05rem}
+.gga14-h small{opacity:.65;font-weight:600}
+.gga14-row{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(70px,1fr) auto auto;gap:10px;align-items:center;padding:9px 2px;border-bottom:1px solid rgba(140,160,200,.16)}
+.gga14-row-name{font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+.gga14-row small{opacity:.7;font-weight:700;white-space:nowrap}
+.gga14-bar{display:block;height:10px;border-radius:99px;background:rgba(140,160,200,.22);overflow:hidden}
+.gga14-bar i{display:block;height:100%;border-radius:99px}
+.gga14-alert{border-left:4px solid #e0a63c;background:rgba(224,166,60,.1);padding:12px 14px;border-radius:0 12px 12px 0;line-height:1.45}
+.gga14-empty,.gga14-hint{opacity:.8;line-height:1.5}
+.gga14-link{background:none;border:0;color:#4ad7ff;font:inherit;font-weight:800;cursor:pointer;padding:0;text-decoration:underline}
+.gga14-errors{display:grid;gap:10px;margin-top:14px}
+.gga14-errors .gga9-card p{line-height:1.45}
+.gga14-simhead{position:sticky;top:64px;z-index:5;display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px 14px;border:1px solid rgba(74,215,255,.4);border-radius:14px;background:rgba(7,12,27,.95);margin-bottom:12px}
+.gga14-simhead b{flex:1 1 auto}
+#gga14Clock{font-size:1.25rem;font-weight:900;color:#4ad7ff;font-variant-numeric:tabular-nums}
+#gga14Clock.urgent{color:#ff7b8a}
+.gga14-map{margin-bottom:12px}
+.gga14-map summary{cursor:pointer;font-weight:800;padding:12px 14px;border:1px solid rgba(140,160,200,.35);border-radius:12px;min-height:48px}
+.gga14-mapgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:7px;margin:12px 0 6px}
+.gga14-mapgrid button{min-height:44px;border-radius:10px;border:1px solid rgba(140,160,200,.4);background:transparent;color:inherit;font:inherit;font-weight:800;cursor:pointer}
+.gga14-mapgrid button.done{background:#2a9f67;border-color:#2a9f67;color:#fff}
+.gga14-mapgrid button.marked{box-shadow:inset 0 0 0 2px #e0a63c}
+.gga14-mapgrid button.current{outline:2px solid #4ad7ff;outline-offset:1px}
+.gga14-simnav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.gga14-simnav .gga9-btn{flex:1 1 auto;min-height:48px}
+.gga14 .gga9-option{min-height:52px}
+.gga14 .gga9-option.picked{border-color:#4ad7ff;background:rgba(74,215,255,.16)}
+.gga14-resume{margin-bottom:14px;border-color:rgba(224,166,60,.5)}
+@media(min-width:720px){
+  .gga14-kpis{grid-template-columns:repeat(4,1fr)}
+  .gga14-cards{grid-template-columns:1fr 1fr}
+  .gga14-simhead{top:8px}
+}

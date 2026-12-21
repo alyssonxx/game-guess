@@ -134,6 +134,7 @@
     document.querySelectorAll('[data-gga10-opt]').forEach(b => b.addEventListener('click', () => {
       sim.picked = Number(b.dataset.gga10Opt); sim.answers[sim.index] = sim.picked;
       if (sim.picked === sim.queue[sim.index].answer) sim.hits++;
+      window.GameGuessAcademyProgressV14?.record(sim.queue[sim.index], sim.picked, 'plano');
       render();
     }));
     $('gga10Next')?.addEventListener('click', () => { sim.index++; sim.picked = null; render(); });

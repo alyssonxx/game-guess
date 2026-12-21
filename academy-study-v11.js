@@ -301,6 +301,7 @@
       quiz.picked = Number(b.dataset.gga11Opt);
       quiz.answers[quiz.index] = quiz.picked;
       if (quiz.picked === quiz.queue[quiz.index].answer) quiz.hits++;
+      window.GameGuessAcademyProgressV14?.record(quiz.queue[quiz.index], quiz.picked, quiz.simulado ? 'simulado-estudar' : 'estudar');
       render();
     }));
     $('gga11Next')?.addEventListener('click', () => {
