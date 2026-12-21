@@ -579,7 +579,10 @@
     const b = document.querySelector('[data-gga14-tab]');
     if (!b) return;
     const due = dueErrors().length;
-    b.innerHTML = `<span>📈</span>Desempenho${due ? ` <em class="gga14-badge">${due}</em>` : ''}`;
+    const html = `<span>📈</span>Desempenho${due ? ` <em class="gga14-badge">${due}</em>` : ''}`;
+    // só reescreve se mudou: mount() roda a cada mutação do DOM e reescrever
+    // igual disparava o MutationObserver em loop infinito (travava a Academia)
+    if (b.innerHTML !== html) b.innerHTML = html;
   }
 
   function mount() {
