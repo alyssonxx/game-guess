@@ -409,6 +409,7 @@
     document.querySelectorAll('[data-gga13-opt]').forEach(b => b.addEventListener('click', () => {
       quiz.picked = Number(b.dataset.gga13Opt);
       if (quiz.picked === quiz.queue[quiz.index].answer) quiz.hits++;
+      window.GameGuessAcademyProgressV14?.record(quiz.queue[quiz.index], quiz.picked, 'quiz-aula');
       $('gga13Quiz').innerHTML = quizHtml(); bindQuiz(lesson);
     }));
     $('gga13QuizNext')?.addEventListener('click', () => {

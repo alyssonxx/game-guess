@@ -139,6 +139,7 @@
       const q = state.queue[state.index];
       state.picked = Number(b.dataset.gga9Opt);
       state.done++; if (state.picked === q.answer) state.hits++;
+      window.GameGuessAcademyProgressV14?.record(q, state.picked, 'questoes');
       render();
     }));
     $('gga9Next')?.addEventListener('click', () => { state.index++; state.picked = null; render(); });
