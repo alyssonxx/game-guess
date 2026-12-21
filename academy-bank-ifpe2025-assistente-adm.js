@@ -41,7 +41,13 @@
     ],
     "answer": 3,
     "explanation": "O texto sustenta que, garantido o mínimo legal, falta engajamento e desejo social pelas bibliotecas; logo, é preciso mudar o comportamento da sociedade em relação a elas (D). Não pede leis mais eficientes nem mais rígidas (A, B), não fala em reféns das comunidades (C) e afirma a relevância material e simbólica, não só material (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. O texto reconhece que o mínimo legal já foi garantido; o problema apontado não é criar leis mais eficientes.",
+      "Errada. Não se reclama de falta de rigidez técnica das leis, e sim de falta de engajamento social e profissional.",
+      "Errada. As comunidades são chamadas a desejar e participar, não apresentadas como quem faz as bibliotecas reféns.",
+      "Correta. Garantidas as leis, é preciso que a sociedade compreenda e deseje as bibliotecas, mudando seu comportamento em relação a elas.",
+      "Errada. O autor afirma importância material e simbólica, portanto não apenas material."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -68,7 +74,13 @@
     ],
     "answer": 4,
     "explanation": "É artigo de opinião: defende uma tese não consensual — promover o desejo por bibliotecas além das leis — com tipo dominante argumentativo (E). Não expõe verdade científica (A), não é injuntivo, pois não ordena/instrui (B), nem predominantemente descritivo (C) ou narrativo (D).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Não há exposição de verdade científica; há defesa de opinião sobre tema polêmico, logo não predomina o expositivo.",
+      "Errada. Embora convoque profissionais, o texto não se organiza como instrução ou ordem; o injuntivo não é dominante.",
+      "Errada. O arcabouço legal é mencionado, mas não descrito em detalhe como finalidade principal do texto.",
+      "Errada. Há referências históricas pontuais, sem narrativa de fatos como tipo dominante.",
+      "Correta. Artigo de opinião constrói posicionamento sobre assunto não consensual, com tese e argumentos: tipo dominante argumentativo."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -95,7 +107,13 @@
     ],
     "answer": 3,
     "explanation": "As vírgulas isolam o aposto explicativo 'aqui entendido como o tempo de formação', bloco de informação secundária que pode ser retirado sem destruir a oração principal (D). Não é oração adverbial intercalada (A); retirar só uma vírgula quebra o isolamento do aposto (B, C); vírgula não marca mera pausa respiratória (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. O trecho entre vírgulas não é oração adverbial intercalada, mas explicação sobre o sentido de 'tempo'.",
+      "Errada. Retirar só a primeira vírgula quebra o isolamento do bloco explicativo e prejudica a leitura sintática.",
+      "Errada. Retirar só a segunda vírgula também desfaz o par que delimita a informação secundária.",
+      "Correta. As duas vírgulas isolam 'aqui entendido como o tempo de formação', informação secundária que esclarece 'tempo'.",
+      "Errada. Vírgula não se justifica por pausa respiratória; ela marca função sintática no período."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -122,7 +140,13 @@
     ],
     "answer": 1,
     "explanation": "Em 'levar a sociedade à compreensão... e à busca', o primeiro 'a' (com crase) é preposição exigida pela regência do verbo levar (levar alguém a algo) fundida ao artigo de 'compreensão' (D). Não é regência de um mesmo nome (A) nem de um mesmo verbo nas duas ocorrências — a segunda liga-se a 'busca' (B); não é regência do nome (C) nem artigo exigido pelo verbo (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. As crases não decorrem da regência de um nome; ligam-se à construção com o verbo 'levar'.",
+      "Correta pelo gabarito. 'Levar a sociedade à compreensão e à busca' traz dois complementos regidos pelo mesmo verbo 'levar', com preposição fundida ao artigo.",
+      "Errada. O primeiro 'a' com crase não nasce de regência nominal, mas da regência do verbo 'levar'.",
+      "Errada. A afirmação é incompleta diante do gabarito, que considera as duas ocorrências regidas pelo mesmo verbo.",
+      "Errada. Artigo não é exigido pela regência verbal; quem é exigida pelo verbo é a preposição 'a', fundida ao artigo na crase."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -149,7 +173,13 @@
     ],
     "answer": 0,
     "explanation": "Em A, o verbo em destaque 'tornar' (tornar esses espaços relevantes) pressupõe que eles ainda não são relevantes/significativos nos contextos em que estão inseridos — informação implícita resgatável. Nas demais, os verbos destacados (percebe, tem, É, leva) não autorizam esse resgate de pressuposto equivalente.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. 'Tornar esses espaços relevantes' pressupõe que eles ainda não são relevantes e significativos em seus contextos.",
+      "Errada. 'Percebe' apenas indica tomada de consciência, sem pressuposto equivalente ao de mudança de estado.",
+      "Errada. 'Tem' negado afirma ausência de valor do acervo isolado, sem o implícito resgatável cobrado.",
+      "Errada. O verbo 'é' em 'é assim que' tem função enfática e não autoriza o resgate pedido.",
+      "Errada. 'Leva' indica tempo gasto na formação, sem pressupor estado anterior contrário."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -176,7 +206,13 @@
     ],
     "answer": 4,
     "explanation": "As três orações em destaque têm funções distintas (E): 'Ao olharmos para a história da humanidade' é adverbial temporal; 'que o desenvolvimento das nações sempre esteve ligado ao fortalecimento de suas instituições de informação' é substantiva objetiva direta de 'percebemos'; 'que favorecem as bibliotecas' é adjetiva restritiva de 'leis'. Por isso A–D erram ao igualar funções ou trocar substantiva por adjetiva.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. As funções são diferentes: adverbial, substantiva e adjetiva, não idênticas.",
+      "Errada. A primeira é adverbial e a última é adjetiva, mas a segunda é substantiva objetiva direta, não adjetiva.",
+      "Errada. A segunda é substantiva, porém a última, 'que favorecem as bibliotecas', é adjetiva restritiva de 'leis'.",
+      "Errada. A primeira oração é adverbial temporal, não substantiva; só a segunda exerce função de substantivo.",
+      "Correta. São três funções distintas: adverbial em 'ao olharmos', substantiva em 'que o desenvolvimento...' e adjetiva em 'que favorecem as bibliotecas'."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -203,7 +239,13 @@
     ],
     "answer": 2,
     "explanation": "A palavra em destaque é 'para' em 'lutam para criar espaços': preposição que introduz finalidade (C). Não é conjunção (A, B), não introduz consequência (D) nem é interjeição explicativa (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. 'Para' não é conjunção e não introduz consequência; indica finalidade da luta dos profissionais.",
+      "Errada. A finalidade está certa, mas a classe está errada: 'para' é preposição, não conjunção.",
+      "Correta. Em 'lutam para criar espaços', 'para' é preposição que introduz a finalidade da ação.",
+      "Errada. É preposição, mas de finalidade, não de consequência.",
+      "Errada. 'Para' não é interjeição nem introduz explicação nesse período."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -230,7 +272,13 @@
     ],
     "answer": 4,
     "explanation": "'que[1]' (em que = no qual, momento) e 'onde[2]' (espaço plural) são pronomes relativos que retomam substantivos e exercem função de adjunto adverbial (E). Não são demonstrativos (A) nem interrogativos sujeitos (B); trocar o primeiro por 'onde' ou o segundo por 'que' altera a relação sintático-semântica (C, D).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. 'Que' e 'onde' não são demonstrativos nem adjuntos adnominais; retomam antecedentes como relativos.",
+      "Errada. Não há pergunta, logo não são interrogativos, e nenhum dos dois exerce função de sujeito.",
+      "Errada. Substituir 'em que' por 'onde' mudaria a relação, pois o antecedente é 'momento', não lugar.",
+      "Errada. Trocar 'onde' por 'que' apagaria o valor locativo de 'espaço plural' e alteraria a construção.",
+      "Correta. Ambos são pronomes relativos que retomam substantivo e funcionam como adjunto adverbial: tempo em 'em que' e lugar em 'onde'."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -257,7 +305,13 @@
     ],
     "answer": 3,
     "explanation": "Artigo de opinião em jornal: predomina a linguagem denotativa, adequada ao gênero, ainda que haja expressões figuradas pontuais como 'guerreiros' (D). Não é conotativa dominante/exclusiva (A, C, E) nem denotativa exclusiva e inadequada (B).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A linguagem conotativa aparece pontualmente, como em 'guerreiros', e não domina nem é inadequada ao artigo de opinião.",
+      "Errada. Não é exclusivamente denotativa, pois há expressões figuradas, e a denotação é adequada ao gênero.",
+      "Errada. Conotação exclusiva caracterizaria texto literário, não artigo jornalístico de opinião.",
+      "Correta. Predomina a linguagem denotativa, clara e adequada ao gênero, com figuras apenas pontuais.",
+      "Errada. A conotação não é exclusiva nem define a sequência argumentativa do texto."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -284,7 +338,13 @@
     ],
     "answer": 4,
     "explanation": "O 2º parágrafo retoma o 1º por 'Iniciativas como essas' / 'Elas': pronome que repete/retoma informação já dada para fazê-la progredir (E). Não é elipse (B); a ligação não é só por pronomes pessoais (C) nem só demonstrativos (D); e o pronome de retomada não serve primariamente ao acréscimo, mas à repetição referencial (A).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. O pronome de retomada repete informação já dada para fazer o texto progredir, não serve primariamente ao acréscimo.",
+      "Errada. A ligação é feita por pronome expresso, como 'essas' e 'elas', não por elipse.",
+      "Errada. A coesão do segundo parágrafo não se faz somente com pronomes pessoais.",
+      "Errada. Também não se faz somente com demonstrativos; há outros recursos de retomada e progressão.",
+      "Correta. 'Iniciativas como essas' e 'elas' retomam o primeiro parágrafo por pronome, repetindo a referência para avançar o discurso."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -311,7 +371,13 @@
     ],
     "answer": 3,
     "explanation": "Segurança se garante com cópias periódicas em mídia externa ou nuvem, fora do disco principal (D). Confiar sem cópia (A), salvar só em Documentos (B), só antivírus (C) ou cópia na mesma partição (E) não protege contra falha, perda ou ransomware.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Confiar sem cópia deixa os arquivos expostos a falha de disco, perda, roubo ou ataque.",
+      "Errada. Salvar só na pasta Documentos mantém tudo no mesmo disco; falha do sistema ou do equipamento pode apagar os arquivos.",
+      "Errada. Antivírus reduz risco de malware, mas não substitui backup contra falha física, exclusão ou ransomware.",
+      "Correta. Cópias periódicas em dispositivo externo ou nuvem mantêm os dados fora do computador principal e permitem recuperação.",
+      "Errada. Cópia na mesma partição compartilha o mesmo risco do original e não funciona como backup seguro."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -338,7 +404,13 @@
     ],
     "answer": 1,
     "explanation": "Remover o desnecessário pelas ferramentas do sistema libera espaço e evita sobrecarga (B). Sites desconhecidos (A), manter tudo pré-instalado (C), alterar arquivos de instalação (D) e duplicar versões (E) geram risco e desorganização.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Instalar de sites desconhecidos expõe a máquina a malware e programas adulterados.",
+      "Correta. Remover programas desnecessários pelas ferramentas do sistema libera espaço e evita sobrecarga e desorganização.",
+      "Errada. Manter todos os pré-instalados ocupa disco e pode deixar serviços desnecessários consumindo recursos.",
+      "Errada. Alterar manualmente arquivos de instalação pode corromper o programa e comprometer a segurança.",
+      "Errada. Versões duplicadas do mesmo programa geram conflito, ocupam espaço e confundem os usuários."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -365,7 +437,13 @@
     ],
     "answer": 2,
     "explanation": "Verificar remetente e conteúdo antes de clicar/abrir anexos é a conduta segura contra phishing e malware (C). Abrir tudo (A), clicar por interesse (B), responder a suspeito (D) e compartilhar senha (E) são exatamente as práticas de risco.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Filtros do provedor não garantem ausência total de vírus; abrir anexo de qualquer remetente é conduta de risco.",
+      "Errada. Navegador não bloqueia automaticamente toda página insegura; link interessante pode ser phishing.",
+      "Correta. Conferir remetente e conteúdo antes de clicar ou abrir anexo é a barreira básica contra fraude e malware.",
+      "Errada. Responder a mensagem suspeita confirma endereço ativo e pode aprofundar o golpe.",
+      "Errada. Senha é pessoal e intransferível; compartilhá-la facilita invasão e uso indevido da conta."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -392,7 +470,13 @@
     ],
     "answer": 1,
     "explanation": "Sumário gerado por estilos se atualiza pela função própria, só páginas ou conteúdo inteiro (B). Redigitar entradas (A), recriar a cada alteração (C), mudar fonte dos títulos (D) ou pôr marcadores (E) não atualiza o índice de forma eficiente/correta.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Redigitar cada entrada é trabalhoso e sujeito a erro, justamente o que o sumário automático evita.",
+      "Correta. Selecionar o sumário e usar a função de atualização permite atualizar só páginas ou todo o conteúdo a partir dos estilos.",
+      "Errada. Remover e recriar a cada alteração é ineficiente diante da atualização automática disponível.",
+      "Errada. Mudar a fonte dos títulos não atualiza títulos nem numeração de páginas no sumário.",
+      "Errada. Marcadores nos títulos não alimentam o índice; quem alimenta são os estilos de título."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -419,7 +503,13 @@
     ],
     "answer": 0,
     "explanation": "A função MÉDIA ignora células vazias (e texto), dividindo só pelos valores numéricos (A). Lançar zero (B) ou dividir por 25 (C) rebaixa a média de quem não fez a atividade; CONT.VALORES/SOMA inverte a conta (D); traço é texto desnecessário e não resolve como a função (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. A função MÉDIA ignora células vazias e divide apenas pelos valores numéricos lançados.",
+      "Errada. Lançar zero para quem não fez a atividade rebaixa indevidamente a média.",
+      "Errada. Dividir a soma por 25 conta também quem não tem nota, distorcendo o resultado.",
+      "Errada. A fórmula inverte a média: o correto seria soma dividida pela quantidade de valores, não o contrário.",
+      "Errada. Traço é texto desnecessário; a função MÉDIA já desconsidera vazios sem precisar preencher as células."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -446,7 +536,13 @@
     ],
     "answer": 2,
     "explanation": "Pela Lei nº 11.892/2008, cada Instituto Federal é autarquia federal, com autonomia administrativa, patrimonial, financeira, didática e disciplinar (C). Não é fundação pública (A), mero órgão (B), sociedade de economia mista (D) nem associação (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Instituto Federal não é fundação pública; a Lei nº 11.892/2008 o define como autarquia.",
+      "Errada. Órgão público é parte de uma pessoa jurídica, sem personalidade própria; o IF tem personalidade jurídica.",
+      "Correta. Cada Instituto Federal é autarquia federal, com autonomia administrativa, patrimonial, financeira, didática e disciplinar.",
+      "Errada. Sociedade de economia mista explora atividade econômica com capital público e privado, o que não é o caso.",
+      "Errada. Associação é entidade privada de fins não econômicos formada por pessoas, não instituição federal de ensino."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -473,7 +569,13 @@
     ],
     "answer": 0,
     "explanation": "Zelar pela economia do material e conservação do patrimônio é dever do art. 116, VII, da Lei nº 8.112/1990 (A). Ausentar-se sem autorização (B), manter parente sob chefia (C), manifestar apreço/desapreço (D) e retirar documento sem anuência (E) são proibições do art. 117, não deveres do art. 116.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Zelar pela economia do material e pela conservação do patrimônio público é dever do art. 116 da Lei nº 8.112/1990.",
+      "Errada. Ausentar-se sem autorização é proibição do art. 117, não dever listado no art. 116.",
+      "Errada. Manter parente sob chefia imediata é proibição legal, não dever do servidor.",
+      "Errada. Promover manifestação de apreço ou desapreço na repartição é conduta proibida.",
+      "Errada. Retirar documento ou objeto sem anuência é proibido; a alternativa descreve infração, não dever."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -500,7 +602,13 @@
     ],
     "answer": 1,
     "explanation": "Tipicidade é atributo do ato administrativo (ao lado de presunção de legitimidade, imperatividade, autoexecutoriedade) (B). Forma, competência, motivo e finalidade (A, C, D, E) são requisitos/elementos de validade do ato, não atributos.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Forma é requisito ou elemento de validade do ato, não atributo decorrente da supremacia do interesse público.",
+      "Correta. Tipicidade é atributo do ato administrativo, ao lado de presunção de legitimidade, imperatividade e autoexecutoriedade.",
+      "Errada. Competência é elemento de validade ligado a quem pode praticar o ato.",
+      "Errada. Motivo é o pressuposto de fato e de direito do ato, elemento de validade, não atributo.",
+      "Errada. Finalidade é elemento vinculado ao interesse público, não atributo do ato."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -527,7 +635,13 @@
     ],
     "answer": 2,
     "explanation": "A Súmula Vinculante nº 13 veda o nepotismo em nome da moralidade administrativa (e da impessoalidade) (C). Não é primariamente legalidade (A), eficiência (B), publicidade (D) ou motivação (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Legalidade é princípio geral, mas a vedação ao nepotismo se fundamenta diretamente na moralidade e na impessoalidade.",
+      "Errada. Eficiência trata de bom desempenho e resultados, não do favorecimento de parentes.",
+      "Correta. A Súmula Vinculante nº 13 combate o nepotismo por violar a moralidade administrativa, além da impessoalidade.",
+      "Errada. Publicidade exige divulgação dos atos, mas não é o fundamento direto da proibição de nomear parentes.",
+      "Errada. Motivação é dever de fundamentar decisões e não resume o conteúdo da súmula antinepotismo."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -554,7 +668,13 @@
     ],
     "answer": 4,
     "explanation": "A Lei nº 14.133/2021 admite extinção do contrato por decisão arbitral (cláusula compromissória/compromisso) ou judicial (E). Há meios alternativos de controvérsia (A); impedimento de licitar vai até 3 anos — 3 a 6 é declaração de inidoneidade (B); a ordem das fases põe propostas/julgamento antes da habilitação (C); alienação de móveis não é por diálogo competitivo (D).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A Lei nº 14.133/2021 prevê meios alternativos de resolução de controvérsias, como arbitragem e mediação.",
+      "Errada. Impedimento de licitar e contratar vai até três anos; prazo de três a seis anos é da declaração de inidoneidade.",
+      "Errada. A ordem está trocada: propostas e julgamento vêm antes da habilitação, em regra.",
+      "Errada. Alienação de bens móveis não se faz por diálogo competitivo, modalidade voltada a contratações complexas e inovadoras.",
+      "Correta. O contrato pode ser extinto por decisão arbitral, decorrente de cláusula compromissória ou compromisso, ou por decisão judicial."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -581,7 +701,13 @@
     ],
     "answer": 3,
     "explanation": "Adicional noturno: acréscimo de 25% sobre a hora normal (D). Insalubridade e periculosidade não se acumulam (A); ajuda de custo não é para mandato eletivo (B); licença-capacitação não gozada não vira pecúnia (C); serviço extraordinário é +50%, não 100% (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Adicionais de insalubridade e periculosidade não podem ser acumulados pelo servidor.",
+      "Errada. Ajuda de custo destina-se a mudança de domicílio no interesse do serviço, não a afastamento por mandato eletivo.",
+      "Errada. Licença para capacitação não gozada não se converte em pecúnia.",
+      "Correta. O trabalho noturno é remunerado com acréscimo de 25% sobre o valor-hora normal.",
+      "Errada. Serviço extraordinário tem acréscimo de 50% sobre a hora normal, não de 100%."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -608,7 +734,13 @@
     ],
     "answer": 2,
     "explanation": "Jornada de 6 horas em turnos ininterruptos de revezamento, salvo negociação coletiva, é o art. 7º, XIV, da CF (C). Despedida arbitrária depende de lei complementar (A); noturno é superior sem percentual fixo de 50% na CF (B); prescrição é até 2 anos após a extinção (D); licença-paternidade constitucional é de 5 dias (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A proteção contra despedida arbitrária depende de lei complementar, não de lei ordinária.",
+      "Errada. A Constituição exige remuneração noturna superior à diurna, sem fixar percentual mínimo de 50%.",
+      "Correta. Turnos ininterruptos de revezamento têm jornada de seis horas, salvo negociação coletiva, conforme o art. 7º, XIV.",
+      "Errada. A prescrição alcança cinco anos de créditos, mas a ação deve ser proposta até dois anos após o fim do contrato.",
+      "Errada. A licença-paternidade constitucional é de cinco dias, não de vinte."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -635,7 +767,13 @@
     ],
     "answer": 4,
     "explanation": "Terceiro não agente que induz ou concorre dolosamente responde pela improbidade, no que couber (E). Aplicam-se os princípios do direito administrativo sancionador, não integralmente penal/processo civil (A); divergência interpretativa fundamentada não é improbidade (B); atentado a princípios não admite perda da função (C); frustrar concurso é improbidade contra princípios, não dano ao erário (D).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Aplicam-se os princípios do direito administrativo sancionador, não integralmente os do direito penal e do processo civil.",
+      "Errada. Divergência interpretativa fundamentada em jurisprudência, ainda que não pacificada, não configura improbidade.",
+      "Errada. Atentado contra princípios não admite pena de perda da função pública na redação atual da lei.",
+      "Errada. Frustrar o caráter concorrencial de concurso público é improbidade contra princípios, não dano ao erário.",
+      "Correta. Quem, mesmo sem ser agente público, induz ou concorre dolosamente para o ato responde pela improbidade no que couber."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -662,7 +800,13 @@
     ],
     "answer": 3,
     "explanation": "A motivação deve demonstrar necessidade e adequação da medida, consideradas alternativas, adequação, proporcionalidade e razoabilidade (D). Exige-se congruência, não incongruência (A); sem prejuízo dos direitos dos administrados (B); responsabilização só por dolo ou erro grosseiro, sem culpa simples (C); o controle não substitui a atribuição do agente/gestor (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A motivação deve mostrar congruência entre normas e fatos, não incongruência, e sem exigência de eloquência.",
+      "Errada. Obstáculos e dificuldades do gestor são considerados sem prejuízo dos direitos dos administrados.",
+      "Errada. Responsabilização pessoal exige dolo ou erro grosseiro; culpa simples não basta.",
+      "Correta. A motivação deve demonstrar necessidade e adequação da medida, consideradas alternativas, proporcionalidade e razoabilidade.",
+      "Errada. O controle não pode substituir a atribuição do gestor, sobretudo na definição de políticas públicas."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -689,7 +833,13 @@
     ],
     "answer": 2,
     "explanation": "Decisão coordenada (Lei nº 9.784/1999, arts. 49-A a 49-G) não se aplica a processo sancionador (nem a licitação) (C). Não exclui responsabilidade originária (A); exige três ou mais setores/órgãos/entidades, não dois (B); não se aplica a licitação (D); a ata é publicada por extrato no DOU (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A decisão coordenada não exclui a responsabilidade originária de cada órgão ou autoridade.",
+      "Errada. Ela exige participação de três ou mais setores, órgãos ou entidades, não apenas dois.",
+      "Correta. Decisão coordenada não se aplica a processos relacionados ao poder sancionador.",
+      "Errada. Também não se aplica a processos de licitação, que têm rito próprio.",
+      "Errada. A ata da decisão coordenada deve ser publicada por extrato no Diário Oficial da União."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -716,7 +866,13 @@
     ],
     "answer": 0,
     "explanation": "Transparência passiva é atender pedidos de informação dos cidadãos (A). Publicação proativa/obrigatória independentemente de pedido é transparência ativa (B, D); restringir sigilo (C) e reservar a parlamentares (E) contrariam a LAI e o decreto.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Transparência passiva é disponibilizar informação em atendimento a pedido do cidadão.",
+      "Errada. Publicar dados independentemente de pedido é transparência ativa, não passiva.",
+      "Errada. Restringir acesso a sigilosos é proteção de informação classificada, não transparência passiva.",
+      "Errada. Divulgação proativa e prestação de contas espontânea caracterizam transparência ativa.",
+      "Errada. Qualquer pessoa pode pedir informação pública; não é direito reservado a parlamentares."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -743,7 +899,13 @@
     ],
     "answer": 1,
     "explanation": "À Comissão de Ética cabe orientar e aconselhar sobre ética profissional no trato com pessoas e patrimônio público (B), além de apurar conduta e aplicar censura. Não assessora chefia em julgamento disciplinar (A), não aplica advertência disciplinar (C), não regula progressão (D) nem instaura PAD correcional (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Comissão de Ética não assessora chefia em julgamento disciplinar de irregularidades administrativas.",
+      "Correta. Cabe à comissão orientar e aconselhar sobre ética profissional no trato com pessoas e com o patrimônio público.",
+      "Errada. Advertência é penalidade disciplinar; a comissão pode aplicar censura ética, não advertência.",
+      "Errada. Avaliar desempenho e regulamentar progressão funcional não são atribuições da Comissão de Ética.",
+      "Errada. Poder correcional e instauração de PAD pertencem à autoridade disciplinar, não à comissão."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -770,7 +932,13 @@
     ],
     "answer": 0,
     "explanation": "O Decreto nº 12.122/2024 e a Portaria MGI nº 6.719/2024 apostam em prevenção, canais de denúncia fortalecidos e educação (A). Não substituem ouvidorias (B), não transferem a responsabilidade das chefias (C), não criam regime disciplinar paralelo (D) nem priorizam punição sobre prevenção (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. A estratégia combina prevenção, fortalecimento dos canais de denúncia e medidas educativas contra assédio e discriminação.",
+      "Errada. As ouvidorias são fortalecidas como canal, não substituídas por comitês.",
+      "Errada. Chefias mantêm responsabilidade na prevenção e no enfrentamento; não há transferência integral ao controle.",
+      "Errada. Não se cria regime disciplinar paralelo; usam-se os instrumentos já previstos.",
+      "Errada. A política prioriza prevenção e educação, sem colocar punição acima das medidas preventivas."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -797,7 +965,13 @@
     ],
     "answer": 0,
     "explanation": "Literal do art. 18 do Decreto nº 9.203/2017: abordagem sistemática e disciplinada para avaliar/melhorar riscos, controles e governança (A). Não é consultoria contábil de despesas (B), juízo de admissibilidade correcional (C), subordinação à alta gestão com testes predefinidos pelo auditado (D) nem gerenciar os controles internos — isso é da gestão (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. É a literalidade do art. 18 do Decreto nº 9.203/2017: abordagem sistemática e disciplinada sobre riscos, controles e governança.",
+      "Errada. Auditoria interna não se resume a consultoria e relatórios contábeis de controle de despesas.",
+      "Errada. Juízo de admissibilidade de processo correcional não é função da auditoria interna governamental.",
+      "Errada. Auditoria atua com independência, não subordinada à alta gestão nem com testes definidos pelo auditado.",
+      "Errada. Elaborar e gerenciar controles internos é responsabilidade da gestão; a auditoria avalia sua eficácia."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -824,7 +998,13 @@
     ],
     "answer": 2,
     "explanation": "Convicção religiosa e orientação sexual (vida sexual) são dados sensíveis do art. 5º, II, da LGPD (C). CPF, telefone e dados bancários são dados pessoais comuns, não sensíveis (A, B, D, E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. CPF e telefone são dados pessoais comuns, não sensíveis na LGPD.",
+      "Errada. Dados bancários são pessoais, mas não entram no rol de dados sensíveis do art. 5º, II.",
+      "Correta. Convicção religiosa e orientação sexual, ligada à vida sexual, são dados pessoais sensíveis.",
+      "Errada. Convicção religiosa é sensível, mas dados bancários não são classificados assim.",
+      "Errada. Orientação sexual é sensível, porém número de CPF é dado pessoal comum."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -851,7 +1031,13 @@
     ],
     "answer": 1,
     "explanation": "Delegar quase tudo, confiar totalmente, dar recursos e só ser consultado, sem antecipar comunicação, é liderança liberal/laissez-faire (B). Democrático participaria das decisões (A); modelador cobra pelo exemplo e ritmo (C); autocrático centraliza (D); burocrático segue normas e procedimentos (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Líder democrático participa e decide com a equipe, não apenas delega quase tudo e espera ser consultado.",
+      "Correta. Delegar quase toda a autoridade, confiar totalmente e não antecipar comunicação caracteriza liderança liberal, ou laissez-faire.",
+      "Errada. Líder modelador impõe ritmo pelo exemplo e cobra desempenho, perfil diferente do descrito.",
+      "Errada. Autocrático centraliza decisões e ordens, o oposto de delegar quase tudo.",
+      "Errada. Burocrático apoia-se em normas e procedimentos formais, não na ampla liberdade da equipe."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -878,7 +1064,13 @@
     ],
     "answer": 3,
     "explanation": "A proposta orçamentária identificada por campus e reitoria materializa-se na Lei Orçamentária Anual da União (D). Não é anexo do PDI (A), LDO — diretrizes e metas (B), PPA — plano de 4 anos (C) nem resolução do Conselho Superior (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Plano de Desenvolvimento Institucional é planejamento da instituição, não a lei que autoriza o orçamento anual.",
+      "Errada. Lei de Diretrizes Orçamentárias fixa diretrizes e metas, sem detalhar a proposta por campus e reitoria.",
+      "Errada. Plano Plurianual planeja quatro anos e não identifica a proposta orçamentária anual de cada campus.",
+      "Correta. A identificação por campus e reitoria se materializa na Lei Orçamentária Anual da União.",
+      "Errada. Conselho Superior não autoriza o orçamento federal anual por resolução própria."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -905,7 +1097,13 @@
     ],
     "answer": 2,
     "explanation": "Prazos e destinação organizam-se por fase corrente, fase intermediária, guarda permanente e eliminação (C). 'Fase inicial/meio/final' e 'arquivo morto' (A, B, D, E) não são os elementos da tabela das IFES.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. 'Fase inicial', 'fase meio', 'fase final' e 'arquivo morto' não são os elementos da tabela de temporalidade das IFES.",
+      "Errada. 'Fase meio' e 'arquivo morto' são termos inadequados; o correto é fase intermediária e destinação final definida.",
+      "Correta. Prazos e destinação se organizam em fase corrente, fase intermediária, guarda permanente e eliminação.",
+      "Errada. 'Arquivo morto' não substitui guarda permanente como destinação final prevista na tabela.",
+      "Errada. 'Fase inicial' não é elemento da tabela e falta a guarda permanente entre as destinações."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -932,7 +1130,13 @@
     ],
     "answer": 3,
     "explanation": "Auditoria interna recomenda ao dirigente a correção de vulnerabilidades, sem gerir nem punir (D). Não aplica penalidade (A), não faz conformidade diária para liberar pagamento (B), não alimenta indicadores da gestão (C) nem determina fluxos ao setor auditado (E) — preserva independência.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Auditoria interna não aplica penalidade; quem pune é a autoridade competente após o devido processo.",
+      "Errada. Conformidade diária para liberar pagamento é atividade da gestão financeira, não da auditoria independente.",
+      "Errada. Alimentar indicadores de gestão do orçamento é tarefa da gestão, não da auditoria.",
+      "Correta. A auditoria elabora recomendações ao dirigente para corrigir vulnerabilidades dos controles.",
+      "Errada. Determinar fluxos ao setor auditado faria a auditoria gerir o processo e perder independência."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -959,7 +1163,13 @@
     ],
     "answer": 0,
     "explanation": "Motivar servidores para o programa de integridade é risco de nível tático, de gestão de pessoas/programas (A). Atraso em termo de responsabilidade (B), quebra de equipamento (D) e erro em IMR (E) são operacionais; mudança de política governamental de bolsas (C) é estratégica/externa.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Dificuldade de motivar servidores para o programa de integridade é risco tático, ligado à gestão de pessoas e de programas.",
+      "Errada. Atraso em termo de responsabilidade de equipamento é risco operacional, de rotina administrativa.",
+      "Errada. Mudança restritiva de política governamental de bolsas é risco estratégico e externo à instituição.",
+      "Errada. Quebra de equipamento de laboratório afeta a operação das aulas, nível operacional.",
+      "Errada. Erro no preenchimento de IMR pelo fiscal é falha operacional de execução contratual."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -986,7 +1196,13 @@
     ],
     "answer": 4,
     "explanation": "Valorizar pessoas contra assédio/discriminação é conscientizar sobre canais de denúncia e criar acolhimento às vítimas (E). Happy hour em bar (A), tolerar piadas e escolher com quem trabalhar (B), só lazer/ginástica (C) e teletrabalho + norma de vestimenta (D) não tratam o problema nem acolhem.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Happy hour em bar não enfrenta assédio e discriminação nem acolhe quem está adoecendo no campus.",
+      "Errada. Pedir tolerância a piadas ofensivas e separar pessoas não combate a cultura de impunidade descrita.",
+      "Errada. Lazer e ginástica laboral podem ajudar o clima, mas não tratam denúncias nem acolhimento às vítimas.",
+      "Errada. Teletrabalho para evitar atritos e norma de vestimenta fogem do problema de assédio e discriminação.",
+      "Correta. Conscientizar sobre mecanismos de denúncia e criar estrutura de acolhimento valoriza pessoas e enfrenta o problema."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -1013,7 +1229,13 @@
     ],
     "answer": 2,
     "explanation": "É vedado deixar de utilizar avanços técnicos e científicos ao alcance/conhecimento do servidor (C). Cometer erro operacional (A), não ter habilidade (B), errar julgamento de gestão (D) ou ineficiência por falta de recursos (E) não são, em si, a vedação literal do Código.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Cometer erro em procedimento operacional não é, por si só, a vedação literal do Código de Ética.",
+      "Errada. Não ter conhecimento técnico ou habilidade não figura como vedação nesses termos; o servidor deve buscar aperfeiçoamento.",
+      "Correta. É vedado deixar de utilizar avanços técnicos e científicos ao alcance ou do conhecimento do servidor.",
+      "Errada. Erro de julgamento em gestão não é a vedação expressa cobrada na questão.",
+      "Errada. Ineficiência por limitação de recursos não é vedação imputável ao servidor nesses termos."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -1040,7 +1262,13 @@
     ],
     "answer": 1,
     "explanation": "Supervisionar/coordenar fiscalização, acompanhar registros e informar superior é Dirigir (conduzir pessoas) e Controlar (acompanhar/corrigir) (B). Não há, no enunciado, Planejar (definir objetivos/meios) nem Organizar (estruturar recursos/cargos) (A, C, D, E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. No enunciado não há definir objetivos e meios, próprio de Planejar, nem estruturar recursos, próprio de Organizar.",
+      "Correta. Supervisionar e coordenar fiscais é Dirigir; acompanhar registros e informar superior é Controlar.",
+      "Errada. Organizar não aparece nas responsabilidades descritas, embora Dirigir apareça.",
+      "Errada. Controlar aparece, mas Planejar não é exercido nas atribuições informadas.",
+      "Errada. Organizar não está descrito; falta Dirigir, presente na supervisão e coordenação da fiscalização."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -1067,7 +1295,13 @@
     ],
     "answer": 4,
     "explanation": "Medir a colaboração dos processos para gerar valor e entregas que atendem à sociedade é efetividade — impacto/resultados para o destinatário (E). Eficiência é relação meios/custos (A), eficácia é atingir a meta (B), produtividade é saída por insumo (C) e conformidade é aderir a normas (D).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Eficiência mede relação entre resultados e recursos empregados, não o valor entregue à sociedade.",
+      "Errada. Eficácia é atingir a meta definida, sem necessariamente gerar impacto positivo para o destinatário.",
+      "Errada. Produtividade relaciona saídas e insumos, não a contribuição para expectativas da sociedade.",
+      "Errada. Conformidade é aderência a normas e procedimentos, não geração de valor público.",
+      "Correta. Efetividade mede impacto e valor das entregas para a sociedade, foco da gestão de processos descrita."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -1094,7 +1328,13 @@
     ],
     "answer": 1,
     "explanation": "Clareza e precisão admitem nomenclatura própria da área quando o assunto técnico exige, sem jargão desnecessário (B). Frases longas (A), termos rebuscados (C), evitar linguagem comum/técnica (D) e regionalismos (E) contrariam impessoalidade, clareza e padrão culto do Manual.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Frases longas prejudicam clareza e precisão recomendadas pelo Manual de Redação.",
+      "Correta. Assunto técnico pode exigir nomenclatura própria da área, usada com precisão e sem jargão desnecessário.",
+      "Errada. Termos rebuscados contrariam clareza, concisão e padrão culto simples da comunicação oficial.",
+      "Errada. O Manual não manda evitar linguagem comum ou técnica, e sim articulá-las com clareza.",
+      "Errada. Regionalismos comprometem impessoalidade e uniformidade da redação oficial."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -1121,7 +1361,13 @@
     ],
     "answer": 4,
     "explanation": "Estrutura mais horizontal: cada servidor assume mais tarefas/responsabilidades, exige-se menor especialização, diminui o número de chefes e amplia a amplitude — mais subordinados por coordenação/diretoria remanescente (E). As demais invertem tarefas, especialização, chefes ou amplitude (A–D).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Estrutura horizontal amplia tarefas por servidor e reduz chefes, não o contrário.",
+      "Errada. Maior variedade de tarefas pede menor especialização, e não maior, nesse desenho horizontal.",
+      "Errada. Menor variedade de tarefas e menor amplitude contradizem a horizontalização descrita.",
+      "Errada. Horizontalizar diminui o número de chefes e amplia subordinados por chefia remanescente, não o inverso.",
+      "Correta. Mais tarefas e responsabilidades, menor especialização, menos chefes e maior amplitude administrativa definem a estrutura horizontal."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -1148,7 +1394,13 @@
     ],
     "answer": 2,
     "explanation": "As fases descritas exibem apresentação, atenção, comunicabilidade, presteza e eficiência (C). Legalidade/publicidade/impessoalidade/hierarquia/moralidade (B) são princípios constitucionais, não as fases; os demais conjuntos (A, D, E) não correspondem ao atendimento narrado.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. O conjunto mistura termos genéricos e não reproduz os princípios exibidos nas quatro fases.",
+      "Errada. Legalidade, publicidade, impessoalidade e moralidade são princípios constitucionais, não as qualidades do atendimento narrado.",
+      "Correta. As fases mostram apresentação, atenção, comunicabilidade, presteza e eficiência no atendimento.",
+      "Errada. Transparência e integridade são valores relevantes, mas não nomeiam as fases descritas.",
+      "Errada. Isonomia, acessibilidade e proteção de dados não correspondem ao roteiro de atendimento apresentado."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -1175,7 +1427,13 @@
     ],
     "answer": 1,
     "explanation": "As quatro perspectivas do BSC são financeira, clientes, processos internos e aprendizado e crescimento (B). Os outros conjuntos misturam SWOT, PODC, qualidade ou liderança e não são o modelo de Kaplan e Norton (A, C, D, E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Serviços internos, riscos e produtividade não são as quatro perspectivas do Balanced Scorecard.",
+      "Correta. O BSC avalia desempenho pelas perspectivas financeira, de clientes, de processos internos e de aprendizado e crescimento.",
+      "Errada. Eficiência, eficácia e efetividade são dimensões de desempenho, não as perspectivas de Kaplan e Norton.",
+      "Errada. Planejamento, pensamento sistêmico, ação e desenvolvimento não formam o modelo do BSC.",
+      "Errada. Liderança, inovação, sinergia e lucratividade não são as perspectivas clássicas da ferramenta."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -1202,7 +1460,13 @@
     ],
     "answer": 3,
     "explanation": "Força é elemento interno positivo: boa reputação do campus em contratações (D). Documentos padronizados na lei anterior são fraqueza (A); acórdãos/guias do TCU/CGU (B) e cursos da ENAP (E) são oportunidades externas; acompanhamento mais próximo do controle (C) é ameaça externa.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Documentos padronizados na lei anterior são fraqueza interna diante da nova Lei de Licitações.",
+      "Errada. Acórdãos e guias do TCU e da CGU vêm de fora da equipe: são oportunidade, não força.",
+      "Errada. Acompanhamento mais próximo dos órgãos de controle é fator externo de pressão, tratado como ameaça.",
+      "Correta. Boa reputação do campus em contratações é elemento interno positivo, portanto força na matriz SWOT.",
+      "Errada. Cursos oferecidos pela ENAP são oportunidade externa de capacitação, não força da equipe."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -1229,7 +1493,13 @@
     ],
     "answer": 0,
     "explanation": "Observar, expressar sentimentos, identificar necessidades e firmar acordo mútuo é a Comunicação Não Violenta de Marshall Rosenberg (A). Não é círculo restaurativo formal (B), negociação estratégica (C), persuasão (D) nem análise transacional (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Observar sem julgar, expressar sentimentos, identificar necessidades e firmar acordo mútuo é Comunicação Não Violenta.",
+      "Errada. Círculo restaurativo é prática formal com facilitador e ritual próprio, diferente da conversa descrita.",
+      "Errada. Negociação estratégica busca vantagem e concessão calculada, não expressão de sentimentos e necessidades.",
+      "Errada. Comunicação persuasiva tenta convencer o outro, não construir acordo a partir de necessidades mútuas.",
+      "Errada. Análise transacional trabalha estados do ego, não o roteiro observação-sentimento-necessidade-acordo."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -1256,7 +1526,13 @@
     ],
     "answer": 3,
     "explanation": "Na repactuação, a Administração não se vincula a acordo/convenção/dissídio em matéria não trabalhista nem a PLR do contratado (D). Deve observar direitos previstos em lei (A); valem disposições trabalhistas gerais, não só as de contratos com a Administração (B); o interregno é de 1 ano (C); e a repactuação depende de solicitação do contratado (E).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A Administração deve observar direitos previstos em lei; a alternativa nega justamente essa vinculação.",
+      "Errada. Valem disposições trabalhistas gerais dos instrumentos coletivos, não só as voltadas a contratos com a Administração.",
+      "Errada. O interregno mínimo da repactuação é de um ano, não de dois anos da proposta.",
+      "Correta. A Administração não se vincula a instrumento coletivo em matéria não trabalhista nem a participação nos lucros do contratado.",
+      "Errada. A repactuação depende de solicitação do contratado, com demonstração analítica da variação de custos."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -1283,7 +1559,13 @@
     ],
     "answer": 2,
     "explanation": "Utilizar pessoal/recursos materiais da repartição em atividade particular (art. 117, XVI) é transgressão punida com demissão (art. 132) (C). Não cabe só advertência (A), suspensão (B) nem multa, isolada ou com suspensão (D, E), que não é penalidade disciplinar da Lei nº 8.112/1990 nesse caso.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Usar recurso material da repartição em atividade particular é transgressão grave, não punível só com advertência.",
+      "Errada. Suspensão é insuficiente para a proibição do art. 117, XVI, cuja pena prevista é demissão.",
+      "Correta. Utilizar pessoal ou recursos materiais da repartição em serviços particulares enseja demissão, conforme o art. 132 da Lei nº 8.112/1990.",
+      "Errada. Multa não é penalidade disciplinar aplicável a esse caso na Lei nº 8.112/1990.",
+      "Errada. Suspensão combinada com multa também não corresponde à penalidade prevista para a conduta."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -1310,7 +1592,13 @@
     ],
     "answer": 0,
     "explanation": "Publicidade é regra: fornece-se a lista de auxílios/valores de servidores, tarjando os demais dados pessoais e prevalecendo o interesse público geral da LAI (A). Indeferir pela LGPD (B, D), exigir consentimento de todos (C) ou condicionar a finalidade/mecanismos do solicitante (E) viola o acesso à informação sobre gasto público.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Publicidade é regra: fornece-se a lista de auxílios e valores, tarjando demais dados pessoais e prevalecendo o interesse público.",
+      "Errada. Ser dado pessoal não autoriza indeferir pedido sobre gasto público com servidores.",
+      "Errada. Não se exige consentimento de todos os servidores para divulgar remuneração e benefícios pagos com recursos públicos.",
+      "Errada. LAI e LGPD devem ser harmonizadas; a LGPD não afasta o acesso à informação de interesse público.",
+      "Errada. Acesso à informação não se condiciona a finalidade declarada nem a mecanismos de segurança do solicitante."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",
@@ -1337,7 +1625,13 @@
     ],
     "answer": 1,
     "explanation": "Sustentabilidade (social, ambiental e governança) entra com indicadores de água/energia/papel, indicadores de integridade e participação dos alunos em conselhos/fóruns (B). Rastreabilidade pedagógica (A), rotinas acadêmicas/campanhas (C), apoio ao aluno (D) e medir conhecimento (E) não cobrem as três dimensões no processo.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Rastreabilidade pedagógica e atividades para baixo rendimento não cobrem dimensões ambiental e de governança.",
+      "Correta. Indicadores de água, energia e papel, indicadores de integridade e participação dos alunos em conselhos unem ambiente, governança e dimensão social.",
+      "Errada. Atualizar históricos e boletins é rotina acadêmica; campanhas isoladas não integram as três dimensões ao processo.",
+      "Errada. Foco em notas, frequência e apoio a dificuldades mantém o acompanhamento tradicional, sem sustentabilidade organizacional.",
+      "Errada. Medir conhecimento e criar guia de critérios não substituem indicadores ambientais, de integridade e de participação."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Assistente em Administração (TAE)",

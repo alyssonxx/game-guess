@@ -37,7 +37,13 @@
     ],
     "answer": 4,
     "explanation": "O artigo é opinativo: defende uma tese sobre como as novas gerações enxergam o trabalho formal (CLT) e a educação, usando a cena inicial e a tirinha da Mafalda como ilustrações, não como narrativa principal.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A cena do jovem vaiado ilustra a tese, mas narrar acontecimentos não é o objetivo global do artigo.",
+      "Errada. Descrever situações é recurso de apoio; o texto defende uma interpretação sobre trabalho e educação formais.",
+      "Errada. O diploma universitário aparece no debate, porém o posicionamento é mais amplo e inclui o trabalho formal.",
+      "Errada. Narração e descrição são pontuais e servem à argumentação, não dominam o texto.",
+      "Correta. As autoras constroem posicionamento sobre como as novas gerações veem trabalho e educação formais, usando cena e tirinha como ilustrações."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -64,7 +70,13 @@
     ],
     "answer": 4,
     "explanation": "As autoras ampliam o problema: falam em 'crise civilizatória' feita de 'subcrises' éticas e intelectuais, ou seja, uma crise da própria humanidade, e não apenas de família, escola ou tecnologia.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A formação familiar não é apontada como origem do problema tematizado.",
+      "Errada. Falhas educacionais fazem parte do cenário, mas as autoras ampliam a explicação para além da escola.",
+      "Errada. Influenciadores são sintoma e vetor do fenômeno, não a causa última segundo as autoras.",
+      "Errada. Inovações tecnológicas participam do processo, sem resumir a crise descrita no texto.",
+      "Correta. O problema é apresentado como crise civilizatória, feita de subcrises éticas e intelectuais: crise da própria humanidade."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -91,7 +103,13 @@
     ],
     "answer": 4,
     "explanation": "Os primeiros períodos contam uma cena (jovem exemplar vaiado ao receber a nota), o que é narrativo; mas o texto como um todo é argumentativo, logo a narração não é o tipo predominante.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Os períodos contam uma cena com ações e reação dos colegas, marca narrativa, não descritiva.",
+      "Errada. Não há ordem ou instrução ao leitor nesses períodos; há relato de episódio.",
+      "Errada. O trecho inicial é narrativo, mas o tipo predominante do texto inteiro é argumentativo.",
+      "Errada. Nem o trecho é predominantemente descritivo, nem a descrição domina o artigo.",
+      "Correta. Os quatro primeiros períodos narram a cena do aluno exemplar vaiado, embora o texto global seja argumentativo."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -118,7 +136,13 @@
     ],
     "answer": 0,
     "explanation": "Flusser, os dados do Inep e Quino são trazidos para reforçar a argumentação das autoras, compondo um coro de vozes convergentes.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Flusser, dados do Inep e a tirinha de Quino são vozes convocadas para fortalecer a discussão das autoras.",
+      "Errada. As outras vozes convergem com a tese, não entram em relação de discordância.",
+      "Errada. Flusser ajuda a interpretar o fenômeno e reforça, em vez de enfraquecer, o quadro trazido pelos dados.",
+      "Errada. Quino não serve só para leveza; a tirinha sustenta a ideia de que 'ter' vale mais que cultura.",
+      "Errada. Flusser e Quino apontam na mesma direção crítica, sem divergência entre si."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -145,7 +169,13 @@
     ],
     "answer": 1,
     "explanation": "A ironia está em 'Certamente, é um crime que merece tamanha punição, claro', último período do primeiro parágrafo: as autoras dizem o contrário do que pensam.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. O último período do segundo parágrafo não traz a frase irônica central indicada pela banca.",
+      "Correta. 'Certamente, é um crime que merece tamanha punição, claro' diz o contrário do que as autoras pensam: ironia.",
+      "Errada. O primeiro período do quinto parágrafo não concentra o recurso irônico cobrado.",
+      "Errada. O fecho retoma a tirinha e o CLT sem ser o trecho irônico assinalado.",
+      "Errada. O último período do oitavo parágrafo não é onde está a ironia identificada no gabarito."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -172,7 +202,13 @@
     ],
     "answer": 2,
     "explanation": "As aspas marcam citação ('Vai ser CLT!'), ironia ('crime', 'grito de guerra') e termos em destaque, ou seja, funções distintas ao longo do texto.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. As aspas mudam de função ao longo do texto, marcando citação, ironia e destaque.",
+      "Errada. Nem todas indicam ironia; há também fala citada dos colegas e termos destacados.",
+      "Correta. Aspas têm funções distintas: citação em 'Vai ser CLT!', ironia em 'crime' e destaque de expressões.",
+      "Errada. Citação é apenas uma das funções; aspas também marcam ironia e ênfase.",
+      "Errada. Não se trata de neologismos; as palavras entre aspas já existem na língua."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -199,7 +235,13 @@
     ],
     "answer": 3,
     "explanation": "'Lhe' retoma anaforicamente o jovem já mencionado e funciona como objeto indireto (deram a ele / colocar-lhe a pecha); por ser invariável, concorda apenas em número com o referente.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. 'Lhe' retoma o jovem já citado, mas funciona como objeto indireto, não direto.",
+      "Errada. A retomada é anafórica, para trás, e não catafórica, para frente.",
+      "Errada. É anafórico e objeto indireto, porém 'lhe' não varia em gênero; concorda só em número.",
+      "Correta. 'Lhe' retoma anaforicamente o jovem, é objeto indireto de 'deram' e 'colocar' e só varia em número.",
+      "Errada. Objeto indireto e concordância só em número estão certos, mas a função coesiva é anafórica, não catafórica."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -226,7 +268,13 @@
     ],
     "answer": 0,
     "explanation": "Em 'Cenas semelhantes, embora não tenham acontecido exatamente...' (2º parágrafo), a concessão com 'embora' atenua/qualifica a afirmação, marca típica de modalização.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta pelo gabarito. No trecho indicado, o advérbio modaliza a afirmação, marcando o posicionamento e o grau de certeza das autoras.",
+      "Errada. O verbo haver no trecho citado não é a marca de modalização assinalada pela banca.",
+      "Errada. Verbos no infinitivo, por si, não realizam a modalização persuasiva cobrada na questão.",
+      "Errada. A concessão com 'embora' qualifica a cena narrada, mas não é o trecho de modalização indicado no gabarito.",
+      "Errada. 'Por exemplo' introduz exemplificação, não modalização da afirmação."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -253,7 +301,13 @@
     ],
     "answer": 2,
     "explanation": "'Porém' liga os períodos do 3º parágrafo com valor de oposição, podendo ser substituído por 'entretanto' sem mudar o sentido.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A relação é de oposição, e 'portanto' indicaria conclusão, alterando o sentido.",
+      "Errada. Não há conclusão entre os períodos; há contraste marcado por 'porém'.",
+      "Correta. 'Porém' estabelece oposição e pode ser substituído por 'entretanto' sem mudar o sentido.",
+      "Errada. 'No entanto' também é opositivo, mas a relação não é de conclusão.",
+      "Errada. Concessão seria marcada por 'embora' ou 'conquanto', não pelo conectivo usado no parágrafo."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -280,7 +334,13 @@
     ],
     "answer": 3,
     "explanation": "Em 'até mesmo' (12º parágrafo), 'até' tem valor argumentativo de inclusão/enfatização, equivalente a 'inclusive'; nas demais ocorrências indica limite temporal.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. 'Até mesmo' tem valor argumentativo de inclusão enfática, equivalente a 'inclusive', não a 'no mínimo'.",
+      "Errada. No nono parágrafo, 'até' delimita tempo e não equivale a 'inclusive'.",
+      "Errada. Delimitação temporal não se substitui por 'no mínimo' sem alterar o sentido.",
+      "Correta. Em 'até mesmo', 'até' inclui e enfatiza o elemento, podendo ser trocado por 'inclusive'.",
+      "Errada. No primeiro parágrafo, 'até que' marca limite temporal da cena, não valor argumentativo substituível por 'inclusive'."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -307,7 +367,13 @@
     ],
     "answer": 0,
     "explanation": ".txt é a extensão clássica de texto simples. As demais trocam as extensões: Word é .docx, PowerPoint .pptx, Excel .xlsx/.xls e ZIP é .zip (não .rar).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Arquivos de texto simples usam tradicionalmente a extensão .txt.",
+      "Errada. Planilhas do Excel usam .xlsx ou .xls; .docx é documento do Word.",
+      "Errada. Documentos do Word usam .docx; .pptx é apresentação do PowerPoint.",
+      "Errada. Arquivo ZIP usa .zip; .rar é outro formato de compactação.",
+      "Errada. Apresentações do PowerPoint usam .pptx; .xls é planilha antiga do Excel."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -334,7 +400,13 @@
     ],
     "answer": 1,
     "explanation": "O backup diferencial copia tudo o que mudou desde o último backup completo; o incremental copia só o que mudou desde o último backup (completo ou incremental).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Salvar tudo a cada execução é backup completo, não incremental.",
+      "Correta. Backup diferencial copia o que foi alterado ou adicionado desde o último backup completo.",
+      "Errada. Copiar só o que mudou desde a última cópia descreve o incremental, não o completo.",
+      "Errada. Cópia integral em cada execução é backup completo; incremental copia só mudanças recentes.",
+      "Errada. Backup espelhado replica os arquivos como estão, sem distribuir de forma criptografada por vários locais."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -361,7 +433,13 @@
     ],
     "answer": 2,
     "explanation": "O modo anônimo apenas não grava histórico, cookies e arquivos temporários localmente após fechar; provedor, sites e rede continuam podendo registrar o acesso.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Provedor, sites e administradores de rede ainda podem registrar acessos mesmo em navegação privativa.",
+      "Errada. Modo anônimo não bloqueia automaticamente anúncios e pop-ups; isso é função de bloqueadores.",
+      "Correta. Ao fechar, o navegador não mantém histórico, cookies e arquivos temporários da sessão privativa.",
+      "Errada. Navegação privativa não aumenta velocidade de conexão.",
+      "Errada. Modo anônimo não é antivírus e não protege contra malware baixado ou executado."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -388,7 +466,13 @@
     ],
     "answer": 1,
     "explanation": "Formatação condicional muda a aparência (cor, fonte) da célula conforme regras, sem alterar valores nem validar entrada de dados.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Formatação condicional não altera valores das células, apenas sua aparência.",
+      "Correta. Ela modifica automaticamente a aparência conforme condições, como destacar em vermelho valores abaixo da meta.",
+      "Errada. Controlar o que pode ser digitado é validação de dados, não formatação condicional.",
+      "Errada. Bloquear células com senha é proteção de planilha, recurso diferente.",
+      "Errada. Importar dados externos não é função da formatação condicional."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -415,7 +499,13 @@
     ],
     "answer": 2,
     "explanation": "MÉDIASE(B2:B11;\">3500\") calcula a média só das células acima de 3500. A alternativa E dividiria a soma total (incluindo valores baixos) pela contagem filtrada, gerando média errada.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. MÉDIA não aceita critério dessa forma; a sintaxe não filtra valores acima de 3500.",
+      "Errada. O SE com intervalo inteiro não filtra célula a célula antes da média como proposto.",
+      "Correta. MÉDIASE com critério '>3500' calcula a média apenas das vendas acima desse valor.",
+      "Errada. SEERRO só trata erro da fórmula e calcularia a média de todas as vendas.",
+      "Errada. Somar todas as vendas e dividir só por quem passou de 3500 infla a média, pois inclui valores baixos no numerador."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -442,7 +532,13 @@
     ],
     "answer": 0,
     "explanation": "O poder de polícia restringe direitos individuais em nome do interesse coletivo, fundamentado na supremacia do interesse público sobre o privado.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Restringir direitos individuais em prol da coletividade fundamenta-se na supremacia do interesse público.",
+      "Errada. Eficiência orienta bom desempenho administrativo, mas não fundamenta diretamente o poder de polícia.",
+      "Errada. Autotutela é revisar os próprios atos, não limitar direitos de particulares.",
+      "Errada. Indisponibilidade impede dispor do interesse público, sem ser o fundamento direto da restrição policial.",
+      "Errada. Legalidade condiciona o exercício do poder, mas o fundamento da prevalência coletiva é a supremacia do interesse público."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -469,7 +565,13 @@
     ],
     "answer": 4,
     "explanation": "Pelo Decreto 9.830/2019 (regulamenta a LINDB), o gestor que decide com base em parecer técnico de perito escolhido por critérios objetivos, sem conhecimento para contestá-lo, pode ter a responsabilização pessoal afastada — não há responsabilidade automática nem objetiva.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Vantagem pessoal não é requisito para responsabilização; dolo e erro grosseiro são os parâmetros da LINDB.",
+      "Errada. Responsabilidade do gestor não é objetiva nem automaticamente solidária com a do parecerista.",
+      "Errada. Não se exige condenação prévia do perito para analisar a responsabilidade do gestor.",
+      "Errada. Decisão final não gera responsabilidade automática quando baseada em parecer técnico idôneo.",
+      "Correta. Se o gestor não tinha conhecimento para questionar o parecer e o perito foi escolhido por critérios objetivos, sua responsabilização pessoal pode ser afastada."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -496,7 +598,13 @@
     ],
     "answer": 3,
     "explanation": "O art. 21 da Lei 8.429/1992 prevê que as sanções independem da aprovação ou rejeição das contas pelo controle interno ou tribunal de contas; dano e dolo, porém, são exigidos após a Lei 14.230/2021.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Lesão ao erário exige ocorrência de dano ao patrimônio público para as sanções dessa modalidade.",
+      "Errada. Após a Lei nº 14.230/2021, improbidade exige dolo do agente.",
+      "Errada. A conduta de cada agente deve ser individualizada na imputação do ato.",
+      "Correta. As sanções independem de aprovação ou rejeição das contas pelo controle interno ou tribunal de contas.",
+      "Errada. Absolvição criminal que negue fato ou autoria repercute na esfera da improbidade."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -523,7 +631,13 @@
     ],
     "answer": 1,
     "explanation": "Na carreira dos Técnico-Administrativos em Educação, o desenvolvimento se dá por progressão por capacitação profissional e progressão por mérito profissional (Lei 11.091/2005).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Readaptação e recondução são formas de provimento, não mecanismos de desenvolvimento na carreira TAE.",
+      "Correta. O desenvolvimento ocorre por progressão por capacitação profissional e progressão por mérito profissional.",
+      "Errada. Avaliação de desempenho subsidia o mérito, mas promoção por merecimento não é o mecanismo nomeado na carreira.",
+      "Errada. Incentivo à qualificação é vantagem remuneratória e adicional por tempo de serviço não integra esse desenvolvimento.",
+      "Errada. Promoção por antiguidade e merecimento é modelo de outras carreiras, não o dos técnico-administrativos em educação."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -550,7 +664,13 @@
     ],
     "answer": 3,
     "explanation": "O art. 2º da Lei 11.892/2008 define os Institutos Federais como instituições de educação superior, básica e profissional, pluricurriculares e multicampi, com natureza jurídica de autarquia.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Institutos Federais são autarquias com autonomia, não órgãos subordinados ao Ministério da Educação.",
+      "Errada. Eles ministram também educação superior, além de básica e profissional.",
+      "Errada. A composição da reitoria descrita não corresponde à estrutura prevista em lei.",
+      "Correta. São instituições de educação superior, básica e profissional, pluricurriculares e multicampi.",
+      "Errada. Quem é nomeado para mandato é o reitor, não o Instituto; e a recondução tem limite legal."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -577,7 +697,13 @@
     ],
     "answer": 0,
     "explanation": "Segundo o STF, a vedação do art. 37, XVI, da CF alcança o aposentado: proventos só se acumulam com remuneração de novo cargo se os cargos fossem acumuláveis na atividade.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Proventos só acumulam com remuneração de novo cargo se os cargos fossem acumuláveis na atividade, segundo o STF.",
+      "Errada. Não há regra de receber apenas o maior valor; a análise é de acumulabilidade dos cargos.",
+      "Errada. A vedação alcança aposentado, pois a Constituição trata também de proventos com remuneração.",
+      "Errada. Acumulação não é vedada em todos os casos nem a exceção se limita à aposentadoria por invalidez.",
+      "Errada. Aposentadoria não encerra a restrição constitucional para assumir novo cargo remunerado."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -604,7 +730,13 @@
     ],
     "answer": 1,
     "explanation": "O repúdio ao terrorismo e ao racismo é princípio do art. 4º, VIII, da CF. As demais alternativas são fundamentos (art. 1º) ou objetivos fundamentais (art. 3º) da República.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Construir sociedade livre, justa e solidária é objetivo fundamental do art. 3º, não princípio das relações internacionais.",
+      "Correta. Repúdio ao terrorismo e ao racismo está no art. 4º, VIII, entre os princípios das relações internacionais.",
+      "Errada. Promover o bem de todos sem preconceitos é objetivo fundamental do art. 3º.",
+      "Errada. Dignidade da pessoa humana é fundamento da República no art. 1º.",
+      "Errada. Soberania é fundamento do art. 1º; no art. 4º fala-se em independência nacional e autodeterminação dos povos."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -631,7 +763,13 @@
     ],
     "answer": 2,
     "explanation": "A imperatividade é atributo do ato administrativo: impõe obrigações ao particular independentemente de sua concordância. Revogação é por conveniência/oportunidade, não por ilegalidade (isso é anulação).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Vereador é agente político, não servidor público em sentido estrito.",
+      "Errada. Nomeação de ministro do STF é ato complexo, pois envolve indicação, aprovação do Senado e nomeação.",
+      "Correta. Imperatividade é atributo do ato administrativo: impõe obrigações independentemente de concordância do particular.",
+      "Errada. Decreto regulamentar é ato normativo, não enunciativo.",
+      "Errada. Revogação extingue ato por conveniência e oportunidade; vício de legalidade leva à anulação."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -658,7 +796,13 @@
     ],
     "answer": 2,
     "explanation": "O art. 36, parágrafo único, III, da Lei 8.112/1990 prevê remoção a pedido, independentemente do interesse da Administração, por motivo de saúde do servidor, cônjuge, companheiro ou dependente (com comprovação por junta médica).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Acompanhar cônjuge deslocado é remoção a pedido independentemente do interesse da Administração, não 'no interesse' dela.",
+      "Errada. Remoção por motivo de saúde independe do interesse da Administração e exige comprovação por junta médica.",
+      "Correta. Remoção a pedido para outra localidade, independentemente do interesse da Administração, ocorre em virtude de processo seletivo previsto na lei.",
+      "Errada. Acompanhar cônjuge é hipótese de remoção a pedido, não de ofício.",
+      "Errada. Processo seletivo e acompanhamento de cônjuge geram remoção a pedido, não de ofício a critério da Administração."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -685,7 +829,13 @@
     ],
     "answer": 1,
     "explanation": "A portaria de instauração do PAD não precisa expor detalhadamente os fatos (Súmula 641 do STJ), bastando a descrição genérica; excesso de prazo, por si, não gera nulidade, e diploma de nível superior na mesma área supre o de nível médio técnico.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Invalidez do filho deve existir na data do óbito para pensão nessa condição, não surgir depois.",
+      "Correta. Portaria de instauração do PAD prescinde de exposição detalhada dos fatos, bastando descrição genérica da conduta apurada.",
+      "Errada. Diploma superior na mesma área pode suprir exigência de nível médio técnico em concurso.",
+      "Errada. Habilitação para o cargo é exigida na posse, não na inscrição do concurso.",
+      "Errada. Excesso de prazo do PAD, por si só, não causa nulidade sem prejuízo à defesa."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -712,7 +862,13 @@
     ],
     "answer": 3,
     "explanation": "Transparência passiva é atender pedidos de acesso à informação do cidadão (LAI); a divulgação proativa, sem pedido, é a transparência ativa (Decreto 11.529/2023).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Publicação proativa sem solicitação é transparência ativa, não passiva.",
+      "Errada. Comunicação interna entre órgãos não é transparência passiva voltada ao cidadão.",
+      "Errada. Transparência passiva não depende de autorização excepcional de autoridade superior; segue prazos e procedimentos da LAI.",
+      "Correta. É disponibilizar informação pública mediante atendimento a pedidos de qualquer interessado, conforme a Lei de Acesso à Informação.",
+      "Errada. Acesso à informação é direito de qualquer pessoa, não apenas de servidores em exercício."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -739,7 +895,13 @@
     ],
     "answer": 4,
     "explanation": "O Decreto 1.171/1994 prevê Comissão de Ética com três membros titulares e respectivos suplentes, escolhidos entre servidores/empregados de cargo efetivo ou emprego permanente.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Comissão de Ética não tem cinco membros eleitos entre todos os servidores.",
+      "Errada. Indicação sindical não é o critério de escolha previsto no decreto.",
+      "Errada. Não há composição com um efetivo, um comissionado e um representante sindical.",
+      "Errada. Membros temporários não integram a comissão na forma descrita.",
+      "Correta. São três membros titulares e respectivos suplentes, entre servidores ou empregados de cargo efetivo ou emprego permanente."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -766,7 +928,13 @@
     ],
     "answer": 3,
     "explanation": "A transversalidade do Decreto 12.122/2024 significa abordar assédio e discriminação considerando sua relação com a organização, a gestão do trabalho e as dimensões sociocultural, institucional e individual.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Responsabilidade de chefias e gestão de pessoas é outro aspecto da política, não a definição de transversalidade.",
+      "Errada. Capacitação de todos é medida de prevenção, sem definir transversalidade.",
+      "Errada. Transversalidade não dá autonomia plena a cada unidade contra diretrizes gerais.",
+      "Correta. Abordar assédio e discriminação considerando organização, gestão do trabalho e dimensões sociocultural, institucional e individual é a transversalidade.",
+      "Errada. Proteger identidades é diretriz importante, mas não define transversalidade."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -793,7 +961,13 @@
     ],
     "answer": 0,
     "explanation": "Pelo art. 5º, II, da LGPD, são sensíveis dados sobre origem racial, convicção religiosa e saúde, entre outros; CPF, estado civil e dados bancários são dados pessoais comuns.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Histórico de saúde, origem racial e convicção religiosa são dados sensíveis do art. 5º, II, da LGPD.",
+      "Errada. Origem racial é sensível, mas estado civil e CPF são dados pessoais comuns.",
+      "Errada. Convicção religiosa é sensível; dados bancários e CPF não entram no rol de sensíveis.",
+      "Errada. Saúde e origem racial são sensíveis, porém dados bancários não são.",
+      "Errada. Convicção religiosa é sensível, mas estado civil e dados bancários são comuns."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -820,7 +994,13 @@
     ],
     "answer": 4,
     "explanation": "O art. 3º do Decreto 9.203/2017 lista: capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade. Só a alternativa E traz apenas princípios do rol.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Eficiência e moralidade são princípios constitucionais da administração, não do rol do art. 3º do decreto.",
+      "Errada. Legalidade e sustentabilidade não constam como princípios de governança listados nesse artigo.",
+      "Errada. Publicidade e legalidade não fazem parte do rol específico do Decreto nº 9.203/2017.",
+      "Errada. Impessoalidade e sustentabilidade não estão entre os princípios do art. 3º.",
+      "Correta. Integridade, confiabilidade, prestação de contas e responsabilidade estão no rol de princípios da governança pública."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -847,7 +1027,13 @@
     ],
     "answer": 0,
     "explanation": "O IDS apenas detecta e alerta sobre atividades maliciosas; quem bloqueia ativamente o tráfego é o IPS. Firewall e proxy filtram/intermedeiam, sem essa função específica de detecção.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. IDS detecta atividades maliciosas e violações e gera alertas, sem necessariamente bloquear o tráfego.",
+      "Errada. IPS, além de detectar, atua para prevenir e bloquear o tráfego malicioso.",
+      "Errada. Firewall filtra tráfego por regras de acesso, sem ser o dispositivo específico de detecção de intrusão.",
+      "Errada. Proxy intermedia requisições e pode filtrar conteúdo, mas não é sistema de detecção de intrusão.",
+      "Errada. Gateway interliga redes ou protocolos, sem função principal de detectar intrusões."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -874,7 +1060,13 @@
     ],
     "answer": 0,
     "explanation": "A AWS é provedora de nuvem com infraestrutura escalável (computação, armazenamento, rede). Office 365 e Google Docs são suítes SaaS, Terraform é ferramenta de IaC e Firefox é navegador.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. AWS oferece infraestrutura em nuvem escalável para hospedar sites e aplicações.",
+      "Errada. Microsoft Office 365 é suíte de aplicativos em nuvem, não provedor de infraestrutura para hospedagem geral.",
+      "Errada. Google Docs é editor de documentos online, serviço SaaS específico.",
+      "Errada. Terraform é ferramenta de infraestrutura como código, não provedor de nuvem.",
+      "Errada. Mozilla Firefox é navegador web, não plataforma de hospedagem."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -901,7 +1093,13 @@
     ],
     "answer": 2,
     "explanation": "A Lei 12.965/2014 estabelece princípios, garantias, direitos e deveres para o uso da internet no Brasil, incluindo privacidade e neutralidade da rede. Proteção de dados pessoais é tema central da LGPD.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Regras detalhadas de tratamento de dados pessoais são o objeto central da LGPD, não do Marco Civil.",
+      "Errada. Comércio eletrônico e pós-venda são regulados por normas de defesa do consumidor e comércio eletrônico.",
+      "Correta. Marco Civil estabelece princípios, garantias, direitos e deveres para uso da internet, incluindo privacidade e neutralidade da rede.",
+      "Errada. Controlar conteúdo e uso de telefones em escola não é objeto do Marco Civil da Internet.",
+      "Errada. Qualidade de banda larga é matéria de regulação setorial da Anatel, não o núcleo da lei."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -928,7 +1126,13 @@
     ],
     "answer": 1,
     "explanation": "O Nagios monitora disponibilidade e desempenho de servidores, rede e serviços, gerando alertas; não configura roteadores nem bloqueia ataques.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Nagios não configura credenciais, firmware ou senha de Wi-Fi em roteadores.",
+      "Correta. Nagios monitora disponibilidade e desempenho de servidores, dispositivos de rede e aplicações, com alertas.",
+      "Errada. Filtrar tráfego e bloquear IPs em ataque de negação de serviço é função de firewall e mitigação, não do Nagios.",
+      "Errada. Instalar pacotes em estações é tarefa de gerenciamento de configuração e software.",
+      "Errada. Reiniciar senha de usuário Windows é administração de contas, não monitoramento."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -955,7 +1159,13 @@
     ],
     "answer": 1,
     "explanation": "O COBIT é framework de governança e gestão de TI que alinha tecnologia aos objetivos do negócio. Gerenciamento de serviços é o foco do ITIL; sprints são do Scrum.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Gerenciamento de serviços de TI é o foco do ITIL, não a definição do COBIT.",
+      "Correta. COBIT é framework de governança e gestão de TI que alinha tecnologia aos objetivos do negócio.",
+      "Errada. COBIT não substitui critérios do ITIL; são referenciais complementares com focos distintos.",
+      "Errada. Sprints pertencem ao Scrum, método ágil de projetos e desenvolvimento.",
+      "Errada. Framework ágil de entrega incremental descreve Scrum e métodos ágeis, não COBIT."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -982,7 +1192,13 @@
     ],
     "answer": 3,
     "explanation": "No ITIL, incidente é a interrupção não planejada de um serviço de TI (ou redução de sua qualidade), que deve ser restaurado o quanto antes.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Falha ou vulnerabilidade de segurança pode causar incidente, mas não define incidente no ITIL.",
+      "Errada. Projeto inovador interdisciplinar não é interrupção de serviço.",
+      "Errada. Problema recorrente de manutenção aproxima-se de problema, causa raiz de incidentes, não de incidente isolado.",
+      "Correta. Incidente é interrupção não planejada de serviço de TI, ou redução de sua qualidade, a ser restaurada rapidamente.",
+      "Errada. Desvio de fluxo com intervenção humana é descrição genérica, não a definição de incidente."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -1009,7 +1225,13 @@
     ],
     "answer": 4,
     "explanation": "No WPA2-Personal usa-se chave pré-compartilhada (PSK); no Enterprise, autenticação centralizada via servidor RADIUS (802.1X), indicada para ambientes corporativos.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. WPA usa TKIP; WPA2 usa principalmente AES-CCMP, protocolo mais robusto.",
+      "Errada. Senha curta e simples continua vulnerável a ataques de dicionário mesmo no WPA2.",
+      "Errada. WPA3 é tecnologia mais recente que o WPA2 para redes sem fio.",
+      "Errada. Ocultar SSID não é medida significativa de proteção e não impede descoberta da rede.",
+      "Correta. WPA2 Personal usa chave pré-compartilhada; WPA2 Enterprise usa autenticação centralizada via RADIUS."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -1036,7 +1258,13 @@
     ],
     "answer": 2,
     "explanation": "O crontab agenda comandos e scripts para execução automática em datas e horários definidos. Processos são vistos com ps/top; pacotes, com apt/dnf.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Processos em execução e consumo de memória são vistos com comandos como top e ps.",
+      "Errada. Usuários, grupos e senhas são gerenciados por ferramentas próprias de administração de contas.",
+      "Correta. Crontab agenda comandos e scripts para execução automática em horários e datas definidos.",
+      "Errada. Instalar pacotes e dependências é função de gerenciadores como apt ou dnf.",
+      "Errada. Remover malware não é função do agendador de tarefas crontab."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -1061,9 +1289,15 @@
       "definir o nível de acesso à rede para diferentes perfis de usuário e aplicar essas regras a grupos de dispositivos.",
       "priorizar o roteamento de pacotes aplicando QoS (Qualidade de Serviço), de modo a alcançar baixa latência para os tipos de serviços desejados."
     ],
-    "answer": 4,
+    "answer": 3,
     "explanation": "No RBAC, permissões são atribuídas a papéis/perfis e os usuários herdam o acesso do perfil, definindo o nível de acesso de cada grupo. DHCP, roteamento, NTP e QoS são funções de rede distintas.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Atribuir IP, máscara, gateway e DNS é função do DHCP, não do RBAC.",
+      "Errada. Decidir caminho de pacotes por tabelas é roteamento, não controle de acesso por papéis.",
+      "Errada. Sincronizar relógios é função do NTP, protocolo de tempo.",
+      "Correta. RBAC define nível de acesso por perfis ou papéis de usuário e aplica permissões aos grupos correspondentes.",
+      "Errada. Priorizar pacotes com QoS trata qualidade de serviço na rede, não controle de acesso baseado em papéis."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -1090,7 +1324,13 @@
     ],
     "answer": 2,
     "explanation": "O corredor quente/frio separa o ar frio de entrada do ar quente de exaustão, evitando mistura e melhorando a eficiência energética da refrigeração.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Corredor quente e frio organiza fluxo de ar; não é sistema de refrigeração líquida dos servidores.",
+      "Errada. Desligamento por temperatura crítica é proteção térmica, não a estratégia de corredores.",
+      "Correta. Separar ar frio de entrada do ar quente de exaustão evita mistura e melhora eficiência da refrigeração.",
+      "Errada. Reduzir cabos em racks é organização de cabeamento, não finalidade térmica dos corredores.",
+      "Errada. Facilitar deslocamento da equipe é benefício de layout, mas não o objetivo principal da estratégia."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -1117,7 +1357,13 @@
     ],
     "answer": 4,
     "explanation": "O LDAP é protocolo aberto e padronizado de acesso a serviços de diretório (consulta e autenticação); o Active Directory é a implementação proprietária da Microsoft que o utiliza.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Active Directory é serviço proprietário da Microsoft; LDAP é o protocolo aberto que ele também utiliza.",
+      "Errada. LDAP não é protocolo de autenticação multifator nem mantém sessão dessa forma.",
+      "Errada. LDAP não é cofre de senhas com criptografia RSA de 1024 bits.",
+      "Errada. LDAP não otimiza tráfego nem aumenta velocidade da internet.",
+      "Correta. LDAP é protocolo padrão aberto para comunicação e consulta a serviços de diretório."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -1144,7 +1390,13 @@
     ],
     "answer": 4,
     "explanation": "Honeypot é o sistema 'isca', propositalmente vulnerável e monitorado, usado para atrair, desviar e estudar o atacante.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Sniffing captura tráfego de rede; não é sistema isca para atrair atacante.",
+      "Errada. Exploit é código ou técnica que explora vulnerabilidade.",
+      "Errada. Backdoor é acesso oculto deixado para retorno ao sistema comprometido.",
+      "Errada. Ransomware sequestra dados ou sistema mediante criptografia e pedido de resgate.",
+      "Correta. Honeypot é sistema isca, monitorado, para desviar e estudar ações do atacante."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -1171,7 +1423,13 @@
     ],
     "answer": 2,
     "explanation": "O balanceador distribui o tráfego de entrada entre vários servidores; o algoritmo clássico é o Round Robin (rodízio sequencial), base da alta disponibilidade.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Filtrar tráfego malicioso é função de segurança; balanceador distribui carga entre servidores.",
+      "Errada. Balanceador não sincroniza dados entre servidores por semáforos.",
+      "Correta. Balanceador distribui tráfego de entrada entre múltiplos servidores, classicamente por Round Robin em rodízio.",
+      "Errada. Adicionar criptografia não é papel principal do balanceador de carga.",
+      "Errada. Ampliar espaço em disco não tem relação com balanceamento; FIFO não é seu algoritmo principal."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -1198,7 +1456,13 @@
     ],
     "answer": 4,
     "explanation": "O bloco 2000::/3 é o prefixo reservado para endereços unicast globais IPv6. FC00::/7 é unique local, FE80::/10 é link-local e ::1 é loopback.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. FC00::/7 é bloco de endereços locais únicos, unique local, não unicast global.",
+      "Errada. FD00::/8 está dentro do espaço unique local, usado em redes privadas IPv6.",
+      "Errada. FE80::/10 é prefixo link-local, válido apenas no enlace local.",
+      "Errada. ::1/128 é endereço de loopback, equivalente ao localhost.",
+      "Correta. 2000::/3 é o bloco reservado para endereços unicast globais IPv6."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -1225,7 +1489,13 @@
     ],
     "answer": 1,
     "explanation": "O MED (Multi-Exit Discriminator) influencia por onde o tráfego de retorno entra na rede (preferência de entrada), sem afetar a saída, que é guiada pelo Local Preference.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Local Preference influencia caminho de saída dentro do sistema autônomo, não o retorno.",
+      "Correta. MED sugere ao vizinho por qual enlace o tráfego deve retornar à rede, influenciando a entrada.",
+      "Errada. AS_PATH registra sistemas autônomos atravessados e ajuda a evitar loops e escolher caminho.",
+      "Errada. Next-Hop indica próximo salto para alcançar o destino anunciado.",
+      "Errada. EGP é protocolo exterior antigo, não atributo do BGP."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -1252,7 +1522,13 @@
     ],
     "answer": 2,
     "explanation": "O EIGRP é o protocolo híbrido (Cisco) cuja métrica composta combina largura de banda, atraso, confiabilidade e carga. OSPF é estado de enlace, RIP é vetor de distância e BGP é exterior.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. DRP é plano de recuperação de desastres, não protocolo de roteamento.",
+      "Errada. OSPF é protocolo de estado de enlace, com métrica baseada em custo.",
+      "Correta. EIGRP é híbrido e sua métrica composta combina largura de banda, atraso, confiabilidade e carga.",
+      "Errada. BGP é protocolo de roteamento exterior entre sistemas autônomos.",
+      "Errada. RIP é vetor de distância com métrica simples de saltos."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -1279,7 +1555,13 @@
     ],
     "answer": 1,
     "explanation": "Na listagem, /usr/share aparece com 12288 bytes, cerca de 12 KB. Todos os diretórios pertencem a root com permissão drwxr-xr-x, logo o usuário ifpe não é dono nem pode modificar o conteúdo; 22 é o número de links de libexec, não seu tamanho.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. O dono de /usr/games é root, como mostra a listagem; usuário logado é ifpe.",
+      "Correta. /usr/share aparece com 12288 bytes, cerca de 12 KB na listagem.",
+      "Errada. Vinte e dois é número de links de libexec; seu tamanho listado é 12288 bytes.",
+      "Errada. Permissão drwxr-xr-x e dono root impedem ifpe de modificar conteúdo de /usr/lib64.",
+      "Errada. Tamanho listado de sbin é o do diretório, não soma dos arquivos armazenados nele."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -1306,7 +1588,13 @@
     ],
     "answer": 0,
     "explanation": "Sandbox isola a execução de código suspeito, impedindo que acesse ou modifique arquivos do sistema. Não resolve força bruta, phishing, DoS nem dispensa backup/antivírus contra ransomware.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Sandboxing isola código suspeito e impede que acesse ou modifique outros arquivos do sistema.",
+      "Errada. Força bruta contra senhas se combate com bloqueio, MFA e senhas fortes, não com sandbox.",
+      "Errada. Phishing exige filtro de e-mail, conscientização e verificação de URLs; sandbox pode analisar anexo, mas não é a solução descrita.",
+      "Errada. DoS por inundação de pacotes pede mitigação de rede e capacidade, não isolamento de código.",
+      "Errada. Ransomware não se previne dispensando backup e antivírus; sandbox é apenas uma camada."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",
@@ -1333,7 +1621,13 @@
     ],
     "answer": 3,
     "explanation": "Cold site é o local físico com espaço, energia e refrigeração, mas sem hardware nem dados: é a opção mais barata e de ativação mais lenta. Com hardware pronto seria warm/hot site.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Hardware e dados prontos para uso imediato caracterizam hot site, não cold site.",
+      "Errada. Cold site é local físico de contingência, não servidor de backup em nuvem.",
+      "Errada. Data center secundário em pleno funcionamento com alta disponibilidade é hot site.",
+      "Correta. Cold site tem espaço, energia e refrigeração, sem hardware ou dados: mais barato e de ativação mais lenta.",
+      "Errada. Localização em outro hemisfério não define cold site; o que define é a ausência de hardware e dados prontos."
+    ],
     "ano": 2025,
     "orgao": "IFPE",
     "cargo": "Analista de Tecnologia da Informação — Área Infraestrutura e Segurança (TAE)",

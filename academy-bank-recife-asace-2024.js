@@ -25,7 +25,13 @@
     ],
     "answer": 0,
     "explanation": "Coesão é a articulação linguística/gramatical do texto; coerência é a conexão lógica de sentido, apoiada em inferência, informatividade e conhecimento de mundo.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Ferramentas gramaticais que ligam as partes do texto são coesão; a ligação lógica dos sentidos é coerência, que se apoia em inferência, informatividade e conhecimento de mundo.",
+      "Errada. Anáfora e catáfora são mecanismos de referência coesiva, não os três aspectos caracterizadores da coerência pedidos no enunciado.",
+      "Errada. A ordem está invertida: uso de ferramentas gramaticais é coesão, e conexão lógica entre temas é coerência.",
+      "Errada. Anáfora e catáfora não nomeiam, respectivamente, fluidez gramatical e conexão lógica; são recursos de retomada e antecipação de referentes.",
+      "Errada. Catáfora e anáfora são mecanismos referenciais específicos e não preenchem as duas primeiras lacunas conceituais."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -52,7 +58,13 @@
     ],
     "answer": 0,
     "explanation": "A autora defende, em primeira pessoa, uma tese contrária ao senso comum da cordialidade brasileira, com argumentos — marca do dissertativo-argumentativo.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. A autora assume posição em primeira pessoa e argumenta contra a imagem consagrada do brasileiro cordial, o que caracteriza o texto dissertativo-argumentativo.",
+      "Errada. Embora também nomeie o tipo certo, o trecho apresentado não tem título com pergunta retórica; a justificativa não corresponde ao texto.",
+      "Errada. Texto injuntivo orienta ou ordena uma ação; aqui predomina a defesa de um ponto de vista, não instruções ao leitor.",
+      "Errada. Linguagem coloquial e menção a lenda não tornam o texto ficcional, pois não há narrativa inventada como eixo do trecho.",
+      "Errada. Não há exposição neutra nem histórico do comportamento brasileiro; há tese e argumentação da autora."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -79,7 +91,13 @@
     ],
     "answer": 4,
     "explanation": "Em III há preposição + artigo (a + a família); em IV, a expressão à moda de (parmegiana) admite crase. I (cerca de = aproximadamente) e II (há anos, tempo decorrido) não levam crase.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Em I, 'cerca de' indica aproximação e não leva crase; em II, tempo decorrido pede 'há anos', com h.",
+      "Errada. III está correta, mas I não: 'à cerca de 200' confunde a locução de aproximação com crase indevida.",
+      "Errada. Além de III, IV também está correta, pois 'à parmegiana' traz a ideia de 'à moda de'.",
+      "Errada. II está incorreta: para tempo passado usa-se o verbo haver, 'há anos', sem crase.",
+      "Correta. III junta preposição 'a' e artigo 'a' diante de família; IV admite crase na expressão 'à parmegiana', entendida como 'à moda parmegiana'."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -106,7 +124,13 @@
     ],
     "answer": 3,
     "explanation": "I usa travessões e ponto e vírgula corretamente; IV usa aspas irônicas; V usa parênteses explicativos. II erra ao capitalizar após ponto e vírgula e III ao isolar complemento essencial entre parênteses, segundo o gabarito.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Inclui II, que capitaliza 'Mas' depois de ponto e vírgula, e exclui V, cujos parênteses explicativos estão bem empregados.",
+      "Errada. II tem erro de maiúscula após ponto e vírgula, embora IV e V estejam corretas.",
+      "Errada. III isola entre parênteses um complemento ligado ao sentido da solicitação, uso condenado pelo gabarito, e a lista omite IV.",
+      "Correta. I separa o aposto com travessões e usa bem o ponto e vírgula; IV usa aspas com valor irônico; V traz explicação entre parênteses sem quebrar a frase.",
+      "Errada. IV e V estão corretas, mas III não entra no conjunto aceito pelo gabarito e falta I, que está correta."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -133,7 +157,13 @@
     ],
     "answer": 1,
     "explanation": "Em “trazendo-me”, o gerúndio sem palavra atrativa admite ênclise. Nas demais há atrativos (ninguém, isso) exigindo próclise ou duplicação indevida do pronome.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. 'Ninguém' é palavra atrativa e exige próclise: o correto é 'ninguém nos telefonou'.",
+      "Correta. Com gerúndio sem palavra atrativa antes, a ênclise em 'trazendo-me' é a colocação adequada.",
+      "Errada. 'Isso' atrai o pronome para antes do verbo: 'isso me ajuda', e não 'ajuda-me'.",
+      "Errada. O pronome aparece duplicado, antes e depois do verbo, o que é indevido; bastaria 'estão me irritando' ou 'estão irritando-me'.",
+      "Errada. Há duplicação do pronome em 'me dizer-me'; o correto é apenas uma ocorrência, como 'tem que me dizer'."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -160,7 +190,13 @@
     ],
     "answer": 0,
     "explanation": "II (quartos alugam-se) e IV (precisa-se de, impessoal) estão corretas. I erra na crase antes de verbo; III erra na concordância do sujeito composto resumido.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta pelo gabarito oficial. A banca considerou o conjunto I, II, III e IV como resposta, com destaque para 'alugam-se quartos' e 'precisa-se de atores' como construções regulares.",
+      "Errada. Exclui IV, mas 'precisa-se de atores' é construção impessoal correta, com verbo no singular.",
+      "Errada. Deixa de fora I, item que o gabarito oficial incluiu no conjunto considerado correto.",
+      "Errada. II e IV estão corretas, porém a alternativa é incompleta diante do conjunto aceito pela banca.",
+      "Errada. Restringir a resposta só a III ignora II e IV, que trazem concordâncias regulares com 'se'."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -187,7 +223,13 @@
     ],
     "answer": 4,
     "explanation": "III e IV seguem o Acordo Ortográfico (sem hífen em autoimune, colmeia sem acento, veem sem acento, herói com acento). I traz altofalante/vêem e II traz auto-análise/heroi, incorretos.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. I traz 'altofalante' sem hífen e 'vêem' com acento abolido, e II também contém formas incorretas.",
+      "Errada. II grafa 'auto-análise' com hífen indevido e 'heroi' sem o acento exigido no ditongo aberto.",
+      "Errada. III está correta, mas a lista omite IV, que também segue o Acordo Ortográfico.",
+      "Errada. IV está correta, mas II não está, por 'auto-análise' e 'heroi'; falta ainda III.",
+      "Correta. III acerta 'autoimune', 'alto-falante', 'vêm' e 'herói'; IV acerta 'colmeia', 'antissemita', 'veem' e 'antiético'."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -214,7 +256,13 @@
     ],
     "answer": 2,
     "explanation": "A Lei nº 8.080/1990 lista, entre os princípios/diretrizes, descentralização, participação da comunidade e igualdade (equidade) da assistência — conjunto da alternativa C.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Universalidade é princípio, mas 'cobertura universal' e 'territorialização' não formam o trio pedido na formulação da questão.",
+      "Errada. Promoção da saúde é finalidade do sistema, não princípio listado ao lado de acesso universal e equidade nesse conjunto.",
+      "Correta. Descentralização, participação da comunidade e igualdade de assistência constam entre os princípios e diretrizes da Lei nº 8.080/1990.",
+      "Errada. Intersetorialidade e atenção primária são estratégias de organização, não o conjunto de princípios da alternativa esperada.",
+      "Errada. Regionalização e hierarquização organizam a rede, e atenção especializada é nível de atenção, não princípio do SUS."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -241,7 +289,13 @@
     ],
     "answer": 3,
     "explanation": "A composição paritária dos Conselhos de Saúde reserva 50% das vagas aos usuários; os outros 50% dividem-se entre trabalhadores, gestão e prestadores.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Setenta por cento romperia a paridade prevista para os Conselhos de Saúde.",
+      "Errada. Vinte e cinco por cento corresponde a outro segmento na divisão restante, não à representação dos usuários.",
+      "Errada. Os conselhos são plurais e incluem trabalhadores, gestão e prestadores, logo usuários não ocupam todas as vagas.",
+      "Correta. A composição é paritária: metade das vagas é dos usuários e a outra metade se divide entre os demais segmentos.",
+      "Errada. O percentual de 25,5% não corresponde a nenhuma regra de composição dos Conselhos de Saúde."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -268,7 +322,13 @@
     ],
     "answer": 3,
     "explanation": "I (art. 196), III (art. 199) e IV (art. 200, III e IV) reproduzem a CF. II inverte o art. 199, §1º (privadas podem participar complementarmente) e V troca o sujeito do art. 197 (ações e serviços de saúde, não só do setor privado).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. I e III estão corretas, mas V altera o art. 197 ao restringir a relevância pública aos serviços do setor privado, e falta IV.",
+      "Errada. II nega a participação complementar das instituições privadas, justamente o que o art. 199, §1º, permite.",
+      "Errada. Inclui II, que inverte a Constituição, e exclui IV, que reproduz competências do SUS no art. 200.",
+      "Correta. I reproduz o art. 196, III o art. 199 e IV competências do art. 200, como ordenar a formação de recursos humanos e atuar no saneamento.",
+      "Errada. II e V distorcem os arts. 199 e 197, portanto não podem compor o conjunto correto."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -295,7 +355,13 @@
     ],
     "answer": 2,
     "explanation": "A gestão do SUS é exercida, em cada esfera, pela autoridade sanitária: ministro (União), secretário estadual e secretário municipal de saúde.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. O governador é chefe do Executivo estadual, mas o gestor do SUS na esfera estadual é o secretário de saúde.",
+      "Errada. O prefeito não é o gestor sanitário municipal; essa função cabe ao secretário municipal de saúde.",
+      "Correta. Cada esfera tem sua autoridade sanitária gestora: ministro da Saúde, secretário estadual e secretário municipal de saúde.",
+      "Errada. Conselheiros e comissão intergestores participam do controle e da pactuação, mas não substituem os gestores das três esferas.",
+      "Errada. Comissão Intergestores Tripartite e Conselho Nacional de Saúde são instâncias de pactuação e controle social, não os gestores do sistema."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -322,7 +388,13 @@
     ],
     "answer": 3,
     "explanation": "É a definição literal de Região de Saúde do art. 2º, I, do Decreto nº 7.508/2011; as demais trocam os conceitos do decreto.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Portas de entrada não se limitam às unidades de saúde da família; o decreto inclui também atenção de urgência, psicossocial e serviços especiais de acesso aberto.",
+      "Errada. A descrição dada é de região de saúde, não de mapa da saúde, que trata da distribuição de recursos e serviços.",
+      "Errada. A definição apresentada corresponde a serviços especiais de acesso aberto, não às redes de atenção à saúde.",
+      "Correta. Reproduz a definição de região de saúde do Decreto nº 7.508/2011: municípios limítrofes com identidades e redes compartilhadas.",
+      "Errada. Critérios de diagnóstico e tratamento definem protocolo clínico, não o contrato organizativo da ação pública da saúde."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -349,7 +421,13 @@
     ],
     "answer": 3,
     "explanation": "Todas reproduzem definições do art. 6º da Lei nº 8.080/1990 (saúde bucal, vigilância sanitária, saúde do trabalhador, vigilância epidemiológica e assistência toxicológica).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. I, III e V estão corretas, mas a lista é incompleta porque II e IV também reproduzem a Lei nº 8.080/1990.",
+      "Errada. II, III e IV estão corretas, porém I e V também estão, logo o conjunto parcial não basta.",
+      "Errada. Faltam IV e V, cujas definições de vigilância epidemiológica e assistência toxicológica estão corretas.",
+      "Correta. As cinco definições correspondem ao art. 6º da Lei nº 8.080/1990, incluindo saúde bucal e saúde do trabalhador.",
+      "Errada. Exclui I e IV sem motivo, pois saúde bucal e vigilância epidemiológica estão definidas corretamente."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -376,7 +454,13 @@
     ],
     "answer": 1,
     "explanation": "Segundo o gabarito final, a saúde aparece nas dimensões Viver Bem e Gestão Integrada e Digital do Plano Estratégico do Recife, nos eixos indicados na alternativa B.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A alternativa atribui à Dimensão Viver Bem uma formulação que não é a descrição aceita pelo gabarito para o plano.",
+      "Correta. No Plano Estratégico, a saúde se destaca em Viver Bem e em Gestão Integrada e Digital, nos eixos indicados.",
+      "Errada. Dizer que o Eixo Saúde dispensa requalificação profissional e novas unidades contradiz a proposta de fortalecimento da rede.",
+      "Errada. A iniciativa 'Boa Visão' não é apresentada no gabarito com esse enquadramento de eixo e finalidade.",
+      "Errada. Desenvolvimento Social não está inserido na dimensão indicada nem se resume às ações da primeira infância descritas."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -403,7 +487,13 @@
     ],
     "answer": 4,
     "explanation": "Os quatro eixos do Recife Cuida são: mais profissionais de saúde, novo modelo de gestão, saúde digital e nova infraestrutura.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Promoção da saúde é importante, mas não é um dos quatro eixos nomeados do Programa Recife Cuida.",
+      "Errada. 'Armazém da Saúde' não compõe a lista oficial de eixos do programa.",
+      "Errada. 'Recife do Amanhã' não substitui o eixo de mais profissionais de saúde.",
+      "Errada. 'Ouvidoria Facilitada' não é eixo do Recife Cuida, embora escuta do usuário seja relevante na gestão.",
+      "Correta. Os eixos são mais profissionais de saúde, novo modelo de gestão, saúde digital e nova infraestrutura."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -430,7 +520,13 @@
     ],
     "answer": 1,
     "explanation": "A PNPS lista como princípios: equidade, intersetorialidade, empoderamento, participação social, sustentabilidade, autonomia e integralidade.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. 'Originalidade' não é princípio da Promoção da Saúde; no lugar dela entra a integralidade.",
+      "Correta. A lista reúne equidade, intersetorialidade, empoderamento, participação social, sustentabilidade, autonomia e integralidade.",
+      "Errada. 'Ação social' genérica substitui indevidamente a intersetorialidade prevista na política.",
+      "Errada. 'Participação nos lucros' é conceito trabalhista e não tem relação com os princípios da promoção da saúde.",
+      "Errada. 'Criatividade' não consta como princípio; o termo correto no conjunto é autonomia."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -457,7 +553,13 @@
     ],
     "answer": 2,
     "explanation": "Na PNAB, equidade é ofertar cuidado reconhecendo diferenças nas condições de vida e necessidades, atendendo à diversidade; as demais trocam os conceitos entre si.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Responsabilização por outros pontos de atenção e reconhecimento de necessidades ligam-se mais à coordenação e à integralidade do que à universalidade descrita.",
+      "Errada. Continuidade, vínculo e responsabilização ao longo do tempo definem longitudinalidade, não resolutividade.",
+      "Correta. Equidade na Atenção Básica é ofertar cuidado reconhecendo diferenças de condições de vida, necessidades e diversidade social.",
+      "Errada. Estimular participação e orientação comunitária não é a definição de coordenação do cuidado.",
+      "Errada. Acesso universal e contínuo a serviços resolutivos descreve a Atenção Básica como porta de entrada, não regionalização."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -484,7 +586,13 @@
     ],
     "answer": 0,
     "explanation": "A eSF é a estratégia prioritária da PNAB, com composição mínima de médico, enfermeiro, auxiliar/técnico de enfermagem e ACS.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. A equipe de Saúde da Família é a estratégia prioritária e sua composição mínima inclui médico, enfermeiro, auxiliar ou técnico de enfermagem e agente comunitário de saúde.",
+      "Errada. A composição com cirurgião-dentista e equipe de saúde bucal não define, sozinha, a equipe de Atenção Básica comum.",
+      "Errada. A equipe prisional tem composição e cadastramento próprios, mais amplos que apenas médico e enfermeiro.",
+      "Errada. A descrição reduz a equipe ribeirinha e não traz a composição mínima prevista para esse arranjo.",
+      "Errada. Consultório na Rua não se resume a médico, enfermeiro e assistente social; sua composição é multiprofissional e variável."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -511,7 +619,13 @@
     ],
     "answer": 2,
     "explanation": "Prevenção de quedas, controle de eventos adversos/IRAS e higiene das mãos estão entre as estratégias do Plano de Segurança do Paciente (RDC nº 36/2013); “higiene do corpo” e “participação restrita” são distratores.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Identificação do paciente e segurança cirúrgica fazem parte do plano, mas 'higiene do corpo' não é a estratégia formulada; o correto é higiene das mãos.",
+      "Errada. Segurança de medicamentos e prevenção de lesão por pressão são ações previstas, porém 'higiene do corpo' invalida o conjunto.",
+      "Correta. Prevenção de quedas, controle de eventos adversos e infecções relacionadas à assistência e higiene das mãos são estratégias do Plano de Segurança do Paciente.",
+      "Errada. A participação do paciente e da família deve ser estimulada, não restrita, como afirma a alternativa.",
+      "Errada. Embora equipamentos e hemocomponentes exijam segurança, 'higiene do corpo' não substitui a higiene das mãos prevista."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -538,7 +652,13 @@
     ],
     "answer": 4,
     "explanation": "Os três princípios da PNH/HumanizaSUS são transversalidade, indissociabilidade entre atenção e gestão e protagonismo/corresponsabilidade/autonomia dos sujeitos e coletivos.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Equidade e participação social são valores importantes, mas não completam os três princípios da Humanização.",
+      "Errada. Hierarquização organiza a rede de atenção e não é princípio da Política Nacional de Humanização.",
+      "Errada. Regionalização é diretriz de organização do SUS, não princípio específico da PNH.",
+      "Errada. Protagonismo e autonomia fazem parte, mas 'equidade social' não substitui transversalidade e indissociabilidade entre atenção e gestão.",
+      "Correta. Os princípios são transversalidade, indissociabilidade entre atenção e gestão e protagonismo, corresponsabilidade e autonomia de sujeitos e coletivos."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -565,7 +685,13 @@
     ],
     "answer": 2,
     "explanation": "A EPS acontece no cotidiano do trabalho (não no ambiente doméstico nem para aposentados), articulando ensino, atenção, gestão e controle social e produzindo encontros que transformam práticas: II e IV.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. I situa a Educação Permanente também no ambiente doméstico e III a volta a aposentados; ambas distorcem a proposta centrada no trabalho.",
+      "Errada. II está correta, mas III está errada porque a Educação Permanente se dirige aos trabalhadores em atividade no SUS.",
+      "Correta. II articula ensino, atenção, gestão e controle social no cotidiano; IV destaca os encontros que constroem conhecimento e mudam o trabalho.",
+      "Errada. IV está correta, mas I erra ao incluir o ambiente doméstico como lócus da Educação Permanente em Saúde.",
+      "Errada. III e V são falsas: a EPS não é para aposentados e justamente orienta o processo educativo a partir do trabalho."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -592,7 +718,13 @@
     ],
     "answer": 0,
     "explanation": "As vacinas contra Covid-19 são seguras e eficazes sobretudo contra doença grave e morte; o fim da emergência não dispensa a vacinação dos grupos indicados.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. As vacinas contra Covid-19 são seguras e eficazes, sobretudo para evitar doença grave e morte.",
+      "Errada. O fim da emergência sanitária não elimina a indicação de vacinar os grupos recomendados.",
+      "Errada. A vacinação não se restringe a crianças e gestantes; outros grupos também são contemplados conforme o calendário.",
+      "Errada. Etiqueta respiratória complementa, mas não substitui a proteção conferida pela vacina.",
+      "Errada. Não existe uma vacina individualizada para cada pessoa; usam-se imunizantes aprovados para a população indicada."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -619,7 +751,13 @@
     ],
     "answer": 3,
     "explanation": "Pesquisa entomológica/malacológica e coleta de reservatórios são atribuições típicas do ACE; as demais são do ACS ou comuns.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Acompanhar condicionalidades de programas sociais em parceria com o CRAS é atribuição típica do agente comunitário de saúde.",
+      "Errada. Medição de glicemia capilar em visita, em caráter excepcional, é atividade prevista para o ACS, não específica do ACE.",
+      "Errada. Visitas regulares para acompanhar gestante, lactante e criança são atribuições do agente comunitário de saúde.",
+      "Correta. Pesquisa entomológica e malacológica e coleta de reservatórios de doenças são ações de campo próprias do Agente de Combate às Endemias.",
+      "Errada. Mobilização comunitária e estímulo à participação são atribuições comuns, não específicas do ACE."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -646,7 +784,13 @@
     ],
     "answer": 2,
     "explanation": "O ACE pode participar, assistido por profissional de nível superior, da investigação diagnóstica laboratorial de zoonoses de relevância para a saúde pública.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A presença de ACS na atenção básica e de ACE na vigilância é essencial e obrigatória na estrutura, não facultativa.",
+      "Errada. A lei prevê atuação integrada entre ACS e ACE, ao contrário do que afirma a alternativa.",
+      "Correta. Assistido por profissional de nível superior e conforme a estrutura de vigilância, o ACE participa da investigação diagnóstica laboratorial de zoonoses relevantes.",
+      "Errada. Orientar e apoiar em domicílio a administração de medicação de pessoa vulnerável é atribuição associada ao ACS.",
+      "Errada. O uso de equipamentos de proteção individual é exigido para a segurança do ACE, não dispensado pela lei."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -673,7 +817,13 @@
     ],
     "answer": 1,
     "explanation": "A territorialização/adstrição de clientela responsabiliza a equipe pela população do território, favorecendo vínculo e longitudinalidade — diretriz reafirmada na PNAB 2017.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A PNAB não impõe um 'Cuidado Médico Centrado'; o cuidado é centrado na pessoa, na família e no território.",
+      "Correta. Delimitar o território e a clientela adstrita responsabiliza a equipe, favorece vínculo e longitudinalidade do cuidado.",
+      "Errada. Ordenar a rede parte das necessidades de saúde da população, não das necessidades da própria equipe.",
+      "Errada. A continuidade de sistemas de informação e Telessaúde não é o destaque descrito como reafirmação central da PNAB 2017.",
+      "Errada. A Atenção Primária é porta de entrada preferencial, não exclusiva, pois há outras portas como urgência e atenção psicossocial."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -700,7 +850,13 @@
     ],
     "answer": 2,
     "explanation": "A PNEPS-SUS tem seis princípios: diálogo, amorosidade, problematização, construção compartilhada do conhecimento, emancipação e compromisso com o projeto democrático e popular.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A construção do conhecimento na educação popular é compartilhada, não direcionada de forma unilateral.",
+      "Errada. Diálogo é princípio, mas 'dependência' contraria a emancipação buscada pela política.",
+      "Correta. São os seis princípios: diálogo, amorosidade, problematização, construção compartilhada do conhecimento, emancipação e compromisso com o projeto democrático e popular.",
+      "Errada. Emancipação e compromisso democrático são princípios, mas a lista está incompleta sem diálogo, amorosidade, problematização e construção compartilhada.",
+      "Errada. Diálogo, amorosidade e problematização fazem parte, porém faltam os demais princípios da PNEPS-SUS."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -727,7 +883,13 @@
     ],
     "answer": 3,
     "explanation": "A alternativa D reúne temas prioritários da PNPS sem os distratores (aleitamento artificial, bicicleta elétrica, pimenta etc.).",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. O tema prioritário é incentivo ao aleitamento materno, não ao aleitamento artificial.",
+      "Errada. 'Promoção do uso de bicicleta elétrica' não é tema prioritário formulado pela PNPS, embora mobilidade segura seja.",
+      "Errada. A política trata de alimentação adequada e saudável, não de 'enfrentamento do uso abusivo de condimentos prontos e sal' nesses termos.",
+      "Correta. Reúne aleitamento materno, práticas corporais, enfrentamento ao tabaco, ao álcool e outras drogas, mobilidade segura e cultura de paz e direitos humanos.",
+      "Errada. 'Enfrentamento ao uso da pimenta' é distrator sem correspondência com os temas prioritários da PNPS."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -754,7 +916,13 @@
     ],
     "answer": 1,
     "explanation": "A PNEPS objetiva a formação e o desenvolvimento dos trabalhadores para o SUS, requalificando profissionais e trabalhadores de saúde a partir do trabalho.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Progressão funcional e preceptoria podem ser temas de gestão do trabalho, mas não definem o objetivo central da PNEPS.",
+      "Correta. A política objetiva formar e desenvolver trabalhadores para o SUS, requalificando profissionais e trabalhadores de saúde.",
+      "Errada. Discutir métodos tradicionais de ensino não é a finalidade; a proposta rompe com a educação bancária e transmissiva.",
+      "Errada. A Educação Permanente não se volta à formação tradicional, mas à aprendizagem significativa no cotidiano do trabalho.",
+      "Errada. As ofertas não se vinculam só ao médico; abrangem todos os trabalhadores e equipes do SUS."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -781,7 +949,13 @@
     ],
     "answer": 0,
     "explanation": "O uso articulado dos sistemas de informação em saúde (SINAN, SIM, SINASC, SI-PNI, e-SUS etc.) é escopo central da Vigilância em Saúde, conforme o gabarito.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Trabalhar articuladamente com SINAN, SIM, SINASC, e-SUS Notifica, SI-PNI e e-SUS AB faz parte do escopo da Vigilância em Saúde.",
+      "Errada. Identificar riscos ambientais e bolsões de pobreza é relevante, mas não foi o escopo assinalado como resposta pelo gabarito.",
+      "Errada. Doenças crônicas não transmissíveis são um campo de atuação, não o escopo amplo descrito na questão.",
+      "Errada. A expressão 'doenças crônicas transmissíveis' restringe e confunde o campo da vigilância.",
+      "Errada. Valorizar só o médico contraria o trabalho multiprofissional da vigilância em saúde."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -808,7 +982,13 @@
     ],
     "answer": 1,
     "explanation": "A integração pressupõe que ações de controle de surtos/epidemias/bloqueios de foco sejam feitas com conhecimento e participação das UBS do território.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A integração não se resume ao uso da psicologia no cotidiano das equipes.",
+      "Correta. Surtos, epidemias e bloqueios de foco devem ser enfrentados com conhecimento e participação das Unidades Básicas de Saúde do território.",
+      "Errada. Educação permanente para a Atenção Básica ajuda, mas a alternativa não expressa o processo de integração cobrado.",
+      "Errada. ACS e ACE devem atuar de forma articulada e integrada, não separados.",
+      "Errada. A análise de dados não fica restrita à Secretaria Municipal; UBS e equipes também produzem e usam informações do território."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -835,7 +1015,13 @@
     ],
     "answer": 1,
     "explanation": "Segundo o gabarito, o uso destacado é identificar fatores determinantes da situação de saúde por pesquisas e análise de dados — função analítica da epidemiologia.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Descrever doenças, mortalidade e nascimentos é uso da epidemiologia, mas não o destacado como resposta na questão.",
+      "Correta. Identificar fatores determinantes da situação de saúde, com pesquisas e análise robusta de dados, é função analítica central da epidemiologia.",
+      "Errada. A formulação é genérica e não nomeia com precisão o uso epidemiológico esperado pelo gabarito.",
+      "Errada. Monitorar impacto de políticas de educação foge ao foco em saúde pública tratado no enunciado.",
+      "Errada. Coleta aleatória de dados não caracteriza o método epidemiológico, que exige desenho e análise adequados."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -862,7 +1048,13 @@
     ],
     "answer": 4,
     "explanation": "O modelo dos determinantes sociais investiga as condições de vida e de saúde dos grupos, e não apenas a doença individual.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Investigar só processos de adoecimento mantém o olhar centrado na doença, insuficiente para o modelo dos determinantes sociais.",
+      "Errada. Mobilidade urbana pode influenciar a saúde, mas é apenas um fator entre vários.",
+      "Errada. Proteção social é determinante importante, porém não resume o que o modelo manda investigar.",
+      "Errada. Distribuição de renda importa, mas isolada não explica as condições de vida e saúde do grupo.",
+      "Correta. O modelo investiga as condições de vida e de saúde dos grupos, onde se expressam os determinantes sociais."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -889,7 +1081,13 @@
     ],
     "answer": 2,
     "explanation": "História natural das doenças e determinação social da doença são modelos explicativos clássicos do processo saúde-doença.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. O par apresentado não corresponde aos modelos explicativos clássicos cobrados na questão.",
+      "Errada. Biomédico é um modelo, mas 'naturalista' não completa a dupla esperada pelo gabarito.",
+      "Correta. História natural das doenças e determinação social da doença são modelos explicativos reconhecidos do processo saúde-doença.",
+      "Errada. Determinação social é modelo válido, mas 'weberiano' não forma o par de modelos explicativos em saúde.",
+      "Errada. Ciclos de vida não são, nesse contexto, modelo explicativo pareado à história natural da doença."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -916,7 +1114,13 @@
     ],
     "answer": 0,
     "explanation": "Cloração da água, cozimento adequado e higiene pessoal são medidas preventivas clássicas; as demais contêm itens contrários à prevenção.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Clorar a água, cozinhar adequadamente os alimentos e manter higiene pessoal previnem doenças de transmissão hídrica e alimentar.",
+      "Errada. Automedicação não é medida de prevenção e pode mascarar sintomas e causar danos.",
+      "Errada. Ausência de legislação sanitária enfraquece a prevenção, ao contrário de tratamento do lixo e melhores moradias.",
+      "Errada. Eliminar a etiqueta respiratória aumenta a transmissão de doenças respiratórias.",
+      "Errada. Controle de vetores previne, mas 'desinfecção de agulhas e seringas' não é a medida recomendada; o adequado é material descartável e descarte seguro."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -943,7 +1147,13 @@
     ],
     "answer": 2,
     "explanation": "Um dos princípios da Carta é o direito ao atendimento humanizado, acolhedor e livre de qualquer discriminação.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. O direito é de acesso ordenado aos sistemas de saúde, não aos sistemas de educação.",
+      "Errada. No SUS o atendimento é gratuito; não há direito a pagar pelo tratamento adequado.",
+      "Correta. A Carta garante atendimento humanizado, acolhedor e livre de qualquer discriminação.",
+      "Errada. Respeito à pessoa e a valores é princípio, mas a redação limita indevidamente o direito à unidade básica de saúde.",
+      "Errada. O usuário tem responsabilidades no tratamento, como seguir orientações e informar seu estado de saúde."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -970,7 +1180,13 @@
     ],
     "answer": 1,
     "explanation": "Intersetorialidade é articular diferentes setores, somando forças, parcerias e recursos para um objetivo comum — não se limita ao setor saúde.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Intersetorialidade vai além de contratos e convênios entre serviços de saúde; envolve outros setores da sociedade.",
+      "Correta. Articular setores diferentes, somando forças, parcerias e recursos humanos e financeiros para objetivo comum, define a intersetorialidade.",
+      "Errada. Limitar a articulação a profissionais e órgãos públicos de saúde reduz o alcance intersetorial.",
+      "Errada. Planejamento e avaliação fazem parte da gestão, mas não definem a intersetorialidade nem são responsabilidade só dos municípios.",
+      "Errada. Basear-se apenas no saber científico e nos profissionais de saúde exclui saberes e atores de outros setores e da comunidade."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -997,7 +1213,13 @@
     ],
     "answer": 3,
     "explanation": "Conforme o gabarito final, o controle de zoonoses se subdivide em controle do risco iminente de transmissão, da zoonose incidente e da zoonose prevalente.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A descrição é verdadeira em sentido amplo, mas não é a alternativa assinalada como correta no gabarito final.",
+      "Errada. O monitoramento de zoonoses não se dá apenas por vigilância passiva; há também vigilância ativa.",
+      "Errada. A formulação mistura características e não corresponde à definição adotada como resposta.",
+      "Correta. O controle de zoonoses se subdivide em controle do risco iminente de transmissão, da zoonose incidente e da zoonose prevalente.",
+      "Errada. A articulação principal não é apenas com a vigilância sanitária, mas com a vigilância epidemiológica e ambiental e a atenção à saúde."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -1024,7 +1246,13 @@
     ],
     "answer": 0,
     "explanation": "O controle vetorial parte do diagnóstico situacional (análise e definição do problema), com atualização de casos, identificação do vetor/área-alvo e pesquisa entomológica.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Antes de intervir, faz-se diagnóstico situacional para definir o problema, atualizar casos, identificar vetor e área-alvo com pesquisa entomológica.",
+      "Errada. Começar pelo controle químico, sem diagnóstico situacional, inverte a sequência do controle vetorial.",
+      "Errada. Controle químico e mecânico são medidas posteriores ao diagnóstico e à definição do problema.",
+      "Errada. Definir o problema é parte do processo, mas falta o diagnóstico situacional completo exigido na alternativa correta.",
+      "Errada. Educação em saúde é componente importante, porém não substitui o diagnóstico situacional inicial."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -1051,7 +1279,13 @@
     ],
     "answer": 4,
     "explanation": "Segundo o gabarito, para agentes físicos/radiativos (sol, calor) usam-se calça, manga longa, boné/touca árabe, capacete, botina com biqueira de aço, protetor solar e repelente.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. A luva indicada para iscas granuladas em ponto de iscagem não é a descrita como resposta do gabarito.",
+      "Errada. Para bocas de lobo e galerias, o conjunto de proteção exigido é mais amplo que apenas luva impermeável.",
+      "Errada. A descrição das botas não corresponde ao EPI assinalado para pó de contato na questão.",
+      "Errada. Em contato com água contaminada, o conjunto listado está incompleto e não é o aceito pelo gabarito.",
+      "Correta. Contra agentes físicos e radiativos usam-se calça, manga longa, boné ou touca árabe, capacete, botina com biqueira de aço, protetor solar e repelente."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -1078,7 +1312,13 @@
     ],
     "answer": 3,
     "explanation": "O zoneamento ambiental considera o meio socioeconômico amplo: população, moradia, economia, infraestrutura, serviços de saúde, saúde do trabalhador e impacto ambiental.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Nascentes e recolhimento de lixo são fatores pontuais, insuficientes para caracterizar o zoneamento ambiental.",
+      "Errada. Boletins epidemiológicos divulgam informações, mas não são o elemento a considerar no zoneamento.",
+      "Errada. Dificuldade de acesso a mata fechada é obstáculo operacional, não critério de zoneamento ambiental.",
+      "Correta. O zoneamento considera o meio socioeconômico amplo: população, moradia, economia, infraestrutura, serviços de saúde, saúde do trabalhador e impacto ambiental.",
+      "Errada. Descartar lixo em terrenos baldios, mesmo longe da população, degrada o ambiente e não é medida de zoneamento."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -1105,7 +1345,13 @@
     ],
     "answer": 0,
     "explanation": "Sem qualidade ambiental não há desenvolvimento sustentável para pessoas, animais e plantas; degradação ambiental relaciona-se diretamente a doenças.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Correta. Sem qualidade ambiental não há condições de desenvolvimento para pessoas, animais e plantas.",
+      "Errada. A manutenção da qualidade ambiental é responsabilidade compartilhada do poder público, da coletividade e dos setores produtivos, não só da população.",
+      "Errada. A atuação do ACE é contínua na vigilância e prevenção, não apenas quando há derramamento químico.",
+      "Errada. Recursos naturais devem ser usados com critério e sustentabilidade, não sem limites.",
+      "Errada. Degradação ambiental relaciona-se diretamente a doenças, como as de veiculação hídrica e as ligadas a vetores."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -1132,7 +1378,13 @@
     ],
     "answer": 2,
     "explanation": "A educação ambiental em saúde visa preservar recursos naturais integrando a comunidade em prol do meio ambiente.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Reconhecer recursos disponíveis para utilização, sem preservação, não expressa a finalidade da educação ambiental em saúde.",
+      "Errada. Estimular embalagens descartáveis contraria o consumo consciente e a redução de resíduos.",
+      "Correta. A educação ambiental busca preservar recursos naturais integrando a comunidade em prol do meio ambiente.",
+      "Errada. Atuar em dois postos de trabalho não é finalidade da educação ambiental junto à comunidade.",
+      "Errada. Manter bolsões de pobreza contraria a promoção da saúde e o enfrentamento dos determinantes sociais."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -1159,7 +1411,13 @@
     ],
     "answer": 1,
     "explanation": "Conhecer ações/serviços do território e orientar a população sobre sua utilização é atribuição comum a ACS e ACE (Lei nº 11.350/2006); pesquisa entomológica é específica do ACE.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Coletar informações para diagnóstico demográfico e sociocultural é atribuição típica do agente comunitário de saúde.",
+      "Correta. Conhecer ações e serviços do território e orientar as pessoas sobre como utilizá-los é atribuição comum a ACS e ACE.",
+      "Errada. Informar datas e horários de consultas e exames é atividade ligada ao acompanhamento feito pelo ACS.",
+      "Errada. Executar ações de campo em projetos de novas metodologias é atribuição específica do ACE.",
+      "Errada. Pesquisa entomológica, malacológica e coleta de reservatórios são específicas do ACE, não comuns."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -1186,7 +1444,13 @@
     ],
     "answer": 3,
     "explanation": "Trabalhadores da saúde, incluídos os ACE, devem se informar pelo plano nacional de vacinação e ajudar a combater desinformação sobre Covid-19.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Covid-19 é doença viral, causada pelo SARS-CoV-2, e antibiótico não trata a infecção em si.",
+      "Errada. Mesmo assintomática, a pessoa deve se vacinar conforme recomendação, para reduzir risco de doença grave e transmissão.",
+      "Errada. A vacinação não se limita a gestantes, crianças e idosos; outros grupos são incluídos no plano nacional.",
+      "Correta. Trabalhadores da saúde, incluindo ACE, devem se informar pelo plano nacional de vacinação e ajudar a combater notícias falsas.",
+      "Errada. Máscaras, distanciamento, higiene das mãos e álcool gel continuam úteis em situações indicadas, mesmo com vacinação."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -1213,7 +1477,13 @@
     ],
     "answer": 4,
     "explanation": "PST, PTS, reunião de equipe, visita domiciliar e atividades em grupo são estratégias/ferramentas de organização do trabalho multiprofissional.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Projeto de Saúde no Território é ferramenta válida, mas não é a única da lista.",
+      "Errada. Projeto Terapêutico Singular também é usado, porém as demais assertivas estão corretas.",
+      "Errada. Reunião de equipe e visita domiciliar são ferramentas, mas PST, PTS e grupos também são.",
+      "Errada. Atividades em grupo fazem parte, contudo a lista inteira está correta.",
+      "Correta. PST, PTS, reunião de equipe, visita domiciliar e atividades em grupo apoiam a organização do trabalho multiprofissional."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
@@ -1240,7 +1510,13 @@
     ],
     "answer": 1,
     "explanation": "Beneficência é o dever de ajudar/fazer o bem em favor dos interesses do outro; não maleficência (não provocar mal) é princípio distinto.",
-    "optionExplanations": [],
+    "optionExplanations": [
+      "Errada. Usar termos impessoais como 'tio' ou 'vôzinho' despersonaliza o usuário; o atendimento humanizado chama a pessoa pelo nome.",
+      "Correta. Beneficência é o dever de ajudar os outros e promover o bem em favor de seus interesses.",
+      "Errada. O trabalho do ACE envolve relação com pessoas e profissionais e exige responsabilidade ética, não se limita à vigilância ambiental.",
+      "Errada. Autonomia não depende de o bem individual se sobrepor ao bem público; deve ser respeitada em equilíbrio com a coletividade.",
+      "Errada. Não provocar mal é o princípio da não maleficência; justiça trata de equidade na distribuição de benefícios e encargos."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura da Cidade do Recife (PE)",
     "cargo": "Agente de Saúde Ambiental e Combate às Endemias (ASACE) — 40h",
