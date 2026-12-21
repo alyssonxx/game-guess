@@ -1,0 +1,60 @@
+/* Academia V19 — 💾 Backup do progresso. Mobile-first, camada aditiva:
+   só classes .gga19-*, herda fonte/cor do tema e usa superfícies
+   translúcidas para combinar com o fundo escuro atual da Academia. */
+.gga19 { max-width: 760px; margin: 0 auto; padding: 4px 2px 28px; }
+.gga19-head h3 { margin: 8px 0 6px; font-size: 1.35rem; }
+.gga19-head p { line-height: 1.55; margin: 0 0 6px; }
+.gga19-h { margin: 22px 0 10px; font-size: 1.08rem; }
+.gga19-hint { font-size: .88rem; line-height: 1.45; opacity: .82; margin: 8px 0; }
+.gga19-badge { font-style: normal; font-size: .72rem; font-weight: 800; padding: 1px 7px;
+  border-radius: 999px; background: #ff8a5a; color: #2a1200; vertical-align: middle; }
+
+.gga19-notice, .gga19-alert { padding: 12px 14px; border-radius: 14px; line-height: 1.5; margin: 12px 0; }
+.gga19-notice { border: 1px solid rgba(104,242,219,.5); background: rgba(104,242,219,.1); }
+.gga19-alert { border: 1px solid rgba(255,138,90,.55); background: rgba(255,138,90,.13); }
+
+/* banner injetado no topo da aba Estudar */
+.gga19-banner { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  padding: 12px 14px; margin-bottom: 14px; border-radius: 16px; line-height: 1.4;
+  border: 1px solid rgba(255,138,90,.55); background: linear-gradient(135deg, rgba(255,138,90,.22), rgba(255,212,90,.12)); }
+.gga19-banner-actions { display: flex; gap: 8px; flex: none; }
+.gga19-banner button { min-height: 44px; padding: 10px 16px; border: 0; border-radius: 12px; cursor: pointer;
+  font: inherit; font-weight: 800; background: linear-gradient(135deg,#ffd45a,#ff8a5a); color: #2a1200; }
+.gga19-banner button.ghost { background: transparent; color: inherit;
+  border: 1px solid rgba(255,255,255,.35); font-weight: 700; }
+
+.gga19-actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 10px 0; }
+.gga19-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 48px; padding: 12px 18px; border-radius: 12px; cursor: pointer;
+  border: 1px solid rgba(140,160,200,.45); background: rgba(255,255,255,.05);
+  color: inherit; font: inherit; font-weight: 800; text-align: center; }
+.gga19-btn.primary { background: #2a9f67; border-color: #2a9f67; color: #fff; }
+.gga19-btn.small { min-height: 40px; padding: 8px 12px; font-size: .88rem; }
+.gga19-btn.danger { border-color: rgba(255,110,110,.55); }
+.gga19-btn:active { transform: scale(.98); }
+
+.gga19-field { display: grid; gap: 6px; font-size: .88rem; font-weight: 700; margin: 12px 0 4px; }
+.gga19-field textarea { width: 100%; box-sizing: border-box; padding: 12px; border-radius: 12px;
+  border: 1px solid rgba(140,160,200,.4); background: rgba(10,16,30,.85); color: inherit;
+  font: inherit; font-size: .82rem; word-break: break-all; resize: vertical; }
+
+.gga19-table { width: 100%; border-collapse: collapse; font-size: .94rem; }
+.gga19-table th, .gga19-table td { padding: 9px 10px; text-align: right;
+  border-bottom: 1px solid rgba(255,255,255,.1); }
+.gga19-table th:first-child, .gga19-table td:first-child { text-align: left; }
+.gga19-table thead th { opacity: .75; font-size: .82rem; }
+
+.gga19-preview { border: 1px solid rgba(104,242,219,.45); border-radius: 18px;
+  padding: 6px 16px 14px; margin-top: 16px; background: rgba(104,242,219,.06); }
+.gga19-layers { margin: 4px 0 8px; padding-left: 20px; line-height: 1.6; }
+
+.gga19-row { display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  flex-wrap: wrap; padding: 10px 2px; border-bottom: 1px solid rgba(255,255,255,.1); line-height: 1.4; }
+.gga19-row small { opacity: .75; }
+.gga19-row-actions { display: flex; gap: 8px; flex: none; }
+
+@media (max-width: 520px) {
+  .gga19-actions .gga19-btn { flex: 1 1 100%; }
+  .gga19-banner-actions { width: 100%; }
+  .gga19-banner-actions button { flex: 1; }
+}
