@@ -139,7 +139,7 @@
       "o primeiro “a” é um artigo exigido pela regência do verbo."
     ],
     "answer": 1,
-    "explanation": "Em 'levar a sociedade à compreensão... e à busca', o primeiro 'a' (com crase) é preposição exigida pela regência do verbo levar (levar alguém a algo) fundida ao artigo de 'compreensão' (D). Não é regência de um mesmo nome (A) nem de um mesmo verbo nas duas ocorrências — a segunda liga-se a 'busca' (B); não é regência do nome (C) nem artigo exigido pelo verbo (E).",
+    "explanation": "Em 'levar a sociedade à compreensão das desigualdades e à busca por uma prosperidade', as duas crases nascem da regência do mesmo verbo 'levar' (levar alguém a algo): a preposição 'a' exigida pelo verbo funde-se ao artigo definido de 'compreensão' e de 'busca' (B). Não é regência de nome (A/C) e artigo não é exigido por regência verbal — quem o verbo exige é a preposição (E); a alternativa D descreve só a primeira ocorrência.",
     "optionExplanations": [
       "Errada. As crases não decorrem da regência de um nome; ligam-se à construção com o verbo 'levar'.",
       "Correta pelo gabarito. 'Levar a sociedade à compreensão e à busca' traz dois complementos regidos pelo mesmo verbo 'levar', com preposição fundida ao artigo.",
