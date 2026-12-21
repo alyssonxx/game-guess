@@ -1,0 +1,87 @@
+/* Academia V22 — 🗺️ Mapa do Edital. Mobile-first, camada aditiva: só classes
+   .gga22-*, mesma linguagem visual da V17–V21 (superfícies translúcidas
+   sobre o fundo escuro da Academia). Alvos de toque >= 44px. */
+.gga22 { max-width: 760px; margin: 0 auto; padding: 4px 2px 32px; }
+.gga22-head h3 { margin: 8px 0 10px; font-size: 1.35rem; }
+.gga22-head p { line-height: 1.55; margin: 0 0 10px; }
+.gga22-meta { opacity: .82; font-size: .88rem; line-height: 1.5; }
+.gga22-warn { padding: 10px 12px; border-radius: 12px; font-size: .9rem; line-height: 1.5;
+  border: 1px solid rgba(255, 193, 7, .45); background: rgba(255, 193, 7, .10); }
+.gga22-label { display: block; font-weight: 700; margin: 12px 0 6px; }
+.gga22-select { width: 100%; min-height: 48px; padding: 10px 12px; border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.32); background: rgba(255,255,255,.08);
+  color: inherit; font: inherit; }
+.gga22-select option { color: #111; }
+
+/* herói: % geral do edital */
+.gga22-hero { display: flex; gap: 16px; align-items: center; flex-wrap: wrap;
+  padding: 16px 14px; border-radius: 18px; margin: 14px 0;
+  border: 1px solid rgba(104,242,219,.40);
+  background: linear-gradient(160deg, rgba(104,242,219,.14), rgba(255,255,255,.04)); }
+.gga22-hero-num { display: flex; flex-direction: column; gap: 2px; min-width: 110px; }
+.gga22-hero-num strong { font-size: 2.4rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.gga22-hero-num span { font-weight: 600; }
+.gga22-hero-num small { opacity: .85; }
+.gga22-hero-side { flex: 1 1 220px; min-width: 0; }
+.gga22-hero-side p { margin: 8px 0 0; }
+
+/* barras de cobertura */
+.gga22-bar { height: 10px; border-radius: 999px; overflow: hidden;
+  background: rgba(255,255,255,.14); margin: 8px 0; }
+.gga22-bar.big { height: 14px; margin: 0; }
+.gga22-bar i { display: block; height: 100%; border-radius: 999px;
+  background: linear-gradient(90deg, #37d6a4, #68f2db); transition: width .4s ease; }
+
+/* ataque agora */
+.gga22-attack { padding: 14px; border-radius: 18px; margin: 0 0 14px;
+  border: 1px solid rgba(255, 193, 7, .40); background: rgba(255, 193, 7, .08); }
+.gga22-attack h4 { margin: 0 0 10px; font-size: 1.05rem; }
+.gga22-attack-row { display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; padding: 8px 0; border-top: 1px solid rgba(255,255,255,.14); line-height: 1.45; }
+.gga22-attack-row:first-of-type { border-top: 0; }
+
+/* ordenação */
+.gga22-sort { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 12px;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.gga22-sort::-webkit-scrollbar { display: none; }
+.gga22-chip { flex: 0 0 auto; min-height: 44px; padding: 10px 14px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.28); background: rgba(255,255,255,.06);
+  color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+.gga22-chip.on { border-color: rgba(104,242,219,.8); background: rgba(104,242,219,.16); }
+
+/* cartão por matéria */
+.gga22-row { padding: 14px; border-radius: 18px; margin: 0 0 12px;
+  border: 1px solid rgba(255,255,255,.22);
+  background: linear-gradient(160deg, rgba(255,255,255,.09), rgba(255,255,255,.03)); }
+.gga22-row-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.gga22-row-head h4 { margin: 0 0 4px; font-size: 1.08rem; line-height: 1.35; }
+.gga22-row-head p { margin: 0; }
+.gga22-pct { font-size: 1.5rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.gga22-manual { font-size: .72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  border: 1px solid rgba(104,242,219,.6); background: rgba(104,242,219,.14); vertical-align: middle; }
+.gga22-parts { display: flex; flex-direction: column; gap: 4px; font-size: .9rem; line-height: 1.5; }
+
+/* assuntos (verticalização) */
+.gga22-topics { margin-top: 10px; }
+.gga22-topics summary { min-height: 44px; display: flex; align-items: center;
+  cursor: pointer; font-weight: 600; }
+.gga22-topics ul { list-style: none; margin: 4px 0 0; padding: 0; }
+.gga22-topics li { display: flex; flex-direction: column; gap: 1px;
+  padding: 8px 0; border-top: 1px solid rgba(255,255,255,.12); line-height: 1.45; }
+.gga22-topics small { opacity: .8; }
+
+/* ações */
+.gga22-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.gga22-btn { flex: 1 1 140px; min-height: 48px; padding: 12px 16px; border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.30); background: rgba(255,255,255,.07);
+  color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
+.gga22-btn.primary { border-color: rgba(104,242,219,.75); background: rgba(104,242,219,.16); }
+.gga22-mini { flex: 0 0 auto; min-height: 44px; padding: 8px 14px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.28); background: rgba(255,255,255,.07);
+  color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+.gga22-foot { margin-top: 16px; }
+
+@media (min-width: 640px) {
+  .gga22-parts { flex-direction: row; flex-wrap: wrap; gap: 4px 18px; }
+  .gga22-topics li { flex-direction: row; justify-content: space-between; gap: 12px; }
+}
