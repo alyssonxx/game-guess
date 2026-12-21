@@ -34,7 +34,7 @@
     "explanation": "Gabarito definitivo: B. Ressalva: a redação da alternativa é imprecisa — pelo texto, religiosidade é a qualidade de ser religioso sem necessariamente praticar a religião (rotina, sem compromisso verdadeiro), o que a banca leu como noção mais ampla e desvinculada da participação em templos. As demais contradizem o excerto de forma direta.",
     "optionExplanations": [
       "Religião e religiosidade têm ligação etimológica evidente (mesmo radical).",
-      "",
+      "Correta: é a leitura da banca — religiosidade aparece como noção mais ampla, de quem se diz religioso sem necessariamente participar de templos ou praticar a religião. Atenção: a redação é imprecisa; o texto define religiosidade como qualidade de ser religioso, por vezes só por rotina, sem compromisso verdadeiro.",
       "O texto é expositivo/opinativo de blog, com subjetividade; não é só objetividade jornalística.",
       "O texto fala de busca pelo sagrado desde o princípio e de várias religiões, não só pós-Cristo.",
       "O próprio texto mostra sentidos distintos e disputados hoje, não identidade total."
@@ -70,7 +70,7 @@
       "Falta o item IV, também correto.",
       "Falta o item I, também correto.",
       "Faltam I e III.",
-      ""
+      "Correta: os quatro itens valem — há mais de um discurso (exposição e fala citada do pastor), busca ancestral por um ser superior, subjetividade apesar do tom informativo e termos denotativos e conotativos. Em questão de assertivas, elimine as opções que cortam um item verdadeiro."
     ],
     "ano": 2023,
     "orgao": "Câmara Municipal do Ipojuca (PE)",
@@ -100,7 +100,7 @@
     "explanation": "Predomina a função referencial/informativa (B): o texto explica e diferencia conceitos, centrado no referente, ainda que com marcas de subjetividade.",
     "optionExplanations": [
       "Não é texto literário; predomina o expositivo.",
-      "",
+      "Correta: predomina a função referencial (informativa/cognitiva), centrada no assunto e em explicar a diferença entre os conceitos. Predominar não é ser exclusiva: marcas de subjetividade podem coexistir sem mudar a função principal.",
       "Sentido não real (conotação) não é critério para negar literariedade, e há conotação no texto.",
       "A variedade é predominantemente formal/escrita padrão.",
       "Há homônimos/polissemia no texto (ex. 'massa', 'princípio'); a negação absoluta é falsa."
@@ -132,7 +132,7 @@
     "answer": 0,
     "explanation": "Gabarito A. 'Trazendo...' é oração reduzida de gerúndio subordinada (consequência/modo) e 'respostas e também amparo' coordena objetos; logo I está correto na leitura da banca. II é só parcialmente correto: 'durante anos' é tempo, mas há outras circunstâncias (ex. 'na religião', 'para muitos de seus problemas').",
     "optionExplanations": [
-      "",
+      "Correta: I está certo na leitura da banca ('trazendo...' é reduzida de gerúndio subordinada) e II é só parcial — 'durante anos' indica tempo, mas há outras circunstâncias no período, como 'na religião' e 'para muitos de seus problemas'.",
       "II nega outras circunstâncias que existem.",
       "A justificativa da reduzida subordinada procede.",
       "I está correto.",
@@ -167,7 +167,7 @@
     "optionExplanations": [
       "I e II são falsos.",
       "I é falso.",
-      "",
+      "Correta: só III e IV — a construção com 'ser religioso' equivale ao predicativo ligado a 'é', e 'mas' introduz oposição. Macete: com 'existe', 'a religiosidade' é sujeito; com 'há' impessoal, viraria objeto direto, por isso I falha.",
       "IV também é correto e I é falso.",
       "II é falso e III também é correto."
     ],
@@ -201,7 +201,7 @@
       "Há infinitivo ('entendermos', 'formar', 'exercer'), modo nominal, não só indicativo de certeza.",
       "'Nosso' é pronome adjetivo (acompanha 'trabalho').",
       "Educações/instruções (-ões) ≠ cidadãos (-ãos).",
-      "",
+      "Correta: a coesão do parágrafo usa classes variadas — conjunções ('mas', 'que'), preposições ('por', 'para') e pronomes — sem erro de classificação. É a única alternativa sem generalização falsa ('todas', 'apenas').",
       "Três também se relaciona a 'terceiro' (ordinal) e 'tríplice'; 'apenas triplo' é falso."
     ],
     "ano": 2023,
@@ -231,7 +231,7 @@
     "answer": 0,
     "explanation": "Gabarito A: 'por entendermos' é oração reduzida de infinitivo com valor causal ('porque entendemos'); 'que a missão da escola é...' é objeto direto de 'entendermos' (substantiva objetiva direta).",
     "optionExplanations": [
-      "",
+      "Correta: 'por entendermos' é reduzida de infinitivo com valor causal (equivale a 'porque entendemos') e 'que a missão da escola é...' completa o sentido de 'entendermos' como objeto direto. Teste: pergunte 'entendemos o quê?' ao verbo.",
       "Não é explicativa (sem vírgula/valor de explicação apositiva).",
       "Não é final nem desenvolvida; não é completiva nominal.",
       "É reduzida, não desenvolvida.",
@@ -264,7 +264,7 @@
     "answer": 0,
     "explanation": "Alternativa A reproduz a tese do texto: reduzir educação ao conhecimento intelectual/escolarização, deixando de lado a sensibilidade e os valores.",
     "optionExplanations": [
-      "",
+      "Correta: reproduz a tese do texto — a confusão nasce de reduzir educação a conhecimento intelectual e escolarização, deixando de lado sensibilidade e valores. Quem só tem títulos não é, por isso, o mais educado.",
       "O texto critica justamente essa associação com títulos, não a afirma como causa única nesses termos.",
       "Não é o que o texto afirma.",
       "Não se limita a conhecimentos profissionais.",
@@ -298,7 +298,7 @@
     "explanation": "Gabarito B: na voz passiva sintética, 'confundem-se educação e escolarização' concorda com o sujeito composto posposto. Em 'entendendo-se', o 'se' é indeterminador/parte da construção, classificação distinta da do apassivador de 'confunde-se'.",
     "optionExplanations": [
       "Os dois 'se' não têm a mesma função.",
-      "",
+      "Correta: na passiva sintética, o verbo concorda com o sujeito paciente; como ele é composto ('educação e escolarização') e vem posposto, cabe 'confundem-se'. Já o 'se' de 'entendendo-se' tem outra função, por isso a A falha.",
       "'Se fosse... seria' é correlação hipotética correta (subjuntivo + futuro do pretérito).",
       "A afirmação é vaga e não é a correta na leitura da banca; o ponto testado é a concordância.",
       "Há orações desenvolvidas ('que é capaz...', 'que tivesse...')."
@@ -332,7 +332,7 @@
     "optionExplanations": [
       "'Porque' junto é conjunção explicativa; 'a fim de' e 'à medida que' não cabem.",
       "'A fim de' é finalidade e 'mau' é adjetivo; o correto é 'afim' e 'mal'.",
-      "",
+      "Correta: 'por que' em pergunta indireta (por qual razão); 'afim' é semelhante/correlata, diferente de 'a fim de' (finalidade); 'mais harmônica'; 'na medida em que' com valor de causa; e 'levar a mal', com advérbio. Par clássico de prova: afim × a fim de, mal × mau.",
       "'À medida que' indica proporcionalidade, não a causa pretendida.",
       "Falta 'de' após afim e 'mas' não intensifica 'harmônica'."
     ],
@@ -365,7 +365,7 @@
     "optionExplanations": [
       "x86-64 roda código 32 bits em modo de compatibilidade.",
       "4 GB é o limite clássico de 32 bits (2^32).",
-      "",
+      "Correta: 64 bits amplia muito o espaço de endereçamento além do teto de 4 GB do 32 bits, alcançando RAM e memória mapeada, como a de vídeo e arquivos/swap. Ressalva: disco não vira memória diretamente; o ganho é mapear grandes arquivos com folga.",
       "AMD também fabrica (criou o AMD64).",
       "Largura de palavra não dobra desempenho automaticamente."
     ],
@@ -399,7 +399,7 @@
       "Correta: descrição da fonte ATX.",
       "Correta: conferência prévia evita curto/dano.",
       "Correta como procedimento prudente de montagem.",
-      "",
+      "Correta (é a incorreta pedida): a pulseira antiestática equaliza os potenciais — corpo e componente no mesmo potencial, sem diferença que provoque descarga. A alternativa inverte o objetivo ao falar em potenciais diferentes.",
       "Correta: soquete ZIF dispensa força de inserção."
     ],
     "ano": 2023,
@@ -433,7 +433,7 @@
       "Nenhum dos dois tem 9.",
       "5 é variante didática do TCP/IP, não a adotada aqui.",
       "OSI não tem 8.",
-      ""
+      "Correta: OSI tem 7 camadas e o TCP/IP, na apresentação clássica de Tanenbaum cobrada pela banca, tem 4 (acesso à rede, internet, transporte e aplicação). Ressalva: parte da literatura usa 5, separando física e enlace — confira o autor adotado no edital."
     ],
     "ano": 2023,
     "orgao": "Câmara Municipal do Ipojuca (PE)",
@@ -462,7 +462,7 @@
     "answer": 0,
     "explanation": "Alternativa A é a definição clássica de LAN (Tanenbaum).",
     "optionExplanations": [
-      "",
+      "Correta: é a definição clássica de LAN — rede privada de alcance local, num prédio ou campus, para compartilhar recursos e trocar informações. Escala é a chave: PAN < LAN < MAN < WAN.",
       "Isso descreve WAN.",
       "Isso descreve inter-redes/gateways.",
       "Isso descreve PAN (rede pessoal).",
@@ -498,7 +498,7 @@
       "TCP é protocolo de transporte confiável.",
       "IP é protocolo de rede/roteamento de datagramas.",
       "SMTP é envio de e-mail.",
-      "",
+      "Correta: SNMP é o protocolo clássico de gerenciamento no modelo gerente-agente — o gerente consulta e configura agentes e recebe traps, com dados organizados na MIB (UDP 161/162).",
       "SSH é acesso remoto seguro, não o protocolo gerente-agente clássico."
     ],
     "ano": 2023,
@@ -531,7 +531,7 @@
       "Isso é camada de aplicação.",
       "Isso é camada de apresentação (OSI).",
       "Isso é camada de sessão (OSI).",
-      "",
+      "Correta: transporte cuida da comunicação fim a fim entre processos e, no TCP, do controle de fluxo para o transmissor rápido não afogar o receptor lento. Roteamento é da camada de rede; TELNET/FTP/SMTP são de aplicação.",
       "Roteamento é camada de rede/internet."
     ],
     "ano": 2023,
@@ -562,7 +562,7 @@
     "explanation": "Gabarito B: roteador decide por IP (camada 3); bridge é store-and-forward com checagem de CRC; switch cut-through encaminha ao ler o MAC destino.",
     "optionExplanations": [
       "Hub não armazena quadro nem verifica CRC.",
-      "",
+      "Correta: I é roteador (decide por endereço de rede/IP, camada 3); II é bridge (store-and-forward, confere o CRC antes de encaminhar); III é switch cut-through (encaminha ao ler o MAC de destino, sem esperar o quadro inteiro).",
       "Repetidor não decide por endereço de rede.",
       "Hub não decide por camada de rede.",
       "Repetidor/roteador não correspondem a I/II."
@@ -594,7 +594,7 @@
     "answer": 0,
     "explanation": "Gabarito A (incorreta para a banca): o MAC é identificador globalmente único da interface (48 bits, OUI do fabricante + serial); a ressalva 'podendo repetir-se em LANs diferentes' contraria essa unicidade. Na prática, MAC pode ser alterado/virtualizado, mas o conceito cobrado é a unicidade.",
     "optionExplanations": [
-      "",
+      "Correta (é a incorreta pedida): o MAC é identificador único da interface (48 bits: OUI do fabricante + serial); dizer que pode repetir-se em LANs diferentes contraria essa unicidade. Na prática dá para alterar/virtualizar MAC, mas o conceito cobrado é a unicidade.",
       "Correta: rede + host.",
       "Correta: broadcast alcança todos os nós do domínio.",
       "Correta: ARP resolve IP→MAC.",
@@ -629,7 +629,7 @@
     "optionExplanations": [
       "I é errada e IV é correta.",
       "I é errada e II é correta.",
-      "",
+      "Correta: I errada (canal Ethernet de par trançado vai até 100 m, não 200 m); II certa (Cat6a: 500 MHz e 10 Gbit/s até 100 m); III errada (perto de EMI usa-se cabo blindado ou fibra, não UTP comum); IV certa (multimodo é típica de LAN/prédio).",
       "IV é correta.",
       "I e III são erradas."
     ],
@@ -664,7 +664,7 @@
       "É vantagem: identificação e manobra facilitadas.",
       "É vantagem: menos retrabalho.",
       "É vantagem: projeto para vários anos/tecnologias.",
-      ""
+      "Correta (é a exceção pedida): full duplex depende dos equipamentos e do enlace (switch, placa, meio), não é vantagem própria do cabeamento estruturado. Os ganhos dele são organização, manutenção fácil, flexibilidade e vida útil."
     ],
     "ano": 2023,
     "orgao": "Câmara Municipal do Ipojuca (PE)",
@@ -697,7 +697,7 @@
       "I não é autenticidade e II não é facilidade.",
       "Ordem trocada.",
       "Conceitos trocados.",
-      ""
+      "Correta: I é privacidade/confidencialidade (só autorizados acessam); II é integridade (dado sem modificação); III é não repúdio (o autor não pode negar o envio). Tríade para memorizar: sigilo, exatidão e prova de autoria."
     ],
     "ano": 2023,
     "orgao": "Câmara Municipal do Ipojuca (PE)",
@@ -727,7 +727,7 @@
     "explanation": "Incorreta a B: inspeção de estado vai além da camada de rede — acompanha conexões/sessões (camada de transporte, portas, flags TCP e estado), justamente o que o distingue do filtro de pacotes simples.",
     "optionExplanations": [
       "Correta: packet filtering clássico.",
-      "",
+      "Correta (é a incorreta pedida): stateful inspection vai além da camada de rede — acompanha conexões e sessões (portas, flags e estado do TCP), e é justamente isso que o separa do filtro de pacotes simples.",
       "Correta: há soluções para ambos.",
       "Correta: proxy de aplicação inspeciona o conteúdo do protocolo.",
       "Correta: appliances e software."
@@ -763,7 +763,7 @@
       "Idem, VPN legada.",
       "PPP é enlace; HTTPS é aplicação sobre TLS.",
       "SOCKS é proxy; MPLS é comutação de rótulos.",
-      ""
+      "Correta: os dois protocolos de segurança do IPsec são AH (autenticidade e integridade) e ESP (confidencialidade, também com integridade). Quem negocia chaves e associações é o IKE, que não é um terceiro protocolo de segurança."
     ],
     "ano": 2023,
     "orgao": "Câmara Municipal do Ipojuca (PE)",
@@ -796,7 +796,7 @@
       "Biometria é característica inerente ('o que você é'), não posse.",
       "Senha é conhecimento ('o que sabe').",
       "OTP vale uma vez; reutilizar anula o conceito.",
-      ""
+      "Correta: autenticação forte combina mais de um fator — algo que você sabe (senha), que tem (token/celular) ou que é (biometria). Repetir o mesmo tipo de fator não vira multifator."
     ],
     "ano": 2023,
     "orgao": "Câmara Municipal do Ipojuca (PE)",
@@ -829,7 +829,7 @@
       "Correta: definição da tríade.",
       "Ver ressalva na explicação; não foi a marcada pela banca.",
       "Correta: técnicas clássicas de disponibilidade.",
-      ""
+      "Correta (é a errada pedida): modificação indevida viola a integridade, não necessariamente a confidencialidade — o dado pode ter sido alterado sem ter sido lido por estranhos. Ressalva: a C também é tecnicamente invertida (hash protege integridade; criptografia, confidencialidade), mas o gabarito é a E."
     ],
     "ano": 2023,
     "orgao": "Câmara Municipal do Ipojuca (PE)",
@@ -859,7 +859,7 @@
     "explanation": "Logs/monitoramento são controle detectivo: identificam e registram eventos para investigação e resposta; não impedem, por si, o incidente.",
     "optionExplanations": [
       "Preventivo impediria o evento (ex. firewall, hardening).",
-      "",
+      "Correta: logs e monitoramento são controle detectivo — registram e revelam o evento para investigação e resposta, sem impedir o incidente por si sós. Preventivo barra antes; corretivo restaura depois.",
       "Corretivo restaura após o incidente (ex. backup/restauração).",
       "Não é categoria clássica nesse sentido.",
       "Quantitativo refere-se a análise de risco, não ao log."
@@ -895,7 +895,7 @@
       "É o Mozilla Firefox (grafia da prova).",
       "É navegador portátil.",
       "É navegador.",
-      ""
+      "Correta (é a exceção pedida): FileZilla é cliente FTP/SFTP para transferir arquivos, não navegador. Edge, Mozilla Firefox, Browzar e Opera são browsers."
     ],
     "ano": 2023,
     "orgao": "Câmara Municipal do Ipojuca (PE)",
@@ -928,7 +928,7 @@
       "/31 é enlace ponto a ponto (2 endereços).",
       "/30 dá 2 utilizáveis.",
       "/29 dá 6 utilizáveis, insuficiente.",
-      ""
+      "Correta: /28 deixa 4 bits para hosts, ou seja, 2^4 − 2 = 14 endereços utilizáveis — o menor bloco que comporta os 10 pedidos. /29 daria só 6 utilizáveis; sempre desconte rede e broadcast."
     ],
     "ano": 2023,
     "orgao": "Câmara Municipal do Ipojuca (PE)",
@@ -960,7 +960,7 @@
       "Roteamento por vetor de distância.",
       "Roteamento link-state.",
       "Roteamento link-state (IS-IS).",
-      "",
+      "Correta (é a exceção pedida): RPC é chamada remota de procedimentos entre programas, não protocolo de roteamento. RIP, OSPF, IS-IS e EIGRP trocam informações de rotas entre roteadores.",
       "Roteamento avançado vetor de distância (Cisco)."
     ],
     "ano": 2023,
@@ -990,7 +990,7 @@
     "answer": 0,
     "explanation": "Registro MX (Mail Exchange) indica os servidores que recebem e-mail do domínio, com prioridade. A prova repetiu PTR nas opções C e E.",
     "optionExplanations": [
-      "",
+      "Correta: o registro MX (Mail Exchange) aponta os servidores que recebem o e-mail do domínio, com ordem de prioridade. NS indica os DNS autoritativos, SOA é a autoridade da zona e PTR faz a resolução reversa — a prova ainda repetiu PTR em duas opções.",
       "NS indica servidores DNS autoritativos da zona.",
       "PTR é resolução reversa (IP→nome).",
       "SOA é o registro de autoridade da zona.",
@@ -1024,7 +1024,7 @@
     "explanation": "Exceto B: não existe sistema de arquivos FAT128 (há FAT12/16/32 e exFAT). NTFS, ext4, Btrfs e XFS são reais.",
     "optionExplanations": [
       "Sistema de arquivos do Windows.",
-      "",
+      "Correta (é a exceção pedida): não existe FAT128 — a família é FAT12/16/32 e exFAT. NTFS (Windows), ext4, Btrfs e XFS (Linux) são sistemas de arquivos reais.",
       "Padrão em muitas distribuições Linux.",
       "Copy-on-write do Linux.",
       "Sistema de arquivos de alto desempenho do Linux."
@@ -1056,7 +1056,7 @@
     "answer": 0,
     "explanation": "Cache (L1/L2/L3) é memória rápida junto ao núcleo, guarda dados/instruções prováveis de reuso e reduz espera pela RAM.",
     "optionExplanations": [
-      "",
+      "Correta: cache L1/L2/L3 é memória rápida junto ao processador, que guarda dados e instruções prováveis de reuso para reduzir a espera pela RAM. É volátil e medida em KB/MB, não em gigabytes.",
       "Chipset é outro componente.",
       "Cache moderno é integrado ao processador, não pente substituível.",
       "Cache é de KB a dezenas de MB, não >4 GB.",
@@ -1090,7 +1090,7 @@
     "explanation": "Incorreta a B (gabarito): historicamente a ponte norte ligava os componentes rápidos (CPU, RAM, vídeo/AGP) e a ponte sul, os mais lentos (USB, SATA/IDE, som, rede). Ressalva: em arquiteturas atuais muito disso foi integrado ao processador/PCH.",
     "optionExplanations": [
       "Correta como exemplos históricos/atuais de slots.",
-      "",
+      "Correta (é a incorreta pedida): historicamente, a ponte norte ligava os componentes rápidos (CPU, RAM, vídeo) e a ponte sul, os mais lentos (USB, SATA/IDE, som, rede) — a alternativa troca os papéis. Hoje muito disso está integrado ao processador/PCH.",
       "Correta: RAID 1 é espelhamento.",
       "Correta: SSD não tem partes móveis.",
       "Correta: perde o conteúdo sem energia."
@@ -1125,7 +1125,7 @@
       "Plástico da caneta pode ser reciclado.",
       "Espumas têm reciclagem, embora difícil.",
       "Latas de aerossol vazias são recicláveis como metal.",
-      "",
+      "Correta: porcelana e cerâmica não entram no fluxo comum de reciclagem — não fundem como o vidro e, no máximo, viram agregado em usos específicos. Caneta, espuma, lata de aerossol vazia e Tetra Pak têm rotas de reciclagem.",
       "Tetra Pak é reciclável (papel, plástico e alumínio separados)."
     ],
     "ano": 2023,
@@ -1158,7 +1158,7 @@
       "Shoigu era ministro da Defesa russo.",
       "Utkin foi cofundador/comandante militar, não o chefe público do grupo.",
       "Zelensky é presidente da Ucrânia.",
-      "",
+      "Correta: Yevgeny Prigozhin era o chefe e financiador público do Grupo Wagner em janeiro de 2023, quando os EUA o classificaram como organização criminosa transnacional. Prigozhin morreu em queda de avião em agosto de 2023.",
       "Kuleba foi ministro das Relações Exteriores da Ucrânia."
     ],
     "ano": 2023,
@@ -1188,7 +1188,7 @@
     "answer": 0,
     "explanation": "Gabarito A: IPCA (IBGE) cobre famílias de 1 a 40 salários mínimos e é o índice oficial das metas. Ressalva: a alternativa C também descreve bem o IPCA-15 (prévia com coleta ~16 do mês anterior a 15 do referência); a banca manteve só A no gabarito definitivo.",
     "optionExplanations": [
-      "",
+      "Correta: o IPCA do IBGE cobre famílias de 1 a 40 salários mínimos, parcela maior da população, e é o índice oficial das metas de inflação. Ressalva: a C descreve bem o IPCA-15 (prévia com coleta deslocada), mas a banca manteve só a A no gabarito definitivo.",
       "Índice oficial é o IPCA; INPC cobre 1 a 5 salários mínimos.",
       "Ver ressalva: descrição essencialmente correta, mas fora do gabarito.",
       "IGP-M (FGV) é índice geral de preços (IPA+IPC+INCC), não custo de vida de 1–5 SM.",
@@ -1223,7 +1223,7 @@
     "optionExplanations": [
       "Calciferol é vitamina D (ossos/cálcio).",
       "Ácido ascórbico é vitamina C (escorbuto).",
-      "",
+      "Correta: tocoferol é a vitamina E, antioxidante das membranas celulares; sua carência pode causar anemia hemolítica (morte prematura das hemácias) e sintomas musculares e neurológicos. Ressalva: falta de ácido fólico também dá anemia, mas megaloblástica — o quadro descrito aponta para a E.",
       "Ver ressalva: folato causa anemia megaloblástica.",
       "Filoquinona é vitamina K (coagulação)."
     ],
@@ -1255,7 +1255,7 @@
     "explanation": "Araxá (MG) abriga o maior depósito lavrável de nióbio do mundo (complexo do Barreiro), explorado pela CBMM.",
     "optionExplanations": [
       "Pitinga (AM) é conhecida por estanho/nióbio, mas não a maior lavrável.",
-      "",
+      "Correta: Araxá (MG), no complexo do Barreiro, abriga a maior reserva lavrável de nióbio do mundo, explorada pela CBMM. Catalão (GO) e Pitinga (AM) têm nióbio, mas em escala menor.",
       "Catalão (GO) tem nióbio/fosfato, menor que Araxá.",
       "Não é o maior depósito de nióbio.",
       "Não é o maior depósito de nióbio."
@@ -1287,7 +1287,7 @@
     "answer": 0,
     "explanation": "Gabarito A (Defesa Pública), nos termos da definição adotada pela banca. Ressalva: em doutrina constitucional, segurança pública (art. 144 da CF) é o dever do Estado para preservação da ordem pública; a banca distinguiu 'defesa pública' como o conjunto coordenado de ações contra ameaças específicas.",
     "optionExplanations": [
-      "",
+      "Correta: é o termo da definição adotada pela banca — conjunto coordenado de medidas e ações do Estado, via poder de polícia, contra ameaças específicas. Ressalva: na CF/88, segurança pública (art. 144) é o dever de preservar a ordem pública; a banca distinguiu os dois conceitos.",
       "Ordem pública é a situação de normalidade a preservar, não o conjunto de ações.",
       "MP é órgão de defesa da ordem jurídica (art. 127 da CF).",
       "Defensoria presta assistência jurídica gratuita (art. 134 da CF).",
@@ -1324,7 +1324,7 @@
       "II e III trocam os conceitos.",
       "III é transformação digital, não Big Data.",
       "II e III estão erradas.",
-      ""
+      "Correta: pelo gabarito definitivo, todas falsas — II descreve Internet das Coisas, não nuvem, e III descreve transformação digital, não Big Data (volume, velocidade e variedade de dados). Ressalva: I descreve bem simulação/gêmeo digital; a banca a julgou falsa, possivelmente pela redação."
     ],
     "ano": 2023,
     "orgao": "Câmara Municipal do Ipojuca (PE)",
@@ -1356,7 +1356,7 @@
       "Cerrado é savana do interior; Pampas, campos do sul.",
       "Pampas não é litoral de mangue.",
       "Caatinga é semiárido nordestino.",
-      "",
+      "Correta: Avicennia, Rhizophora e Laguncularia são espécies típicas de mangue, logo I é manguezal; a faixa montanhosa paralela ao Atlântico, de alta diversidade e endemismo, é a Mata Atlântica.",
       "Campo não corresponde às espécies de mangue."
     ],
     "ano": 2023,
@@ -1388,7 +1388,7 @@
     "optionExplanations": [
       "Traço atribuído à cultura popular/comunitária.",
       "Não é a característica-chave cobrada.",
-      "",
+      "Correta: na oposição clássica dos estudos de cultura, a cultura dominante/erudita é marcada por saber técnico-teórico, formal e institucionalizado. Habilidade manual, improvisação e autoprodução são traços atribuídos à cultura popular.",
       "Traço da cultura popular artesanal.",
       "Traço da cultura popular oral."
     ],
