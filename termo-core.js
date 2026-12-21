@@ -11,6 +11,35 @@
     }
   }
   function norm(value) { return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, ''); }
+  // O dicionário de palpites guarda só a forma normalizada (sem acento/cedilha),
+  // então PRAÇA e PRACA validam igual. Para exibição, estas formas acentuadas
+  // comuns (todas presentes no dicionário/soluções) são restauradas na tela.
+  const DISPLAY_FORMS = Object.freeze({
+    abaco:'ábaco', acido:'ácido', acude:'açude', aguia:'águia', alibi:'álibi',
+    amago:'âmago', animo:'ânimo', ansia:'ânsia', apice:'ápice', aquem:'aquém',
+    arduo:'árduo', arido:'árido', atomo:'átomo', atrio:'átrio', aurea:'áurea',
+    aviao:'avião', avido:'ávido', balao:'balão', bonus:'bônus', botao:'botão',
+    calca:'calça', danca:'dança', debil:'débil', docil:'dócil', epoca:'época',
+    etica:'ética', exito:'êxito', facil:'fácil', fogao:'fogão', forca:'força',
+    genio:'gênio', giria:'gíria', graca:'graça', habil:'hábil', harem:'harém',
+    heroi:'herói', hifen:'hífen', icone:'ícone', impar:'ímpar', indio:'índio',
+    irmao:'irmão', juizo:'juízo', lanca:'lança', lapis:'lápis', licao:'lição',
+    limao:'limão', mamao:'mamão', medio:'médio', melao:'melão', movel:'móvel',
+    nacao:'nação', nenem:'neném', nevoa:'névoa', nivel:'nível', nocao:'noção',
+    opcao:'opção', orfao:'órfão', orgao:'órgão', otica:'ótica', otimo:'ótimo',
+    ovulo:'óvulo', oxido:'óxido', polen:'pólen', porao:'porão', porem:'porém',
+    praca:'praça', preco:'preço', radio:'rádio', razao:'razão', refem:'refém',
+    sabao:'sabão', salao:'salão', saude:'saúde', secao:'seção', serio:'sério',
+    sitio:'sítio', sotao:'sótão', tenis:'tênis', tunel:'túnel', umido:'úmido',
+    unico:'único', vagao:'vagão', vicio:'vício', virus:'vírus', visao:'visão',
+    viuva:'viúva'
+  });
+  function displayForm(value) { const word = norm(value); return DISPLAY_FORMS[word] || word; }
+  const LETTER_RE = /^[A-ZÁÀÂÃÉÊÍÓÔÕÚÜÇ]$/;
+  function cleanLetter(value) {
+    const letter = String(value || '').normalize('NFC').toUpperCase();
+    return LETTER_RE.test(letter) ? letter : '';
+  }
   function evaluate(guess, target) {
     const g=[...norm(guess)], t=[...norm(target)], status=Array(5).fill('absent'), counts={};
     for(let i=0;i<5;i++){if(g[i]===t[i])status[i]='correct';else counts[t[i]]=(counts[t[i]]||0)+1;}
@@ -19,8 +48,8 @@
   }
   function placeLetter(cells, cursor, letter) {
     const nextCells = Array.from({ length: 5 }, (_, i) => String(cells?.[i] || '').slice(0, 1));
-    const value = String(letter || '').toUpperCase();
-    if (!/^[A-Z]$/.test(value)) return { cells: nextCells, cursor };
+    const value = cleanLetter(letter);
+    if (!value) return { cells: nextCells, cursor };
     let at = Number.isInteger(cursor) && cursor >= 0 && cursor < 5 ? cursor : nextCells.findIndex(x => !x);
     if (at < 0 || at > 4) return { cells: nextCells, cursor: -1 };
     nextCells[at] = value;
@@ -45,8 +74,77 @@
     }
     return { cells: nextCells, cursor: Math.max(0, at) };
   }
+  // Persistência da partida em andamento, uma por modo, para recarregar a
+  // página ou trocar de modo não apagar o progresso. O storage é injetado
+  // (localStorage no navegador, stub nos testes) e qualquer falha dele
+  // (modo privado, cota, JSON corrompido) vira "sem partida salva".
+  const ROUND_KEY = 'gameGuessTermoRoundV1';
+  const MODE_SHAPE = { single: { targets: 1, attempts: 6 }, duet: { targets: 2, attempts: 7 }, quartet: { targets: 4, attempts: 9 } };
+  function sanitizeRound(raw) {
+    if (!raw || typeof raw !== 'object') return null;
+    const shape = MODE_SHAPE[raw.mode];
+    if (!shape || !Array.isArray(raw.targets) || raw.targets.length !== shape.targets) return null;
+    const targets = raw.targets.map(norm);
+    if (targets.some(w => w.length !== 5 || !WORD_SET.has(w)) || new Set(targets).size !== targets.length) return null;
+    if (!Array.isArray(raw.guesses) || raw.guesses.length > shape.attempts) return null;
+    const guesses = raw.guesses.map(norm);
+    // Palpite pode ter sido validado só pela API, fora do dicionário local.
+    if (guesses.some(w => w.length !== 5)) return null;
+    const cells = Array.from({ length: 5 }, (_, i) => cleanLetter(Array.isArray(raw.cells) ? raw.cells[i] : ''));
+    let cursor = Number.isInteger(raw.cursor) && raw.cursor >= -1 && raw.cursor < 5 ? raw.cursor : cells.findIndex(x => !x);
+    if (cursor < 0 && cells.some(x => !x)) cursor = cells.findIndex(x => !x);
+    // solvedAt é recalculado dos palpites, nunca confiado do storage.
+    const solvedAt = targets.map(t => { const i = guesses.indexOf(t); return i < 0 ? null : i; });
+    return { mode: raw.mode, targets, guesses, solvedAt, cells, cursor };
+  }
+  function createRoundStore(storage) {
+    function readAll() {
+      try {
+        const data = JSON.parse(storage?.getItem(ROUND_KEY) || 'null');
+        if (!data || typeof data !== 'object' || data.version !== 1) return { version: 1, lastMode: null, sessionScore: 0, rounds: {} };
+        return {
+          version: 1,
+          lastMode: MODE_SHAPE[data.lastMode] ? data.lastMode : null,
+          sessionScore: Number.isFinite(data.sessionScore) && data.sessionScore > 0 ? Math.floor(data.sessionScore) : 0,
+          rounds: data.rounds && typeof data.rounds === 'object' ? data.rounds : {}
+        };
+      } catch { return { version: 1, lastMode: null, sessionScore: 0, rounds: {} }; }
+    }
+    function writeAll(data) { try { storage?.setItem(ROUND_KEY, JSON.stringify(data)); } catch {} }
+    return {
+      load(mode) {
+        const data = readAll(), round = sanitizeRound(data.rounds[mode]);
+        return round && round.mode === mode ? { ...round, sessionScore: data.sessionScore } : null;
+      },
+      loadLastMode() { return readAll().lastMode; },
+      save(round) {
+        const clean = sanitizeRound(round);
+        if (!clean) return false;
+        const data = readAll();
+        data.rounds[clean.mode] = { ...clean, cells: [...clean.cells] };
+        data.lastMode = clean.mode;
+        if (Number.isFinite(round.sessionScore) && round.sessionScore >= 0) data.sessionScore = Math.floor(round.sessionScore);
+        writeAll(data);
+        return true;
+      },
+      clear(mode, sessionScore) {
+        if (!MODE_SHAPE[mode]) return;
+        const data = readAll();
+        delete data.rounds[mode];
+        data.lastMode = mode;
+        if (Number.isFinite(sessionScore) && sessionScore >= 0) data.sessionScore = Math.floor(sessionScore);
+        writeAll(data);
+      },
+      saveSessionScore(sessionScore) {
+        if (!Number.isFinite(sessionScore) || sessionScore < 0) return;
+        const data = readAll();
+        data.sessionScore = Math.floor(sessionScore);
+        writeAll(data);
+      }
+    };
+  }
   window.GameGuessTermoCore = {
-    SOLUTIONS, norm, evaluate,
+    SOLUTIONS, norm, evaluate, displayForm, DISPLAY_FORMS, createRoundStore, ROUND_KEY,
     isValid(value) { const word=norm(value); return word.length===5 && GUESS_WORD_SET.has(word); },
     guessWordCount() { return GUESS_WORD_SET.size; },
     placeLetter, backspace
