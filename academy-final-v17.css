@@ -1,0 +1,120 @@
+/* Academia V17 — 🚀 Reta Final / Modo Véspera. Mobile-first, camada aditiva:
+   só classes .gga17-*, herda fonte/cor do tema e usa superfícies
+   translúcidas para combinar com o fundo escuro atual da Academia. */
+.gga17 { max-width: 760px; margin: 0 auto; padding: 4px 2px 28px; }
+.gga17-head h3 { margin: 8px 0 10px; font-size: 1.35rem; }
+.gga17-h { margin: 22px 0 10px; font-size: 1.08rem; }
+.gga17-hint { font-size: .88rem; line-height: 1.45; opacity: .82; margin: 8px 0; }
+.gga17-bar { height: 10px; border-radius: 999px; overflow: hidden; background: rgba(255,255,255,.12); margin: 8px 0; }
+.gga17-bar > i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg,#68f2db,#ffd45a,#ff8a5a); transition: width .3s ease; }
+.gga17-badge { font-style: normal; font-size: .72rem; font-weight: 800; padding: 1px 7px; border-radius: 999px; background: #ff8a5a; color: #2a1200; vertical-align: middle; }
+.gga17-tag { font-size: .72rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: rgba(255,212,90,.2); border: 1px solid rgba(255,212,90,.55); vertical-align: middle; }
+
+/* banner injetado no topo da aba Estudar */
+.gga17-banner { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  padding: 12px 14px; margin-bottom: 14px; border-radius: 16px; line-height: 1.4;
+  border: 1px solid rgba(255,138,90,.55); background: linear-gradient(135deg, rgba(255,138,90,.22), rgba(255,212,90,.12)); }
+.gga17-banner.soft { border-color: rgba(255,255,255,.2); background: rgba(255,255,255,.05); }
+.gga17-banner button { flex: none; min-height: 44px; padding: 10px 16px; border: 0; border-radius: 12px; cursor: pointer;
+  font: inherit; font-weight: 800; background: linear-gradient(135deg,#ffd45a,#ff8a5a); color: #2a1200; }
+
+/* tela de espera / ativação manual */
+.gga17-hero { border: 1px solid rgba(255,138,90,.4); border-radius: 20px; padding: 20px 18px;
+  background: linear-gradient(160deg, rgba(255,138,90,.14), rgba(255,255,255,.04)); }
+.gga17-hero h3 { margin: 0 0 8px; font-size: 1.4rem; }
+.gga17-hero p { line-height: 1.55; margin: 0 0 14px; }
+
+/* contagem regressiva destacada */
+.gga17-count { display: flex; gap: 16px; align-items: center; border-radius: 20px; padding: 18px;
+  border: 1px solid rgba(255,138,90,.5);
+  background: linear-gradient(150deg, rgba(255,138,90,.25), rgba(20,30,60,.55) 65%);
+  box-shadow: 0 12px 32px rgba(0,0,0,.35); }
+.gga17-count.gga17-vespera, .gga17-count.gga17-dia { border-color: rgba(255,212,90,.8);
+  background: linear-gradient(150deg, rgba(255,212,90,.32), rgba(60,30,10,.55) 70%); }
+.gga17-count-num { flex: none; text-align: center; min-width: 92px; }
+.gga17-count-num b { display: block; font-size: 3.4rem; line-height: 1; color: #ffd45a; }
+.gga17-count.gga17-dia .gga17-count-num b { font-size: 2.2rem; }
+.gga17-count-num small { display: block; margin-top: 4px; font-weight: 700; opacity: .9; }
+.gga17-count-info { flex: 1; min-width: 0; }
+.gga17-count-info p { margin: 3px 0; line-height: 1.45; }
+.gga17-phase { font-size: 1.15rem; font-weight: 800; }
+
+/* botões e cartões de treino */
+.gga17-cta { display: block; width: 100%; min-height: 54px; padding: 14px 18px; border: 0; border-radius: 14px;
+  font: inherit; font-weight: 900; font-size: 1.02rem; cursor: pointer;
+  background: linear-gradient(135deg,#ffd45a,#ff8a5a); color: #2a1200; }
+.gga17-cta:active { transform: scale(.99); }
+.gga17-btn { min-height: 48px; padding: 11px 16px; border-radius: 12px; cursor: pointer; font: inherit; font-weight: 700;
+  color: inherit; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.24); }
+.gga17-link { border: 0; background: none; padding: 6px 2px; cursor: pointer; font: inherit; font-weight: 700;
+  color: #ffd45a; text-decoration: underline; }
+.gga17-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.gga17-card { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; text-align: left;
+  min-height: 56px; padding: 15px 16px; border-radius: 16px; cursor: pointer; font: inherit; color: inherit;
+  border: 1px solid rgba(255,255,255,.2); background: linear-gradient(160deg, rgba(255,255,255,.09), rgba(255,255,255,.03)); }
+.gga17-card b { font-size: 1.02rem; }
+.gga17-card small { opacity: .85; line-height: 1.4; }
+.gga17-card span { font-weight: 800; color: #ffd45a; font-size: .9rem; }
+.gga17-card:disabled { opacity: .55; cursor: default; }
+.gga17-lessons { display: flex; flex-wrap: wrap; gap: 8px; }
+.gga17-lessons .gga17-btn small { opacity: .75; }
+.gga17-sims p { margin: 4px 0; }
+
+/* agenda / missões / checklist */
+.gga17-week { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.gga17-day { border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: 14px; background: rgba(255,255,255,.04); }
+.gga17-day.today { border-color: #ff8a5a; box-shadow: 0 0 0 1px #ff8a5a inset; }
+.gga17-day header { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.gga17-day header span { opacity: .72; font-size: .85rem; font-weight: 700; }
+.gga17-focus { margin: 8px 0 4px; opacity: .92; }
+.gga17-tasks { display: grid; gap: 6px; margin-top: 8px; }
+.gga17-task { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 10px;
+  background: rgba(0,0,0,.22); cursor: pointer; font-weight: 600; line-height: 1.4; }
+.gga17-task input { width: 22px; height: 22px; flex: none; accent-color: #ff8a5a; margin-top: 1px; }
+.gga17-task:has(input:checked) span { opacity: .55; text-decoration: line-through; }
+.gga17-all { margin: 12px 0 16px; }
+.gga17-all summary { cursor: pointer; font-weight: 800; padding: 14px; min-height: 48px;
+  border: 1px solid rgba(255,255,255,.25); border-radius: 14px; }
+.gga17-all .gga17-week { margin-top: 12px; }
+.gga17-info { display: grid; gap: 10px; margin-bottom: 6px; }
+.gga17-info label { display: flex; flex-direction: column; gap: 5px; font-size: .9rem; font-weight: 700; }
+.gga17-info input { min-height: 50px; padding: 11px 12px; border-radius: 12px; font: inherit; color: inherit;
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.24); }
+
+/* quiz / simulado */
+.gga17-question h4 { font-size: 1.12rem; line-height: 1.5; margin: 12px 0; }
+.gga17-qhead { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.gga17-qhead small { opacity: .82; line-height: 1.4; }
+.gga17-timer { flex: none; font-size: 1.35rem; font-variant-numeric: tabular-nums; padding: 6px 12px;
+  border-radius: 12px; background: rgba(0,0,0,.3); border: 1px solid rgba(255,255,255,.25); }
+.gga17-timer.urgent { color: #ff8a5a; border-color: #ff8a5a; animation: gga17-pulse 1s ease-in-out infinite; }
+@keyframes gga17-pulse { 50% { transform: scale(1.06); } }
+.gga17-options { display: grid; gap: 9px; margin: 12px 0; }
+.gga17-option { min-height: 54px; padding: 13px 15px; border-radius: 14px; cursor: pointer; text-align: left;
+  font: inherit; line-height: 1.45; color: inherit;
+  border: 1px solid rgba(255,255,255,.24); background: rgba(255,255,255,.06); }
+.gga17-option b { color: #ffd45a; margin-right: 6px; }
+.gga17-option.picked { border-color: #ffd45a; background: rgba(255,212,90,.16); }
+.gga17-option.right { border-color: #2a9f67; background: rgba(42,159,103,.22); }
+.gga17-option.wrong { border-color: #e05252; background: rgba(224,82,82,.2); }
+.gga17-option:disabled { cursor: default; opacity: .92; }
+.gga17-explain { border: 1px dashed rgba(255,212,90,.5); border-radius: 14px; padding: 14px; margin: 12px 0; line-height: 1.55; }
+.gga17-explain p { margin: 6px 0; }
+.gga17-explain a { color: #68f2db; font-weight: 700; }
+.gga17-sim-actions { display: grid; gap: 9px; margin-top: 12px; }
+.gga17-review { border-top: 1px dashed rgba(255,255,255,.25); padding: 12px 2px; line-height: 1.55; }
+.gga17-review small { opacity: .8; }
+.gga17-review p { margin: 6px 0; }
+
+@media (min-width: 720px) {
+  .gga17-grid { grid-template-columns: 1fr 1fr; }
+  .gga17-week { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .gga17-info { grid-template-columns: repeat(3, 1fr); }
+  .gga17-cta { width: auto; min-width: 300px; }
+  .gga17-sim-actions { grid-template-columns: auto auto; justify-content: start; }
+  .gga17-count-num b { font-size: 4.2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gga17-timer.urgent { animation: none; }
+  .gga17-bar > i { transition: none; }
+}
