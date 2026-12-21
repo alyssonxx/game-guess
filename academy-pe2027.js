@@ -134,6 +134,7 @@
     document.querySelectorAll('[data-pe27-opt]').forEach(b => b.addEventListener('click', () => {
       quiz.picked = Number(b.dataset.pe27Opt);
       if (quiz.picked === quiz.queue[quiz.index].answer) quiz.hits++;
+      window.GameGuessAcademyProgressV14?.record(quiz.queue[quiz.index], quiz.picked, 'pe2027');
       render();
     }));
     $('pe27Next')?.addEventListener('click', () => { quiz.index++; quiz.picked = null; render(); });
