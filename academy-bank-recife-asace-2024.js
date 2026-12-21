@@ -189,7 +189,7 @@
       "III."
     ],
     "answer": 0,
-    "explanation": "II (quartos alugam-se) e IV (precisa-se de, impessoal) estão corretas. I erra na crase antes de verbo; III erra na concordância do sujeito composto resumido.",
+    "explanation": "Gabarito oficial final IBADE: A (I, II, III e IV). Atenção à controvérsia: pela norma culta, I traz crase indevida antes de verbo ('dispostos a doar') e III tem sujeito composto resumido por 'tudo' com verbo no plural ('estavam'), de modo que o conjunto defensável seria II e IV (D). II ('alugam-se quartos', voz passiva sintética) e IV ('precisa-se de atores', impessoal) estão corretas. Mantido o gabarito oficial da banca, sem alteração.",
     "optionExplanations": [
       "Correta pelo gabarito oficial. A banca considerou o conjunto I, II, III e IV como resposta, com destaque para 'alugam-se quartos' e 'precisa-se de atores' como construções regulares.",
       "Errada. Exclui IV, mas 'precisa-se de atores' é construção impessoal correta, com verbo no singular.",

@@ -267,7 +267,7 @@
       "segundo período do quinto parágrafo, por meio do uso da expressão “por exemplo”."
     ],
     "answer": 0,
-    "explanation": "Em 'Cenas semelhantes, embora não tenham acontecido exatamente...' (2º parágrafo), a concessão com 'embora' atenua/qualifica a afirmação, marca típica de modalização.",
+    "explanation": "No 10º parágrafo ('As redes sociais estão inundadas de imagens técnicas. Os influenciadores abusam delas, talvez não tão ingenuamente quanto se pensa.'), o advérbio 'talvez', no segundo período, modaliza a afirmação: marca hipótese e posicionamento das autoras sem afirmar categoricamente (A).",
     "optionExplanations": [
       "Correta pelo gabarito. No trecho indicado, o advérbio modaliza a afirmação, marcando o posicionamento e o grau de certeza das autoras.",
       "Errada. O verbo haver no trecho citado não é a marca de modalização assinalada pela banca.",
@@ -795,7 +795,7 @@
       "de ofício, a critério da Administração Pública, em virtude de processo seletivo promovido ou para acompanhar cônjuge."
     ],
     "answer": 2,
-    "explanation": "O art. 36, parágrafo único, III, da Lei 8.112/1990 prevê remoção a pedido, independentemente do interesse da Administração, por motivo de saúde do servidor, cônjuge, companheiro ou dependente (com comprovação por junta médica).",
+    "explanation": "O art. 36, parágrafo único, III, 'c', da Lei 8.112/1990 prevê remoção a pedido, para outra localidade, independentemente do interesse da Administração, em virtude de processo seletivo promovido em que o número de interessados seja superior ao de vagas, conforme normas do órgão (C). Saúde (B) também é hipótese do inciso III, mas a alternativa a descreve como 'a critério da Administração', o que a torna errada; acompanhar cônjuge é a pedido, não de ofício nem 'no interesse' da Administração (A/D/E).",
     "optionExplanations": [
       "Errada. Acompanhar cônjuge deslocado é remoção a pedido independentemente do interesse da Administração, não 'no interesse' dela.",
       "Errada. Remoção por motivo de saúde independe do interesse da Administração e exige comprovação por junta médica.",
