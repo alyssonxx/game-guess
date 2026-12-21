@@ -1,38 +1,38 @@
 (() => {
   'use strict';
   // Academia — PE 2027: concursos de Pernambuco previstos/confirmados para 2027
-  // Dados conferidos em 17/12/2026. Matérias marcadas "base: último edital" são previsão.
+  // Dados conferidos em 21/12/2026. Matérias marcadas "base: último edital" são previsão.
   const $ = id => document.getElementById(id);
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const CHECK_KEY = 'ggAcademyPE2027Checklist';
 
   const CONCURSOS = [
     // Segurança
-    { id:'pmpe27', area:'Segurança', orgao:'PMPE', cargo:'Soldado', vagas:'1.250', nivel:'Médio', banca:'Instituto AOCP', prova:'2027-02-21', status:'Edital publicado', planArea:'Policial',
+    { id:'pmpe27', area:'Segurança', orgao:'PMPE', cargo:'Soldado', vagas:'1.250', nivel:'Médio', banca:'Instituto AOCP', prova:'2027-02-21', status:'Edital publicado, inscrições encerradas em 23/11/2026', planArea:'Policial',
       materias:[['Português',3],['História de Pernambuco',2],['Raciocínio Lógico',2],['Informática',2],['Direito Constitucional',2],['Direitos Humanos',2],['Legislação',1]], base:'edital' },
     { id:'cbmpe27', area:'Segurança', orgao:'CBMPE', cargo:'Soldado Bombeiro Militar', vagas:'510', nivel:'Médio', banca:'Instituto AOCP', prova:'2027-02-28', status:'Edital publicado', planArea:'Policial',
       materias:[['Português',3],['História de Pernambuco',2],['Raciocínio Lógico',2],['Informática',2],['Direito Constitucional',2],['Direitos Humanos',2],['Legislação',1]], base:'edital' },
-    { id:'pcpe27', area:'Segurança', orgao:'PCPE', cargo:'Agente (1.200) • Escrivão (70) • Delegado (45)', vagas:'1.315', nivel:'Superior', banca:'Cebraspe', prova:'2027-03-07', provaLabel:'07/03 e 14/03/2027', status:'Edital publicado', planArea:'Policial',
+    { id:'pcpe27', area:'Segurança', orgao:'PCPE', cargo:'Agente (1.200) • Escrivão (70) • Delegado (45)', vagas:'1.315', nivel:'Superior', banca:'Cebraspe', prova:'2027-03-07', provaLabel:'07/03 (agente/escrivão) e 14/03/2027 (delegado)', status:'Edital publicado, inscrições encerradas em 16/12/2026', planArea:'Policial',
       materias:[['Português',3],['Direito Penal',3],['Direito Processual Penal',3],['Direito Constitucional',2],['Direito Administrativo',2],['Informática',2],['Raciocínio Lógico',2],['Contabilidade',1],['Legislação Estadual',1]], base:'edital' },
     { id:'pppe27', area:'Segurança', orgao:'Polícia Penal PE', cargo:'Policial Penal', vagas:'700', nivel:'Superior', banca:'Cebraspe', prova:'2027-03-21', status:'Inscrições até 04/01/2027', planArea:'Policial',
       materias:[['Português',3],['Direito Penal',3],['Direito Processual Penal',2],['Direito Constitucional',2],['Direito Administrativo',2],['Execução Penal',3],['Direitos Humanos',2],['Informática',1]], base:'edital' },
-    { id:'gmrecife27', area:'Segurança', orgao:'Guarda Municipal do Recife', cargo:'Guarda Municipal', vagas:'a definir', nivel:'Médio', banca:'a definir', prova:'', status:'Previsto', planArea:'Policial',
+    { id:'gmrecife27', area:'Segurança', orgao:'Guarda Municipal do Recife', cargo:'Agente de Segurança Municipal', vagas:'400', nivel:'Médio', banca:'Instituto AOCP', prova:'', status:'Banca definida (AOCP), edital previsto para o início de 2027 — previsão', planArea:'Policial',
       materias:[['Português',3],['Raciocínio Lógico',2],['Informática',2],['Legislação',3],['Direito Constitucional',2],['Direitos Humanos',2]], base:'último edital' },
     // Saúde
-    { id:'sespe27', area:'Saúde', orgao:'SES-PE', cargo:'Médico plantonista • Analista • Assistente', vagas:'1.263', nivel:'Médio/Superior', banca:'a definir', prova:'', status:'Autorizado, sem banca/data', planArea:'Saúde',
+    { id:'sespe27', area:'Saúde', orgao:'SES-PE', cargo:'Médico plantonista • Analista • Assistente', vagas:'1.263', nivel:'Médio/Superior', banca:'a definir', prova:'', status:'Autorizado (1.263 no DOE; ampliação anunciada a confirmar), comissão formada, sem banca/data — previsão', planArea:'Saúde',
       materias:[['Português',2],['Legislação do SUS',3],['Conhecimentos específicos',4],['Informática',1],['Raciocínio Lógico',1]], base:'último edital' },
     // Tribunais/Justiça
-    { id:'mppe27', area:'Tribunais/Justiça', orgao:'MPPE', cargo:'Técnico e Analista Ministerial', vagas:'a definir', nivel:'Médio/Superior', banca:'banca definida', prova:'', status:'Banca definida, edital em breve', planArea:'Tribunais',
+    { id:'mppe27', area:'Tribunais/Justiça', orgao:'MPPE', cargo:'Técnico (12) e Analista Ministerial (7) + cadastro de reserva', vagas:'19 previstas', nivel:'Médio/Superior', banca:'FGV', prova:'', status:'Banca definida (FGV, contratação autorizada em 04/12/2026), edital sem data — previsão', planArea:'Tribunais',
       materias:[['Português',3],['Direito Constitucional',3],['Direito Administrativo',3],['Direito Civil e Processo Civil',2],['Informática',2],['Legislação Institucional',2]], base:'último edital' },
-    { id:'tjpe27', area:'Tribunais/Justiça', orgao:'TJPE', cargo:'Técnico e Analista Judiciário', vagas:'a definir', nivel:'Médio/Superior', banca:'a definir', prova:'', status:'Solicitado', planArea:'Tribunais',
+    { id:'tjpe27', area:'Tribunais/Justiça', orgao:'TJPE', cargo:'Técnico e Analista Judiciário', vagas:'a definir', nivel:'Médio/Superior', banca:'a definir', prova:'', status:'Solicitado, sem banca/data — previsão', planArea:'Tribunais',
       materias:[['Português',3],['Direito Constitucional',3],['Direito Administrativo',3],['Direito Civil e Processo Civil',2],['Informática',2],['Legislação',2]], base:'último edital' },
-    { id:'trf527', area:'Tribunais/Justiça', orgao:'TRF5 (sede Recife)', cargo:'Técnico e Analista Judiciário', vagas:'a definir', nivel:'Médio/Superior', banca:'a definir', prova:'', status:'Previsto', planArea:'Tribunais',
+    { id:'trf527', area:'Tribunais/Justiça', orgao:'TRF5 (sede Recife)', cargo:'Técnico e Analista Judiciário', vagas:'a definir', nivel:'Médio/Superior', banca:'a definir', prova:'', status:'Previsto, sem banca/data — previsão', planArea:'Tribunais',
       materias:[['Português',3],['Direito Constitucional',3],['Direito Administrativo',3],['Direito Civil e Processo Civil',2],['Informática',2]], base:'último edital' },
     // Educação
-    { id:'upe27', area:'Educação', orgao:'UPE', cargo:'Técnico-administrativo e docentes', vagas:'169', nivel:'Médio/Superior', banca:'a definir', prova:'', status:'Comissão formada', planArea:'Educação',
+    { id:'upe27', area:'Educação', orgao:'UPE', cargo:'Técnico-administrativo e docentes', vagas:'169', nivel:'Médio/Superior', banca:'a definir', prova:'', status:'Autorizado, comissão formada, sem banca/data — previsão', planArea:'Educação',
       materias:[['Português',3],['Legislação',3],['Conhecimentos específicos',4],['Informática',2],['Raciocínio Lógico',1]], base:'último edital' },
     // Administrativo
-    { id:'detranpe27', area:'Administrativo', orgao:'Detran-PE', cargo:'Assistente e Analista de Trânsito', vagas:'a definir', nivel:'Médio/Superior', banca:'a definir', prova:'', status:'Aguardando autorização', planArea:'Administrativo',
+    { id:'detranpe27', area:'Administrativo', orgao:'Detran-PE', cargo:'Assistente e Analista de Trânsito', vagas:'a definir', nivel:'Médio/Superior', banca:'a definir', prova:'', status:'Sem previsão oficial de concurso (pleiteando recomposição) — previsão', planArea:'Administrativo',
       materias:[['Português',3],['Legislação de Trânsito',4],['Direito Administrativo',2],['Informática',2],['Raciocínio Lógico',2]], base:'último edital' }
   ];
   const AREAS = ['Segurança','Saúde','Tribunais/Justiça','Fiscal/Controle','Educação','Administrativo'];
@@ -75,10 +75,10 @@
     if (quiz) { c.innerHTML = quizHtml(); bindQuiz(); return; }
     c.innerHTML = `<section class="gga9">
       <header class="gga9-head"><h3>🦁 PE 2027 — Concursos de Pernambuco</h3>
-      <p>Provas confirmadas e previstas para 2027 em Pernambuco, por área. Dados conferidos em 17/12/2026; matérias de concursos sem edital seguem o último edital.</p></header>
+      <p>Provas confirmadas e previstas para 2027 em Pernambuco, por área. Dados conferidos em 21/12/2026; matérias de concursos sem edital seguem o último edital.</p></header>
       ${AREAS.map(area => {
         const list = CONCURSOS.filter(x => x.area === area);
-        if (!list.length) return `<h4 class="pe27-area">${esc(area)}</h4><p class="gga9-empty">Nenhum concurso de PE nesta área com previsão confirmada para 2027 até 17/12/2026. Comece pela base geral no Plano.</p>`;
+        if (!list.length) return `<h4 class="pe27-area">${esc(area)}</h4><p class="gga9-empty">Nenhum concurso de PE nesta área com previsão confirmada para 2027 até 21/12/2026. Comece pela base geral no Plano.</p>`;
         return `<h4 class="pe27-area">${esc(area)}</h4><div class="pe27-grid">${list.map(cardHtml).join('')}</div>`;
       }).join('')}
     </section>`;
@@ -86,6 +86,7 @@
   }
 
   function makePlan(c) {
+    if (window.GameGuessAcademyStudyV11?.openWithTarget) { window.GameGuessAcademyStudyV11.openWithTarget(c.id); return; }
     const plan = { type:'Concurso', name:`${c.orgao} — ${c.cargo.split('•')[0].trim()} 2027`, banca:c.banca.includes('AOCP') ? 'Instituto AOCP' : (c.banca === 'Cebraspe' ? 'Cebraspe' : 'Outra / não sei'),
       area:c.planArea, level:c.nivel.includes('Superior') && !c.nivel.includes('Médio') ? 'Superior' : 'Médio', examDate:c.prova || '', hours:2 };
     localStorage.setItem('ggAcademyPlanV10', JSON.stringify(plan));
@@ -159,7 +160,7 @@
     const b = document.createElement('button');
     b.type = 'button'; b.dataset.pe27Tab = 'pe2027'; b.innerHTML = '<span>🦁</span>PE 2027';
     b.addEventListener('click', () => {
-      document.querySelectorAll('#academyScreen .gga3-tabs button, [data-gga6-tab], [data-gga9-tab], [data-gga10-tab]').forEach(x => x.classList.toggle('active', x === b));
+      document.querySelectorAll('#academyScreen .gga3-tabs button, [data-gga6-tab], [data-gga9-tab], [data-gga10-tab], [data-gga11-tab]').forEach(x => x.classList.toggle('active', x === b));
       quiz = null; render();
     });
     nav.appendChild(b);
