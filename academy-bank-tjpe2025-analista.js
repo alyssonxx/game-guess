@@ -29,7 +29,7 @@
     "optionExplanations": [
       "A cultura não é natural/espontânea, mas construção diante da finitude.",
       "Não há linearidade nem garantia de melhores escolhas.",
-      "",
+      "Correta: a cultura surge como reação humana diante da consciência da morte e da vida provisória, e é dessa inquietação que nascem as perguntas sobre os caminhos e valores da humanidade.",
       "Não há abandono completo da natureza nem negação de tudo que é instável."
     ],
     "ano": 2025,
@@ -59,7 +59,7 @@
     "explanation": "Em 'foi a consciência... que impulsionou', o 'que' retoma 'consciência' e funciona como sujeito de 'impulsionou', concordando com o referente.",
     "optionExplanations": [
       "'Tudo' não é sujeito simples dessa oração.",
-      "",
+      "Correta: o 'que' retoma 'consciência' e exerce a função de sujeito de 'impulsionou', por isso o verbo fica na terceira pessoa do singular, em concordância com o referente.",
       "O verbo não é impessoal; tem sujeito determinado.",
       "'Consciência' não é sujeito passivo de 'impulsionou'."
     ],
@@ -92,7 +92,7 @@
       "Não é presente simples nem futuro do pretérito.",
       "Não são ações pontuais.",
       "Não há futuro nem habitualidade como marca principal.",
-      ""
+      "Correta: 'temos feito' (pretérito perfeito composto) mostra ação iniciada no passado e ainda em curso até o presente; 'trilhamos', no contexto das perguntas, remete ao percurso já percorrido."
     ],
     "ano": 2025,
     "orgao": "TJPE",
@@ -121,7 +121,7 @@
     "explanation": "A passiva analítica correta mantém o sentido: 'os mortos começaram a ser enterrados' e 'um ritual funeral foi construído'.",
     "optionExplanations": [
       "'Foram começados a ser enterrados' é construção inadequada.",
-      "",
+      "Correta: a passiva analítica preserva tempo e sentido — os mortos 'começaram a ser enterrados' e o ritual 'foi construído', sem forçar o verbo 'começar' para a passiva.",
       "'Começou-se a enterrar' não é passiva analítica.",
       "'Foram sendo' e 'tivesse sido' alteram aspecto/modo."
     ],
@@ -151,7 +151,7 @@
     "answer": 0,
     "explanation": "A repetição de 'foi' no início das orações destaca os sujeitos/causas (consciência, necessidade) dos processos descritos.",
     "optionExplanations": [
-      "",
+      "Correta: repetir 'foi' no início das orações funciona como um holofote sobre as causas (consciência da fragilidade, necessidade de expansão), enfatizando o que impulsionou cada processo.",
       "Não alterna presente, passado e futuro.",
       "Não oculta agentes nem marca impessoalidade.",
       "Não substitui passivas nem moderniza o discurso."
@@ -184,7 +184,7 @@
     "optionExplanations": [
       "Não são complementos nominais de 'deve ser'.",
       "Não são objeto direto.",
-      "",
+      "Correta: 'cuidada, cultivada, mantida' estão no mesmo nível, ligados por coordenação, e dizem como a vida deve ser — ou seja, são predicativos do sujeito 'vida'.",
       "Não são adjuntos adnominais subordinados entre si."
     ],
     "ano": 2025,
@@ -214,7 +214,7 @@
     "explanation": "'Autoavaliação', 'coexistência' e 'releitura' escrevem-se sem hífen pelas regras vigentes.",
     "optionExplanations": [
       "'Autoconhecimento' e 'correflexão' não levam hífen.",
-      "",
+      "Correta: 'autoavaliação', 'coexistência' e 'releitura' se escrevem juntas e sem hífen pelas regras atuais; macete: prefixo terminado em vogal diante de vogal diferente, e 'co-'/'re-', não pedem hífen aqui.",
       "'Infraestrutura', 'autoestima' e 'socio-história' estão grafadas incorretamente na alternativa.",
       "'Pré-requisitos' leva hífen, mas 'meio ambiente' não."
     ],
@@ -247,7 +247,7 @@
       "Não há receptor exclusivo definido como foco.",
       "Interrogações não testam o canal.",
       "Não é função metalinguística.",
-      ""
+      "Correta: predominam marcas de primeira pessoa e a expressão dos sentimentos de quem fala, traço típico da função emotiva (expressiva) da linguagem."
     ],
     "ano": 2025,
     "orgao": "TJPE",
@@ -275,7 +275,7 @@
     "answer": 0,
     "explanation": "O fragmento é literário pela linguagem figurada, ambiguidade, subjetividade e pluralidade de sentidos.",
     "optionExplanations": [
-      "",
+      "Correta: linguagem figurada, ambiguidade, subjetividade e multiplicidade de sentidos são marcas do texto literário, presentes no fragmento.",
       "A experiência não é objetiva e há linguagem figurada.",
       "Não predominam metalinguagem e função referencial.",
       "Não é crônica jornalística não literária."
@@ -306,7 +306,7 @@
     "answer": 0,
     "explanation": "'Avesso' é metáfora: a separação já nasceria implicitamente no primeiro encontro, no início da relação.",
     "optionExplanations": [
-      "",
+      "Correta: 'avesso' é usado metaforicamente — a separação já estaria germinando, de forma implícita, desde o primeiro encontro do casal.",
       "Não é oposição explícita após o término.",
       "Há especificação temporal: começa no encontro.",
       "Não atribui falha moral."
@@ -338,7 +338,7 @@
     "explanation": "4 proteínas × C(8,3)=56 acompanhamentos × 3 sobremesas × 3 bebidas = 4×56×9 = 2016 refeições.",
     "optionExplanations": [
       "360 não corresponde ao cálculo.",
-      "",
+      "Correta: multiplique as escolhas independentes — 4 proteínas × C(8,3)=56 trios de acompanhamentos × 3 sobremesas × 3 bebidas = 2.016 refeições.",
       "120 ignora combinações de acompanhamentos e demais escolhas.",
       "672 é apenas parte do produto."
     ],
@@ -370,7 +370,7 @@
     "optionExplanations": [
       "Quem compareceu não foi dispensado nessa conclusão.",
       "Se alguém não comparecesse, todos seriam dispensados.",
-      "",
+      "Correta: pela contrapositiva, se alguém faltasse todos seriam dispensados; como ao menos um não foi dispensado, ninguém faltou — todos compareceram.",
       "A reunião não foi remarcada."
     ],
     "ano": 2025,
@@ -399,7 +399,7 @@
     "answer": 0,
     "explanation": "P(vidro aberto e furto)=0,05×0,10=0,005; P(fechado e furto)=0,95×0,01=0,0095. Logo, 0,005/0,0145≈34,5%, entre 30% e 40%.",
     "optionExplanations": [
-      "",
+      "Correta: por Bayes, furto com vidro aberto pesa 0,05×0,10=0,005 e com vidro fechado 0,95×0,01=0,0095; a razão 0,005/0,0145 ≈ 34,5% cai na faixa de 30% a 40%.",
       "60-70% superestima a probabilidade.",
       "0,1-1% confunde com a taxa de furto dos fechados.",
       "9-10% confunde com a taxa dos abertos."
@@ -432,7 +432,7 @@
     "optionExplanations": [
       "Contradiz 'todos os diretores têm casa própria'.",
       "Não se conclui que diretores não são funcionários.",
-      "",
+      "Correta: se todo diretor tem casa própria, quem não tem casa própria não pode ser diretor — é a contrapositiva da afirmação dada.",
       "Não pode existir diretor sem casa própria."
     ],
     "ano": 2025,
@@ -462,7 +462,7 @@
     "explanation": "Se segunda e terça forem feriados, o enunciado prevê funcionamento todos os dias daquela semana; logo, isso pode acontecer.",
     "optionExplanations": [
       "Funciona às segundas se for feriado.",
-      "",
+      "Correta: se a segunda e a terça forem feriados, a regra do próprio enunciado faz o restaurante funcionar a semana inteira; logo, isso pode acontecer em alguma semana.",
       "Se terça for feriado junto com segunda, funciona todos os dias.",
       "Não funciona todos os dias em qualquer semana."
     ],
@@ -492,7 +492,7 @@
     "answer": 0,
     "explanation": "I e II estão conforme o art. 84 e o art. 82, §6º, da Lei 14.133/2021. O prazo mínimo da intenção de registro de preços é de 8 dias úteis (art. 86), não 60.",
     "optionExplanations": [
-      "",
+      "Correta: I e II reproduzem a Lei 14.133/2021; a III erra o prazo — a intenção de registro de preços é de no mínimo 8 dias úteis (art. 86), não 60.",
       "III está errada pelo prazo de 60 dias úteis.",
       "II também está correta.",
       "III está incorreta."
@@ -526,7 +526,7 @@
       "Reflete a exigência de comprovação de negligência (STF, ADC 16/RE 760.931).",
       "Inércia após notificação formal caracteriza negligência.",
       "É dever previsto no art. 121, §2º, da Lei 14.133/2021.",
-      ""
+      "Correta (é a incorreta pedida): a Lei 14.133/2021, art. 121, §3º, permite sim condicionar o pagamento à comprovação de quitação das obrigações trabalhistas do mês anterior."
     ],
     "ano": 2025,
     "orgao": "TJPE",
@@ -555,7 +555,7 @@
     "explanation": "O STF julgou improcedente a ADI 2135, reconhecendo a constitucionalidade formal da EC 19/1998, com eficácia ex nunc e vedação à transmudação de regime dos atuais servidores.",
     "optionExplanations": [
       "Não foi improcedência com efeitos ex tunc nesses termos.",
-      "",
+      "Correta: o STF julgou improcedente a ADI 2135, validando a EC 19/1998, mas modulou os efeitos para o futuro (ex nunc) e vedou trocar o regime dos servidores atuais.",
       "A ADI não foi julgada procedente.",
       "A ADI não foi julgada procedente."
     ],
@@ -587,7 +587,7 @@
     "optionExplanations": [
       "Reflete o art. 17, §4º, da Lei 8.429/1992.",
       "Reflete o art. 17, §10-A.",
-      "",
+      "Correta (é a que não reflete a lei): o juiz pode distribuir o ônus da prova (art. 17, §19, IV, da Lei 8.429/1992) e a recusa ao depoimento pessoal não gera confissão nesses termos.",
       "Reflete o art. 17, §16."
     ],
     "ano": 2025,
@@ -616,7 +616,7 @@
     "answer": 0,
     "explanation": "O art. 9º do Decreto-Lei 3.365/1941 veda ao Judiciário, na desapropriação, decidir se se verificam os casos de utilidade pública.",
     "optionExplanations": [
-      "",
+      "Correta: o art. 9º do Decreto-Lei 3.365/1941 proíbe o Judiciário, no processo de desapropriação, de discutir se estão presentes os casos de utilidade pública.",
       "O prazo decadencial não é esse nem contado da avaliação.",
       "O foro não é necessariamente DF/capital nesses termos.",
       "A imissão provisória exige depósito e registro, não é dispensada."
@@ -647,7 +647,7 @@
     "answer": 0,
     "explanation": "Em risco iminente, a Administração pode adotar providências acauteladoras motivadas sem prévia manifestação (Lei 9.784/1999, art. 45); o direito de anular atos favoráveis decai em 5 anos (art. 54), e só decorreram 4.",
     "optionExplanations": [
-      "",
+      "Correta: diante de risco iminente, cabem providências acauteladoras motivadas sem ouvir antes o interessado (Lei 9.784/1999, art. 45); e, passados só 4 anos, ainda não decaiu o prazo de 5 anos para anular (art. 54).",
       "A medida acauteladora dispensa contraditório prévio e não houve decadência.",
       "Sindicatos podem ser interessados em direitos coletivos (art. 9º, IV).",
       "A anulação não é a qualquer tempo; há decadência de 5 anos."
@@ -681,7 +681,7 @@
       "É elemento obrigatório do decreto.",
       "É elemento obrigatório do decreto.",
       "É elemento obrigatório do decreto.",
-      ""
+      "Correta: o decreto de intervenção deve trazer interventor, prazo, objetivos e limites (Lei 8.987/1995, art. 33); forma e valor da remuneração da concessionária não são itens obrigatórios."
     ],
     "ano": 2025,
     "orgao": "TJPE",
@@ -709,7 +709,7 @@
     "answer": 0,
     "explanation": "Calamidade de grandes proporções enseja estado de defesa (CF, art. 136), precedido de oitiva dos Conselhos, aprovado por maioria absoluta do Congresso, podendo restringir o sigilo das comunicações.",
     "optionExplanations": [
-      "",
+      "Correta: calamidade natural de grandes proporções é hipótese de estado de defesa (CF, art. 136), ouvido antes os Conselhos, com aprovação por maioria absoluta do Congresso e possibilidade de restringir o sigilo das comunicações.",
       "Estado de sítio tem outros pressupostos e aprovação por maioria absoluta.",
       "Não é estado de sítio.",
       "A oitiva é prévia e a maioria é absoluta."
@@ -740,7 +740,7 @@
     "answer": 0,
     "explanation": "A sequência é F-V-V-V-F: na sucessão do Governador, o Presidente da Assembleia vem antes do Presidente do TJ; e ADI perante o TJ tem como parâmetro a Constituição estadual, não alcança lei federal nesses termos.",
     "optionExplanations": [
-      "",
+      "Correta: a sequência é F-V-V-V-F — na sucessão do Governador o Presidente da Assembleia vem antes do Presidente do TJ, e a ADI no TJPE usa como parâmetro a Constituição estadual, não alcança lei federal nesses termos.",
       "A 2ª, 3ª e 4ª afirmativas são verdadeiras.",
       "A 1ª é falsa e a 5ª também.",
       "A 2ª e a 3ª são verdadeiras e a 5ª é falsa."
@@ -774,7 +774,7 @@
       "Reflete a CF, art. 5º, LXX, e a Lei 12.016/2009.",
       "Reflete a Lei 12.016/2009, art. 21, parágrafo único.",
       "Reflete a Lei 7.347/1985, art. 5º, §§1º e 3º.",
-      ""
+      "Correta (é a incorreta pedida): na ação civil pública, custas e honorários só são devidos em caso de má-fé (Lei 7.347/1985, art. 18), sem a majoração ao décuplo descrita."
     ],
     "ano": 2025,
     "orgao": "TJPE",
@@ -802,7 +802,7 @@
     "answer": 0,
     "explanation": "I (CF, art. 198, §2º, I: 15% da RCL) e II (art. 212: União, 18% da receita de impostos) estão corretas. Municípios aplicam 25% da receita de impostos, não da receita corrente líquida.",
     "optionExplanations": [
-      "",
+      "Correta: I traz os 15% da receita corrente líquida da União para a saúde e II os 18% da receita de impostos para o ensino; a III erra a base dos Municípios, que é a receita de impostos, não a corrente líquida.",
       "III está errada quanto à base de cálculo.",
       "I também está correta.",
       "III está incorreta."
@@ -834,7 +834,7 @@
     "explanation": "As terras tradicionalmente ocupadas são bens da União, inalienáveis e indisponíveis, nos termos do art. 231, §1º, da CF.",
     "optionExplanations": [
       "O aproveitamento de recursos hídricos/minerais depende de autorização do Congresso e oitiva das comunidades (art. 231, §3º).",
-      "",
+      "Correta: as terras tradicionalmente ocupadas são bens da União, inalienáveis e indisponíveis, com o conceito do art. 231, §1º, da Constituição.",
       "A remoção só é admitida, ad referendum do Congresso, em catástrofe/epidemia ou soberania (art. 231, §5º).",
       "As comunidades indígenas têm legitimidade para ingressar em juízo (art. 232)."
     ],
@@ -867,7 +867,7 @@
       "Habeas data protege informações pessoais, não certidão nesses termos.",
       "Habeas data não é o remédio para certidão negada.",
       "O fundamento é obtenção de certidões, não acesso a informações pessoais.",
-      ""
+      "Correta: certidão negada se busca por mandado de segurança, com base no direito de obtenção de certidões (CF, art. 5º, XXXIV, b); contra ato de conselheiro do TCE-PE, a competência originária é do TJPE."
     ],
     "ano": 2025,
     "orgao": "TJPE",
@@ -897,7 +897,7 @@
     "optionExplanations": [
       "Bens particulares também podem pertencer a pessoas naturais.",
       "A citação válida interrompe, não suspende, a prescrição.",
-      "",
+      "Correta: a lista do art. 76 do Código Civil é exatamente esta — incapaz, servidor público, militar, marítimo e preso têm domicílio necessário.",
       "Decadência legal deve ser reconhecida de ofício pelo juiz (art. 210)."
     ],
     "ano": 2025,
@@ -927,7 +927,7 @@
     "explanation": "Sequência V-V-F: paridade/simetria presumidas (art. 421-A) e mandato/procuração (art. 653) estão corretos; compra e venda pode ter por objeto coisa futura (art. 483), logo a 3ª é falsa.",
     "optionExplanations": [
       "A 2ª é verdadeira e a 3ª, falsa.",
-      "",
+      "Correta: sequência V-V-F — paridade presumida e mandato/procuração estão certos; a compra e venda pode sim ter por objeto coisa futura (CC, art. 483), o que torna a terceira afirmação falsa.",
       "A 3ª é falsa.",
       "A 1ª e a 2ª são verdadeiras."
     ],
@@ -957,7 +957,7 @@
     "answer": 0,
     "explanation": "A inscrição do empresário no Registro Público de Empresas Mercantis da sede é obrigatória antes do início da atividade (CC, art. 967).",
     "optionExplanations": [
-      "",
+      "Correta: o empresário deve se inscrever no Registro Público de Empresas Mercantis da sede antes de começar a atividade (CC, art. 967).",
       "Profissionais liberais podem ser empresários se o exercício constituir elemento de empresa.",
       "Empresário é quem exerce atividade econômica organizada para produção/circulação, com fim lucrativo; pode ser pessoa natural.",
       "Sucursal/filial/agência exige registro e prova da inscrição originária."
@@ -990,7 +990,7 @@
     "optionExplanations": [
       "Não é tutela cautelar antecedente.",
       "Tutela de evidência do art. 311, II, dispensa abuso de defesa.",
-      "",
+      "Correta: prova só documental somada a tese firmada em recurso repetitivo é a hipótese clássica da tutela de evidência (CPC, art. 311, II), que dispensa demonstrar urgência ou abuso de defesa.",
       "Não se exige dano irreparável para a tutela de evidência."
     ],
     "ano": 2025,
@@ -1022,7 +1022,7 @@
       "Reflete o art. 942, caput.",
       "Reflete o art. 942, §1º.",
       "Reflete o art. 942, §2º.",
-      ""
+      "Correta (é a incorreta pedida): no prosseguimento do julgamento do art. 942 do CPC, a sustentação oral perante os novos julgadores é assegurada, não vedada."
     ],
     "ano": 2025,
     "orgao": "TJPE",
@@ -1050,7 +1050,7 @@
     "answer": 0,
     "explanation": "A incorreta é a A: na ação popular, o autor é isento de custas e ônus da sucumbência salvo má-fé (CF, art. 5º, LXXIII; Lei 4.717/1965, art. 10).",
     "optionExplanations": [
-      "",
+      "Correta (é a incorreta pedida): na ação popular o autor é isento de custas e do ônus da sucumbência, salvo má-fé (CF, art. 5º, LXXIII) — nada de pagar custas antecipadamente.",
       "Reflete a Lei 4.717/1965, art. 13.",
       "Reflete o art. 1º, §4º.",
       "Reflete o art. 1º, §7º."
@@ -1081,7 +1081,7 @@
     "answer": 0,
     "explanation": "Se o documento necessário está em repartição pública e a autoridade se recusa a fornecê-lo, o juiz ordena sua exibição (Lei 12.016/2009, art. 6º, §1º); as razões da impetrante devem ser acolhidas.",
     "optionExplanations": [
-      "",
+      "Correta: se o documento comprobatório está em repartição pública e a autoridade se recusa a entregá-lo, o juiz ordena a exibição (Lei 12.016/2009, art. 6º, §1º); por isso as razões da impetrante merecem acolhimento.",
       "A lei prevê exibição judicial do documento.",
       "Não cabe recurso administrativo com efeito suspensivo contra esse ato nesses termos.",
       "Cabe apelação da sentença que denega/extingue o mandado de segurança."
@@ -1114,7 +1114,7 @@
     "optionExplanations": [
       "Multa por protelação não é automática nesses termos.",
       "Embargos interrompem o prazo recursal (art. 1.026).",
-      "",
+      "Correta: é o prequestionamento ficto do art. 1.025 do CPC — se o tribunal superior reconhecer o vício apontado nos embargos, a matéria se considera prequestionada.",
       "Se houver efeito modificativo, a parte embargada deve ser intimada (art. 1.023, §2º)."
     ],
     "ano": 2025,
@@ -1146,7 +1146,7 @@
       "A apelação, em regra, tem efeito suspensivo (art. 1.012).",
       "Indeferimento de prova não consta do rol do art. 1.015.",
       "Não houve preclusão: a matéria é impugnável em preliminar de apelação.",
-      ""
+      "Correta: acolhida a preliminar de cerceamento de defesa, ainda falta produzir a perícia indeferida, logo a causa não está madura para julgamento imediato do mérito pelo tribunal."
     ],
     "ano": 2025,
     "orgao": "TJPE",
@@ -1175,7 +1175,7 @@
     "explanation": "Antes de indeferir por inépcia, o juiz deve intimar o autor para emendar/completar a inicial em 15 dias (CPC, arts. 321 e 330).",
     "optionExplanations": [
       "Primazia do mérito não determina suspensão nesses termos.",
-      "",
+      "Correta: antes de indeferir a inicial por inépcia, o juiz deve dar ao autor a chance de emendá-la em 15 dias (CPC, arts. 321 e 330).",
       "Não há exame obrigatório de mérito com inicial inepta sem emenda.",
       "A decisão não forma coisa julgada material nesses termos."
     ],
@@ -1205,7 +1205,7 @@
     "answer": 0,
     "explanation": "Ocultar arma usada por terceiro em roubo anterior, sem vínculo de parentesco, é favorecimento pessoal (CP, art. 348): auxiliar subtração à ação da autoridade.",
     "optionExplanations": [
-      "",
+      "Correta: esconder a arma para ajudar o autor do roubo a escapar da autoridade é favorecimento pessoal (CP, art. 348); favorecimento real seria tornar seguro o proveito do crime.",
       "Favorecimento real é tornar seguro o proveito do crime (art. 349).",
       "Não há coautoria posterior ao roubo.",
       "Não há participação posterior ao roubo."
@@ -1238,7 +1238,7 @@
     "optionExplanations": [
       "Cabe ação penal privada subsidiária (art. 3º).",
       "Sujeito ativo é agente público nos termos do art. 2º; a alternativa omite hipóteses e não é a correta do gabarito.",
-      "",
+      "Correta: a Lei 13.869/2019 admite trocar a pena privativa de liberdade por restritivas de direitos (art. 4º, parágrafo único).",
       "Decididas existência/autoria no juízo criminal, não se pode questioná-las nas esferas civil/administrativa (art. 8º)."
     ],
     "ano": 2025,
@@ -1268,7 +1268,7 @@
     "explanation": "Após o disparo que apenas raspou o braço, Felício desistiu voluntariamente de prosseguir na execução, embora pudesse continuar; responde só pelos atos praticados (CP, art. 15).",
     "optionExplanations": [
       "Não se pune tentativa quando há desistência voluntária.",
-      "",
+      "Correta: ele podia continuar atirando e parou por vontade própria, levando a vítima ao hospital — desistência voluntária (CP, art. 15), respondendo só pelos atos já praticados.",
       "Arrependimento eficaz exige impedir que o resultado se produza.",
       "Arrependimento posterior exige reparação até o recebimento da denúncia/queixa em crime sem violência/grave ameaça."
     ],
@@ -1298,7 +1298,7 @@
     "answer": 0,
     "explanation": "Pena de 8 anos: prescrição em 12 anos (CP, art. 109, III); sendo reincidente, aumenta-se de um terço (art. 110, caput): 16 anos.",
     "optionExplanations": [
-      "",
+      "Correta: pena de 8 anos prescreve em 12 (CP, art. 109, III); a reincidência acrescenta um terço (art. 110), chegando a 16 anos.",
       "12 anos é o prazo sem o aumento pela reincidência.",
       "8 anos é a pena, não o prazo prescricional.",
       "4 anos não corresponde à tabela do art. 109."
@@ -1330,7 +1330,7 @@
     "explanation": "Verifica-se a reincidência quando o agente comete novo crime depois de transitar em julgado sentença condenatória por crime anterior, no País ou no estrangeiro (CP, art. 63).",
     "optionExplanations": [
       "Omite condenação no estrangeiro.",
-      "",
+      "Correta: reincidência é cometer novo crime depois do trânsito em julgado de condenação por crime anterior, seja no Brasil ou no estrangeiro (CP, art. 63) — contravenção anterior não conta.",
       "Contravenção anterior não gera reincidência para crime.",
       "Omite estrangeiro e inclui contravenção indevidamente."
     ],
@@ -1362,7 +1362,7 @@
     "optionExplanations": [
       "Não se exige estabilidade nem remuneração.",
       "Particulares podem responder como coautores/partícipes.",
-      "",
+      "Correta: 'funcionário público' no Código Penal é conceito amplo (art. 327), sem exigir estabilidade ou remuneração, e o particular que participa conhecendo essa condição também responde (art. 30).",
       "Particular só responde se conhecer a condição de funcionário público."
     ],
     "ano": 2025,
@@ -1394,7 +1394,7 @@
       "Corrupção ativa exige oferecer ou prometer vantagem indevida; pagar após solicitação do funcionário não a configura.",
       "Corrupção passiva é crime do funcionário público, não do particular nesses termos.",
       "Não existe corrupção ativa privilegiada nesses termos.",
-      ""
+      "Correta: quem apenas paga depois de ser solicitado pelo funcionário não ofereceu nem prometeu vantagem, logo não pratica corrupção ativa — a conduta do particular é atípica; quem responde é o funcionário, por corrupção passiva."
     ],
     "ano": 2025,
     "orgao": "TJPE",
@@ -1425,7 +1425,7 @@
       "Não cabe retratação em qualquer modalidade recursal.",
       "Apelação, em regra, não admite retratação.",
       "Retratação é prevista no recurso em sentido estrito, não nos embargos infringentes nesses termos.",
-      ""
+      "Correta: no recurso em sentido estrito o juiz tem dois dias para reformar ou sustentar a própria decisão (CPP, art. 589) — é o juízo de retratação."
     ],
     "ano": 2025,
     "orgao": "TJPE",
@@ -1455,7 +1455,7 @@
     "optionExplanations": [
       "Não são condicionados à representação.",
       "Representação não é condição de procedibilidade aqui.",
-      "",
+      "Correta: crimes contra a dignidade sexual são de ação penal pública incondicionada (CP, art. 225), então o Ministério Público denuncia mesmo sem representação da vítima maior de idade.",
       "Não persiste exigência de consentimento da vítima maior e capaz."
     ],
     "ano": 2025,
@@ -1484,7 +1484,7 @@
     "answer": 0,
     "explanation": "Crimes continuados em comarcas diferentes, com igual gravidade e mesma categoria, firmam a competência pela prevenção (CPP, arts. 76, III, e 83).",
     "optionExplanations": [
-      "",
+      "Correta: delitos continuados em comarcas diferentes, de igual gravidade e mesma categoria, atraem a competência pela prevenção (CPP, arts. 76, III, e 83).",
       "Não há regra do último delito nesses termos.",
       "Local da prisão não define a competência aqui.",
       "A reunião é admitida para reconhecer a continuidade."
@@ -1515,7 +1515,7 @@
     "answer": 0,
     "explanation": "Mulher gestante, primária, sem violência/grave ameaça, bom comportamento e sem integrar organização criminosa progride após 1/8 da pena (LEP, art. 112, §3º).",
     "optionExplanations": [
-      "",
+      "Correta: gestante primária, sem violência ou grave ameaça, com bom comportamento e fora de organização criminosa progride após 1/8 da pena (LEP, art. 112, §3º).",
       "A gravidez altera a fração para 1/8 nas condições legais.",
       "A fração é 1/8 (12,5%) e exige os demais requisitos, não só laudo.",
       "Há fração mínima exigida."
@@ -1549,7 +1549,7 @@
       "A vedação vale também antes da denúncia.",
       "Audiência de custódia não autoriza conversão de ofício.",
       "Materialidade/autoria não suprem a ausência de requerimento.",
-      ""
+      "Correta: converter flagrante em preventiva de ofício é ilegal, inclusive na audiência de custódia — é preciso requerimento do Ministério Público ou representação da autoridade policial."
     ],
     "ano": 2025,
     "orgao": "TJPE",
@@ -1579,7 +1579,7 @@
     "optionExplanations": [
       "Prisão impede citação por edital.",
       "A nulidade independe de prova de desconhecimento nesses termos.",
-      "",
+      "Correta: réu preso tem de ser citado pessoalmente (CPP, art. 360); citação por edital nesse caso é nula e contamina o processo.",
       "Intimação posterior não sana a citação editalícia nula."
     ],
     "ano": 2025,
@@ -1609,7 +1609,7 @@
     "explanation": "Sequência V-F-V-F: ITCMD progressivo com alíquota máxima do Senado (CF, art. 155, §1º, IV e VI); II é exceção à anterioridade (art. 150, §1º); ICMS: lei complementar regula benefícios por deliberação dos Estados/DF (art. 155, §2º, XII, g); IPVA não tem alíquota máxima fixada pelo Senado.",
     "optionExplanations": [
       "A 3ª é verdadeira.",
-      "",
+      "Correta: sequência V-F-V-F — ITCMD progressivo com teto do Senado e ICMS com benefícios regulados por lei complementar estão certos; II é exceção à anterioridade e o IPVA não tem alíquota máxima do Senado.",
       "A 1ª e a 3ª são verdadeiras.",
       "A 2ª e a 4ª são falsas."
     ],
@@ -1641,7 +1641,7 @@
     "optionExplanations": [
       "Rendimentos de atividade criminosa podem ser tributados (pecunia non olet).",
       "Tributo não é reparação indenizatória.",
-      "",
+      "Correta: quem define a natureza do tributo é o fato gerador (CTN, art. 4º), não o nome dado pela lei; a destinação da arrecadação só ganha peso nos empréstimos compulsórios e nas contribuições especiais.",
       "FGTS não tem natureza tributária segundo o STF."
     ],
     "ano": 2025,
@@ -1673,7 +1673,7 @@
       "Não se aplica só a LINDB nesses termos.",
       "Omite princípios gerais de direito público.",
       "Omite princípios gerais de direito tributário.",
-      ""
+      "Correta: o art. 108 do CTN lista quatro técnicas, nesta ordem: analogia, princípios gerais de direito tributário, princípios gerais de direito público e equidade."
     ],
     "ano": 2025,
     "orgao": "TJPE",
@@ -1701,7 +1701,7 @@
     "answer": 0,
     "explanation": "Estão corretas I e IV (CTN, arts. 113, §1º, e 121). II erra ao generalizar o acessório segue o principal; III erra porque a autoridade pode desconsiderar atos/negócios para dissimular o fato gerador (art. 116, parágrafo único).",
     "optionExplanations": [
-      "",
+      "Correta: valem I e IV; a II generaliza indevidamente o 'acessório segue o principal' e a III nega o que o art. 116, parágrafo único, do CTN permite — desconsiderar atos para dissimular o fato gerador.",
       "II e III estão incorretas.",
       "II está incorreta.",
       "III está incorreta."
@@ -1734,7 +1734,7 @@
     "optionExplanations": [
       "Remissão/transação extinguem, não suspendem.",
       "Anistia/isenção excluem o crédito, não o extinguem nesses termos.",
-      "",
+      "Correta: suspendem a exigibilidade o depósito do montante integral e o parcelamento (CTN, art. 151); extinguem o crédito a transação e a remissão (art. 156).",
       "Anistia/isenção são causas de exclusão (art. 175)."
     ],
     "ano": 2025,
@@ -1764,7 +1764,7 @@
     "explanation": "Sequência V-V-F: pais respondem solidariamente e pessoalmente se excederem poderes (CTN, arts. 134, I, e 135); créditos de impostos/taxas sobre imóvel sub-rogam-se no adquirente sem prova de quitação (art. 130); denúncia espontânea não se configura após início de procedimento administrativo (art. 138, parágrafo único).",
     "optionExplanations": [
       "A 2ª é verdadeira.",
-      "",
+      "Correta: sequência V-V-F — a denúncia espontânea não se configura quando o pagamento vem depois de iniciado o procedimento administrativo (CTN, art. 138, parágrafo único).",
       "A 1ª e a 2ª são verdadeiras.",
       "A 3ª é falsa."
     ],
@@ -1797,7 +1797,7 @@
       "Reflete o art. 199 do CTN.",
       "Reflete o art. 198, §2º.",
       "Reflete o art. 197 do CTN.",
-      ""
+      "Correta (é a incorreta pedida): ao dizer 'exclusivamente' e omitir parcelamento ou moratória, a alternativa corta uma hipótese que o art. 198, §3º, do CTN também libera da vedação de divulgação."
     ],
     "ano": 2025,
     "orgao": "TJPE",
@@ -1827,7 +1827,7 @@
     "optionExplanations": [
       "Não é atribuição do Corregedor nesses termos.",
       "Coordenação administrativa das Secretarias não é a atribuição indicada.",
-      "",
+      "Correta: realizar correições ordinárias nos juízos de primeiro grau é atribuição típica do Corregedor Geral da Justiça no Código de Organização Judiciária de Pernambuco.",
       "Homologar sentenças de jurisdição voluntária não é atribuição do Corregedor."
     ],
     "ano": 2025,
@@ -1857,7 +1857,7 @@
     "explanation": "Citações, intimações e notificações serão feitas por meio eletrônico, conforme regulamento próprio (Lei 11.419/2006, art. 9º; CPC, art. 246).",
     "optionExplanations": [
       "Assinatura é eletrônica, não manuscrita digitalizada exclusiva.",
-      "",
+      "Correta: citações, intimações e notificações no processo eletrônico são feitas por meio eletrônico, conforme regulamento próprio (Lei 11.419/2006, art. 9º; CPC, art. 246).",
       "Não se exige confirmação presencial em cartório.",
       "Não dependem de impressão/arquivamento em papel."
     ],
