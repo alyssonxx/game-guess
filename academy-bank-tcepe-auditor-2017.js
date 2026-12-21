@@ -42,7 +42,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. “Não havia mecanismos de proteção contra as decisões...” mantém a correção (o verbo “haver” existencial permanece impessoal, no singular) e o sentido de ausência de proteção contra a assembleia soberana.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: trocar “proteção” por “mecanismos de proteção” não quebra a frase; o “haver” existencial continua impessoal e a ideia de falta de amparo contra a assembleia permanece.",
+        "Incorreta: marcar Errado suporia prejuízo gramatical ou de sentido, mas nenhum dos dois ocorre com essa substituição."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -66,7 +69,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. As aspas em “falha” sinalizam distanciamento/opinião do autor: não se trata de uma falha comum, mas da ausência de direitos humanos, juízo valorativo que modula o sentido da palavra.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: as aspas em “falha” marcam juízo do autor e afastam o sentido comum da palavra, apontando para a ausência de direitos humanos em Atenas.",
+        "Incorreta: não são aspas meramente citacionais; elas carregam avaliação e mudam como “falha” deve ser lida."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -90,7 +96,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O autor contrapõe o empenho ateniense (assembleia cerca de quarenta vezes ao ano) ao moderno, em que muitos resmungam para votar uma vez a cada dois anos; a participação proporcional era maior em Atenas.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: o texto elogia o empenho ateniense — assembleias frequentes — e critica a relutância moderna até para votar bienalmente.",
+        "Correta: a comparação é inversa à do item; proporcionalmente, a participação descrita como maior é a ateniense."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -114,7 +123,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Os direitos do homem, legado das revoluções inglesa, americana e francesa, protegem o indivíduo dos desmandos do monarca e da tirania do próprio povo e de seus eleitos.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: as revoluções modernas legaram direitos que protegem a pessoa tanto do governante absoluto quanto de maiorias e eleitos tirânicos.",
+        "Incorreta: negar isso contraria a tese final do texto, centrada justamente nessa proteção ampliada do indivíduo."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -138,7 +150,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Ao relatar fatos e cenas do passado (reuniões da assembleia, ostracismo de Temístocles), o autor mobiliza recursos narrativos a serviço da explicação, ainda que o texto seja predominantemente dissertativo.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: cenas como as reuniões na praça e o banimento de Temístocles são relatos de fatos passados usados para explicar a democracia direta.",
+        "Incorreta: embora predomine a dissertação, isso não apaga os recursos narrativos empregados na explicação."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -162,7 +177,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. “Ele” retoma Temístocles, mas o “o” de “protegendo-o” refere-se ao homem/indivíduo protegido dos desmandos do Estado, e não a Temístocles.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: só o primeiro pronome retoma Temístocles; o objeto de “protegendo-o” é o homem em geral, protegido diante do Estado.",
+        "Correta: os referentes são diferentes, por isso a igualdade afirmada no item não se sustenta."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -186,7 +204,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. O texto opõe a igualdade formal conferida pelo status de cidadão à desigualdade real gerada pelo sistema de classes e pela inefetividade dos direitos civis.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: o texto contrapõe a igualdade prevista no status de cidadão à desigualdade vivida na prática, dois planos distintos.",
+        "Incorreta: marcar Errado ignoraria a oposição recorrente entre direitos formais e sua efetividade real."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -210,7 +231,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O texto pressupõe o Estado de direito como condição para proteger as liberdades civis e políticas e cita recomendação do PNUD de patamar mínimo de igualdade, sem negar o papel indutor do Estado.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: o texto valoriza o Estado de direito e um patamar mínimo de igualdade; não dispensa o Estado como promotor de cidadania.",
+        "Correta: a inferência inverte o papel estatal pressuposto na argumentação sobre liberdades civis e políticas."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -234,7 +258,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. O eixo do texto é que a cidadania integral exige direitos civis, políticos e sociais efetivos; sem a efetividade dos direitos civis, a democracia eleitoral é restrita e a cidadania fica “truncada”.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: sem direitos civis efetivos, a democracia fica restrita ao voto e a cidadania, truncada; esse é o eixo da tese.",
+        "Incorreta: negar a síntese enfraqueceria o ponto central: eleição sozinha não basta para democracia plena."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -258,7 +285,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O texto distingue as funções: direitos civis igualam pelas liberdades comuns, políticos pela participação na escolha do governo e sociais por um mínimo de igualdade diante das desigualdades econômicas.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: cada grupo de direitos iguala de um modo — liberdades, participação política ou mínimo social —, logo não são indistintos.",
+        "Correta: o item apaga diferenças expressas no texto entre direitos civis, políticos e sociais."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -282,7 +312,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. “Terem liberdades comuns” (possuírem) não equivale a “existirem liberdades comuns”: a troca altera o sentido e a construção, pois “existir” não rege o mesmo complemento.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: “terem liberdades” fala de titulares que as possuem; “existirem” muda a construção e o sentido da possibilidade legal.",
+        "Correta: a troca não é neutra, pois altera regência e significado da frase original."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -306,7 +339,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. “Existir” é verbo intransitivo; “um patamar mínimo de igualdade...” é o sujeito da oração, não complemento verbal.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: “um patamar mínimo...” é quem existe, ou seja, sujeito; “existir” não pede complemento verbal.",
+        "Correta: classificar o trecho como complemento confunde sujeito de verbo intransitivo com objeto."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -330,7 +366,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A cidadania integral (civil, política e social) é o horizonte defendido; a democracia eleitoral é considerada condição fundamental, mas insuficiente e restrita.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: cidadania integral reúne dimensões civil, política e social; democracia eleitoral é só uma parte, necessária mas insuficiente.",
+        "Correta: tratá-las como sinônimos contradiz a crítica do texto ao alcance limitado do regime eleitoral."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -354,7 +393,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O sujeito de “parece” é o conjunto “Responder a esse modelo... e aproximar as expectativas...”; “ser o desafio...” é predicativo ligado a “parece”, e não sujeito nem par de orações coordenadas.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: o sujeito de “parece” é responder e aproximar; “ser o desafio...” funciona como predicativo, não como sujeito coordenado.",
+        "Correta: a análise sintática do item troca sujeito e predicativo e inventa coordenação onde não há."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -378,7 +420,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Há relação de explicação/causa entre os períodos: a cidadania integral é o desafio porque o regime eleitoral, sozinho, é insuficiente; “uma vez que” explicita essa relação sem alterar o sentido.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: “uma vez que” explicita a relação de causa/explicação entre buscar cidadania integral e a insuficiência do voto isolado.",
+        "Incorreta: há vínculo lógico entre os períodos, portanto a ligação proposta preserva os sentidos."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -402,7 +447,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. As CPIs são instrumento de fiscalização do Legislativo sobre a administração (CF, art. 58, § 3º), exercendo controle externo de natureza político-administrativa.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: CPI é instrumento parlamentar de fiscalização da administração, controle externo de feição político-administrativa (CF, art. 58, § 3º).",
+        "Incorreta: por ser do Legislativo e mirar a administração, não se trata de controle interno do órgão fiscalizado."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -426,7 +474,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O TCE/PE exerce controle externo sobre a administração estadual, não controle interno; e o TCU só fiscaliza recursos federais, não qualquer empréstimo estadual junto a banco federal.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: o TCE/PE faz controle externo estadual, não interno; e o TCU não fiscaliza qualquer empréstimo estadual só por envolver banco federal.",
+        "Correta: o item troca os papéis dos tribunais e amplia indevidamente a atuação do TCU."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -450,7 +501,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O controle interno deve avaliar o cumprimento das metas e a eficiência/eficácia da gestão (CF, art. 74); não pode se omitir por orientação do órgão controlado, sob pena de responsabilidade solidária ao não dar ciência de irregularidades ao tribunal de contas.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: avaliar eficiência integra a missão constitucional do controle interno (CF, art. 74); orientação do controlado não autoriza omissão.",
+        "Correta: permitir deixar de avaliar por pedido do órgão controlado esvaziaria o controle e geraria responsabilidade."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -474,7 +528,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Na redação então vigente do art. 12, I, da Lei nº 8.429/1992, a multa civil no enriquecimento ilícito era de até três vezes o valor do acréscimo patrimonial, sem mínimo de quatro vezes.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: na lei então vigente, a multa do enriquecimento ilícito ia até três vezes o acréscimo, sem piso de quatro vezes.",
+        "Correta: o item inventa mínimo superior ao teto previsto à época no art. 12, I, da Lei de Improbidade."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -498,7 +555,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Receber vantagem econômica indevida em razão do cargo configura enriquecimento ilícito (art. 9º da Lei nº 8.429/1992, redação então vigente), ainda que o presente venha de amigo da família, pois vinculado à função pública exercida.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: receber veículo em razão da função de auditor é vantagem indevida que configura enriquecimento ilícito, mesmo vindo de conhecido da família.",
+        "Incorreta: a amizade familiar não desfaz o vínculo entre presente, cargo público e prefeito interessado."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -522,7 +582,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. As decisões dos tribunais de contas são administrativas e não fazem coisa julgada material; podem ser revistas pelo Judiciário quanto à legalidade (CF, art. 5º, XXXV).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: decisões de cortes de contas são administrativas, sem coisa julgada material, e podem ser revistas judicialmente quanto à legalidade.",
+        "Incorreta: o nome “tribunal” não lhes confere jurisdição; a inafastabilidade judicial permanece (CF, art. 5º, XXXV)."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -546,7 +609,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O habeas data assegura conhecimento de informações relativas à pessoa do impetrante constantes de registros ou bancos de dados governamentais ou de caráter público (CF, art. 5º, LXXII), não dados de todas as partes do processo.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: habeas data protege informações do próprio impetrante em registros públicos/governamentais, não dados cadastrais de todas as partes.",
+        "Correta: o item amplia o remédio além do art. 5º, LXXII, da CF e da sua finalidade personalíssima."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -570,7 +636,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A fiscalização por inspeções e auditorias é competência própria do controle externo estadual (Constituição de Pernambuco, art. 30, em simetria com o art. 71, IV, da CF), exercida por iniciativa do tribunal de contas ou solicitação da Assembleia Legislativa, sem depender de denúncia do controle interno.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: inspeções e auditorias são competência própria do controle externo, por iniciativa do tribunal ou pedido da Assembleia, sem denúncia prévia do controle interno.",
+        "Correta: exigir essa denúncia cria condição que a Constituição estadual, em simetria com a CF, não impõe."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -594,7 +663,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Embora o prazo de defesa seja de trinta dias da notificação, a vedação absoluta à inclusão posterior de fatos novos não corresponde ao regime processual do TCE/PE, que admite juntada de documentos e alegações nas fases recursais e de revisão previstas em sua Lei Orgânica e no Regimento Interno.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: o prazo de trinta dias não vem acompanhado de proibição absoluta de fatos novos; o processo do TCE/PE admite juntadas em fases posteriores previstas.",
+        "Correta: a parte falsa é o fechamento total à inclusão posterior, incompatível com defesa e recursos."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -618,7 +690,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. A Lei Orgânica do TCE/PE (Lei estadual nº 12.600/2004) fixa prazo máximo de quinze dias após o trânsito em julgado para recolhimento da multa aplicada pelo tribunal.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: a Lei Orgânica do TCE/PE fixa recolhimento da multa em até quinze dias após o trânsito em julgado, com valor e prazo determinados.",
+        "Incorreta: o limite temporal afirmado corresponde ao regime legal estadual então aplicável."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -642,7 +717,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. O Regimento Interno do TCE/PE admite que autoridades convidadas pelo presidente, a pedido do empossando, assinem o termo de posse e compromisso do conselheiro.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: pelo Regimento Interno, autoridade convidada pelo presidente pode assinar o termo de posse a pedido do conselheiro empossando.",
+        "Incorreta: trata-se de prerrogativa regimental de assinatura solene, não de usurpação da posse."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -666,7 +744,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. O regimento interno é ato normativo próprio do tribunal; já a Lei Orgânica (Lei estadual nº 12.600/2004) só pode ser alterada por lei aprovada pela Assembleia Legislativa, cabendo ao TCE/PE propor a alteração.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: regimento interno o próprio tribunal altera; Lei Orgânica é lei estadual e só a Assembleia a muda, cabendo proposta ao TCE/PE.",
+        "Incorreta: confundir os dois atos apagaria a diferença entre norma interna e lei formal."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -690,7 +771,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Além de apresentada na Comissão Mista e de não anular as despesas protegidas, a emenda deve ser compatível com o PPA e a LDO e indicar os recursos necessários, admitidos apenas os provenientes de anulação de despesa, ressalvadas as exceções constitucionais (CF, art. 166, § 3º).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: além de não anular despesas protegidas, emenda à LOA exige compatibilidade com PPA/LDO e indicação de recursos por anulação, nos termos do art. 166, § 3º.",
+        "Correta: os dois requisitos citados não bastam; o item omite condições constitucionais cumulativas."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -714,7 +798,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A CF determina que o PPA estabeleça diretrizes, objetivos e metas de forma regionalizada (art. 165, § 1º), sem vedar critérios territoriais mais amplos que as macrorregiões.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: a CF manda regionalizar diretrizes, objetivos e metas do PPA, sem proibir recortes territoriais maiores que macrorregiões.",
+        "Correta: a vedação afirmada não existe no art. 165, § 1º, da Constituição."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -738,7 +825,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A LDO orienta a elaboração da LOA e estabelece prioridades e metas, mas a ausência de um projeto nesse rol não veda sua inclusão na LOA, desde que compatível com PPA e LDO.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: prioridades da LDO orientam a LOA, mas projeto fora desse rol pode entrar na lei anual se compatível com PPA e LDO.",
+        "Correta: transformar orientação em proibição absoluta extrapola a função da LDO."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -762,7 +852,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Os atributos do subtítulo (localizador) identificam a parcela da ação orçamentária; o incremento de custo decorrente do projeto é registrado nos atributos do subtítulo correspondente, permitindo rastrear o impacto da obra sobre as atividades do órgão.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: o subtítulo/localizador rastreia a parcela da ação; o custo extra gerado pela obra deve ficar registrado nos atributos desse subtítulo.",
+        "Incorreta: sem esse registro, perder-se-ia o vínculo entre projeto, obra e aumento das atividades regulares."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -786,7 +879,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Restos a pagar são despesas empenhadas e não pagas até 31 de dezembro (Lei nº 4.320/1964, art. 36); a dívida flutuante compreende também outros itens (depósitos, débitos de tesouraria) que não se convertem obrigatoriamente em restos a pagar.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: restos a pagar nascem de despesa empenhada não paga até 31/12; nem todo item da dívida flutuante vira restos a pagar.",
+        "Correta: depósitos e débitos de tesouraria mostram que a conversão obrigatória afirmada é falsa."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -810,7 +906,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. A classificação por natureza identifica a origem da receita segundo o fato gerador do ingresso (categoria econômica, origem, espécie etc.), conforme o MCASP e a Lei nº 4.320/1964.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: classificar por natureza identifica a origem do ingresso pelo fato que o gerou, em categoria, origem e espécie da receita.",
+        "Incorreta: é justamente essa a função da classificação por natureza, conforme Lei nº 4.320/1964 e MCASP."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -834,7 +933,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. O plano orçamentário (PO) é atributo gerencial cadastrado e mantido no SIOP, que permite criar e modificar seus códigos de identificação no âmbito federal.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: plano orçamentário é atributo gerencial mantido no SIOP, onde seus códigos podem ser criados e modificados.",
+        "Incorreta: negar a alteração no SIOP contraria a natureza cadastral e gerencial do PO federal."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -858,7 +960,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. A inscrição em dívida ativa apenas reclassifica o crédito dentro do ativo (de créditos a receber para dívida ativa), sem alterar o patrimônio líquido: fato permutativo.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: inscrever em dívida ativa só reclassifica crédito dentro do ativo, sem mudar patrimônio líquido: fato permutativo.",
+        "Incorreta: não há receita nova nem perda imediata; há troca de conta do ativo pelo não recebimento no prazo."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -882,7 +987,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A LRF obriga os entes a encaminhar ao Ministério da Fazenda as informações sobre suas dívidas interna e externa para consolidação nacional (art. 32, § 4º, e art. 51), não sendo faculdade fundada na autonomia federativa.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: a LRF impõe envio de dados das dívidas interna e externa para consolidação nacional; autonomia federativa não torna isso facultativo.",
+        "Correta: os arts. 32, § 4º, e 51 da LRF tratam de dever de informação, não de opção do ente."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -906,7 +1014,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. O demonstrativo da estimativa de renúncia de receita do anexo de metas fiscais tem natureza estimativa; a aprovação e a execução do benefício dependem do atendimento às condições do art. 14 da LRF (estimativa de impacto orçamentário-financeiro e compensação ou demonstração de não afetação das metas), e não da inclusão prévia e individualizada no demonstrativo da LDO.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: o demonstrativo da LDO é estimativo; o benefício pode avançar se cumprir o art. 14 da LRF, com impacto estimado e compensação ou metas preservadas.",
+        "Incorreta: exigir inclusão prévia individualizada no demonstrativo criaria condição que a LRF não impõe dessa forma."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -930,7 +1041,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. No patrimonialismo, o governante trata o patrimônio público como extensão do privado, o que favorece nepotismo, clientelismo e corrupção.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: no patrimonialismo, público e privado se confundem e o cargo vira extensão do patrimônio pessoal, terreno fértil para nepotismo e corrupção.",
+        "Incorreta: essa confusão é a marca do modelo, não um traço neutro sem efeitos sobre práticas ilícitas."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -954,7 +1068,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Na reforma gerencial dos anos 1990 (PDRAE), o Estado reduz a atuação direta como produtor e passa a regular, fomentar e promover o desenvolvimento, mantendo funções exclusivas e serviços sociais.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: a reforma gerencial desloca o Estado de executor direto do desenvolvimento para regulador, fomentador e promotor.",
+        "Incorreta: manter o Estado como responsável direto principal descreve o arranjo que a reforma buscou superar."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -978,7 +1095,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Indicadores consistentes e séries comparáveis permitem medir desempenho, corrigir rumos e responsabilizar gestores, pilares da gestão por resultados.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: métricas sólidas e comparáveis no tempo permitem acompanhar desempenho, comparar períodos e cobrar resultados.",
+        "Incorreta: sem indicadores consistentes, a gestão por resultados perde base para avaliar e corrigir."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1002,7 +1122,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O neocorporativismo é arranjo de concertação entre Estado, sindicatos e empresários, com negociação e compromisso mútuo; não consiste em colocar os interesses sindicais acima dos demais atores.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: neocorporativismo é concertação negociada entre Estado, sindicatos e empresários, não supremacia sindical sobre os demais.",
+        "Correta: o item transforma arranjo de compromisso mútuo em dominação de um só ator."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1026,7 +1149,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. No orçamento participativo a sociedade participa da definição de prioridades, mas a elaboração formal da proposta continua sendo do Poder Executivo, que a envia ao Legislativo; não há substituição do poder público.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: a população ajuda a definir prioridades, mas quem elabora formalmente e envia a proposta ao Legislativo continua sendo o Executivo.",
+        "Correta: participação social não substitui o poder público na autoria formal do orçamento."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1050,7 +1176,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O Portal da Transparência divulga também as transferências de recursos federais a estados, Distrito Federal e municípios, além das despesas diretas da administração federal.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: o Portal da Transparência também divulga transferências federais a estados, DF e municípios.",
+        "Correta: excluir repasses do portal restringe indevidamente o alcance da transparência federal."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1074,7 +1203,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. A formação da agenda (agenda-setting) é a etapa em que problemas são reconhecidos e selecionados como relevantes para a ação governamental.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: formar a agenda é selecionar quais problemas entram no radar de governantes e cidadãos como temas de ação pública.",
+        "Incorreta: essa definição de lista de problemas é exatamente a etapa de agenda-setting."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1098,7 +1230,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. A autonomia/independência decisória, com dirigentes com mandato fixo e estabilidade, protege a regulação de pressões políticas e dos regulados, condição de eficiência e credibilidade.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: independência decisória, com mandato e estabilidade dos dirigentes, protege a regulação de pressões políticas e dos regulados.",
+        "Incorreta: sem autonomia, a agência tenderia a capturar interesses estranhos aos usuários."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1122,7 +1257,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A avaliação anterior à execução é a avaliação ex ante (de desenho/viabilidade); a avaliação de resultados é ex post, realizada durante ou após a execução para medir efeitos alcançados.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: antes da execução avalia-se desenho e viabilidade (ex ante); avaliação de resultados mede efeitos durante ou depois (ex post).",
+        "Correta: o item mistura avaliação prévia de desenho com avaliação de resultados alcançados."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1146,7 +1284,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. A avaliação de processo/meio-termo, feita durante a implementação, permite ajustes e correções antes da conclusão do programa.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: avaliar no meio do caminho permite corrigir rumos ainda na implementação, antes do encerramento do programa.",
+        "Incorreta: essa possibilidade de ajuste tempestivo é a razão de ser da avaliação de processo."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1170,7 +1311,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O planejamento estratégico é orientado ao longo prazo e à visão de futuro da organização; sua relevância não depende apenas de resultados de curto prazo.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: planejamento estratégico mira longo prazo e futuro da organização; não vive só de resultado imediato.",
+        "Correta: condicionar sua relevância ao curto prazo inverte a lógica estratégica."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1194,7 +1338,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O acesso à informação é a regra e o sigilo, a exceção; a recusa indevida sujeita o agente a sanções (Lei nº 12.527/2011, arts. 32 e 33), não sendo prerrogativa autorizável pela chefia.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: acesso é regra e sigilo é exceção na LAI; recusa indevida gera sanção e não vira prerrogativa por autorização da chefia.",
+        "Correta: chefia imediata não pode legitimar negativa contrária à Lei nº 12.527/2011."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1218,7 +1365,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. As instâncias são independentes: a aprovação das contas pelo tribunal de contas não impede a ação de improbidade administrativa, cujas sanções são aplicadas pelo Poder Judiciário (entendimento consolidado do STF/STJ).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: aprovação de contas pelo controle externo não bloqueia ação de improbidade no Judiciário; as instâncias são independentes.",
+        "Correta: atribuir efeito prejudicial impeditivo às contas aprovadas contraria a jurisprudência consolidada."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1242,7 +1392,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. O contraditório e a ampla defesa (CF, art. 5º, LV) permitem ao acusado juntar documentos e provas pertinentes mesmo após o relatório, antes da decisão final, sem prejuízo do devido processo legal.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: contraditório e ampla defesa permitem juntar documentos e provas pertinentes antes da decisão final, mesmo após relatório opinativo.",
+        "Incorreta: relatório que opina por advertência não encerra o direito de defesa do acusado."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1266,7 +1419,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A permissão de serviço público é contrato administrativo precedido de licitação, de caráter precário e revogável (Lei nº 8.987/1995, arts. 2º, IV, e 40; CF, art. 175), não ato unilateral com dispensa de licitação.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: permissão de serviço público é contrato precedido de licitação, precário e revogável; não é ato unilateral com dispensa licitatória.",
+        "Correta: o item erra na natureza do instituto previsto na CF, art. 175, e na Lei nº 8.987/1995."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1290,7 +1446,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Na disciplina então vigente (Decreto nº 7.892/2013), o registro de preços cabia também quando a contratação fosse conveniente para um único órgão, por exemplo diante de demanda frequente ou imprevisibilidade quantitativa.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: pelo Decreto nº 7.892/2013, registro de preços também servia a um só órgão, como em demanda frequente ou quantidade imprevisível.",
+        "Incorreta: atender vários órgãos é hipótese típica, mas não condição exclusiva do sistema à época."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1314,7 +1473,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A mudança posterior de interpretação não autoriza anular atos praticados com base na interpretação então adotada, em respeito à segurança jurídica (Lei nº 9.784/1999, art. 2º, parágrafo único, XIII; LINDB, art. 24).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: nova interpretação posterior não autoriza anular atos praticados sob a interpretação anterior; segurança jurídica veda retroação interpretativa.",
+        "Correta: autotutela e ausência de decadência não superam a vedação da Lei nº 9.784/1999 e da LINDB."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1338,7 +1500,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Declarada a inconstitucionalidade da lei pelo STF, é viável a responsabilização civil do Estado pelos danos dela decorrentes; a soberania legislativa não exclui o dever de indenizar (CF, art. 37, § 6º).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: lei declarada inconstitucional pelo STF pode gerar responsabilidade civil do Estado pelos danos; soberania legislativa não imuniza o ente.",
+        "Correta: o dever de indenizar decorre do art. 37, § 6º, da CF, mesmo diante de ato legislativo inválido."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1362,7 +1527,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Anulado o ato de promoção indevida, os valores recebidos de boa-fé pelo servidor, em regra, não são restituíveis, por sua natureza alimentar e pela boa-fé (entendimento do STJ).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: anulada promoção indevida, valores alimentares recebidos de boa-fé em regra não são devolvidos pelo servidor.",
+        "Correta: o item impõe restituição automática que a jurisprudência do STJ afasta quando há boa-fé."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1386,7 +1554,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. O ato de aposentadoria é complexo e só se aperfeiçoa com o registro pelo tribunal de contas; o prazo decadencial de revisão pela administração conta-se dessa manifestação (entendimento do STF/STJ à época).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: aposentadoria é ato complexo que se completa com registro no tribunal de contas; só então começa a decadência para rever a concessão.",
+        "Incorreta: contar o prazo da concessão inicial ignoraria a etapa de controle externo que aperfeiçoa o ato."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1410,7 +1581,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Mesmo discricionário, o poder de polícia é limitado pela lei, pela proporcionalidade e pela razoabilidade quanto aos meios empregados.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: discricionariedade no poder de polícia não é liberdade total; lei, proporcionalidade e razoabilidade limitam os meios.",
+        "Incorreta: haver alternativas legais não autoriza qualquer meio de ação administrativa."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1434,7 +1608,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Nos termos da Súmula 347 do STF, vigente à época da prova, o tribunal de contas pode, no exercício de suas atribuições, apreciar a constitucionalidade das leis e dos atos do poder público, deixando de aplicar norma inconstitucional no caso concreto.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: pela Súmula 347 do STF, vigente à época, tribunal de contas podia apreciar constitucionalidade e deixar de aplicar norma inconstitucional no caso.",
+        "Incorreta: não é controle abstrato concentrado, mas afastamento incidental no exercício das atribuições."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1458,7 +1635,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Não se aplica a regra do quinto constitucional (própria dos tribunais judiciários, CF, art. 94) aos tribunais de contas estaduais. A composição é a do art. 75, parágrafo único, da CF: sete conselheiros, quatro escolhidos pela Assembleia Legislativa e três pelo governador — um auditor e um membro do Ministério Público junto ao tribunal, alternadamente, e um de livre escolha.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: quinto constitucional é regra de tribunais judiciários; TCE tem sete conselheiros, quatro da Assembleia e três do governador, com auditor e MP alternadamente.",
+        "Correta: a composição descrita mistura art. 94 com art. 75, parágrafo único, da CF."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1482,7 +1662,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Reproduz o art. 70 da CF, aplicável aos estados pelo princípio da simetria (art. 75): fiscalização contábil, financeira, orçamentária, operacional e patrimonial quanto à legalidade, legitimidade e economicidade.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: tribunais de contas estaduais fiscalizam contas sob legalidade, legitimidade e economicidade, nos campos do art. 70 da CF.",
+        "Incorreta: a descrição reproduz a fiscalização constitucional aplicável aos estados por simetria."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1506,7 +1689,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A autonomia do Judiciário não o exclui do controle externo: os tribunais de contas fiscalizam os atos de gestão administrativa e financeira de todos os Poderes (CF, arts. 70 e 71).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: autonomia administrativa e financeira do Judiciário não o retira do controle externo sobre gestão e recursos públicos.",
+        "Correta: todos os Poderes prestam contas e sofrem fiscalização dos tribunais de contas."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1530,7 +1716,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A decisão condenatória do tribunal de contas tem eficácia de título executivo (CF, art. 71, § 3º), mas a execução cabe ao ente público beneficiário, representado por sua procuradoria; o tribunal de contas não tem legitimidade para executá-la, nem o Ministério Público comum, segundo o STF.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: a multa tem eficácia de título executivo, mas quem executa é o ente beneficiário por sua procuradoria, não o próprio tribunal nem o MP comum.",
+        "Correta: o erro está na legitimidade para executar, conforme entendimento do STF."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1554,7 +1743,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Não há previsão constitucional de competência dos tribunais de contas para julgar recursos em processos administrativos tributários; sua competência é a do art. 71 da CF (contas, registro de atos, auditorias, sanções etc.).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: a CF não dá a tribunais de contas competência para julgar recursos de processos administrativos tributários do Executivo.",
+        "Correta: suas atribuições são as do art. 71 — contas, registro, auditoria e sanções —, sem essa função recursal tributária."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1578,7 +1770,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Nos contratos, a sustação cabe ao Congresso Nacional/Assembleia Legislativa (CF, art. 71, § 1º); o tribunal de contas pode assinar prazo para a autoridade adotar providências, inclusive anular o contrato e a licitação viciados.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: sustar contrato cabe ao Legislativo; o tribunal de contas assina prazo e pode determinar providências, inclusive anulação do contrato e da licitação viciados.",
+        "Incorreta: falta de poder direto de sustação contratual não elimina o poder de determinar correção à autoridade."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1602,7 +1797,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Os atos dos tribunais de contas estão sujeitos ao controle de legalidade pelo Poder Judiciário, em razão da inafastabilidade da jurisdição (CF, art. 5º, XXXV).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: poder de sancionar não blinda o tribunal de contas; seus atos sofrem controle judicial de legalidade.",
+        "Correta: a inafastabilidade da jurisdição (CF, art. 5º, XXXV) alcança também a fiscalização externa."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1626,7 +1824,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Diante da omissão legislativa, o STF determinou a aplicação, no que couber, da Lei nº 7.783/1989 (greve na iniciativa privada) aos servidores públicos (MI 670, 708 e 712).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: sem lei específica da greve de servidores, o STF mandou aplicar no que couber a Lei nº 7.783/1989, da iniciativa privada.",
+        "Incorreta: a omissão legislativa foi suprida por essa aplicação analógica nos mandados de injunção."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1650,7 +1851,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Operações financiadas com recursos públicos não estão cobertas pelo sigilo bancário perante o controle externo; o STF reconhece o acesso dos tribunais de contas a dados de operações com recursos públicos (MS 33.340).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: dados de operações com recursos públicos não ficam protegidos por sigilo bancário perante o controle externo, conforme o STF.",
+        "Incorreta: intimidade e sigilo não servem de escudo para esconder aplicação de dinheiro público do tribunal de contas."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1674,7 +1878,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A competência para normas gerais de direito financeiro é concorrente (CF, art. 24, I e II); na ausência de lei federal, os estados exercem competência legislativa plena, e podem suplementar a legislação federal (art. 24, §§ 1º a 3º).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: normas gerais de direito financeiro são competência concorrente; sem lei federal, estados e DF têm competência plena e podem suplementar.",
+        "Correta: atribuir tudo à União ignora o art. 24, I e II e §§ 1º a 3º, da CF."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1698,7 +1905,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O direito financeiro disciplina a atividade financeira do Estado (orçamento, receita, despesa, crédito público e controle); o Sistema Financeiro Nacional é objeto do direito econômico/financeiro em sentido distinto, regulado pelo art. 192 da CF, não se confundindo com o direito financeiro orçamentário.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: direito financeiro cuida da atividade financeira estatal — orçamento, receita, despesa e crédito público —, não de disciplinar o Sistema Financeiro Nacional.",
+        "Correta: o item mistura o objeto orçamentário com o sistema regulado no art. 192 da CF."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1722,7 +1932,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Embora tradicionalmente tida como lei formal, a lei orçamentária pode veicular normas gerais e abstratas e é passível de controle de constitucionalidade, conforme evolução da jurisprudência do STF (ADI 4.048 e ADI 4.049); não prevalece a insuscetibilidade afirmada.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: a lei orçamentária pode conter normas gerais e abstratas e sofrer controle de constitucionalidade, como reconheceu o STF.",
+        "Correta: dizer que ela é insuscetível de conteúdo material repete visão superada pela jurisprudência."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1746,7 +1959,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O orçamento de investimento abrange as empresas em que a União detenha, direta ou indiretamente, a maioria do capital social com direito a voto (CF, art. 165, § 5º, II), não todas as participações societárias.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: orçamento de investimento alcança estatais em que a União tem maioria do capital votante, não qualquer participação societária.",
+        "Correta: o recorte do art. 165, § 5º, II, da CF é mais estreito que o afirmado."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1770,7 +1986,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O princípio da anualidade impõe vigência do orçamento por um exercício financeiro, mas a coincidência com o ano civil não decorre do princípio nem da CF: o exercício financeiro deve ser definido em lei complementar (CF, art. 165, § 9º, I), sendo a coincidência atual regra da Lei nº 4.320/1964 (art. 34).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: anualidade exige vigência por um exercício; coincidir com ano civil vem da Lei nº 4.320/1964, pois a CF remete o exercício à lei complementar.",
+        "Correta: o item transforma regra legal atual em decorrência necessária do princípio e da Constituição."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1794,7 +2013,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Pela universalidade (Lei nº 4.320/1964, art. 3º), a LOA compreende todas as receitas e despesas dos Poderes, órgãos e entidades do ente federativo.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: pela universalidade, o orçamento estadual reúne todas as receitas autorizadas e despesas dos Poderes, órgãos e entidades do estado.",
+        "Incorreta: deixar recursos ou dotações fora violaria o art. 3º da Lei nº 4.320/1964."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1818,7 +2040,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. A alienação de bens móveis é receita de capital (Lei nº 4.320/1964, art. 11, § 2º), pois decorre da conversão de bem patrimonial em dinheiro.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: vender automóveis usados do patrimônio converte bem em dinheiro e gera receita de capital por alienação de bens.",
+        "Incorreta: não é receita corrente de atividade rotineira, mas ingresso patrimonial classificado no art. 11 da Lei nº 4.320/1964."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1842,7 +2067,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Obras e aquisição de bens de capital (inclusive usados) são despesas de capital/investimentos; material de consumo e juros da dívida são despesas correntes (Lei nº 4.320/1964, art. 12).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: construir hospital e adquirir móveis, ainda usados, é despesa de capital; papel de consumo e juros da dívida são despesas correntes.",
+        "Incorreta: a classificação segue a natureza do gasto no art. 12 da Lei nº 4.320/1964."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1866,7 +2094,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A cessão de crédito em precatório, total ou parcial, independe da concordância do ente devedor, exigindo-se apenas comunicação ao tribunal e ao ente (CF, art. 100, §§ 13 e 14).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: cessão total ou parcial de precatório, mesmo alimentício, dispensa concordância do devedor; basta comunicar tribunal e ente.",
+        "Correta: a exigência de anuência contraria o art. 100, §§ 13 e 14, da CF."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1890,7 +2121,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A seguridade social compreende saúde, previdência e assistência social (CF, art. 194); saúde e assistência independem de contribuição, não sendo proteção exclusiva de trabalhadores contribuintes.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: seguridade social integra saúde, previdência e assistência; saúde e assistência não dependem de contribuição de trabalhador.",
+        "Correta: restringir a proteção a contribuintes apaga dois dos três pilares do art. 194 da CF."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1914,7 +2148,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O princípio constitucional é o da equidade na forma de participação no custeio (CF, art. 194, parágrafo único, V), que admite contribuições diferenciadas conforme a capacidade contributiva, e não isonomia formal.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: o princípio é equidade no custeio, que permite contribuições diferenciadas pela capacidade, não isonomia formal entre contribuintes.",
+        "Correta: trocar equidade por isonomia muda o sentido do art. 194, parágrafo único, V."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1938,7 +2175,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A exigência de dois anos de casamento/união estável, introduzida pela Lei nº 13.135/2015, refere-se ao tempo de contribuição e à duração do benefício, com exceções; não se exige prova de filhos em comum nem convivência mínima de dois anos como condição geral para a qualidade de dependente companheiro.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: filhos em comum ou dois anos de convivência não são condição geral para reconhecer companheiro como dependente para pensão.",
+        "Correta: a regra dos dois anos da Lei nº 13.135/2015 afeta duração do benefício e tem exceções, sem criar esse requisito probatório."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1962,7 +2202,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. O salário-maternidade da segurada empregada (e da trabalhadora avulsa e empregada doméstica) independe de carência (Lei nº 8.213/1991, art. 26, VI).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: segurada empregada recebe salário-maternidade sem carência, como também avulsa e empregada doméstica.",
+        "Incorreta: exigir carência dessa categoria contraria o art. 26, VI, da Lei nº 8.213/1991."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -1986,7 +2229,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. É vedada a acumulação de aposentadoria com auxílio-doença (Lei nº 8.213/1991, art. 124, I), ainda que o aposentado volte a trabalhar e contribuir.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: aposentadoria não acumula com auxílio-doença, mesmo se o aposentado volta a trabalhar, contribui e sofre acidente.",
+        "Correta: a vedação expressa está no art. 124, I, da Lei nº 8.213/1991."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2010,7 +2256,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Na cessão, o servidor mantém o vínculo previdenciário com o regime próprio do ente de origem, cabendo ao cessionário o recolhimento das contribuições quando o ônus é seu (Lei nº 9.717/1998, art. 1º-A).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: servidor cedido mantém vínculo com o RPPS do ente de origem; o cessionário com ônus recolhe as contribuições devidas.",
+        "Incorreta: cessão temporária à União não transfere o servidor pernambucano para outro regime próprio."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2034,7 +2283,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. O enteado equipara-se a filho para fins de dependente do RGPS, mediante declaração do segurado e comprovação de dependência econômica (Lei nº 8.213/1991, art. 16, § 2º).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: enteado pode ser dependente da madrasta segurada se houver declaração e comprovação de dependência econômica.",
+        "Incorreta: a equiparação a filho prevista na Lei nº 8.213/1991 ampara essa inscrição no INSS."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2058,7 +2310,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. “Exigir” vantagem indevida caracteriza concussão (CP, art. 316), e não corrupção passiva, que consiste em solicitar, receber ou aceitar promessa (art. 317); o médico em atendimento pelo SUS é considerado funcionário público para fins penais.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: exigir dinheiro é concussão, não corrupção passiva; esta é solicitar, receber ou aceitar promessa de vantagem.",
+        "Correta: o verbo “exigir” desloca o fato do art. 317 para o art. 316 do Código Penal."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2082,7 +2337,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Solicitar vantagem indevida em razão da função é corrupção passiva (CP, art. 317); a concussão exige a conduta de exigir, com imposição/intimidação (art. 316).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: solicitar parte do salário dos assessores é corrupção passiva; concussão requer exigir com imposição ou intimidação.",
+        "Correta: a troca dos verbos nucleares inverte os crimes dos arts. 316 e 317 do CP."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2106,7 +2364,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. A falsidade ideológica (CP, art. 299; Código Eleitoral, art. 350) exige dolo de alterar a verdade sobre fato juridicamente relevante; omissão involuntária, sem elemento subjetivo, é atípica.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: falsidade ideológica exige dolo de alterar a verdade; omissão involuntária em contas eleitorais não preenche o tipo.",
+        "Incorreta: sem intenção de falsear fato juridicamente relevante, não há crime do art. 299 do CP ou art. 350 eleitoral."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2130,7 +2391,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O uso de documento falso perante autoridade brasileira ofende a fé pública nacional e configura o crime do art. 304 do CP, ainda que o passaporte tenha sido expedido por outro país.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: apresentar passaporte falso à Polícia Federal ofende a fé pública brasileira e configura uso de documento falso, ainda que emitido no exterior.",
+        "Correta: origem estrangeira do documento não torna atípica a conduta perante autoridade nacional."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2154,7 +2418,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. No MCASP vigente à época, para fins de reconhecimento contábil patrimonial, o lançamento tributário era o marco de constituição do crédito e de reconhecimento da variação patrimonial aumentativa, utilizado para determinar a ocorrência do fato gerador na atividade tributária.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: no MCASP da época, o lançamento constituía o crédito tributário e marcava o reconhecimento contábil ligado ao fato gerador.",
+        "Incorreta: para fins patrimoniais, era esse o marco adotado na atividade tributária."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2178,7 +2445,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. As variações patrimoniais aumentativas e diminutivas são reconhecidas pelo regime de competência, resultem ou não da execução orçamentária (MCASP).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: variações patrimoniais aumentativas e diminutivas seguem competência e devem ser evidenciadas mesmo sem execução orçamentária.",
+        "Incorreta: limitar a contabilidade ao orçamento esconderia alterações reais do patrimônio público."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2202,7 +2472,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Passivos contingentes devem ser avaliados periodicamente e divulgados em notas explicativas quando não remota a possibilidade de saída de recursos (NBC TSP 03; MCASP).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: passivo contingente exige avaliação periódica e divulgação em notas quando a saída de recursos não for remota.",
+        "Correta: dispensar divulgação e avaliação contraria NBC TSP 03 e MCASP."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2226,7 +2499,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Os ativos obtidos a título gratuito devem ser mensurados pelo valor justo na data da aquisição (MCASP/NBC TSP), e não pelo “preço presumido”, critério que não corresponde à base de mensuração adotada para doações e transferências gratuitas.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: bem recebido gratuitamente, como doação, mensura-se pelo valor justo na aquisição, não por “preço presumido”.",
+        "Correta: o critério citado não é a base de mensuração adotada pelo MCASP/NBC TSP."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2250,7 +2526,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O custeio pleno (por absorção integral) aloca todos os custos aos objetos, inclusive indiretos, o que exige rateios e apropriações; a alocação apenas direta, sem rateio, caracteriza o custeio direto/variável.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: custeio pleno absorve todos os custos, inclusive indiretos, e por isso usa rateios; alocação só direta é custeio direto/variável.",
+        "Correta: negar rateio no custeio pleno confunde absorção integral com custeio direto."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2274,7 +2553,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Conforme a NBC T 16.11, o profissional de contabilidade é responsável pela consistência conceitual e pela apresentação das informações do sistema de custos do setor público.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: cabe ao profissional contábil zelar pela consistência conceitual e apresentação das informações do subsistema de custos.",
+        "Incorreta: essa responsabilidade é atribuída pela NBC T 16.11 ao contador."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2298,7 +2580,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Na consolidação, as participações do ente controlador nas empresas estatais dependentes são eliminadas (transações intragrupo), consolidando-se os ativos, passivos, receitas e despesas da estatal linha a linha; a participação em si não é incluída como item das demonstrações consolidadas (MCASP).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: na consolidação, a participação na estatal dependente é eliminada como transação intragrupo; somam-se seus ativos, passivos, receitas e despesas linha a linha.",
+        "Correta: incluir a participação como item consolidado duplicaria o investimento dentro do próprio grupo."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2322,7 +2607,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. O PCASP estabelece estrutura padronizada, com contas obrigatórias até determinado nível de detalhamento, viabilizando a consolidação das contas públicas nacionais pela STN (LRF, art. 51).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: o PCASP padroniza contas obrigatórias e detalhamento mínimo para permitir consolidação nacional das contas pela STN.",
+        "Incorreta: sem esse padrão mínimo, entes federativos não gerariam dados comparáveis para consolidar."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2346,7 +2634,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. A despesa orçamentária depende de dotação consignada na LOA ou em créditos adicionais, autorização legislativa prévia (CF, art. 167, I e II; Lei nº 4.320/1964).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: despesa orçamentária só se efetiva com dotação na LOA ou crédito adicional, isto é, autorização legislativa prévia.",
+        "Incorreta: gastar sem dotação violaria o art. 167, I e II, da CF."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2370,7 +2661,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A verificação da procedência do crédito fiscal ocorre no lançamento, estágio posterior à previsão; a previsão é a estimativa da receita na elaboração da LOA (Lei nº 4.320/1964, arts. 51 a 53).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: verificar procedência do crédito fiscal é tarefa do lançamento; previsão é estimar receita ao elaborar a LOA.",
+        "Correta: o item antecipa para a previsão uma etapa posterior dos arts. 51 a 53 da Lei nº 4.320/1964."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2394,7 +2688,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A reclassificação do ativo financeiro de caixa para o não circulante e sua mensuração a valor justo alteram os saldos de 2015 e, portanto, os números-índices da análise horizontal em relação a 2014.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: reclassificar ativo de caixa para não circulante e ajustá-lo a valor justo muda saldos de 2015 e os índices horizontais frente a 2014.",
+        "Correta: números-índices dependem dos saldos reapresentados, logo não ficam intactos."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2418,7 +2715,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Ao migrar do circulante (caixa) para o não circulante, o ativo financeiro aumenta o ativo permanente/não circulante imobilizado em relação aos recursos permanentes, elevando o índice de imobilização.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: ao sair do caixa e entrar no não circulante, o ativo aumenta a imobilização de recursos permanentes em 2015.",
+        "Incorreta: a migração eleva o numerador ligado ao ativo permanente, empurrando o índice para cima."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2442,7 +2742,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. O ajuste a valor justo saiu do resultado financeiro e passou às receitas operacionais, alterando a composição percentual (análise vertical) da DRE de 2015.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: mover ajuste a valor justo do resultado financeiro para receitas operacionais altera percentuais verticais da DRE de 2015.",
+        "Correta: análise vertical mede composição; reclassificar receita muda essa composição."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2466,7 +2769,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. A reapresentação apenas reclassificou ativo e resultado, sem alterar passivo exigível nem patrimônio líquido total; logo, a participação de capital de terceiros nos recursos totais não muda.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: reapresentação só reclassificou ativo e resultado, sem mexer em passivo exigível nem patrimônio líquido total; participação de terceiros fica igual.",
+        "Incorreta: sem mudar capital de terceiros nem recursos totais, a porcentagem financiada por terceiros não se altera."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2490,7 +2796,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. No método da equivalência patrimonial, o goodwill apurado na aquisição de coligada integra o valor contábil do investimento, sem apresentação separada (CPC 18).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: no método de equivalência, goodwill na compra de coligada fica embutido no valor contábil do investimento, sem linha separada.",
+        "Incorreta: apresentar ágio à parte contrariaria o tratamento do CPC 18 para coligadas."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2514,7 +2823,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A definição de valor justo (CPC 46) não exclui transações entre partes relacionadas; a mensuração pode ser aplicada, com divulgação das transações conforme o CPC 05, sem presunção automática de preço de mercado.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: valor justo do CPC 46 pode mensurar itens mesmo em contexto de partes relacionadas, com divulgação pelo CPC 05 e sem presumir preço de mercado.",
+        "Correta: a definição de transação não forçada não cria proibição geral para coligadas e controladoras."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2538,7 +2850,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A DMPL apresenta as mutações do patrimônio líquido; o resultado abrangente é apresentado na demonstração do resultado abrangente (DRA), que pode ser incluída como parte da DMPL ou apresentada separadamente, mas a DMPL não está dispensada de evidenciar os outros resultados abrangentes quando há DRA separada (CPC 26).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: resultado abrangente vai na DRA, separada ou dentro da DMPL; havendo DRA separada, a DMPL ainda evidencia outros resultados abrangentes nas mutações.",
+        "Correta: o item formula mal a relação entre DMPL e DRA prevista no CPC 26."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2562,7 +2877,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Preço e taxa de juros de títulos de renda fixa variam em sentidos opostos: com juros menores, o valor presente do título sem cupom aumenta.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: juros e preço de título de renda fixa andam em sentidos opostos; queda da taxa eleva o valor presente do título sem cupom.",
+        "Incorreta: descontar o mesmo valor futuro a taxa menor produz preço maior, não menor."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2586,7 +2904,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. No regime de juros simples, taxas proporcionais guardam a razão dos períodos: 24% ao ano ÷ 12 = 2% ao mês.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: em juros simples, taxas proporcionais seguem a razão dos prazos: 24% ao ano divididos por 12 meses dão 2% ao mês.",
+        "Incorreta: a proporcionalidade afirmada é exata no regime simples."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2610,7 +2931,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Cinco prestações de R$ 26.380 somam R$ 131.900; descontado o principal de R$ 100.000, os juros totais são R$ 31.900, valor superior a R$ 31.500.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: 5 × R$ 26.380 = R$ 131.900; tirando R$ 100.000 de principal, juros são R$ 31.900, acima de R$ 31.500.",
+        "Correta: a soma das prestações Price mostra que o limite afirmado foi ultrapassado."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2634,7 +2958,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. No SAC, a amortização mensal é R$ 12.000 ÷ 12 = R$ 1.000. Antes da 4ª parcela, o saldo é R$ 9.000; juros de 1% = R$ 90. Parcela = R$ 1.000 + R$ 90 = R$ 1.090.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: no SAC, amortização é R$ 1.000; antes da quarta parcela saldo de R$ 9.000 gera R$ 90 de juros, totalizando R$ 1.090.",
+        "Incorreta: o cálculo da quarta parcela confere exatamente com amortização constante mais juros do saldo."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2658,7 +2985,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Em período menor que o da taxa (15 dias < 1 mês), os juros simples superam os compostos: simples = 22% no período; compostos = √1,44 − 1 = 20%. Logo, o montante simples é maior.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: em 15 dias, metade do mês, juros simples rendem 22%, enquanto compostos rendem 20% (raiz de 1,44 menos 1).",
+        "Correta: período menor que o da taxa favorece o regime simples nesta comparação."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2682,7 +3012,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. A chave estrangeira referencia a chave primária (ou única) de outra tabela, em geral do mesmo banco de dados; não se trata de relacionamento entre bancos distintos.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: chave estrangeira referencia chave primária ou única de outra tabela, em geral no mesmo banco; não liga bancos distintos.",
+        "Correta: o erro está em deslocar o relacionamento para bancos diferentes."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2706,7 +3039,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Embora nomes de atributos sejam únicos e a ordem de linhas e colunas seja irrelevante no modelo relacional, a afirmação falha ao exigir linhas sempre distintas: sem chave, tabelas SQL podem conter linhas duplicadas; a distinção é garantida pela chave primária, não pela relação em si.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: nomes únicos e ordem irrelevante estão certos, mas linhas nem sempre são distintas sem chave; SQL admite duplicadas.",
+        "Correta: a exigência absoluta de linhas distintas torna o conjunto falso no modelo relacional prático."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2730,7 +3066,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. No esquema floco de neve as dimensões são normalizadas e se relacionam entre si, de modo que nem todas as tabelas ligam-se diretamente à tabela de fatos — isso caracteriza o esquema estrela.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: no floco de neve, dimensões normalizadas se relacionam entre si e nem tudo liga direto ao fato; ligação direta geral é estrela.",
+        "Correta: o item descreve esquema estrela chamando-o de snowflake."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2754,7 +3093,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Nem toda tabela dimensional possui elemento temporal na chave; a dimensão tempo é comum na tabela de fatos, mas não é obrigatória em todas as tabelas do modelo.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: tempo é dimensão comum ligada ao fato, mas nem toda tabela do modelo traz elemento temporal na chave.",
+        "Correta: transformar prática frequente em obrigação universal torna a afirmação falsa."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2778,7 +3120,10 @@
       ],
       "answer": 1,
       "explanation": "Errado. Na fase de entendimento do negócio definem-se objetivos e requisitos do projeto; a identificação e a exploração dos dados pertencem à fase de entendimento dos dados, e não se exige verificar ausência de interdependência entre variáveis.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta: entendimento do negócio define objetivos e requisitos; identificar e explorar dados é fase de entendimento dos dados no CRISP-DM.",
+        "Correta: o item mistura fases e ainda acrescenta exigência de não interdependência entre variáveis."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
@@ -2802,7 +3147,10 @@
       ],
       "answer": 0,
       "explanation": "Certo. Os “3 Vs” do Big Data são volume, velocidade e variedade, abrangendo dados estruturados e não estruturados (imagens, vídeos, áudios e documentos).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: Big Data se organiza por volume, velocidade e variedade, cobrindo dados estruturados e não estruturados como imagem, vídeo e áudio.",
+        "Incorreta: os três Vs e a abrangência descritos correspondem ao conceito cobrado."
+      ],
       "ano": 2017,
       "orgao": "TCE-PE",
       "cargo": "Auditor de Controle Externo — Auditoria de Contas Públicas",
