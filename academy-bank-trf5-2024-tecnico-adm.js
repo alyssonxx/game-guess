@@ -1,16 +1,20 @@
 // Banco TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário -
 // Área Administrativa (IBFC_22), prova aplicada em 13/10/2024 (última prova
 // de servidores do TRF5; resultado final homologado pelo Ato nº 602/2024,
-// DOU de 23/12/2024, validade prorrogada até 23/12/2028). 60 questões
-// objetivas, 4 alternativas. Gabarito preliminar oficial do IBFC reproduzido
-// publicamente, cruzado com as respostas da prova no Qconcursos/Aprova
-// Concursos (60 questões, sem anulação indicada para este cargo) e conferido
-// questão a questão; ressalva: o PDF do gabarito pós-recurso deste cargo
-// ficou atrás de login do candidato no site do IBFC e não foi localizado
-// reproduzido publicamente. Vínculo PE 2027: a Memória de Cálculo da PLOA
-// 2027 prevê concurso específico de Técnico Judiciário de TI em 2027 e
-// concurso geral de técnico/analista em periodicidade bienal (geral
-// estimado para 2028 nas notícias sobre a PLOA). Explicações próprias.
+// DOU de 23/12/2024, validade prorrogada até 23/12/2028). 57 questões
+// objetivas neste banco (60 na prova, 4 alternativas): conferência questão a
+// questão contra o gabarito PÓS-RECURSO oficial do IBFC reproduzido
+// publicamente (Scribd) mostrou questões 6, 7 e 37 ANULADAS (excluídas) e
+// questão 11 ALTERADA de C para B; as demais 56 respostas coincidem com o
+// gabarito preliminar oficial. Ressalva da Q11: a alteração para B diverge
+// do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C),
+// divergência registrada na explicação da questão; não foi localizada
+// versão retificada do gabarito pós-recurso deste cargo (a retificação
+// localizada é do Analista Administrativo, IBFC_02). Vínculo PE 2027: a
+// Memória de Cálculo da PLOA 2027 prevê concurso específico de Técnico
+// Judiciário de TI em 2027 e concurso geral de técnico/analista em
+// periodicidade bienal (geral estimado para 2028 nas notícias sobre a
+// PLOA). Explicações próprias.
 (() => {
   'use strict';
   const questions = [
@@ -34,13 +38,13 @@
     "optionExplanations": [
       "Não há situações concretas retificadas por exemplo no 1º parágrafo; ele é reflexivo.",
       "O 2º trecho não nega o primeiro; ele o exemplifica.",
-      "",
+      "Reflexão geral primeiro, experiência concreta depois: é a organização do texto.",
       "A reflexão é universal (“cada um de nós”), não restrita aos enunciadores."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -64,14 +68,14 @@
     "explanation": "“Ela” retoma anaforicamente “realização” (a realização dos estados-limite), à qual se opõe a certeza da morte.",
     "optionExplanations": [
       "O referente não é “esperança” nem “dúvida”, e não há ambiguidade.",
-      "",
+      "“Ela” retoma “realização”: referência anafórica.",
       "Não há catáfora: o referente já foi apresentado antes.",
       "Não é elipse; o pronome está expresso e retoma termo anterior."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -95,14 +99,14 @@
     "explanation": "Crase é preposição “a” + artigo “a”. Em “opõem-se a + a oferta”, o termo regido é feminino determinado, logo “à oferta”. Nos demais, não há artigo feminino definido antes do termo.",
     "optionExplanations": [
       "“Problemas” é masculino plural; só preposição.",
-      "",
+      "Preposição + artigo definido feminino em “a oferta”: ocorre crase.",
       "“Esta” é demonstrativo; não ocorre crase antes dele nesse uso.",
       "“Pessoas desconhecidas” está indeterminado, sem artigo definido."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -125,7 +129,7 @@
     "answer": 0,
     "explanation": "“Lides” são lutas, demandas, trabalhos penosos do cotidiano material que desgastam a felicidade.",
     "optionExplanations": [
-      "",
+      "“Lides” aqui são demandas/trabalhos penosos do cotidiano.",
       "“Incertezas” não traduz o esforço material referido.",
       "“Vantagens” inverte o sentido negativo do trecho.",
       "“Liberdades” não corresponde a “lides materiais”."
@@ -133,7 +137,7 @@
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -159,74 +163,12 @@
       "Deveria ser “mas também”.",
       "Deveria ser “mais do que”.",
       "Deveria ser “mas houve”.",
-      ""
+      "“Mas” adversativo está empregado corretamente."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
-    "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
-    "license": "Prova pública oficial",
-    "origin": "prova-anterior"
-  },
-  {
-    "id": "trf5-2024-tecnico-adm-006",
-    "subject": "Redação Oficial",
-    "topic": "Fechos de correspondência oficial",
-    "banca": "IBFC",
-    "level": "Superior",
-    "curso": "Tribunais",
-    "difficulty": "Fácil",
-    "question": "(TRF-5 2024, Técnico Judiciário - Área Administrativa, questão 6) Acerca do fecho nas correspondências oficiais, deve-se empregar a seguinte forma de cortesia para autoridades de hierarquia superior à do emissor:",
-    "options": [
-      "Atenciosamente.",
-      "Cuidadosamente.",
-      "Respeitosamente.",
-      "Atentamente."
-    ],
-    "answer": 2,
-    "explanation": "Pelo Manual de Redação da Presidência da República, “Respeitosamente” é o fecho para autoridades de hierarquia superior à do emissor; “Atenciosamente”, para igual ou inferior.",
-    "optionExplanations": [
-      "“Atenciosamente” é para hierarquia igual ou inferior.",
-      "Não é fecho previsto no Manual.",
-      "",
-      "Não é fecho previsto no Manual."
-    ],
-    "ano": 2024,
-    "orgao": "TRF-5",
-    "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
-    "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
-    "license": "Prova pública oficial",
-    "origin": "prova-anterior"
-  },
-  {
-    "id": "trf5-2024-tecnico-adm-007",
-    "subject": "Redação Oficial",
-    "topic": "Vocativos e formas de tratamento",
-    "banca": "IBFC",
-    "level": "Superior",
-    "curso": "Tribunais",
-    "difficulty": "Média",
-    "question": "(TRF-5 2024, Técnico Judiciário - Área Administrativa, questão 7) Segundo as normas de correspondências oficiais, assinale a alternativa em que se estabelece a correta indicação acerca do emprego dos vocativos.",
-    "options": [
-      "Para Juiz, deve-se usar a forma “Excelentíssimo Senhor”.",
-      "Para Reitor, usa-se a forma “Magnífico”.",
-      "Para os Tribunais, deve-se usar “Meritíssimo”.",
-      "Para Eminência, usa-se a forma “Venerando”."
-    ],
-    "answer": 1,
-    "explanation": "Reitores são tratados por “Vossa Magnificência”, vocativo “Magnífico Reitor”, conforme o Manual de Redação oficial.",
-    "optionExplanations": [
-      "Juiz é “Vossa Excelência”, vocativo “Excelentíssimo Senhor Juiz” não é a forma indicada; “Meritíssimo” foi abolido.",
-      "",
-      "Tribunais não usam “Meritíssimo” no padrão atual do Manual.",
-      "“Eminência” é para cardeais; “Venerando” não é o vocativo correspondente."
-    ],
-    "ano": 2024,
-    "orgao": "TRF-5",
-    "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -249,7 +191,7 @@
     "answer": 0,
     "explanation": "A enumeração de situações (debates, polêmicas, conversação, imprensa, assembleias, parlamentos) mostra que nelas a argumentação se desvirtua, ou seja, discussão não se confunde com argumentação bem fundada.",
     "optionExplanations": [
-      "",
+      "A enumeração mostra discussões em que a argumentação se desvirtua.",
       "O texto critica a má argumentação, não celebra sua presença.",
       "Não afirma impossibilidade em contextos corriqueiros.",
       "Não impõe obrigação de argumentar sempre."
@@ -257,7 +199,7 @@
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -283,12 +225,12 @@
       "O auxiliar “dever” expressa obrigação/necessidade.",
       "Quem concorda é o auxiliar, não o principal no infinitivo.",
       "O principal está no infinitivo (“basear”), não no particípio.",
-      ""
+      "O auxiliar “deve” concorda em número e pessoa com o sujeito."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -313,13 +255,13 @@
     "optionExplanations": [
       "Não predomina a expressão de emoções do emissor.",
       "Não há apelo direto ao receptor como função dominante.",
-      "",
+      "Predomina a função referencial, centrada no assunto.",
       "Não é função de testar/manter o canal de comunicação."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -339,18 +281,18 @@
       "Adotar adaptações razoáveis no ambiente de trabalho, desde que não representem ônus financeiro significativo para a empresa",
       "Substituir a contratação de pessoas com deficiência por doações financeiras para instituições de apoio"
     ],
-    "answer": 2,
-    "explanation": "A LBI (arts. 3º, VI, 34 e 37) assegura adaptação razoável no ambiente de trabalho, isto é, ajustes que não acarretem ônus desproporcional/indevido.",
+    "answer": 1,
+    "explanation": "ATENÇÃO AO GABARITO: o gabarito preliminar era C e o conteúdo da Lei nº 13.146/2015 (arts. 3º, VI, 34 e 37) aponta a adaptação razoável no ambiente de trabalho (alternativa C). Porém o gabarito pós-recurso oficial do IBFC alterou a resposta desta questão para B, e é esse gabarito definitivo que este banco segue. Para fins de conteúdo, não há na LBI obrigação de assegurar cargos de liderança a pessoas com deficiência; registre a divergência entre o gabarito pós-recurso e o texto legal.",
     "optionExplanations": [
       "Não há redução geral de jornada de todos os empregados.",
-      "Não há reserva de cargos de liderança.",
-      "",
+      "É o conteúdo previsto na LBI (adaptação razoável, arts. 3º, VI, e 37); só não é o gabarito pós-recurso, que alterou a resposta para B.",
+      "Gabarito pós-recurso alterou a resposta para B; ver a ressalva na explicação.",
       "Doação não substitui a inclusão pelo trabalho."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -374,14 +316,14 @@
     "explanation": "A LBI, art. 67, exige recursos de acessibilidade nas transmissões televisivas, entre eles a legendagem oculta (closed caption).",
     "optionExplanations": [
       "Tradução para línguas estrangeiras não é o recurso exigido.",
-      "",
+      "A legendagem oculta é recurso de acessibilidade televisiva exigido.",
       "Libras é janela de interpretação, não “dublagem obrigatória”.",
       "Não é adaptação infantil o recurso previsto."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -404,15 +346,15 @@
     "answer": 0,
     "explanation": "Art. 16 do Decreto 7.746/2012: o PLS contém atualização do inventário (I), práticas de sustentabilidade e racionalização (II), responsabilidades/metodologia/avaliação (III) e ações de divulgação, conscientização e capacitação (IV) — itens obrigatórios, não facultativos/condicionais. Logo V-F-V-F.",
     "optionExplanations": [
-      "",
-      "Inverte os julgamentos dos itens 1, 2 e 4.",
+      "Sequência V-F-V-F, conforme os itens obrigatórios do PLS.",
+      "Erra nos itens 1 e 4: o inventário é item do PLS e a divulgação/capacitação não é condicional.",
       "Considera facultativo o que é conteúdo obrigatório do PLS.",
       "Trata como condicional a divulgação/capacitação, que é item do PLS."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -435,15 +377,15 @@
     "answer": 0,
     "explanation": "Art. 11 da Lei 14.133/2021: I proposta mais vantajosa/ciclo de vida; II isonomia e justa competição; III evitar sobrepreço/inexequível/superfaturamento; IV incentivar inovação e desenvolvimento nacional sustentável. A 2ª afirmativa junta II e III corretamente; a 3ª atribui o IV ao III. Sequência V-V-F-V.",
     "optionExplanations": [
-      "",
+      "Sequência V-V-F-V, conforme os incisos I a IV do art. 11.",
       "Erra ao negar a 2ª e aceitar a 3ª afirmativa.",
-      "Nega objetivos expressos nos incisos I e III.",
+      "Nega o objetivo do inciso I, que é expresso na lei.",
       "Aceita a troca de incisos da 3ª afirmativa e nega o IV."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -467,14 +409,14 @@
     "explanation": "A AppData guarda dados e configurações de aplicativos e do perfil do usuário (Roaming, Local, LocalLow), por isso é oculta.",
     "optionExplanations": [
       "Atalhos da Área de Trabalho ficam na pasta Desktop.",
-      "",
+      "A AppData guarda configurações do usuário e dos aplicativos.",
       "Mídia fica em Músicas/Vídeos, não na AppData.",
       "Não é pasta de instalação temporária do Windows."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -500,12 +442,12 @@
       "Oferta legítima de loja não é phishing.",
       "SMS promocional sem pedido de dados não caracteriza o golpe.",
       "Telefonema comercial sem solicitação de dados não é o exemplo.",
-      ""
+      "Falso aviso bancário pedindo download é exemplo de phishing."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -529,14 +471,14 @@
     "explanation": "O trojan se disfarça de programa legítimo ou vem embutido nele, enganando o usuário para abrir porta a outros malwares/ações maliciosas.",
     "optionExplanations": [
       "Ele justamente se disfarça; e não se propaga como vírus clássico.",
-      "",
+      "O trojan se disfarça de software legítimo.",
       "Exibir anúncios é típico de adware.",
       "Trojan não é ferramenta de proteção."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -562,12 +504,12 @@
       "Quem acessa informação não pública deve manter sigilo.",
       "É vedado aceitar presentes/benefícios de partes, advogados e fornecedores.",
       "Brindes sem valor comercial são admitidos nos termos do Código.",
-      ""
+      "Brindes sem valor comercial não são “presentes” no art. 9º do Código."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -591,14 +533,14 @@
     "explanation": "Na LGPD (art. 6º, VI), transparência é garantir ao titular informações claras, precisas e facilmente acessíveis sobre o tratamento e seus agentes.",
     "optionExplanations": [
       "Isso descreve a não discriminação (art. 6º, IX).",
-      "",
+      "Transparência garante acesso facilitado às informações do tratamento.",
       "Isso é segurança/prevenção (art. 6º, VII e VIII).",
       "Anonimização não é o conteúdo da transparência."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -624,12 +566,12 @@
       "Discriminação não é tolerada nem em audiência.",
       "Eficiência/independência não autorizam discriminar.",
       "Liberdade de expressão não legitima racismo.",
-      ""
+      "O assédio moral é proscrito em qualquer instância da Justiça Federal."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -655,12 +597,12 @@
       "Inverte os três julgamentos.",
       "Aceita como verdadeira a troca “população” por “indivíduo”.",
       "Nega afirmativas que reproduzem o conceito.",
-      ""
+      "Sequência F-V-V: necessidades da população, não só do indivíduo."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -686,12 +628,12 @@
       "É competência da lista de Rhinesmith.",
       "É competência da lista de Rhinesmith.",
       "É competência da lista de Rhinesmith.",
-      ""
+      "Gestão do conhecimento não está na lista de Rhinesmith; é a incorreta."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -716,13 +658,13 @@
     "optionExplanations": [
       "Necessidade social é secundária.",
       "Estima é secundária.",
-      "",
+      "Segurança é necessidade primária na hierarquia de Maslow.",
       "Autorrealização é o topo, secundária."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -746,14 +688,14 @@
     "explanation": "As áreas clássicas (PMBOK) incluem risco, custos e qualidade; “oportunidade” não é área de conhecimento autônoma, logo é a incorreta.",
     "optionExplanations": [
       "Risco é área de conhecimento.",
-      "",
+      "Oportunidade não é área de conhecimento do PMBOK; é a incorreta.",
       "Custos é área de conhecimento.",
       "Qualidade é área de conhecimento."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -776,7 +718,7 @@
     "answer": 0,
     "explanation": "Art. 147 da Lei 8.112/1990: afastamento cautelar de até 60 dias, sem prejuízo da remuneração, para não influir na apuração.",
     "optionExplanations": [
-      "",
+      "Afastamento cautelar de até 60 dias, sem prejuízo da remuneração.",
       "O prazo de conclusão do PAD é de 60 dias, prorrogável por igual período (art. 152), não 90.",
       "Os autos da sindicância integram o PAD como peça informativa (art. 154).",
       "A autoridade julgadora decide em 20 dias do recebimento (art. 167)."
@@ -784,7 +726,7 @@
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -808,14 +750,14 @@
     "explanation": "Art. 118, §3º, da Lei 8.112/1990: é proibido perceber vencimento de cargo efetivo com proventos da inatividade, salvo se os cargos forem acumuláveis na atividade.",
     "optionExplanations": [
       "A proibição alcança também empresas públicas e sociedades de economia mista (art. 118, §1º).",
-      "",
+      "Vencimento + proventos só se os cargos forem acumuláveis na atividade.",
       "Acumulação lícita exige compatibilidade de horários (CF, art. 37, XVI).",
       "Há exceção: se houver compatibilidade, pode manter um cargo efetivo ao assumir comissão (art. 119)."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -838,15 +780,15 @@
     "answer": 3,
     "explanation": "Art. 74, II, da Lei 14.133/2021: é inexigível a contratação de profissional do setor artístico consagrado, direto ou por empresário exclusivo.",
     "optionExplanations": [
-      "Fornecedor distinto/exclusividade é o inciso I, e a redação inverte a exclusividade.",
+      "O inciso I exige fornecedor exclusivo; a alternativa fala em produtores/empresas distintos, invertendo a hipótese.",
       "Diálogo competitivo é modalidade licitatória, não inexigibilidade.",
       "Serviços técnicos especializados admitem inexigibilidade, mas é vedada para publicidade/divulgação (art. 74, III).",
-      ""
+      "Artista consagrado é hipótese de inexigibilidade (art. 74, II)."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -871,13 +813,13 @@
     "optionExplanations": [
       "Publicidade permite e pressupõe controle popular.",
       "Legalidade: a Administração só faz o que a lei permite; sem previsão, a atividade é ilícita.",
-      "",
+      "Impessoalidade veda favorecimentos e perseguições.",
       "Nepotismo é vedado também na Administração indireta (Súmula Vinculante 13)."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -901,14 +843,14 @@
     "explanation": "Anulação/invalidação decorre de vício de legalidade e gera nulidade; revogação é juízo de conveniência e oportunidade sobre ato válido.",
     "optionExplanations": [
       "Revogação e anulação têm fundamentos distintos.",
-      "",
+      "A invalidação decorre de vício de legalidade.",
       "Anulação não é revogação; são institutos diferentes.",
       "Anula-se ato ilegal; ato lícito pode ser revogado por conveniência."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -934,12 +876,12 @@
       "Polícia administrativa não se confunde com polícia judiciária.",
       "Há limites legais e constitucionais ao poder de polícia.",
       "O conceito legal está no art. 78 do CTN.",
-      ""
+      "A autoexecutoriedade dispensa prévia ida ao Judiciário."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -964,13 +906,13 @@
     "optionExplanations": [
       "Locomoção é o inciso XV.",
       "Meio ambiente é direito difuso do art. 225, não o exercido no ato.",
-      "",
+      "Reunião pacífica com prévio aviso: CF, art. 5º, XVI.",
       "Associação é o inciso XVII, distinto de reunir-se."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -993,7 +935,7 @@
     "answer": 0,
     "explanation": "Art. 23, II, da CF: cuidar da saúde e assistência pública e da proteção/garantia das pessoas com deficiência é competência comum de todos os entes.",
     "optionExplanations": [
-      "",
+      "Saúde/assistência e proteção à pessoa com deficiência: competência comum (art. 23, II).",
       "Relações com Estados estrangeiros é competência exclusiva da União (art. 21, I).",
       "Serviço postal é competência exclusiva da União (art. 21, X).",
       "Organizar Judiciário/MP/Defensoria do DF e Territórios é competência da União (art. 21, XIII)."
@@ -1001,7 +943,7 @@
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1025,14 +967,14 @@
     "explanation": "CF, art. 85, VII: atentar contra o cumprimento das leis e das decisões judiciais é crime de responsabilidade presidencial.",
     "optionExplanations": [
       "Não é hipótese do art. 85.",
-      "",
+      "Atentar contra o cumprimento das leis e decisões judiciais: CF, art. 85, VII.",
       "Não é hipótese do art. 85.",
       "Não é hipótese do art. 85."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1058,12 +1000,12 @@
       "Mandado de segurança contra juiz estadual não é competência originária do TRF.",
       "Conflitos entre juízes vinculados ao Tribunal; a redação fala em desvinculados.",
       "Causas de tratado/contrato da União com Estado estrangeiro são da Justiça Federal de 1ª instância (art. 109, II).",
-      ""
+      "Habeas corpus contra juiz federal é competência originária do TRF."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1087,14 +1029,14 @@
     "explanation": "Art. 195, caput, da CF: a seguridade é financiada por toda a sociedade, direta e indiretamente, com recursos dos orçamentos da União, Estados, DF e Municípios, além das contribuições sociais.",
     "optionExplanations": [
       "Omite os orçamentos dos demais entes federativos.",
-      "",
+      "Financiamento com recursos dos orçamentos de todos os entes federativos.",
       "Contribuição não incide sobre aposentadoria/pensão do RGPS (art. 195, II).",
       "Também não incide sobre aposentadoria do RGPS."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1119,44 +1061,13 @@
     "optionExplanations": [
       "Inventários são instrumento de proteção (§1º), não bem listado no caput.",
       "Tombamento é instrumento de proteção (§1º).",
-      "",
+      "As formas de expressão integram o patrimônio cultural (CF, art. 216, I).",
       "Registros são instrumento de proteção (§1º)."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
-    "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
-    "license": "Prova pública oficial",
-    "origin": "prova-anterior"
-  },
-  {
-    "id": "trf5-2024-tecnico-adm-037",
-    "subject": "Direito Penal",
-    "topic": "Falso testemunho ou falsa perícia (CP, art. 342)",
-    "banca": "IBFC",
-    "level": "Superior",
-    "curso": "Tribunais",
-    "difficulty": "Média",
-    "question": "(TRF-5 2024, Técnico Judiciário - Área Administrativa, questão 37) Sobre o crime de falso testemunho ou falsa perícia, previsto no artigo 342 do Código Penal, assinale a alternativa correta.",
-    "options": [
-      "Pode cometê-lo tanto a testemunha, quanto o perito, o contador, o tradutor, o intérprete ou a vítima, em processo judicial ou administrativo, inquérito policial ou em juízo arbitral",
-      "Pode ser cometido por testemunha ou perito somente em processo judicial ou em inquérito policial",
-      "Pode ser cometido por qualquer pessoa ouvida em processo judicial ou administrativo, inquérito policial ou em juízo arbitral, desde que faça afirmação falsa ou negue ou se omita sobre a verdade",
-      "A testemunha que, regularmente ouvida em processo judicial, esquece-se de mencionar fato juridicamente relevante, se não age intencionalmente, não comete crime algum"
-    ],
-    "answer": 3,
-    "explanation": "O art. 342 do CP exige dolo: testemunha que, sem intenção, esquece fato relevante não comete o crime.",
-    "optionExplanations": [
-      "A vítima não é sujeito ativo do art. 342.",
-      "O crime também ocorre em processo administrativo e juízo arbitral.",
-      "Não é “qualquer pessoa”; há rol de sujeitos (testemunha, perito, contador, tradutor, intérprete).",
-      ""
-    ],
-    "ano": 2024,
-    "orgao": "TRF-5",
-    "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1177,17 +1088,17 @@
       "Aquele que injuriar alguém, ofendendo-lhe a dignidade ou o decoro em razão de sua raça ou cor, etnia ou procedência nacional não pratica crime de racismo, embora sua conduta seja hoje considerada delito previsto na mesma lei"
     ],
     "answer": 3,
-    "explanation": "A injúria racial foi incluída na Lei 7.716/1989 (art. 2º-A, pela Lei 14.532/2023) como delito da lei; a banca a distingue, na redação da alternativa, do crime de racismo em sentido estrito. As demais alternativas contrariam a lei (etnia abrangida; recusa de atendimento exige o contexto do art. 5º etc.).",
+    "explanation": "A injúria racial foi incluída na Lei 7.716/1989 (art. 2º-A, pela Lei 14.532/2023) como delito da lei; a banca a distingue, na redação da alternativa, do crime de racismo em sentido estrito. As demais alternativas contrariam a lei (etnia abrangida; recusa de atendimento exige os contextos previstos nos arts. 5º a 14 da lei).",
     "optionExplanations": [
       "Idade/deficiência não são os marcadores da Lei 7.716/1989.",
       "Etnia está expressamente abrangida (art. 1º).",
-      "A recusa punida é a dos arts. 5º/6º, nos estabelecimentos e contextos previstos, não “em qualquer circunstância”.",
-      ""
+      "A lei pune recusas/impedimentos nos contextos nela previstos (acesso a estabelecimentos, serviços e cargos, arts. 5º a 14), não uma recusa genérica “em qualquer circunstância”.",
+      "A injúria racial é delito da Lei nº 7.716/1989 (art. 2º-A), distinto na redação da banca."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1212,13 +1123,13 @@
     "optionExplanations": [
       "A lei pune fabricar/comercializar/distribuir/veicular símbolos nazistas (art. 20, §1º), não a tatuagem coberta em si.",
       "Há aumento de pena para funcionário público (art. 20-B, incluído pela Lei 14.532/2023).",
-      "",
+      "A perda do cargo exige declaração motivada na sentença (art. 18).",
       "Crime por rede social/internet tem aumento de pena (art. 20, §2º, na redação atual)."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1242,14 +1153,14 @@
     "explanation": "Exigir informação sem amparo legal, por mero capricho, configura abuso de autoridade (Lei 13.869/2019, art. 33, na lógica do dolo específico de prejudicar/beneficiar/capricho).",
     "optionExplanations": [
       "Prisão em flagrante por qualquer pessoa é permitida (CPP, art. 301).",
-      "",
+      "Exigir informação sem amparo legal, por capricho, é abuso de autoridade.",
       "Atraso por desídia/negligência, sem dolo específico, não caracteriza o delito.",
       "Informação inverídica por erro, sem dolo, não caracteriza abuso de autoridade."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1273,14 +1184,14 @@
     "explanation": "I: revisão criminal cabe a qualquer tempo após o trânsito em julgado, mesmo cumprida/extinta a pena (CPP, art. 622). II: juiz pode conceder HC de ofício (CPP, art. 654, §2º). III: não cabe HC contra multa (Súmula 693 do STF). Corretas I e II.",
     "optionExplanations": [
       "Inclui a III, incorreta pela Súmula 693/STF.",
-      "",
+      "Revisão a qualquer tempo e HC de ofício; multa não admite HC.",
       "Inclui a III e exclui a II, correta.",
       "Exclui a I, correta, e inclui a III, incorreta."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1306,12 +1217,12 @@
       "Inclui I e IV, incorretas.",
       "Inclui I e IV, incorretas.",
       "I e IV são as incorretas.",
-      ""
+      "Cheque: domicílio da vítima; ação privada: opção pelo domicílio do réu."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1335,14 +1246,14 @@
     "explanation": "CPP, art. 492, I, “e”: no Júri, condenação a pena igual ou superior a 15 anos autoriza a execução provisória. O STF vedou a execução automática após 2ª instância (ADCs 43, 44 e 54).",
     "optionExplanations": [
       "STF decidiu contra a execução após acórdão de 2ª instância.",
-      "",
+      "No Júri, pena superior a 15 anos admite execução provisória.",
       "Violência/grave ameaça, só por si, não autoriza preventiva; exigem-se fumus e periculum (arts. 312/313).",
       "Juiz não decreta preventiva de ofício em nenhuma fase; exige representação/requerimento (art. 311)."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1365,7 +1276,7 @@
     "answer": 0,
     "explanation": "II: decisão genérica, sem fundamentação concreta, é nula (CPP, arts. 312 e 315). III: roubo circunstanciado tem pena máxima superior a 4 anos, logo delegado não arbitra fiança (art. 322). I: revisão da preventiva é a cada 90 dias (art. 316, parágrafo único), não até 03/07. IV: não se apresentar para cumprir pena é perda da fiança, não quebra. Corretas II e III.",
     "optionExplanations": [
-      "",
+      "Fundamentação genérica nula e delegado sem fiança no roubo: II e III.",
       "Inclui IV, que confunde quebra com perda da fiança.",
       "Inclui I e IV, incorretas.",
       "Inclui I e IV, incorretas."
@@ -1373,7 +1284,7 @@
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1398,13 +1309,13 @@
     "optionExplanations": [
       "RESE pode ter efeito suspensivo em hipóteses legais (art. 584); apelação nem sempre o tem.",
       "Prazos de interposição e razões diferem entre os recursos.",
-      "",
+      "Apelação e RESE cabem cada qual em suas hipóteses legais.",
       "Prevalece a fungibilidade/unirrecorribilidade: não se interpõem os dois simultaneamente pelo mesmo capítulo."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1429,13 +1340,13 @@
     "optionExplanations": [
       "Sem rol de antecedentes, a doutrina classifica como terceira geração, não quarta.",
       "Lavagem é crime permanente/continuado na ocultação, não simplesmente instantâneo.",
-      "",
+      "A infiltração de agentes é admitida na lavagem de dinheiro.",
       "Perdimento é em favor da União ou do Estado, conforme a competência (art. 7º, I)."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1459,14 +1370,14 @@
     "explanation": "CPC, art. 335, I: não havendo autocomposição, o prazo de 15 dias para contestar conta da audiência infrutífera (ou da última sessão).",
     "optionExplanations": [
       "No litisconsórcio, o prazo conta da manifestação de cada litisconsorte, sem a contagem em dobro descrita.",
-      "",
+      "Contestação em 15 dias contados da audiência infrutífera.",
       "A audiência só não ocorre se ambas as partes manifestarem desinteresse ou não admitir autocomposição (art. 334, §4º).",
       "Prazos em dobro para litisconsortes com procuradores distintos seguem o art. 229, não contagem sucessiva."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1492,12 +1403,12 @@
       "Não há hierarquia legal entre prova documental e testemunhal.",
       "Inspeção judicial pode ser determinada de ofício (art. 481).",
       "Casamento se prova pela certidão do registro; prova testemunhal é excepcional/supletiva.",
-      ""
+      "A distribuição diversa do ônus da prova pode ser convencionada."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1522,13 +1433,13 @@
     "optionExplanations": [
       "Sentença sem Bruno não resolveria uniformemente a relação contratual.",
       "Residência no exterior não dispensa o litisconsórcio necessário.",
-      "",
+      "A rescisão exige demandar Antônio e Bruno: litisconsórcio necessário.",
       "Posse da coisa não afasta a necessidade de demandar ambos os contratantes."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1552,14 +1463,14 @@
     "explanation": "Pagamento é defesa de mérito indireta: fato extintivo do direito do autor alegado pelo réu (CPC, art. 336).",
     "optionExplanations": [
       "Defesa peremptória extingue o processo sem mérito; dilatória apenas altera seu curso.",
-      "",
+      "Pagamento é defesa de mérito indireta (fato extintivo).",
       "Contestação e reconvenção são apresentadas na mesma peça/momento (art. 343).",
       "Reconvenção pode ampliar subjetivamente a demanda, trazendo terceiro (art. 343, §§3º e 4º)."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1582,7 +1493,7 @@
     "answer": 0,
     "explanation": "CPC, art. 356: o juiz pode julgar parcialmente o mérito de pedido incontroverso ou em condições de imediato julgamento, prosseguindo a instrução quanto ao restante.",
     "optionExplanations": [
-      "",
+      "Julgamento parcial do mérito com instrução do restante é possível.",
       "Improcedência liminar (art. 332) dispensa citação prévia do réu.",
       "Indeferida a inicial, não se cita o réu (art. 330/331).",
       "Réu que alega ilegitimidade deve indicar o sujeito correto se souber, sob pena de responsabilidade (art. 339)."
@@ -1590,7 +1501,7 @@
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1616,12 +1527,12 @@
       "Prazos nos Juizados são em dias úteis (Lei 9.099/1995, art. 12-A).",
       "Intervenção de terceiro é vedada, salvo o incidente de desconsideração; denunciação da lide não é admitida.",
       "Cabe recurso extraordinário, não recurso especial, das turmas recursais.",
-      ""
+      "Os Juizados Especiais Federais não admitem reexame necessário."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1646,13 +1557,13 @@
     "optionExplanations": [
       "Efeito suspensivo não é automático em nenhum dos dois.",
       "A matéria dos embargos é mais ampla que a da impugnação (arts. 917 e 525, §1º).",
-      "",
+      "A suspensão exige probabilidade, perigo e garantia; não é automática.",
       "Também se exige probabilidade do direito, não só perigo e garantia."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1675,7 +1586,7 @@
     "answer": 0,
     "explanation": "CPC, art. 212: atos processuais realizam-se em dias úteis, das 6 às 20 horas, ressalvadas exceções.",
     "optionExplanations": [
-      "",
+      "Atos processuais, em regra, das 6h às 20h em dias úteis.",
       "Liquidação/cumprimento provisório de decisão parcial é possível, com caução conforme o caso (arts. 356 e 520).",
       "Calendário processual vincula as partes e o juiz (art. 191, §2º).",
       "Saúde, por si, não é hipótese do art. 189; segredo envolve, por exemplo, intimidade e dados protegidos."
@@ -1683,7 +1594,7 @@
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1709,12 +1620,12 @@
       "“Confiscatoriedade” não é objetivo da seguridade.",
       "Retroatividade não é objetivo; seletividade existe, mas o conjunto está errado.",
       "Redutibilidade e anterioridade contrariam os objetivos constitucionais.",
-      ""
+      "Universalidade, equidade e irredutibilidade são objetivos do art. 194 da CF."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1737,7 +1648,7 @@
     "answer": 0,
     "explanation": "Art. 195, I, da CF: contribuições do empregador/empresa incidem sobre folha de salários, receita ou faturamento e lucro.",
     "optionExplanations": [
-      "",
+      "Folha de salários, receita/faturamento e lucro (CF, art. 195, I).",
       "Patrimônio não é base do art. 195, I.",
       "Despesas não são base de incidência.",
       "Patrimônio, despesas e serviços não são as bases constitucionais."
@@ -1745,7 +1656,7 @@
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1770,13 +1681,13 @@
     "optionExplanations": [
       "Proteção é ao desemprego involuntário (art. 201, III).",
       "Pensão por morte não é de meio salário mínimo ao cônjuge/companheiro.",
-      "",
+      "Proteção à maternidade, especialmente à gestante (CF, art. 201, II).",
       "Auxílio-reclusão é só para dependentes de segurado de baixa renda (art. 201, IV)."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1802,12 +1713,12 @@
       "Empréstimo compulsório exige lei complementar e hipóteses do art. 148, não só guerra.",
       "Ao DF cabem impostos estaduais e municipais (art. 147).",
       "Contribuições sociais/CIDE/categorias são, em regra, da União (art. 149).",
-      ""
+      "Impostos, taxas e contribuição de melhoria: CF, art. 145."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1832,13 +1743,13 @@
     "optionExplanations": [
       "É a obrigação acessória que, inobservada, converte-se em principal quanto à penalidade (art. 113, §3º).",
       "As definições de fato gerador estão invertidas (arts. 114 e 115).",
-      "",
+      "O lançamento constitui o crédito tributário (CTN, art. 142).",
       "A lista mistura hipóteses de suspensão (art. 151) e extinção (art. 156) do crédito."
     ],
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
@@ -1861,7 +1772,7 @@
     "answer": 0,
     "explanation": "Art. 150, I, da CF: é vedado exigir ou aumentar tributo sem lei que o estabeleça (legalidade tributária).",
     "optionExplanations": [
-      "",
+      "Legalidade tributária: tributo só pode ser exigido por lei (CF, art. 150, I).",
       "É vedada distinção em razão de ocupação profissional/função (art. 150, II).",
       "Há exceção: cobrança de pedágio (art. 150, V).",
       "É vedado estabelecer diferença tributária por procedência/destino (art. 152)."
@@ -1869,7 +1780,7 @@
     "ano": 2024,
     "orgao": "TRF-5",
     "cargo": "Técnico Judiciário - Área Administrativa",
-    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito preliminar oficial do IBFC reproduzido publicamente, cruzado com as respostas da prova no Qconcursos/Aprova Concursos (60 questões, sem anulação indicada para este cargo) e com o resultado definitivo/homologação do certame (Ato nº 602/2024, DOU de 23/12/2024). Ressalva: o PDF do gabarito pós-recurso deste cargo ficou atrás de login do candidato no site do IBFC e não foi localizado reproduzido publicamente; por isso o gabarito usado é o preliminar oficial cruzado como descrito, conferido questão a questão. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf",
+    "source": "Prova oficial TRF-5 (sede Recife/PE) — Edital nº 17/2024, IBFC, Técnico Judiciário - Área Administrativa (IBFC_22), aplicada em 13/10/2024; gabarito pós-recurso oficial do IBFC (IBFC_22) reproduzido publicamente, conferido questão a questão contra o gabarito preliminar oficial: questões 6, 7 e 37 anuladas (excluídas deste banco) e questão 11 alterada de C para B; as demais 56 respostas coincidem com o preliminar. Ressalva da Q11: a alteração para B diverge do conteúdo da Lei nº 13.146/2015 (adaptações razoáveis, alternativa C), divergência registrada na explicação da questão; não foi localizada versão retificada do gabarito pós-recurso deste cargo. Resultado final homologado pelo Ato nº 602/2024, DOU de 23/12/2024. Caderno: https://arquivos.qconcursos.com/prova/arquivo_prova/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-prova.pdf ; gabarito preliminar (reprodução): https://arquivos.qconcursos.com/prova/arquivo_gabarito/122623/ibfc-2024-trf-5-regiao-tecnico-judiciario-area-administrativa-gabarito.pdf ; gabarito pós-recurso (reprodução): https://pt.scribd.com/document/938429149/C0rAA3ZtNVV1DPb3IAXNbdwHblpuhtyFbnY4UNcw",
     "sourceUrl": "https://www.trf5.jus.br/index.php/noticias/leitura-de-noticias?/id=325849",
     "license": "Prova pública oficial",
     "origin": "prova-anterior"
