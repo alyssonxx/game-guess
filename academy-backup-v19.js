@@ -598,7 +598,10 @@
   function updateBadge() {
     const b = document.querySelector('[data-gga19-tab]');
     if (!b) return;
-    b.innerHTML = `<span>💾</span>Backup${backupDue() ? ' <em class="gga19-badge">!</em>' : ''}`;
+    const html = `<span>💾</span>Backup${backupDue() ? ' <em class="gga19-badge">!</em>' : ''}`;
+    // só reescreve se mudou: mount() roda a cada mutação do DOM e reescrever
+    // igual disparava o MutationObserver em loop infinito (travava a Academia)
+    if (b.innerHTML !== html) b.innerHTML = html;
   }
   function mount() {
     const nav = document.querySelector('#academyScreen #gga6Nav');
