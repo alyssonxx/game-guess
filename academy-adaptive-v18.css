@@ -1,0 +1,97 @@
+/* Academia V18 — 🎯 Treino Adaptativo. Mobile-first, camada aditiva:
+   só classes .gga18-*, herda fonte/cor do tema e usa superfícies
+   translúcidas para combinar com o fundo escuro atual da Academia
+   (mesma linguagem visual da V17). Alvos de toque >= 44px. */
+.gga18 { max-width: 760px; margin: 0 auto; padding: 4px 2px 28px; }
+.gga18-head h3 { margin: 8px 0 10px; font-size: 1.35rem; }
+.gga18-head p { line-height: 1.55; margin: 0 0 14px; }
+.gga18-h { margin: 22px 0 10px; font-size: 1.08rem; }
+.gga18-h small { opacity: .75; font-weight: 600; }
+.gga18-hint { font-size: .88rem; line-height: 1.45; opacity: .85; margin: 8px 0; }
+.gga18-empty { font-size: .92rem; line-height: 1.5; opacity: .8; margin: 6px 0; }
+.gga18-alert { line-height: 1.5; padding: 12px 14px; border-radius: 14px; margin: 12px 0;
+  border: 1px solid rgba(104,242,219,.45); background: rgba(104,242,219,.1); }
+.gga18-tag { font-size: .72rem; font-weight: 800; padding: 2px 8px; border-radius: 999px;
+  background: rgba(104,242,219,.16); border: 1px solid rgba(104,242,219,.5); vertical-align: middle; white-space: nowrap; }
+
+/* tamanhos de sessão */
+.gga18-sizes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 6px 0 4px; }
+.gga18-size { min-height: 64px; padding: 12px 8px; border-radius: 16px; cursor: pointer; font: inherit; color: inherit;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+  border: 1px solid rgba(255,255,255,.22); background: linear-gradient(160deg, rgba(255,255,255,.09), rgba(255,255,255,.03)); }
+.gga18-size b { font-size: 1rem; }
+.gga18-size small { opacity: .8; }
+.gga18-size.main { border-color: rgba(104,242,219,.65); background: linear-gradient(160deg, rgba(104,242,219,.22), rgba(255,212,90,.1)); }
+.gga18-size:active { transform: scale(.98); }
+
+/* linhas de diagnóstico / calibração */
+.gga18-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 9px 0;
+  border-bottom: 1px solid rgba(255,255,255,.09); }
+.gga18-row-name { flex: 1 1 180px; min-width: 0; line-height: 1.35; }
+.gga18-row-name small { opacity: .75; }
+.gga18-bar { flex: 0 1 110px; height: 9px; border-radius: 999px; overflow: hidden; background: rgba(255,255,255,.12); }
+.gga18-bar > i { display: block; height: 100%; border-radius: inherit;
+  background: linear-gradient(90deg,#ff8a5a,#ffd45a,#68f2db); transition: width .3s ease; }
+.gga18-mini { min-height: 44px; padding: 9px 14px; border-radius: 11px; cursor: pointer; font: inherit; font-weight: 800;
+  border: 0; background: linear-gradient(135deg,#68f2db,#ffd45a); color: #12302a; }
+.gga18-mini.ghost { background: rgba(255,255,255,.08); color: inherit; border: 1px solid rgba(255,255,255,.24); }
+
+/* botões */
+.gga18-cta { display: block; width: 100%; min-height: 54px; padding: 14px 18px; border: 0; border-radius: 14px;
+  font: inherit; font-weight: 900; font-size: 1.02rem; cursor: pointer; margin: 14px 0 4px;
+  background: linear-gradient(135deg,#68f2db,#ffd45a); color: #12302a; }
+.gga18-cta:active { transform: scale(.99); }
+.gga18-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+.gga18-btn { min-height: 48px; padding: 11px 16px; border-radius: 12px; cursor: pointer; font: inherit; font-weight: 700;
+  color: inherit; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.24);
+  display: inline-flex; align-items: center; justify-content: center; }
+.gga18-btn.main { border: 0; background: linear-gradient(135deg,#68f2db,#ffd45a); color: #12302a; font-weight: 900; }
+.gga18-btn.ghost { background: none; border-color: rgba(255,255,255,.16); opacity: .85; margin-top: 14px; }
+
+/* questão */
+.gga18-progress { height: 8px; border-radius: 999px; overflow: hidden; background: rgba(255,255,255,.12); margin: 6px 0 12px; }
+.gga18-progress > span { display: block; height: 100%; border-radius: inherit;
+  background: linear-gradient(90deg,#68f2db,#ffd45a); transition: width .3s ease; }
+.gga18-meta { margin: 4px 0; line-height: 1.45; }
+.gga18-meta.sub { opacity: .8; font-size: .9rem; margin-bottom: 12px; }
+.gga18-question { font-size: 1.05rem; line-height: 1.6; padding: 16px; border-radius: 16px; margin-bottom: 14px;
+  border: 1px solid rgba(255,255,255,.18); background: linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.02));
+  white-space: pre-wrap; overflow-wrap: anywhere; }
+.gga18-options { display: grid; gap: 10px; }
+.gga18-option { min-height: 52px; text-align: left; padding: 13px 15px; border-radius: 14px; cursor: pointer;
+  font: inherit; color: inherit; line-height: 1.45; overflow-wrap: anywhere;
+  border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.06); }
+.gga18-option b { display: inline-grid; place-items: center; width: 26px; height: 26px; margin-right: 8px;
+  border-radius: 8px; background: rgba(255,255,255,.14); vertical-align: middle; }
+.gga18-option:active { transform: scale(.995); }
+.gga18-option.right { border-color: rgba(80,220,150,.8); background: rgba(80,220,150,.16); }
+.gga18-option.wrong { border-color: rgba(255,110,110,.85); background: rgba(255,110,110,.15); }
+.gga18-option.dim { opacity: .55; }
+.gga18-option:disabled { cursor: default; }
+.gga18-verdict { font-weight: 900; font-size: 1.05rem; margin: 16px 0 8px; }
+.gga18-verdict.ok { color: #6fe3a5; }
+.gga18-verdict.no { color: #ff9a9a; }
+.gga18-explain { line-height: 1.6; padding: 14px 16px; border-radius: 14px; margin-bottom: 8px;
+  border: 1px solid rgba(255,212,90,.4); background: rgba(255,212,90,.09); white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* chips de confiança / motivo */
+.gga18-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 10px; }
+.gga18-chip { min-height: 44px; padding: 9px 14px; border-radius: 999px; cursor: pointer; font: inherit; font-weight: 700;
+  color: inherit; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.24); }
+.gga18-chip.on { border-color: rgba(104,242,219,.8); background: rgba(104,242,219,.2); }
+
+/* favoritas / nota */
+.gga18-fav { padding: 11px 14px; border-radius: 14px; margin-bottom: 9px;
+  border: 1px solid rgba(255,212,90,.35); background: rgba(255,212,90,.07); }
+.gga18-fav p { margin: 5px 0; line-height: 1.45; opacity: .92; }
+.gga18-fav small { opacity: .85; }
+.gga18-note { width: 100%; box-sizing: border-box; font: inherit; color: inherit; line-height: 1.45;
+  padding: 12px 14px; border-radius: 12px; margin: 4px 0 8px;
+  border: 1px solid rgba(255,212,90,.45); background: rgba(0,0,0,.25); }
+
+@media (max-width: 420px) {
+  .gga18-sizes { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .gga18-size b { font-size: .92rem; }
+  .gga18-bar { flex-basis: 70px; }
+  .gga18-actions .gga18-btn { flex: 1 1 100%; }
+}
