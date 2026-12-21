@@ -16,7 +16,7 @@
   // questao 15 Tipo 1 foi atribuida a todos os candidatos (excluida).
   // Restam 79 questoes. A tabela da questao 3 e os textos-base das
   // questoes 46 a 48, 49 e 50 e 61 a 64 foram reproduzidos em texto.
-  // Explicacoes proprias do Game Guess, fundamentadas na norma vigente
+  // Correcao 21/12/2026: q73 gabarito corrigido para D (Ministerio da Economia, LRF art. 32) e explicacoes das q35/q47/q64 alinhadas ao gabarito definitivo. Explicacoes proprias do Game Guess, fundamentadas na norma vigente
   // a epoca da prova (ex.: questao 73, Ministerio da Economia em 2022).
   const questions =   [
     {
@@ -37,7 +37,13 @@
       ],
       "answer": 2,
       "explanation": "Aumento de alíquota de ICMS submete-se à anterioridade anual e à nonagesimal (CF, art. 150, III, b e c): publicado em 28/09/2022, só alcança fatos geradores do exercício seguinte e após 90 dias da publicação, prevalecendo o marco mais tardio — daí a alternativa C.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. A publicação não autoriza cobrança imediata: aumento de ICMS deve respeitar as anterioridades anual e nonagesimal do art. 150, III, b e c, da CF.",
+        "Incorreta, por incompleta. Além de aguardar o exercício seguinte, é preciso cumprir 90 dias da publicação; vale o marco que ocorrer por último.",
+        "Correta. O aumento só alcança fatos geradores do exercício financeiro seguinte e após a anterioridade nonagesimal, prevalecendo a data mais tardia.",
+        "Incorreta. A vigência fixada na lei (28/10/2022) não afasta as garantias constitucionais da anterioridade anual e da nonagesimal.",
+        "Incorreta. Os 90 dias contam-se da publicação da lei, não da vigência nela prevista, e ainda é necessário aguardar o exercício seguinte."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -64,7 +70,13 @@
       ],
       "answer": 3,
       "explanation": "A CF veda à União instituir isenção de tributos estaduais ou municipais (art. 151, III). Decreto federal isentando ICMS é inconstitucional, e a vedação alcança também tributo municipal, o que afasta a alternativa E.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Nem lei complementar federal pode conceder isenção de ICMS: o art. 151, III, da CF veda à União isentar tributos estaduais.",
+        "Incorreta. Trocar o decreto por lei ordinária federal não sana o vício, pois falta competência à União para isentar tributo estadual.",
+        "Incorreta. Resolução do Senado tem papéis específicos no ICMS, como alíquotas interestaduais, mas não concede isenção de tributo estadual.",
+        "Correta. A União não pode instituir isenção de tributos estaduais ou municipais (CF, art. 151, III); o decreto é inconstitucional.",
+        "Incorreta. A vedação do art. 151, III, alcança também tributos municipais, de modo que a ressalva final torna a alternativa falsa."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -91,7 +103,13 @@
       ],
       "answer": 2,
       "explanation": "Na venda interestadual a destinatário não contribuinte do ICMS, o remetente (empresa B) recolhe a alíquota interestadual ao Estado de origem (SP) e o DIFAL ao Estado de destino (PE), nos termos do art. 155, §2º, VII e VIII, da CF, com a redação da EC 87/2015.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Inverte sujeitos e alíquotas: quem recolhe é o remetente B, não o destinatário não contribuinte A.",
+        "Incorreta. A empresa A, destinatária não contribuinte, não é a responsável nem pela interestadual nem pelo DIFAL nesta hipótese.",
+        "Correta. O remetente B recolhe a alíquota interestadual a SP e o DIFAL a PE, conforme o art. 155, §2º, VII e VIII, da CF (EC 87/2015).",
+        "Incorreta. Acerta o DIFAL por B para PE, mas erra ao atribuir a alíquota interestadual em SP à destinatária A.",
+        "Incorreta. Embora o sujeito seja B nos dois recolhimentos, as alíquotas estão trocadas: interestadual para a origem e DIFAL para o destino."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -118,7 +136,13 @@
       ],
       "answer": 2,
       "explanation": "O CTN admite delegar a outra pessoa jurídica de direito público as funções de arrecadar/fiscalizar (art. 7º), mas a delegação não compreende a competência tributária e pode ser revogada a qualquer tempo; não se aplica a privilégios processuais do delegante nem cabe subdelegação a particular — logo, não pode ser outorgada a pessoa de direito privado (art. 7º, §§1º a 3º).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. A delegação do art. 7º do CTN pode ser revogada a qualquer tempo pelo ente delegante, sem necessidade de novo acordo.",
+        "Incorreta. A delegação não transfere os privilégios processuais do delegante a quem recebe as funções de arrecadar e fiscalizar.",
+        "Correta. Só se delegam funções de arrecadar e fiscalizar a outra pessoa jurídica de direito público; pessoa de direito privado não pode recebê-las.",
+        "Incorreta. Quem recebe a delegação não pode subdelegá-la a terceiro, público ou privado, nos termos do CTN.",
+        "Incorreta. A delegação é admitida pelo art. 7º do CTN; o que não se delega é a competência tributária para instituir o tributo."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -145,7 +169,13 @@
       ],
       "answer": 1,
       "explanation": "Taxa de serviço público remunera serviço específico e divisível efetivamente prestado ou posto à disposição, como a rede de esgoto instalada (CTN, art. 79, II). Fiscalização é taxa de polícia, e contribuição de melhoria exige valorização imobiliária decorrente de obra pública.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Fiscalização da emissão de passaporte é exercício do poder de polícia, remunerável por taxa de polícia, não por imposto.",
+        "Correta. Rede de esgoto instalada é serviço público específico e divisível, apto a ser remunerado por taxa de serviço (CTN, art. 79, II).",
+        "Incorreta. Contribuição de melhoria não decorre de qualquer obra pública, mas da valorização imobiliária dela resultante para o contribuinte.",
+        "Incorreta. Taxa de polícia exige fiscalização efetiva de atividade do contribuinte, não o custeio genérico das atividades do ente político.",
+        "Incorreta. Fiscalizar higiene em bares e restaurantes é poder de polícia; a taxa correspondente é a de polícia, não a de serviço público."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -172,7 +202,13 @@
       ],
       "answer": 0,
       "explanation": "CTN, art. 103: convênios entram em vigor na data neles prevista; atos normativos das autoridades administrativas, na data da publicação; decisões administrativas com eficácia normativa, 30 dias após a publicação.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. Pelo art. 103 do CTN: convênio, na data nele prevista; ato normativo administrativo, na publicação; decisão com eficácia normativa, 30 dias após.",
+        "Incorreta. Troca os marcos de I e II e reduz para 15 dias o prazo da decisão administrativa, que é de 30 dias.",
+        "Incorreta. O ato normativo entra em vigor na publicação, e a decisão com eficácia normativa só 30 dias depois, não o inverso.",
+        "Incorreta. Nem todos vigoram na publicação: o convênio segue a data nele prevista e a decisão normativa aguarda 30 dias.",
+        "Incorreta. Acerta I e II, mas a decisão coletiva com eficácia normativa não vigora de imediato; são 30 dias após a publicação."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -199,7 +235,13 @@
       ],
       "answer": 4,
       "explanation": "Interpreta-se literalmente a legislação sobre anistia (CTN, art. 111, II): não cabe estendê-la a outras penalidades (grupo A), a outro período (grupo B) nem a infrações por conluio sem previsão expressa — o CTN, aliás, exclui da anistia as infrações resultantes de conluio (art. 180, I). Todas as interpretações estão incorretas.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Nenhum dos três grupos está certo, pois a anistia se interpreta literalmente (CTN, art. 111, II).",
+        "Incorreta. O grupo A também erra: a anistia não se estende das dez penalidades listadas para todas as do ano de 2020.",
+        "Incorreta. Além do erro do grupo A, o grupo B erra ao estender a anistia para infrações de 2021 sem previsão legal.",
+        "Incorreta. O grupo C também erra: sem disposição expressa, a anistia não alcança infrações resultantes de conluio (CTN, art. 180, I).",
+        "Correta. Interpretação literal: sem ampliar penalidades, período ou hipóteses, os três grupos estão incorretos."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -226,7 +268,13 @@
       ],
       "answer": 3,
       "explanation": "P1 está incorreto: o lançamento é ato vinculado e obrigatório (CTN, art. 142, parágrafo único), sem dispensa discricionária da multa. P2 está incorreto: o fato gerador rege-se pela lei vigente à época de sua ocorrência (art. 144). P3 está correto: a legislação processual/fiscalizatória nova aplica-se aos procedimentos em curso (art. 144, §1º).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. P1 e P2 estão errados: o lançamento é vinculado e o fato gerador se rege pela lei da época de sua ocorrência.",
+        "Incorreta. P1 não está correto: o auditor não pode dispensar discricionariamente a multa, pois o lançamento é ato vinculado e obrigatório.",
+        "Incorreta. P3 está correto, porque a legislação de fiscalização nova se aplica aos procedimentos em curso (CTN, art. 144, §1º).",
+        "Correta. P1 incorreto (lançamento vinculado), P2 incorreto (lei do tempo do fato gerador) e P3 correto (norma processual nova aos procedimentos).",
+        "Incorreta. P3 está correto: a nova legislação sobre procedimentos de fiscalização aplica-se imediatamente aos procedimentos em andamento."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -253,7 +301,13 @@
       ],
       "answer": 2,
       "explanation": "Diretores e gerentes respondem pessoalmente pelos créditos resultantes de atos praticados com excesso de poderes ou infração à lei, ao contrato social ou aos estatutos (CTN, art. 135, III). Sem interesse comum, não há solidariedade do art. 124, I.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Sem interesse comum não há solidariedade do art. 124, I; Carlos responde pessoalmente pelo ato com infração ao estatuto.",
+        "Incorreta. Maria também responde pessoalmente, pelo excesso de poderes, e não solidariamente, ausente interesse comum.",
+        "Correta. Diretor e gerente respondem pessoalmente por atos com excesso de poderes ou infração à lei, contrato social ou estatutos (CTN, art. 135, III).",
+        "Incorreta. Não é responsabilidade por substituição: o art. 135, III, atribui responsabilidade pessoal a Carlos.",
+        "Incorreta. Maria responde pessoalmente pelo excesso de poderes; não se trata de substituição tributária."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -280,7 +334,13 @@
       ],
       "answer": 1,
       "explanation": "O direito de pleitear restituição extingue-se em 5 anos do pagamento indevido (CTN, art. 168, I): P1 (13/12/2017) e P2 (29/06/2017) foram pedidos em 16/03/2022, dentro do prazo. Em P3, o prazo é de 2 anos do trânsito em julgado da decisão que anulou a decisão condenatória (art. 168, II), também respeitado. Todos deferidos quanto ao prazo.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Os três pedidos estão dentro do prazo decadencial: 5 anos do pagamento indevido e 2 anos do trânsito em julgado, conforme o caso.",
+        "Correta. P1 e P2 respeitam os 5 anos do art. 168, I, do CTN, e P3 os 2 anos do trânsito em julgado (art. 168, II).",
+        "Incorreta. P2 também é tempestivo: pago em 29/06/2017 e pedido em 16/03/2022, dentro dos 5 anos.",
+        "Incorreta. P1 é tempestivo, pois o prazo corre do pagamento (13/12/2017), não do fato gerador de 2015; e P3 também está no prazo.",
+        "Incorreta. P2 e P3 também devem ser deferidos quanto ao prazo, pelos arts. 168, I e II, do CTN."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -307,7 +367,13 @@
       ],
       "answer": 0,
       "explanation": "Papel destinado à impressão de periódicos é imune (CF, art. 150, VI, d) — D1 não incide. Exportação é não incidência constitucional (art. 155, §2º, X, a) — D2 não incide. Embalagem (D3) e rótulos de remédio (D4) são operações tributadas normalmente.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. D1 é imune (papel para periódicos) e D2 é exportação não tributada; incidem apenas D3, embalagem, e D4, rótulos de remédio.",
+        "Incorreta. D1 não incide, pela imunidade do papel destinado à impressão de periódicos (CF, art. 150, VI, d).",
+        "Incorreta. D1 é imune e D2, exportação, tem não incidência constitucional; nenhuma das duas sofre ICMS.",
+        "Incorreta. D2 é exportação, fora do campo de incidência do ICMS; a venda tributada ao lado de D3 é a D4.",
+        "Incorreta. D2 não incide por ser exportação; quem incide com D4 é D3, papel para embalagem."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -334,7 +400,13 @@
       ],
       "answer": 4,
       "explanation": "O IPI não integra a base do ICMS quando a operação é entre contribuintes e a mercadoria se destina à industrialização ou comercialização; integra quando o destinatário é consumidor final (LC 87/1996, art. 13, §2º, e CF, art. 155, §2º, XI). Assim, integra em D2 (uso nos escritórios) e D3 (pessoas físicas), não em D1 (revenda) nem D4 (insumo industrial).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Em D1, revenda entre contribuintes, o IPI não integra a base do ICMS; integra em D2 e D3, de consumidor final.",
+        "Incorreta. D1 é comercialização entre contribuintes, hipótese em que o IPI fica fora da base do ICMS.",
+        "Incorreta. D3 integra, mas D4 não: computador como insumo industrial entre contribuintes exclui o IPI da base do ICMS.",
+        "Incorreta. D1 e D4 são operações entre contribuintes para revenda ou industrialização, sem integração do IPI.",
+        "Correta. O IPI integra a base do ICMS quando o destinatário é consumidor final: D2, uso nos escritórios, e D3, pessoas físicas."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -361,7 +433,13 @@
       ],
       "answer": 0,
       "explanation": "A isenção ou não tributação, salvo disposição em contrário, não gera crédito para compensação e acarreta anulação do crédito das operações anteriores (CF, art. 155, §2º, II). A exceção é a exportação, em que a manutenção do crédito é assegurada (LC 87/1996, art. 21, §2º, e art. 32). Logo, só não é permitido o crédito dos insumos do tipo A (isento).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. Só o tipo A, isento, não permite crédito dos insumos nem mantém créditos anteriores, salvo disposição em contrário.",
+        "Incorreta. O tipo B, exportação, é a exceção: a manutenção do crédito é assegurada mesmo sem tributação na saída.",
+        "Incorreta. Na exportação (tipo B) o crédito é mantido; quem não gera crédito é a operação isenta do tipo A.",
+        "Incorreta. Tipo B mantém crédito por ser exportação e tipo C, tributado normalmente, gera crédito na forma usual.",
+        "Incorreta. Operação tributada normalmente (tipo C) permite o crédito dos insumos pela não cumulatividade."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -388,7 +466,13 @@
       ],
       "answer": 2,
       "explanation": "Base de cálculo da substituição: valor da operação (R$ 5.000) + frete e seguro cobrados do adquirente (R$ 1.300 + R$ 1.000) + margem de valor agregado (R$ 700) = R$ 8.000, excluídos os encargos não cobrados. ICMS-ST = 30% × R$ 8.000 − ICMS da operação própria (20% × R$ 5.000 = R$ 1.000) = R$ 2.400 − R$ 1.000 = R$ 1.400 (LC 87/1996, arts. 8º e 10).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. R$ 710 não resulta da conta legal: base presumida de R$ 8.000 a 30%, menos o ICMS próprio de R$ 1.000.",
+        "Incorreta. R$ 1.250 subestima a base ou o imposto próprio; o cálculo correto leva a R$ 1.400.",
+        "Correta. Base ST: 5.000 + 1.300 + 1.000 + 700 = 8.000; 30% de 8.000 = 2.400, menos 20% de 5.000 (1.000), igual a R$ 1.400.",
+        "Incorreta. R$ 1.550 incluiria indevidamente encargos não cobrados do adquirente ou deduziria imposto próprio menor.",
+        "Incorreta. R$ 1.800 não deduz corretamente o ICMS da operação própria do imposto calculado sobre a base presumida."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -415,7 +499,13 @@
       ],
       "answer": 1,
       "explanation": "Estorna-se o crédito de energia elétrica consumida fora do processo industrial, como nos escritórios administrativos (LC 87/1996, art. 33, II), de insumos de saídas internas não tributadas (art. 21, I) e de veículo de passeio de uso da diretoria, alheio à atividade (art. 20, §1º). Mantém-se o crédito nas exportações (S2) e não há estorno por furto posterior à saída tributada (S4).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. S2 não se estorna: insumos de tratores exportados mantêm o crédito, e falta incluir S1 e S5.",
+        "Correta. Estornam-se energia dos escritórios (S1), insumos de saída interna não tributada (S3) e automóveis da diretoria (S5).",
+        "Incorreta. S4 não gera estorno, pois o furto ocorreu após a saída tributada e a entrega ao cliente; e falta S1.",
+        "Incorreta. S2, exportação, mantém crédito, e S4, furto posterior à saída, não impõe estorno; faltam S1 e S5.",
+        "Incorreta. S2 mantém o crédito por ser exportação; o estorno alcança S1, S3 e S5."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -442,7 +532,13 @@
       ],
       "answer": 2,
       "explanation": "Na LC 116/2003, a confecção de impressos gráficos personalizados para uso do encomendante é serviço tributável pelo ISS (item 13.05 da lista), mas rótulos e embalagens destinados à comercialização/industrialização do produto do encomendante configuram etapa do processo produtivo, sujeita ao ICMS. Panfletos internos e cartões de visita são impressos para uso próprio: ISS apenas sobre panfletos e cartões.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Rótulos destinados à comercialização do remédio são etapa produtiva, fora do ISS; panfletos internos, sim, sofrem ISS.",
+        "Incorreta. Cartões de visita sofrem ISS, mas rótulos de frascos para comercialização não são serviço gráfico tributável pelo ISS.",
+        "Correta. Panfletos internos e cartões de visita são impressos para uso do encomendante: ISS pelo item 13.05 da LC 116/2003.",
+        "Incorreta. Inclui os rótulos, que integram a comercialização do produto e não se submetem ao ISS nesta hipótese.",
+        "Incorreta. Além dos cartões, os panfletos de instruções para funcionários também são impressos para uso próprio, sujeitos ao ISS."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -469,7 +565,13 @@
       ],
       "answer": 3,
       "explanation": "A LC 160/2017 autorizou convênio do CONFAZ para remissão de créditos tributários constituídos ou não, decorrentes de incentivos concedidos sem convênio por legislação publicada até o início de sua produção de efeitos, e para a reinstituição desses incentivos. Não se trata de anistia de penalidades nem de revogação da LC 24/1975.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. A LC 160/2017 trata de remissão de créditos e reinstituição de incentivos, não de anistia de penalidades nos termos afirmados.",
+        "Incorreta. A remissão e a reinstituição dependem de convênio do CONFAZ autorizado pela LC 160/2017; não é dispensada a deliberação.",
+        "Incorreta. A reinstituição alcança incentivos ainda em vigor à época, observados os prazos da LC 160/2017, não os já extintos.",
+        "Correta. A LC 160/2017 permitiu convênio para remissão de créditos, constituídos ou não, de incentivos concedidos sem convênio até sua vigência.",
+        "Incorreta. A LC 24/1975 não foi revogada; a LC 160/2017 apenas criou regime de convalidação dos incentivos irregulares."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -496,7 +598,13 @@
       ],
       "answer": 4,
       "explanation": "Administradoras de cartão de crédito são instituições financeiras para os fins da LC 105/2001 (art. 1º, §1º, VI). A quebra do sigilo é admitida, entre outras hipóteses, para apuração de crimes contra a Administração Pública (art. 1º, §4º, VI), inclusive em inquérito policial.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Administradoras de cartão de crédito são instituições financeiras para a LC 105/2001 (art. 1º, §1º, VI), sujeitas ao sigilo.",
+        "Incorreta. A quebra do sigilo é admitida também em inquérito policial para os crimes do rol legal, sem exigir processo judicial instaurado.",
+        "Incorreta. Erra duas vezes: administradoras de cartão são instituições financeiras e crime contra a Administração Pública está no rol da LC 105/2001.",
+        "Incorreta. O crime está no rol, mas a premissa é falsa: administradoras de cartão de crédito são consideradas instituições financeiras.",
+        "Correta. Administradoras de cartão são instituições financeiras e crime contra a Administração Pública autoriza a quebra do sigilo (art. 1º, §4º, VI)."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -523,7 +631,13 @@
       ],
       "answer": 4,
       "explanation": "Ultrapassado o limite proporcional de receita bruta no ano de início de atividade, a exclusão retroage ao início das atividades se o excesso for superior a 20% do limite; se o excesso for de até 20%, a exclusão produz efeitos a partir do ano-calendário subsequente (LC 123/2006, art. 30, §1º, e art. 31). E1 (30%) retroage; E2 (10%) e E3 (1%) são excluídas a partir de 2022.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Ultrapassado o limite proporcional no ano de início, há exclusão; não se exige reincidência.",
+        "Incorreta. E3 também é excluída, ainda que o excesso seja de apenas 1%; o que muda é o momento dos efeitos.",
+        "Incorreta. Só E1, com excesso de 30% (acima de 20%), retroage ao início das atividades; E2, com 10%, só a partir de 2022.",
+        "Incorreta. E1 não aguarda 2022: excesso superior a 20% faz a exclusão retroagir ao início das atividades.",
+        "Correta. Excesso acima de 20% retroage ao início (E1); até 20%, a exclusão vale do ano seguinte (E2 e E3), conforme a LC 123/2006."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -550,7 +664,13 @@
       ],
       "answer": 0,
       "explanation": "A Lei estadual nº 15.730/2016 define mercadoria como qualquer bem móvel, corpóreo ou incorpóreo, nos termos da lei civil, suscetível de avaliação econômica, excluídos os direitos reais e pessoais de caráter patrimonial e as respectivas ações — texto literal da alternativa A.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. É a definição literal da Lei nº 15.730/2016: bem móvel, corpóreo ou incorpóreo, avaliável economicamente, sem direitos reais ou pessoais patrimoniais.",
+        "Incorreta. Omite o requisito de bem móvel e a exclusão dos direitos reais, pessoais patrimoniais e respectivas ações.",
+        "Incorreta. Inclui genericamente direito no conceito, quando a lei exclui direitos reais e pessoais de caráter patrimonial.",
+        "Incorreta. Faz o oposto da lei, incluindo direitos, ações e direitos pessoais patrimoniais no conceito de mercadoria.",
+        "Incorreta. Restringe a bem corpóreo destinado à comercialização ou consumo, excluindo bens incorpóreos abrangidos pela definição legal."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -577,7 +697,13 @@
       ],
       "answer": 4,
       "explanation": "Entre as hipóteses listadas, a Lei nº 15.730/2016 considera ocorrido o fato gerador na transmissão a terceiro da propriedade de mercadoria, ou de título que a represente, quando ela não tiver transitado pelo estabelecimento transmitente. As demais alternativas alteram requisitos legais (serviço fora da competência municipal, entrada destinada a consumo/ativo, hipóteses específicas de combustíveis e energia).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Fornecimento com serviço da competência municipal não é o momento descrito; a hipótese legal exige serviço fora dessa competência, com ressalvas.",
+        "Incorreta. A entrega de ficha, token ou cartão de pagamento antecipado não corresponde, nos termos afirmados, ao fato gerador descrito na lei.",
+        "Incorreta. A entrada de mercadoria de outra UF ou do exterior tem hipóteses próprias, ligadas a consumo ou ativo, não à revenda ou insumo como afirmado.",
+        "Incorreta. Energia, petróleo e derivados de outra UF têm regime e momento próprios; a descrição amplia indevidamente as destinações.",
+        "Correta. Ocorre o fato gerador na transmissão a terceiro da propriedade, ou de título que a represente, sem trânsito pelo estabelecimento transmitente."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -604,7 +730,13 @@
       ],
       "answer": 2,
       "explanation": "Não incide ICMS nas operações interestaduais com energia elétrica e petróleo, inclusive derivados, quando destinados à industrialização ou à comercialização (CF, art. 155, §2º, X, b, reproduzido na Lei nº 15.730/2016). As demais alternativas ampliam hipóteses de não incidência: transporte aéreo de carga, venda do bem arrendado ao arrendatário e saída de ativo permanente nos termos descritos não estão abrangidos.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. A não incidência do transporte aéreo não alcança, nos termos afirmados, carga ou malote em todas as modalidades indicadas.",
+        "Incorreta. A hipótese de vídeos e suportes não traz a ressalva de formato VHS ou DVD como formulada na alternativa.",
+        "Correta. Não incide ICMS em operação interestadual com energia elétrica e petróleo e derivados destinados à industrialização ou comercialização.",
+        "Incorreta. No arrendamento mercantil, a venda do bem arrendado ao arrendatário não está abrangida pela não incidência afirmada.",
+        "Incorreta. A saída de bem do ativo permanente, mesmo após 48 meses e usado em produção tributada, não é hipótese de não incidência nos termos dados."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -631,7 +763,13 @@
       ],
       "answer": 3,
       "explanation": "O saldo credor acumulado de exportador, reconhecido pela autoridade competente, pode ser transferido a outros contribuintes do mesmo Estado, na proporção das saídas para o exterior sobre o total das saídas (LC 87/1996, art. 25, §2º, e Lei nº 15.730/2016).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. A lei não autoriza, nesses termos, liquidar débito fiscal próprio ou de terceiro não inscrito em dívida ativa com o saldo credor.",
+        "Incorreta. Não há previsão de usar o saldo credor para pagar compra de insumo agropecuário de fornecedor do mesmo Estado.",
+        "Incorreta. A imputação a qualquer estabelecimento do mesmo Estado não é a destinação prevista para o saldo remanescente reconhecido.",
+        "Correta. Reconhecido o saldo credor acumulado de exportador, ele pode ser transferido a outros contribuintes do mesmo Estado, na proporção legal.",
+        "Incorreta. O saldo credor de ICMS não serve para pagar débitos de impostos estaduais de qualquer natureza."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -658,7 +796,13 @@
       ],
       "answer": 1,
       "explanation": "Na substituição tributária com preço final a consumidor sugerido pelo fabricante ou importador, a base de cálculo do imposto antecipado é esse preço sugerido, conforme a Lei nº 15.730/2016, em linha com o art. 8º, §3º, da LC 87/1996.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. O valor da operação no documento fiscal é ponto de partida de outras hipóteses, não a base quando há preço final sugerido.",
+        "Correta. Existindo preço final a consumidor sugerido pelo fabricante ou importador, esse preço é a base do imposto antecipado por substituição.",
+        "Incorreta. No preço fixado por órgão público, a base é esse preço, sem as deduções de seguro, frete e encargos afirmadas.",
+        "Incorreta. A operação própria deduzida de seguro, frete e encargos não corresponde à base da substituição aqui descrita.",
+        "Incorreta. A fórmula mistura valor do documento, lucro e margem de forma diversa da previsão legal para a hipótese."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -685,7 +829,13 @@
       ],
       "answer": 2,
       "explanation": "Na tabela de alíquotas da Lei nº 15.730/2016 vigente em 2022, bronzeadores, preparações para barbear e preparações para manicuros e pedicuros estavam sujeitos à alíquota de 25%. As demais alternativas misturam produtos de outras alíquotas.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. O conjunto mistura produtos de outras alíquotas; nem todos os itens listados estavam a 25% na tabela de 2022.",
+        "Incorreta. Jogos de vídeo, artigos esportivos e gasolina de avião não formam, juntos, o rol de 25% indicado.",
+        "Correta. Bronzeadores, preparações para barbear e preparações para manicuros e pedicuros estavam na alíquota de 25% em 2022.",
+        "Incorreta. Luvas de boxe, tênis de corrida e preparações capilares profiláticas não compõem integralmente o rol de 25%.",
+        "Incorreta. Protetores solares, perfumes e munições misturam itens de alíquotas distintas da de 25% aqui cobrada."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -712,7 +862,13 @@
       ],
       "answer": 4,
       "explanation": "Tratando-se de mercadoria saída de armazém geral, previamente remetida em operação interna para depósito, o local da operação é o do estabelecimento depositante, conforme a Lei nº 15.730/2016 (em linha com o art. 11 da LC 87/1996).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Na captura, o local não é simplesmente o do desembarque nos termos afirmados para aves, mamíferos aquáticos e répteis.",
+        "Incorreta. No transporte, o local é o do início da prestação, e não onde o transportador entrega a mercadoria ao destinatário.",
+        "Incorreta. Cobrança do serviço não define o local da prestação onerosa de transporte para fins de cobrança do ICMS.",
+        "Incorreta. O domicílio do passageiro não é o critério legal indicado para definir o local dessa prestação interestadual.",
+        "Correta. Mercadoria saída de armazém geral, remetida antes em operação interna para depósito: local é o do estabelecimento depositante."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -739,7 +895,13 @@
       ],
       "answer": 0,
       "explanation": "A Lei nº 15.730/2016 atribui à empresa fornecedora de energia elétrica a consumidor final a condição de substituta pelo ICMS incidente desde a geração até a última etapa destinada ao consumo final, ainda que a energia se destine a outra UF.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. A fornecedora de energia a consumidor final é substituta pelo ICMS desde a geração até o consumo final, ainda que para outra UF.",
+        "Incorreta. No transporte por autônomo não inscrito, o responsável indicado na lei não é o remetente nos termos afirmados.",
+        "Incorreta. Na saída de mercadoria depositada por contribuinte inscrito, o armazém-geral não é o substituto descrito.",
+        "Incorreta. A responsabilidade por operações antecedentes não recai sobre o destinatário na hipótese e nos termos formulados.",
+        "Incorreta. Nas saídas de GNV, a concessionária distribuidora não é a substituta nos termos abrangentes da alternativa."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -766,7 +928,13 @@
       ],
       "answer": 3,
       "explanation": "Diferimento é a postergação do recolhimento: o momento do pagamento do imposto devido na operação ou prestação é transferido para outro momento indicado na legislação tributária (Lei nº 15.730/2016). Não é favor fiscal renunciável nem implica recolhimento pelo adquirente no ato da compra, salvo previsão específica.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Diferimento não é favor fiscal renunciável à conveniência do contribuinte ou de outro sujeito passivo.",
+        "Incorreta. Salvo previsão específica, o diferimento não impõe ao adquirente recolher o imposto no momento da compra.",
+        "Incorreta. Não há dever genérico de somar o diferido ao ICMS da saída subsequente e recolher em DAE específico.",
+        "Correta. Diferimento transfere o momento do recolhimento do imposto devido para outro momento indicado na legislação tributária.",
+        "Incorreta. Fatos ocorridos antes do momento fixado podem, sim, suspender ou interromper o diferimento, conforme a legislação específica."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -793,7 +961,13 @@
       ],
       "answer": 1,
       "explanation": "Na apuração normal, as obrigações consideram-se liquidadas por compensação até o montante dos créditos escriturados no mesmo período, acrescido do saldo credor de períodos anteriores, se houver (Lei nº 15.730/2016).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. A definição de débito fiscal não corresponde, nos termos dados, ao texto legal sobre apuração e recolhimento.",
+        "Correta. As obrigações se liquidam por compensação até os créditos do período, mais o saldo credor de períodos anteriores, se houver.",
+        "Incorreta. Recolhimento irregular não se resolve simplesmente recolhendo de novo e pedindo restituição desde a efetivação, como afirmado.",
+        "Incorreta. Não há opção genérica de cotejar débitos e créditos por mercadoria ou serviço no conjunto de estabelecimentos.",
+        "Incorreta. Estimativa por porte ou atividade não dispensa ajuste nem obrigações acessórias nos termos afirmados."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -820,7 +994,13 @@
       ],
       "answer": 3,
       "explanation": "O Decreto nº 44.650/2017 (RICMS-PE) esclarece que as referências ao termo operação, sem especificação do fato gerador relativo à mercadoria, abrangem inclusive a saída interestadual iniciada em outra UF destinada a consumidor final não contribuinte. As demais alternativas distorcem as definições de mercadoria usada, mercadoria em estado natural e optante do Simples Nacional.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Restringe indevidamente o termo operação e exclui hipótese expressamente abrangida pelo RICMS-PE.",
+        "Incorreta. A definição de mercadoria usada não reúne, nos prazos e critérios afirmados, todas as hipóteses regulamentares.",
+        "Incorreta. Mercadoria em estado natural não se resume à não industrializada com resfriamento ou pasteurização, como afirmado.",
+        "Correta. Sem especificação do fato gerador, operação abrange inclusive saída interestadual de outra UF a consumidor final não contribuinte.",
+        "Incorreta. A referência a optante do Simples Nacional não inclui, nos termos dados, quem extrapolou o sublimite menos de três vezes."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -847,7 +1027,13 @@
       ],
       "answer": 1,
       "explanation": "Mercadoria adquirida para comercialização, industrialização, produção ou prestação de serviço e desviada para uso ou consumo do estabelecimento impõe o estorno integral do crédito apropriado no período do evento (Decreto nº 44.650/2017).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Alienação ou transferência de bem do ativo permanente não impõe, nesses termos, estorno da entrada mais ICMS com redução de 1/48 ao mês.",
+        "Correta. Desviada para uso ou consumo mercadoria adquirida para comercialização, industrialização, produção ou serviço, estorna-se integralmente o crédito.",
+        "Incorreta. Desvio do ativo permanente para comercialização não gera recuperação do crédito condicionada ao intervalo de 12 a 60 meses afirmado.",
+        "Incorreta. Desvio para o ativo permanente não se resolve com estorno apenas dos créditos dos últimos doze meses.",
+        "Incorreta. Desvio para serviço sujeito a tributo municipal não autoriza recuperar o crédito excluído o já creditado, como afirmado."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -874,7 +1060,13 @@
       ],
       "answer": 2,
       "explanation": "O sistema opcional (benefício, redução de base ou crédito presumido em substituição à apuração normal) implica vedação total dos créditos fiscais relacionados à operação ou prestação beneficiadas e só pode ser adotado uma única vez a cada exercício, salvo disposição expressa em contrário (Decreto nº 44.650/2017).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. A vedação é dos créditos ligados à operação beneficiada, não de todos os créditos do optante; e o marco é o exercício.",
+        "Incorreta. Adotar o sistema opcional não implica renúncia genérica à compensação de saldos no e entre estabelecimentos.",
+        "Correta. O sistema opcional veda totalmente os créditos da operação ou prestação beneficiadas e só pode ser adotado uma vez por exercício.",
+        "Incorreta. O sistema não se limita às saídas internas, com vedação genérica a importações e saídas para outras UFs.",
+        "Incorreta. Não há vedação a qualquer outro benefício nem exigência de abranger todos os estabelecimentos do Estado."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -901,7 +1093,13 @@
       ],
       "answer": 4,
       "explanation": "O RICMS-PE suspende a exigência do ICMS na saída de bem integrado ao ativo permanente, bem como de moldes e modelos, quando destinados à prestação de serviço compreendido na competência tributária dos Municípios pelo remetente, nas condições regulamentares.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Saída de resíduo ou sucata de cobre, latão, alumínio e titânio não é a hipótese de suspensão descrita.",
+        "Incorreta. Importação por porto ou aeroporto do Estado para revenda ou industrialização não tem suspensão nos termos afirmados.",
+        "Incorreta. Compra de energia ou combustível para uso ou consumo não é hipótese de suspensão da exigência aqui prevista.",
+        "Incorreta. Importação com cobertura cambial para manutenção de veículo de transportadora não corresponde à suspensão indicada.",
+        "Correta. Suspende-se o ICMS na saída de bem do ativo permanente, moldes e modelos destinados a serviço da competência municipal pelo remetente."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -927,8 +1125,14 @@
         "nova prestação de serviço de transporte o transbordo de carga ou de pessoas, realizado pela empresa transportadora, no qual seja utilizado veículo próprio."
       ],
       "answer": 0,
-      "explanation": "Para o RICMS-PE, local de início da prestação de serviço de transporte de pessoas é aquele onde a pessoa embarcar no veículo que realizará o transporte. Transbordo, veículo próprio e carga fracionada têm definições próprias, distintas das apresentadas.",
-      "optionExplanations": [],
+      "explanation": "No Decreto estadual nº 44.650/2017 (RICMS-PE), transbordo é a transferência da carga ou das pessoas, antes de finalizado o trajeto contratado, para outro veículo do mesmo sujeito passivo. O local de início do transporte de pessoas é onde se inicia o trecho da viagem indicado no bilhete de passagem (art. 51, I), e não simplesmente onde a pessoa embarca.",
+      "optionExplanations": [
+        "Correta. É a definição de transbordo do RICMS-PE: transferência antes do fim do trajeto para outro veículo do mesmo sujeito passivo.",
+        "Incorreta. O local de início é onde se inicia o trecho indicado no bilhete de passagem (art. 51, I), não necessariamente o ponto de embarque.",
+        "Incorreta. Veículo próprio não se define apenas por projeto, fabricação específica, aprovação e licenciamento, como afirmado.",
+        "Incorreta. Carga fracionada não é simplesmente mais de um tipo de mercadoria no veículo ou carga em mais de um veículo.",
+        "Incorreta. Transbordo com veículo próprio não configura, por si só, nova prestação de serviço de transporte."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -955,7 +1159,13 @@
       ],
       "answer": 1,
       "explanation": "A Lei nº 10.849/1992 isenta do IPVA, entre outros, o veículo do tipo ambulância ou de uso no combate a incêndio destinado a serviços públicos. Táxi/aplicativo, motocicleta de baixa cilindrada, veículo de pescador e veículo furtado têm regras e limites próprios, diferentes dos enunciados.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Táxi ou aplicativo, até oito pessoas e um veículo por pessoa, não reproduz a isenção de IPVA vigente nos termos dados.",
+        "Correta. Ambulância e veículo de combate a incêndio destinados a serviços públicos são isentos de IPVA em Pernambuco.",
+        "Incorreta. Potência inferior a cem cilindradas, isoladamente, não é o critério de isenção afirmado para 2022.",
+        "Incorreta. Veículo de carga de pescador profissional, com comprovação por notas fiscais, não é hipótese de isenção nos termos dados.",
+        "Incorreta. Furto, roubo ou extorsão não geram isenção automática nos dezoito meses posteriores ao evento, como afirmado."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -982,7 +1192,13 @@
       ],
       "answer": 0,
       "explanation": "É solidariamente responsável pelo IPVA o servidor que autorizar ou efetuar o registro, licenciamento ou transferência do veículo sem a comprovação do pagamento, nos termos da Lei nº 10.849/1992.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. O servidor que autorizar ou efetuar registro, licenciamento ou transferência responde solidariamente pelo IPVA e acréscimos.",
+        "Incorreta. Quem aliena ou transfere não responde solidariamente por débitos posteriores ao registro do evento, como afirmado.",
+        "Incorreta. A descrição confunde contribuinte e responsável solidário e delimita mal o período entre compra e venda.",
+        "Incorreta. Titular do domínio ou possuidor é, em regra, o contribuinte, não o responsável solidário aqui descrito.",
+        "Incorreta. Locatário não responde solidariamente por fatos geradores de exercícios anteriores à locação, como afirmado."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1009,7 +1225,13 @@
       ],
       "answer": 4,
       "explanation": "O ICD (ITCMD pernambucano) tem como fato gerador, entre outros, a transmissão causa mortis e a doação de direito real sobre bem móvel ou imóvel (Lei nº 13.974/2009). Dívidas e gravames não afastam a incidência, e a meação/partilha sem excesso não é tributada como transmissão.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. O número de fatos geradores não se conta simplesmente por bens destinados a cada herdeiro, legatário, donatário, cessionário ou usufrutuário.",
+        "Incorreta. Dívidas, ônus ou gravames sobre herança ou legado não afastam, por si sós, a incidência do ICD.",
+        "Incorreta. Atribuição na divisão de patrimônio comum, partilha ou adjudicação, sem excesso, não é transmissão tributável como afirmado.",
+        "Incorreta. Aquisição por usucapião comum ou especial de imóvel urbano não é fato gerador do ICD.",
+        "Correta. O ICD incide, entre outras hipóteses, sobre transmissão causa mortis e doação de direito real sobre bem móvel ou imóvel."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1036,7 +1258,13 @@
       ],
       "answer": 0,
       "explanation": "Tratando-se de imóvel rural, a base de cálculo do ICD não pode ser inferior ao valor total do imóvel declarado pelo contribuinte para efeito de lançamento do ITR (Lei nº 13.974/2009).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. Em imóvel rural, a base do ICD não pode ser inferior ao valor total declarado para lançamento do ITR.",
+        "Incorreta. Dívidas do falecido, ainda que tributárias e comprovadas, não são excluídas da base nos termos afirmados.",
+        "Incorreta. Em bem financiado ou consórcio, a base não é apenas o valor liquidado deduzido de seguros, juros e taxas.",
+        "Incorreta. Não há redução de 2/3 do valor venal na transmissão onerosa da nua-propriedade nos termos descritos.",
+        "Incorreta. Título de capital não negociado em bolsa não tem base simplesmente no patrimônio líquido do balanço, como afirmado."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1063,7 +1291,13 @@
       ],
       "answer": 2,
       "explanation": "A LC 160/2017 permite que a unidade federada revogue ou modifique o ato concessivo, ou reduza seu alcance ou montante, antes do termo final de fruição do benefício. O quórum do convênio é de 2/3 das unidades federadas e 1/3 das integrantes de cada região, e a redução anual de 20% refere-se a benefícios de outras unidades federadas aderidos, a partir de 2023, não nos termos da alternativa A.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. A redução de 20% ao ano não começa em 2027 nem alcança, nesses termos, todos os benefícios indicados.",
+        "Incorreta. Estender benefício aprovado em convênio a outros contribuintes observa condições e limites próprios, não os afirmados genericamente.",
+        "Correta. A unidade concedente pode revogar ou modificar o ato, ou reduzir alcance ou montante do benefício, antes do fim da fruição.",
+        "Incorreta. O quórum é de 2/3 das unidades federadas e 1/3 das de cada região, não 1/4 por região.",
+        "Incorreta. O dever de publicar e atualizar informações não tem o prazo de vinte anos afirmado na alternativa."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1090,7 +1324,13 @@
       ],
       "answer": 3,
       "explanation": "O recolhimento pelo Simples Nacional não exclui a incidência do Imposto de Exportação nem do Imposto de Renda sobre rendimentos ou ganhos líquidos de aplicações de renda fixa ou variável, entre outras hipóteses do art. 13, §1º, da LC 123/2006.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. A comunicação eletrônica do Simples não abrange citação ou notificação judicial em cobrança nos termos afirmados.",
+        "Incorreta. A regulamentação tributária do Simples cabe ao Comitê Gestor do Simples Nacional, não ao CGSIM.",
+        "Incorreta. O documento único não reúne IRPF, IOF e FGTS entre os tributos listados; o rol está incorreto.",
+        "Correta. O Simples não exclui IE nem IR sobre rendimentos ou ganhos de aplicações de renda fixa ou variável (LC 123/2006, art. 13, §1º).",
+        "Incorreta. O Simples é para microempresa e empresa de pequeno porte; não alcança médio e grande porte pelo só limite de receita."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1117,7 +1357,13 @@
       ],
       "answer": 0,
       "explanation": "Pela Lei nº 15.683/2015, compete às Turmas Julgadoras do Tribunal Administrativo-Tributário processar e julgar, em grau de recurso ordinário, os processos administrativo-tributários decididos em primeira instância que lhes sejam submetidos.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. Compete às Turmas Julgadoras julgar, em recurso ordinário, processos administrativo-tributários decididos em primeira instância.",
+        "Incorreta. Recurso ordinário contra decisão de primeira instância cabe às Turmas Julgadoras, não ao Tribunal Pleno.",
+        "Incorreta. Procuradores do Estado representam o Estado com voz, sem voto paritário nos órgãos colegiados de julgamento.",
+        "Incorreta. As atividades do CATE não são exercidas apenas por servidores efetivos graduados nas áreas e aprovados como afirmado.",
+        "Incorreta. JATTE julga em primeira instância; não decide monocraticamente recurso ordinário de baixo valor."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1144,7 +1390,13 @@
       ],
       "answer": 2,
       "explanation": "Pertence aos Municípios todo o produto da arrecadação do imposto de renda retido na fonte sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e fundações (CF, art. 158, I). IPVA é dividido com o Município de licenciamento (50%), e os percentuais das demais alternativas não correspondem aos arts. 157 a 159 da CF.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Metade do IPVA pertence ao Município de licenciamento do veículo, não ao de maior utilização no ano anterior.",
+        "Incorreta. O percentual do FPE sobre IR e IPI não é de 50%; a alternativa erra a repartição constitucional.",
+        "Correta. Pertence aos Municípios todo o IR retido na fonte sobre rendimentos pagos por eles, suas autarquias e fundações (CF, art. 158, I).",
+        "Incorreta. A fração e o mínimo para educação e mortalidade infantil não correspondem à regra constitucional da cota do ICMS.",
+        "Incorreta. O percentual da CIDE-Combustíveis entregue a Estados e DF não é de 30%, como afirmado."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1171,7 +1423,13 @@
       ],
       "answer": 4,
       "explanation": "É vedado aos Estados, ao DF e aos Municípios estabelecer diferença tributária entre bens e serviços de qualquer natureza em razão de sua procedência ou destino (CF, art. 152). As demais alternativas invertem ou ampliam vedações dos arts. 150 a 152.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. A vedação de tratamento diferente por domicílio ou residência não está formulada nesses termos absolutos.",
+        "Incorreta. A imunidade de fonogramas e videofonogramas tem requisitos próprios e não alcança importados como afirmado.",
+        "Incorreta. Subsídio, isenção, redução de base, crédito presumido, anistia e remissão não são vedados em absoluto; exigem lei específica.",
+        "Incorreta. A uniformidade tributária estadual não admite a exceção de incentivos contra fome e pobreza nos termos dados.",
+        "Correta. Estados, DF e Municípios não podem estabelecer diferença tributária entre bens e serviços por procedência ou destino (CF, art. 152)."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1198,7 +1456,13 @@
       ],
       "answer": 1,
       "explanation": "A inobservância da LC 24/1975 acarreta, entre outros efeitos, a nulidade do ato concessivo e a ineficácia do crédito fiscal atribuído ao estabelecimento recebedor da mercadoria (art. 8º). As regras alcançam também redução de base de cálculo, crédito presumido e outros favores.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. As regras da LC 24/1975 alcançam também redução de base de cálculo, crédito presumido e outros favores fiscais.",
+        "Correta. Inobservada a LC 24/1975, há nulidade do ato e ineficácia do crédito fiscal do estabelecimento recebedor, entre outros efeitos.",
+        "Incorreta. Rejeição de convênio não se dá por falta de ratificação de quatro quintos das UFs de cada região, como afirmado.",
+        "Incorreta. Não há vedação genérica a convênios com condições gerais sobre anistia, remissão, transação, moratória e parcelamento.",
+        "Incorreta. Reuniões e atas de convênios não ficam sob sigilo fiscal por 25 anos, como afirmado."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1225,7 +1489,13 @@
       ],
       "answer": 1,
       "explanation": "A NBC TA 810 trata de demonstrações contábeis condensadas: informações históricas derivadas das demonstrações completas, menos detalhadas, mas que fornecem representação estruturada consistente com a das demonstrações completas, contendo recursos econômicos, obrigações e suas modificações. Por isso a conclusão do supervisor está correta nos termos da norma.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Demonstração condensada não é mero relatório parcial; é informação derivada das demonstrações completas, nos termos da NBC TA 810.",
+        "Correta. Informação condensada deriva das demonstrações completas e fornece representação estruturada consistente, com recursos, obrigações e modificações.",
+        "Incorreta. Fidedignidade não exige apenas informações completas; a condensada, derivada da completa, é admitida pela NBC TA 810.",
+        "Incorreta. A condensada contém, sim, recursos econômicos, obrigações em dado momento e modificações no período.",
+        "Incorreta. A condensada configura representação estruturada consistente com a das demonstrações completas."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1251,8 +1521,14 @@
         "necessidades de procedimentos de auditoria além dos exigidos pelas NBCs TA por meio de seu discernimento profissional."
       ],
       "answer": 2,
-      "explanation": "O auditor deve planejar e executar a auditoria com ceticismo profissional, atento a evidências contraditórias, informações que ponham em dúvida a confiabilidade dos documentos, condições indicativas de fraude e à necessidade de procedimentos adicionais (NBC TA 200 (R1)).",
-      "optionExplanations": [],
+      "explanation": "Na NBC TA 200 (R1), o ceticismo profissional exige atenção, entre outros pontos, às respostas a indagações usadas como evidência de auditoria — elas não devem ser aceitas sem corroboração. As demais alternativas associam pontos de atenção reais a atributos trocados (identidade, capacidade, tecnicidade, discernimento).",
+      "optionExplanations": [
+        "Incorreta como formulada: evidências contraditórias são ponto de atenção do ceticismo, mas a alternativa troca o atributo por 'identidade profissional'.",
+        "Incorreta como formulada: duvidar da confiabilidade dos documentos é do ceticismo, não da 'capacidade profissional' citada.",
+        "Correta. Respostas a indagações usadas como evidência exigem ceticismo profissional e corroboração (NBC TA 200 (R1)).",
+        "Incorreta como formulada: condições indicativas de fraude pedem ceticismo, não 'tecnicidade profissional'.",
+        "Incorreta como formulada: procedimentos adicionais decorrem do ceticismo profissional, não do 'discernimento' citado."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1279,7 +1555,13 @@
       ],
       "answer": 0,
       "explanation": "Evidência de auditoria compreende informações utilizadas para fundamentar a opinião, inclusive a ausência de informações — como a recusa da administração em fornecer o solicitado — que pode constituir evidência (NBC TA 200 (R1)).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. Ausência de informações, como recusa da administração em fornecê-las, também pode constituir evidência de auditoria.",
+        "Incorreta. Evidência de auditoria é necessária para fundamentar opinião e relatório; sem ela não há base para concluir.",
+        "Incorreta. Fundamentar-se também na ausência de informações não torna a evidência inadequada por si só.",
+        "Incorreta. A ausência de informações pode ser evidência; não se conclui, só por isso, insuficiência de evidências.",
+        "Incorreta. Evidência não se classifica apenas como quantitativa ou qualitativa para afastar o valor da ausência de informações."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1306,7 +1588,13 @@
       ],
       "answer": 4,
       "explanation": "Definir valor monetário para obter nível apropriado de segurança de que ele não seja excedido pela distorção real da população é fixar a distorção tolerável, técnica válida de amostragem em auditoria (NBC TA 530). Estratificação seria a divisão da população em subpopulações homogêneas.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Risco de amostragem é inerente ao método e não torna incorreto fixar a distorção tolerável.",
+        "Incorreta. Risco não resultante de amostragem também não invalida a definição do limite monetário descrito.",
+        "Incorreta. Anomalia é distorção comprovadamente não representativa; não contamina, por si, a fixação da distorção tolerável.",
+        "Incorreta. Estratificação é dividir a população em subpopulações; definir limite monetário é fixar distorção tolerável.",
+        "Correta. Valor monetário para assegurar que a distorção real não o exceda é a distorção tolerável da NBC TA 530."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1333,7 +1621,13 @@
       ],
       "answer": 0,
       "explanation": "A auditoria busca segurança razoável, não absoluta: o auditor não é obrigado e não pode reduzir o risco de auditoria a zero, em razão das limitações inerentes ao trabalho (NBC TA 200 (R1)).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. Auditoria busca segurança razoável, não absoluta; o auditor não pode reduzir o risco de auditoria a zero.",
+        "Incorreta. Erro de planejamento não autoriza renunciar ao trabalho em qualquer caso, como afirmado.",
+        "Incorreta. Reconhecer limites inerentes e segurança razoável não fere a ética profissional.",
+        "Incorreta. Há previsão normativa para limites e, em circunstâncias excepcionais, afastamento de requisito de NBC TA com justificativa.",
+        "Incorreta. Não se exige segurança absoluta de ausência de distorção relevante por fraude ou erro."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1360,7 +1654,13 @@
       ],
       "answer": 4,
       "explanation": "Na Estrutura Conceitual do setor público, custo histórico e valor de mercado são bases de mensuração aplicáveis tanto a ativos quanto a passivos. Custo de cumprimento é base de passivo, preço líquido de venda é base de ativo, e o custo de reposição é valor de entrada, não de saída.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Não há uma única base de mensuração que, no nível conceitual, atenda melhor a todos os objetivos.",
+        "Incorreta. Custo de cumprimento da obrigação é base de mensuração de passivo, não de ativo.",
+        "Incorreta. Preço líquido de venda é base de mensuração de ativo, não de passivo.",
+        "Incorreta. Custo de reposição é valor de entrada, como o custo histórico, e não valor de saída.",
+        "Correta. Custo histórico e valor de mercado servem como bases de mensuração tanto para ativo quanto para passivo."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1387,7 +1687,13 @@
       ],
       "answer": 3,
       "explanation": "A Estrutura Conceitual descreve relacionamentos entre informações nos RCPGs: o de similaridade, quando uma informação é evidenciada com base em outra relatada em local diverso, e o de propósito comum, quando informações em locais diferentes contribuem para o mesmo fim.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Inverte os relacionamentos: o primeiro caso é similaridade e o segundo, propósito comum.",
+        "Incorreta. Troca a ordem e ainda substitui similaridade por aprimoramento no segundo caso.",
+        "Incorreta. Agrupamento e similaridade não descrevem, nessa ordem, os dois casos apresentados.",
+        "Correta. Similaridade: informação baseada em outra em local diverso. Propósito comum: informações em locais diferentes para o mesmo fim.",
+        "Incorreta. Propósito comum descreve o segundo caso, não o primeiro; e agrupamento não é o segundo relacionamento."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1414,7 +1720,13 @@
       ],
       "answer": 1,
       "explanation": "Falta de capital de giro suficiente para a continuidade das operações é exemplo de fator que influencia o risco inerente — a suscetibilidade de uma afirmação a distorção relevante antes dos controles (NBC TA 200 (R1)).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Obsolescência tecnológica que expõe estoque a superavaliação influencia o risco inerente, não o de controle.",
+        "Correta. Falta de capital de giro para continuidade das operações é fator que influencia o risco inerente.",
+        "Incorreta. Declínio setorial com muitas falências relaciona-se ao risco inerente, não ao risco de detecção.",
+        "Incorreta. Risco de governança não é categoria da NBC TA 200 (R1) para esse efeito.",
+        "Incorreta. Risco de premissa não é categoria normativa aqui; circunstâncias externas ligam-se ao risco inerente."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1441,7 +1753,13 @@
       ],
       "answer": 0,
       "explanation": "Se a administração impõe limitação de alcance que levaria à abstenção de opinião, o auditor não deve aceitar o trabalho como auditoria, salvo se exigido por lei ou regulamento (NBC TA 210 (R1)).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. Limitação imposta que levaria à abstenção de opinião impede aceitar o trabalho como auditoria, salvo exigência legal ou regulamentar.",
+        "Incorreta. Obrigação de apresentar relatório não autoriza aceitar auditoria inviabilizada por limitação de alcance.",
+        "Incorreta. Não se converte auditoria limitada em investigação oficial de suposto delito.",
+        "Incorreta. Auditor não tem poder legal de busca que supra a limitação imposta pela governança.",
+        "Incorreta. É indispensável concordância sobre responsabilidades da administração; sem ela não se aceita o trabalho."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1468,7 +1786,13 @@
       ],
       "answer": 4,
       "explanation": "Definir alcance, época e direção da auditoria, que orientam o plano de auditoria, é estabelecer a estratégia global de auditoria (NBC TA 300 (R1)).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Objetivos do relatório são elemento considerado, mas definir alcance, época e direção é a estratégia global.",
+        "Incorreta. Características do trabalho informam o planejamento, sem se confundir com a estratégia global.",
+        "Incorreta. Fatores significativos do julgamento profissional são considerados na estratégia, não são o seu estabelecimento.",
+        "Incorreta. Resultados das atividades preliminares alimentam a estratégia global, mas não a definem.",
+        "Correta. Alcance, época e direção da auditoria, orientando o plano, formam a estratégia global (NBC TA 300 (R1))."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1495,7 +1819,13 @@
       ],
       "answer": 2,
       "explanation": "No Decreto estadual nº 44.294/2017, na responsabilidade em relação às operações antecedentes com mercadoria em situação irregular, a base de cálculo do ICMS devido por substituição tributária é o valor de aquisição.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Preço de similar no varejo não é a base para responsabilidade por operações antecedentes aqui tratada.",
+        "Incorreta. Preço corrente no atacado mais margem não é a base prevista para essa hipótese; repete a alternativa E.",
+        "Correta. Na responsabilidade por operações antecedentes com mercadoria irregular, a base é o valor de aquisição.",
+        "Incorreta. Preço corrente no varejo não é a base indicada pelo Decreto nº 44.294/2017 para a hipótese.",
+        "Incorreta. Preço no atacado acrescido de margem não é a base; além disso, repete o texto da alternativa B."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1522,7 +1852,13 @@
       ],
       "answer": 0,
       "explanation": "A NF-e emitida ou utilizada com dolo, fraude, simulação ou erro que possibilite, mesmo a terceiro, o não pagamento do imposto ou vantagem indevida não é considerada documento fiscal idôneo, nem o respectivo DANFE (Ajuste SINIEF 07/05).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. NF-e emitida ou usada com dolo, fraude, simulação ou erro que permita não pagar imposto não é documento idôneo, nem o DANFE.",
+        "Incorreta. A inidoneidade alcança a NF-e e também o respectivo DANFE.",
+        "Incorreta. Regularidade formal não salva documento emitido com erro que possibilite não pagamento ou vantagem indevida.",
+        "Incorreta. A data de emissão do DANFE não torna idônea NF-e viciada nos termos descritos.",
+        "Incorreta. Não há regularização formal do DANFE em 24 horas que restaure a idoneidade nesse caso."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1549,7 +1885,13 @@
       ],
       "answer": 1,
       "explanation": "Concedida a autorização de uso, a administração tributária da UF do emitente transmite a NF-e à Receita Federal do Brasil e à unidade federada de desembaraço aduaneiro, no caso de importação (Ajuste SINIEF 07/05).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Em importação, a transmissão não é simplesmente à UF de destino das mercadorias.",
+        "Correta. Autorizado o uso, transmite-se a NF-e à Receita Federal e à UF de desembaraço aduaneiro.",
+        "Incorreta. UF de embarque é hipótese de exportação, não da importação tratada no enunciado.",
+        "Incorreta. Acrescenta indevidamente a UF de destino à transmissão prevista para a importação.",
+        "Incorreta. Junta embarque e desembaraço; na importação, o destino estadual é o desembaraço aduaneiro."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1576,7 +1918,13 @@
       ],
       "answer": 3,
       "explanation": "A Escrituração Fiscal Digital foi instituída para uso pelos contribuintes do ICMS e/ou do IPI (Ajuste SINIEF 02/09), não alcançando IR ou IOF.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. EFD é de contribuintes do ICMS e/ou IPI; Imposto de Renda não entra no Ajuste SINIEF 02/09.",
+        "Incorreta. IR e IOF não são tributos da EFD; falta o ICMS e sobram tributos estranhos ao ajuste.",
+        "Incorreta. IOF não integra a EFD; o par correto é ICMS e/ou IPI.",
+        "Correta. A EFD foi instituída para contribuintes do ICMS e/ou do IPI (Ajuste SINIEF 02/09).",
+        "Incorreta. IOF não faz parte; a EFD alcança ICMS e/ou IPI, não operações financeiras."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1603,7 +1951,13 @@
       ],
       "answer": 1,
       "explanation": "Mediante protocolo ICMS, as administrações tributárias das UFs e a RFB podem indicar os contribuintes obrigados à EFD, tornando facultativa a utilização pelos demais (Ajuste SINIEF 02/09). A dispensa não precisa alcançar todos os contribuintes e a obrigação se estende à sucessora em fusão, incorporação ou cisão.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Dispensa da EFD não precisa alcançar todos os contribuintes sujeitos à escrituração.",
+        "Correta. Por protocolo ICMS, indicam-se os contribuintes obrigados à EFD, facultativa aos demais.",
+        "Incorreta. Não há opção de utilização retratável nos termos afirmados para quem não está obrigado.",
+        "Incorreta. Dispensa da EFD não é irrevogável em qualquer caso.",
+        "Incorreta. Em fusão, incorporação ou cisão, a obrigatoriedade se estende à sucessora, ao contrário do afirmado."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1630,7 +1984,13 @@
       ],
       "answer": 0,
       "explanation": "Em janeiro/2022, receitas orçamentárias arrecadadas: contribuições R$ 1.900.000 + serviços R$ 351.200 + doação em dinheiro R$ 68.000 + transferências correntes R$ 2.140.000 = R$ 4.459.200. Despesas empenhadas no mês: consultoria R$ 500.000 + pessoal R$ 3.100.000 = R$ 3.600.000. Resultado positivo de R$ 859.200 (regime de caixa para a receita e de competência/empenho para a despesa, Lei nº 4.320/1964).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. Receitas arrecadadas em janeiro somam R$ 4.459.200 e despesas empenhadas, R$ 3.600.000; resultado orçamentário positivo de R$ 859.200.",
+        "Incorreta. R$ 791.200 omite a doação de R$ 68.000 arrecadada em janeiro do resultado orçamentário.",
+        "Incorreta. R$ 1.839.200 inclui indevidamente a antecipação de receita orçamentária de R$ 980.000 como receita orçamentária.",
+        "Incorreta. R$ 1.209.200 não fecha com receitas arrecadadas menos despesas empenhadas em janeiro de 2022.",
+        "Incorreta. R$ 1.771.200 mistura itens patrimoniais ou extraorçamentários ao resultado de execução orçamentária."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1657,7 +2017,13 @@
       ],
       "answer": 4,
       "explanation": "Pela competência em janeiro/2022: ganho na alienação R$ 150.000 (350.000 − valor contábil de 200.000) + contribuições R$ 1.900.000 − pessoal R$ 3.100.000 + lançamento de impostos R$ 4.850.000 − suprimento de fundos R$ 300 + doação R$ 68.000 − depreciação R$ 160.000 + reversão de provisões R$ 400.000 − uso de material R$ 4.000 = R$ 4.103.700 positivos. Receitas de serviços e transferências têm fato gerador em 2021 e a consultoria é prestada depois.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. R$ 3.953.700 omite ou desloca itens de competência de janeiro, como ganho na alienação e reversão de provisões.",
+        "Incorreta. R$ 3.703.700 fica R$ 400.000 abaixo do correto, como se excluísse a reversão de provisões trabalhistas.",
+        "Incorreta. R$ 4.035.700 não reproduz a soma patrimonial por competência dos itens de janeiro.",
+        "Incorreta. R$ 4.104.000 ignora o suprimento de fundos de R$ 300 reconhecido no resultado patrimonial.",
+        "Correta. Por competência, os itens de janeiro somam resultado patrimonial positivo de R$ 4.103.700."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1684,7 +2050,13 @@
       ],
       "answer": 2,
       "explanation": "Ingressos de caixa em janeiro/2022: receitas arrecadadas R$ 4.459.200 + operação de crédito por antecipação de receita orçamentária R$ 980.000 (recebimento extraorçamentário) = R$ 5.439.200. Dispêndios pagos no mês: pessoal R$ 3.100.000. Resultado financeiro positivo de R$ 2.339.200.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. R$ 1.839.200 é só o resultado orçamentário mais a ARO, sem considerar o pagamento de pessoal no fluxo financeiro.",
+        "Incorreta. R$ 2.271.200 deduz indevidamente item não pago em janeiro do resultado financeiro.",
+        "Correta. Ingressos de R$ 5.439.200, incluída a ARO extraorçamentária, menos pessoal pago de R$ 3.100.000: R$ 2.339.200.",
+        "Incorreta. R$ 2.689.200 acrescenta item sem caixa de janeiro ao Balanço Financeiro.",
+        "Incorreta. R$ 2.671.200 não corresponde a ingressos menos dispêndios pagos em janeiro de 2022."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1710,8 +2082,14 @@
         "um ativo permanente, um passivo financeiro e um ativo permanente."
       ],
       "answer": 2,
-      "explanation": "O lançamento de impostos gera crédito a receber — ativo financeiro; a antecipação de receita orçamentária gera obrigação de curto prazo independente de autorização orçamentária — passivo financeiro; e o dinheiro recebido em doação é ativo financeiro (Lei nº 4.320/1964, art. 105, e MCASP).",
-      "optionExplanations": [],
+      "explanation": "O lançamento de impostos gera crédito tributário a receber registrado com atributo permanente (P) no PCASP, pois sua realização se dá com o concomitante registro orçamentário da receita; a antecipação de receita orçamentária gera passivo financeiro; e o dinheiro recebido em doação é ativo financeiro (Lei nº 4.320/1964, art. 105, e MCASP/PCASP).",
+      "optionExplanations": [
+        "Incorreta. O crédito lançado é ativo permanente (atributo P), não financeiro; os outros dois itens estão certos.",
+        "Incorreta. ARO gera passivo financeiro, não permanente, e doação em dinheiro é ativo financeiro, não apenas circulante.",
+        "Correta. Crédito tributário lançado = ativo permanente (P); ARO = passivo financeiro; doação em dinheiro = ativo financeiro.",
+        "Incorreta. Lançamento de impostos gera crédito a receber, e ARO gera passivo financeiro, não permanente.",
+        "Incorreta. Dinheiro recebido em doação é ativo financeiro, não ativo permanente."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1738,7 +2116,13 @@
       ],
       "answer": 4,
       "explanation": "No PCASP, a conta Custos tem natureza de informação de controle, Descontos Financeiros Obtidos é variação patrimonial aumentativa, de natureza patrimonial, e Previsão da Receita tem natureza de informação orçamentária.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Custos é classe 7 e Previsão da Receita, classe 5, mas Descontos Financeiros Obtidos é variação aumentativa, classe 4, não 3.",
+        "Incorreta. Custos não é classe 3; é conta de controle, classe 7 do PCASP.",
+        "Incorreta. Previsão da Receita é classe 5, orçamentária, e não classe 4.",
+        "Incorreta. Não há natureza de informação de resultado no PCASP; são patrimonial, orçamentária e de controle.",
+        "Correta. Custos: controle; Descontos Financeiros Obtidos: patrimonial; Previsão da Receita: orçamentária."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1765,7 +2149,13 @@
       ],
       "answer": 2,
       "explanation": "A arrecadação de receita de capital decorrente da alienação de bens à vista é ingresso do fluxo de caixa das atividades de investimento (NBC TSP 12). Doação de bens e depreciação são transações sem caixa, e lançamento/empenho não são fluxos.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Doação de livros escolares é transação sem caixa; não é ingresso operacional na DFC.",
+        "Incorreta. Depreciação não consome caixa e não é fluxo de investimento.",
+        "Correta. Arrecadação à vista de alienação de bens é ingresso das atividades de investimento (NBC TSP 12).",
+        "Incorreta. Lançamento de receita tributária, sem arrecadação, não é fluxo de caixa operacional.",
+        "Incorreta. Empenho, sem pagamento, não é consumo de caixa operacional."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1792,7 +2182,13 @@
       ],
       "answer": 1,
       "explanation": "A provável entrada de recursos por reivindicação judicial de resultado incerto é ativo contingente: não é reconhecido no balanço, mas divulgado no Quadro das Contas de Compensação do Balanço Patrimonial (MCASP e NBC TSP 03).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Ativo contingente não compõe o quadro de ativos e passivos financeiros e permanentes.",
+        "Correta. Entrada provável, mas incerta, é ativo contingente divulgado nas contas de compensação do Balanço Patrimonial.",
+        "Incorreta. Ativo contingente não é reconhecido no quadro principal do Balanço Patrimonial.",
+        "Incorreta. Sem reconhecimento patrimonial, não há variação patrimonial aumentativa na DVP.",
+        "Incorreta. Sem recebimento, não há fluxo de caixa a evidenciar na DFC."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1819,7 +2215,13 @@
       ],
       "answer": 3,
       "explanation": "Estoques mantidos para distribuição gratuita ou por valor irrisório são mensurados pelo menor montante entre o custo e o custo corrente de reposição (NBC TSP 04), tanto para os produtos de higiene quanto para as telhas.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. No segundo estoque, distribuição por valor irrisório, também vale menor entre custo e custo corrente de reposição.",
+        "Incorreta. Custo de liberação e valor realizável líquido não são os critérios para distribuição gratuita ou irrisória.",
+        "Incorreta. Não se usa maior montante nem valor justo na aquisição para esses estoques.",
+        "Correta. Distribuição gratuita ou por valor irrisório: menor entre custo e custo corrente de reposição, nos dois casos.",
+        "Incorreta. No primeiro estoque também vale menor entre custo e custo corrente de reposição, não maior montante."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1846,7 +2248,13 @@
       ],
       "answer": 3,
       "explanation": "Estão corretos I (valor de mercado informa o montante de venda, útil à capacidade financeira), II (custo de reposição inclui os custos de repor o potencial de serviços e é específico à entidade) e IV (custo de cumprimento é o custo de cumprir a obrigação da maneira menos onerosa). O item III erra: o custo de reposição facilita avaliar a capacidade operacional e o custo dos serviços, não a capacidade financeira.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Omite o item I, correto: valor de mercado informa montante de venda, útil à capacidade financeira.",
+        "Incorreta. Inclui o item III, errado: custo de reposição ajuda a avaliar capacidade operacional e custo dos serviços.",
+        "Incorreta. Inclui III e omite II; custo de reposição é específico à entidade e inclui custos de repor o potencial de serviços.",
+        "Correta. Corretos I, II e IV; III erra ao ligar custo de reposição à capacidade financeira.",
+        "Incorreta. I está correto, mas III está errado e faltam II e IV, também corretos."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1873,7 +2281,13 @@
       ],
       "answer": 2,
       "explanation": "Pagar restos a pagar processados é dispêndio extraorçamentário, pois a despesa já foi empenhada e liquidada no exercício anterior. Receber antecipadamente receita cujo evento tributável ainda não ocorreu é fato permutativo: entra caixa e nasce obrigação (receita diferida), sem variação patrimonial aumentativa.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Recebimento antecipado antes do evento tributável não é variação patrimonial aumentativa; é obrigação diferida.",
+        "Incorreta. Pagar restos a pagar processados não é variação diminutiva nova; a despesa já foi reconhecida antes.",
+        "Correta. Pagamento de restos processados é dispêndio extraorçamentário; recebimento antecipado é fato permutativo, sem VPA.",
+        "Incorreta. Não há fato modificativo nem ativo permanente nessa combinação de pagamento e recebimento antecipado.",
+        "Incorreta. Inverte os efeitos: o primeiro é dispêndio extraorçamentário e o segundo não gera VPA."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1900,7 +2314,13 @@
       ],
       "answer": 4,
       "explanation": "A LRF (LC 101/2000) versa sobre responsabilidade na gestão fiscal a partir de ação planejada e transparente, para prevenção de riscos e correção de desvios capazes de afetar o equilíbrio das contas públicas (art. 1º, §1º). É lei complementar, alcança também Judiciário e Tribunais de Contas, e a receita corrente líquida admite deduções constitucionais.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. A LRF é lei complementar (LC 101/2000), não lei federal ordinária.",
+        "Incorreta. A LRF alcança União, Estados, DF e Municípios, incluindo Judiciário e Tribunais de Contas.",
+        "Incorreta. Receita corrente líquida deduz parcelas entregues por determinação constitucional e não soma despesas correntes.",
+        "Incorreta. A LRF não desvincula o administrador da LDO e da LOA; ao contrário, reforça planejamento e limites.",
+        "Correta. Responsabilidade fiscal por ação planejada e transparente, prevenindo riscos e corrigindo desvios do equilíbrio das contas."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1927,7 +2347,13 @@
       ],
       "answer": 0,
       "explanation": "É lesiva ao patrimônio público a expansão de despesa com ação governamental sem estimativa do impacto orçamentário-financeiro no exercício de entrada em vigor e nos dois subsequentes (LRF, art. 15). Despesa obrigatória de caráter continuado é a executada por período superior a dois exercícios, e a despesa total com pessoal inclui inativos e pensionistas.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. Expansão de despesa sem estimativa de impacto no exercício e nos dois seguintes é lesiva ao patrimônio público (LRF, art. 15).",
+        "Incorreta. Ato de aumento de despesa com pessoal sem os requisitos legais é nulo, não apenas anulável.",
+        "Incorreta. Justificativa política não torna despesa compatível com PPA e LDO se ela infringe suas disposições.",
+        "Incorreta. Despesa obrigatória de caráter continuado é a executada por período superior a dois exercícios, não quatro.",
+        "Incorreta. Despesa total com pessoal inclui inativos e pensionistas, ao contrário da exclusão afirmada."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1952,9 +2378,15 @@
         "Ministério da Economia.",
         "Ministério da Fazenda."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "À época da prova (2022), competia ao Ministério da Economia verificar o cumprimento dos limites e condições relativos às operações de crédito dos entes federados, inclusive de suas empresas controladas (LRF, art. 32).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. O Banco Central não é o órgão que verifica limites e condições das operações de crédito dos entes federados.",
+        "Incorreta. O Senado fixa limites e autoriza operação externa; quem verifica o cumprimento é o Ministério (LRF, art. 32) — e a ressalva está invertida.",
+        "Incorreta. Não cabe ao Congresso Nacional, genericamente, verificar limites de operações de crédito de Estado e suas controladas.",
+        "Correta. Em 2022, o Ministério da Economia (sucessor da Fazenda) verificava limites e condições das operações de crédito (LRF, art. 32).",
+        "Incorreta à época da prova: em 2022 a atribuição era do Ministério da Economia, que absorvera a Fazenda; o nome antigo não era o vigente."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1981,7 +2413,13 @@
       ],
       "answer": 3,
       "explanation": "Receitas públicas podem originar-se da exploração de atividade econômica, de aluguéis, royalties, multas e heranças, entre outras fontes patrimoniais e derivadas. Tributo confiscatório é vedado (CF, art. 150, IV) e pedágio não tem a mesma natureza dos impostos.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Despesa pública obedece a formalidades e trâmites; eficiência não os dispensa.",
+        "Incorreta. Despesa pública atende a necessidades públicas, não à valorização e expansão de capital investido.",
+        "Incorreta. Tributo com efeito confiscatório é vedado, mesmo com previsão orçamentária (CF, art. 150, IV).",
+        "Correta. Receitas públicas podem vir de atividade econômica, aluguéis, royalties, multas e heranças, entre outras fontes.",
+        "Incorreta. Pedágio não tem a mesma natureza tributária dos impostos, como afirmado."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -2008,7 +2446,13 @@
       ],
       "answer": 4,
       "explanation": "Superada a relação de 95% entre despesas correntes e receitas correntes em 12 meses, o mecanismo de ajuste fiscal do art. 167-A da CF veda, entre outras medidas, reajuste de despesa obrigatória acima da variação da inflação, preservado o salário mínimo. As vedações das demais alternativas têm exceções expressas (vacância, sentença judicial, estrutura sem aumento de despesa).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Alteração de estrutura de carreiras sem aumento de despesa não é vedada pelo ajuste fiscal do art. 167-A.",
+        "Incorreta. Reposições por vacância de cargos efetivos ou vitalícios são exceção expressa à vedação.",
+        "Incorreta. Reposição de chefia e direção sem aumento de despesa não é vedada nos termos afirmados.",
+        "Incorreta. Vantagens derivadas de sentença judicial transitada em julgado são exceção à vedação de concessão.",
+        "Correta. No ajuste fiscal, é vedado reajustar despesa obrigatória acima da inflação, preservado o salário mínimo."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -2035,7 +2479,13 @@
       ],
       "answer": 0,
       "explanation": "A Constituição financeira expressa a tensão entre valores sociais e liberais da CF/1988: o art. 3º fixa objetivos do Estado e o texto institui sistema de normas financeiras para realizá-los, com subsistemas como o da Constituição orçamentária e o da Constituição monetária.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta. Constituição financeira reflete tensão entre valores sociais e liberais, com subsistemas orçamentário e monetário para os objetivos do art. 3º.",
+        "Incorreta. Normas financeiras constitucionais obrigam o legislador; caráter programático não as torna facultativas.",
+        "Incorreta. Técnica contábil não prevalece sobre o conteúdo axiológico da Constituição no direito financeiro.",
+        "Incorreta. Legislar sobre orçamento não é competência privativa da União nos termos afirmados, apesar do federalismo.",
+        "Incorreta. Medida provisória e lei delegada não validam tratar de PPA e LDO como exceção à democracia fiscal."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -2062,7 +2512,13 @@
       ],
       "answer": 1,
       "explanation": "Os projetos de PPA, LDO, orçamento anual e créditos adicionais são apreciados pelas duas Casas do Congresso Nacional, na forma do regimento comum, cabendo a comissão mista examiná-los e emitir parecer (CF, art. 166). Emendas não podem anular despesa com pessoal e serviço da dívida, e a mensagem modificativa só é admitida antes de iniciada a votação na comissão mista.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Iniciativa das leis orçamentárias é do Executivo também em Municípios e DF; não há iniciativa geral local.",
+        "Correta. PPA, LDO, orçamento anual e créditos adicionais são apreciados pelas duas Casas, com parecer de comissão mista (CF, art. 166).",
+        "Incorreta. Emenda não pode anular despesa com pessoal e encargos nem serviço da dívida para indicar recursos.",
+        "Incorreta. Metade do limite das emendas individuais é para saúde, não para saúde e educação como afirmado.",
+        "Incorreta. Mensagem modificativa do orçamento só cabe antes de iniciada a votação na comissão mista da parte alterada."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -2089,7 +2545,13 @@
       ],
       "answer": 2,
       "explanation": "Legalidade orçamentária, exclusividade, vinculação (não vinculação) de receitas e transparência são princípios orçamentários específicos ou setoriais, ao lado de unidade, universalidade e anualidade. Federalismo e sustentabilidade não integram esse rol clássico.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Sinceridade orçamentária não integra o rol de princípios específicos aqui adotado ao lado dos demais.",
+        "Incorreta. Sinceridade orçamentária destoa do conjunto de princípios setoriais indicado.",
+        "Correta. Legalidade orçamentária, exclusividade, vinculação de receitas e transparência são princípios orçamentários específicos.",
+        "Incorreta. Federalismo e sustentabilidade orçamentária não são princípios orçamentários específicos do rol clássico.",
+        "Incorreta. Sinceridade e federalismo não compõem o rol, embora legalidade e anualidade sejam princípios orçamentários."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -2116,7 +2578,13 @@
       ],
       "answer": 4,
       "explanation": "Estão corretos I (controle interno federal pode fiscalizar recursos federais aplicados em Estados e Municípios, sem ofensa ao pacto federativo), II (a negativa de registro de admissão pelo Tribunal de Contas não se subordina à revisão legislativa) e III (prazo de 5 anos para julgamento da legalidade da concessão inicial de aposentadoria, conforme o STF). O item IV está incorreto: os Tribunais de Contas não exercem função judicante nem apreciam constitucionalidade de leis nos termos afirmados.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Omite o item III, correto: prazo de 5 anos para julgar legalidade de concessão inicial de aposentadoria.",
+        "Incorreta. Omite o item II, correto: negativa de registro de admissão não se subordina à revisão legislativa.",
+        "Incorreta. Item IV está errado: Tribunal de Contas não exerce função judicante nem aprecia constitucionalidade nesses termos.",
+        "Incorreta. Item IV está errado e faltam I e II, corretos.",
+        "Correta. Corretos I, II e III; IV erra ao atribuir função judicante e controle de constitucionalidade aos Tribunais de Contas."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -2143,7 +2611,13 @@
       ],
       "answer": 1,
       "explanation": "Condicionantes e requisitos para levantamento ou depósito de valores de precatórios além dos previstos na Constituição ofendem, entre outros, o princípio da garantia de jurisdição efetiva, conforme a jurisprudência do STF sobre o art. 100 da CF. Créditos alimentares dependem de previsão orçamentária e as obrigações de pequeno valor ficam fora do regime de precatórios.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Incorreta. Crédito alimentar em precatório depende de previsão orçamentária para pagamento, com preferência na ordem.",
+        "Correta. Exigir condicionantes além da Constituição para levantar ou depositar valores de precatório ofende a jurisdição efetiva.",
+        "Incorreta. A oferta de créditos do art. 100, § 11, da CF depende de lei do ente federativo devedor, não de lei federal como afirmado.",
+        "Incorreta. Não há vedação absoluta, nos termos afirmados, a refinanciamento federal de débitos de precatórios de outros entes.",
+        "Incorreta. Obrigações de pequeno valor ficam fora do regime de precatórios e são pagas sem essa fila."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",

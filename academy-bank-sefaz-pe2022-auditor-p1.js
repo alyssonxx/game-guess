@@ -34,7 +34,13 @@
       ],
       "answer": 4,
       "explanation": "O destaque recai sobre as descobertas “chocantes” dos biólogos, que explicam o bem-estar por mecanismos internos (bioquímicos), e não por fatores externos — é a dinâmica endógena. Não há juízo de impropriedade técnica nem convergência de resultados.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: os métodos de correlação diferem (fatores socioeconômicos × bioquímicos/genéticos) e as conclusões também divergem, não se assemelham.",
+        "Errada: o texto não critica a técnica dos cientistas sociais; apenas contrasta o fator explicativo de cada grupo.",
+        "Errada: 'chocantes' qualifica as descobertas dos biólogos, não condições de vida precárias.",
+        "Errada: os questionários são os mesmos e não há disputa sobre o mérito técnico da pesquisa; a divergência é quanto ao que determina o bem-estar.",
+        "Correta: o impacto está na tese dos biólogos de que o bem-estar nasce de dinâmica interna — nervos, sinapses e substâncias —, e não de parâmetros externos."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -61,7 +67,13 @@
       ],
       "answer": 1,
       "explanation": "Para os biólogos, o bem-estar é determinado por nervos, neurônios, sinapses e substâncias bioquímicas: reagimos a hormônios e sinais elétricos, não ao fato externo em si.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: inverte a tese: para os biólogos, fatores externos não determinam o bem-estar, logo a indiferença a eles não o compromete.",
+        "Correta: as sensações agradáveis são reações a hormônios na corrente sanguínea e a sinais elétricos no cérebro, isto é, a estímulos do sistema bioquímico.",
+        "Errada: é a posição associada aos cientistas sociais; os biólogos negam determinação direta por salário, relações ou direitos políticos.",
+        "Errada: a atividade hormonal não apenas traduz uma qualidade já dada pela vida social; ela é a causa efetiva da sensação.",
+        "Errada: a evolução é mencionada como origem dos mecanismos bioquímicos, não como propagação de bem-estar por ajustes de percepções motoras."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -88,7 +100,13 @@
       ],
       "answer": 2,
       "explanation": "O parágrafo sustenta que a alegria diante de fatos objetivos (loteria, amor) é, no fundo, reação a hormônios e sinais elétricos: a manifestação subjetiva tem condicionante objetiva, bioquímica. Não se fala em ilusão nem em aleatoriedade.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: o fato externo pode desencadear a reação, mas quem produz a felicidade é a sensação corporal; dizer que ele não atua sobre as sensações exagera e distorce o texto.",
+        "Errada: o texto não fala em ilusão; descreve o mecanismo real da sensação, sem julgá-la enganosa.",
+        "Correta: a manifestação subjetiva (sentir-se feliz) decorre de condicionantes objetivos e mensuráveis: hormônios e sinais elétricos.",
+        "Errada: nada indica produção aleatória; os mecanismos foram definidos por milhões de anos de evolução.",
+        "Errada: neurônios e sinapses não valorizam previamente os elementos do cotidiano; reagem gerando sensações agradáveis no corpo."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -115,7 +133,13 @@
       ],
       "answer": 0,
       "explanation": "“Sobrevierem” flexiona corretamente o futuro do subjuntivo de sobrevir e “deve-se o conjunto” concorda com o sujeito singular. Nas demais há erros como “intervissem”, “convir” (o certo é convier), “incorrerá-se” e “flue/devem-se... a sensação”.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: 'sobrevierem' é o futuro do subjuntivo de sobrevir e 'deve-se o conjunto' concorda com o sujeito singular 'o conjunto'.",
+        "Errada: o imperfeito do subjuntivo de intervir é 'interviessem', e 'adotavam-se ... a prática' quebra a concordância (o correto seria 'adotava-se a prática').",
+        "Errada: o futuro do subjuntivo de convir é 'convier', não 'convir'; além disso, 'inibem alguma sanção' inverte a concordância.",
+        "Errada: com pronome 'se', o futuro é 'incorrer-se-á'; 'incorrerá-se' é forma inexistente na norma culta.",
+        "Errada: 'devem-se ... a sensação' não concorda com o sujeito singular e o verbo fluir faz 'flui', não 'flue'."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -142,7 +166,13 @@
       ],
       "answer": 1,
       "explanation": "A natureza deu braços, razão e compaixão para que os homens se socorram, se esclareçam e se tolerem, superando divisões e guerras: cabe-lhes usar essas ferramentas. Não há ameaça de castigo nem apelo à renúncia mundana.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: a natureza não ameaça castigo nem fúria; ela convida à paz e à ajuda mútua.",
+        "Correta: braços para cultivar, luz da razão e germe de compaixão são as ferramentas dadas para socorrer, esclarecer, tolerar e superar divisões e guerras.",
+        "Errada: não há discurso sobre materialismo, infiéis ou inveja; o alvo são a intolerância e os 'furores da escola'.",
+        "Errada: não se pede renúncia a interesses mundanos nem se fala em heresia contra a providência divina.",
+        "Errada: as controvérsias devem ser toleradas e perdoadas, não exploradas para equilibrar fortes e fracos."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -169,7 +199,13 @@
       ],
       "answer": 3,
       "explanation": "A divisão interminável entre grupos sociais opõe-se ao edifício inabalável da paz e da união que a natureza propõe. Os demais pares são complementares ou convergentes.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: os dois segmentos se complementam — havendo um dissidente, deve-se perdoá-lo; não há oposição.",
+        "Errada: braços e razão são dons paralelos e complementares da natureza, sem contraste entre si.",
+        "Errada: não abafar o germe e aprender que ele é divino são recomendações convergentes.",
+        "Correta: de um lado, a divisão interminável entre nobreza, magistratura, clero, burguês e cultivador; do outro, o edifício inabalável da paz — oposição central do argumento.",
+        "Errada: 'teatro eterno dos erros' caracteriza as próprias guerras cruéis; os segmentos convergem."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -196,7 +232,13 @@
       ],
       "answer": 4,
       "explanation": "No discurso indireto, “vós” vira “os” (objeto de fez), “vossos cadáveres” vira “seus cadáveres” e o pronome oblíquo em “adubem-na” passa a “a adubem”, com subjuntivo presente após “diz que”.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: mantém a 1ª pessoa ('fizemo-nos', 'nossos'), como se o relator fosse um dos homens; no indireto, fala-se deles em 3ª pessoa.",
+        "Errada: 'fez de nós' mantém a 1ª pessoa e 'lhe adubássemos' erra a regência e o tempo verbal.",
+        "Errada: 'fez-lhes' usa objeto indireto onde cabe direto ('os fez') e 'adubar-lhe' troca o objeto (a terra) por pronome inadequado.",
+        "Errada: 'os fizera' desloca indevidamente para o mais-que-perfeito e 'adubariam-na' mantém ênclise e tempo incompatíveis com 'diz que'.",
+        "Correta: 'vós' vira 'os', 'vossos cadáveres' vira 'seus cadáveres' e 'adubarem-na' vira 'a adubem', com subjuntivo presente após verbo dicendi no presente."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -223,7 +265,13 @@
       ],
       "answer": 3,
       "explanation": "A frase está correta em regência, concordância e coesão. As demais trazem desvios como “ater em”, “onde” sem antecedente locativo, “inspirar-se de” e “face os instintos”.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: quem se atém, atém-se a algo ('ater-se às providências'), não 'em'; e 'a quem lhes cabe cultivar' embaralha a referência à razão.",
+        "Errada: 'onde' exige antecedente de lugar, ausente em 'virtudes'; e 'nos reabilitarem' quebra a concordância de pessoa.",
+        "Errada: inspirar-se pede 'em' ('inspirar-se em cuja força'), não 'de'; a construção com 'de cuja força' é incorreta.",
+        "Correta: regência, concordância e coesão estão adequadas e a ideia reproduz o texto: as necessidades mútuas unem os homens.",
+        "Errada: 'caber aos homens tal veneração' não concorda ('deveria caber'), 'face os instintos' omite a preposição e 'onde' está sem antecedente locativo."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -250,7 +298,13 @@
       ],
       "answer": 0,
       "explanation": "Os conectivos adversativos marcam o equilíbrio cauteloso recomendado: intimidade sem invasão, importância sem excesso, amizade sem exagero — advertência sobre a dosagem dos afetos.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: mas, no entanto e contudo opõem, a cada recomendação, um limite — intimidade sem invasão, importância sem excesso —, advertindo os pais a dosar os afetos.",
+        "Errada: não se equiparam qualidades de pais e filhos; recomenda-se justamente que os filhos não se tornem idênticos aos pais.",
+        "Errada: os conectivos são adversativos, não causais; não estabelecem relação de causa e efeito.",
+        "Errada: o texto pede contenção, não ênfase na preocupação com êxitos futuros dos filhos.",
+        "Errada: não se trata de acentuar amor incondicional, mas de equilibrá-lo com silêncio e autonomia."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -277,7 +331,13 @@
       ],
       "answer": 4,
       "explanation": "“Coisas que silenciam conosco” equivale a coisas que os filhos omitem junto a nós (não nos dizem). As demais trocas alteram o sentido ou a regência.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 'o vínculo que media' altera o sentido de 'a relação que intercorre' e fica incompleto quanto à regência.",
+        "Errada: 'precisa se abarcar a' é construção agramatical e não equivale a 'deve compreender'.",
+        "Errada: 'plasmar-se abruptamente à' não reproduz 'misturar-se violentamente com' nem na regência nem no sentido.",
+        "Errada: 'intercorrer conosco' não significa 'tornar-se idênticos a nós'.",
+        "Correta: coisas que os filhos silenciam conosco são coisas que eles omitem junto a nós, isto é, que não nos dizem."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -304,7 +364,13 @@
       ],
       "answer": 1,
       "explanation": "Mãe de Joel = Arlete e mãe de Iago = Rute (barco de Gustavo); o barco de Joel só pode ser Benedita. Testando as mães restantes, a única distribuição sem barco com nome da própria mãe é: Gustavo filho de Carlota, Leandro filho de Benedita e Henrique filho de Teodora.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: Gustavo é filho de Carlota — o barco do filho de Benedita (Leandro, barco Carlota) tem o nome da mãe de Gustavo.",
+        "Correta: mãe de Joel é Arlete e mãe de Iago é Rute (barco de Gustavo); o barco de Joel só pode ser Benedita. Na única distribuição sem barco com nome da própria mãe, Henrique é filho de Teodora.",
+        "Errada: a mãe de Iago é Rute, pois o barco de Gustavo tem o nome da mãe de Iago.",
+        "Errada: a mãe de Joel é Arlete, dado expresso do enunciado.",
+        "Errada: Leandro é filho de Benedita; seu barco, Carlota, homenageia a mãe de Gustavo."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -331,7 +397,13 @@
       ],
       "answer": 0,
       "explanation": "Testando as hipóteses: com Marcelo sem brinco (verdade), Nina com brinco (mente: Marcelo sem é verdade, logo Quincas sem), Otávio com brinco (mente: Pietra sem) e Quincas sem brinco (verdade: Pietra sem, Nina com — ou exclusivo verdadeiro). Fecha sem contradição.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: Marcelo sem brinco fala a verdade; Nina com brinco mente (Marcelo sem é verdade, logo Quincas está sem); Otávio com brinco mente (Pietra sem); Quincas sem brinco diz a verdade no 'ou' exclusivo (Pietra sem, Nina com).",
+        "Errada: com Otávio sem brinco, ele falaria a verdade e Pietra estaria com brinco; mas Quincas sem brinco afirmaria 'ou Pietra ou Nina' com ambas de brinco, o que é falso no ou exclusivo.",
+        "Errada: Marcelo com brinco mentiria, mas 'Nina sem ou Otávio não' seria verdadeiro com Nina sem brinco — contradição.",
+        "Errada: Nina com brinco mentiria, porém 'Marcelo não e Quincas com' seria verdadeiro nessa hipótese — contradição.",
+        "Errada: Marcelo com brinco mentiria, mas sua fala seria verdadeira (Otávio sem brinco torna 'Nina com ou Otávio não' verdadeira) — contradição."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -358,7 +430,13 @@
       ],
       "answer": 1,
       "explanation": "Ana fez 37 avanços de 5 e 36 voltas de 2: posição = 1 + 185 − 72 = 114; distância total percorrida = 257 casas. Paulo, em ciclos de 12 casas percorridas com avanço líquido de 2, após 257 casas completou 21 ciclos (252) e avançou mais 5: 1 + 42 + 5 = 48.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 110 supõe voltas a mais de Ana e posição de Paulo incompatível com os 257 casas percorridas.",
+        "Correta: Ana fez 37 avanços de 5 (185) e 36 voltas de 2 (72): 1 + 185 − 72 = 114, percorrendo 257 casas. Paulo, em ciclos de 12 percorridas com líquido +2, completa 21 ciclos (252) e avança 5: 1 + 42 + 5 = 48.",
+        "Errada: 116 e 52 resultam de contar uma volta a menos de Ana e de aplicar mal o ciclo de Paulo.",
+        "Errada: 120 e 66 ignoram as voltas de Ana e superestimam o avanço líquido de Paulo.",
+        "Errada: 124 e 72 tratam quase só os avanços, sem descontar corretamente voltas e ciclos."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -385,7 +463,13 @@
       ],
       "answer": 4,
       "explanation": "Seja V o total de vendas; clientes = 24V/5. Sem os dois, restam 68/70 dos clientes e V − 270 vendas: (68/70)(24V/5)/(V−270) = 51/10, donde V = 3.150.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 2.870 não satisfaz a razão de 51 para 10 após retirar os dois vendedores.",
+        "Errada: 2.940 também não fecha a equação das razões antes e depois da retirada.",
+        "Errada: 3.010 fica abaixo do total que mantém clientes por vendedor iguais para todos.",
+        "Errada: 3.080 aproxima, mas não resolve (68/70)(24V/5)/(V−270) = 51/10.",
+        "Correta: com V vendas, os clientes são 24V/5; sem Pedro e Augusto restam 68/70 dos clientes e V − 270 vendas, e a razão 51/10 leva a V = 3.150."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -412,7 +496,13 @@
       ],
       "answer": 3,
       "explanation": "Se x já tinham 1 torneio: total = x + 0,7(800−x) + 1,275x = 560 + 1,575x = 1127, logo x = 360. Sem torneio restam 60% de 440 = 264.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 222 corresponderia a outro x; com o total de 1.127 torneios, quem já tinha um são 360.",
+        "Errada: 236 não fecha a conta do total de torneios vencidos pelo grupo.",
+        "Errada: 250 supõe divisão inicial diferente da que o total de 1.127 impõe.",
+        "Correta: se x já tinham 1 torneio, o total é x + 0,7(800−x) + 1,275x = 560 + 1,575x = 1.127, logo x = 360; restam sem torneio 60% de 440 = 264.",
+        "Errada: 278 excede os 60% dos 440 que não tinham torneio no primeiro semestre."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -439,7 +529,13 @@
       ],
       "answer": 2,
       "explanation": "m + n = 95 e a mediana 3,5 exige o 100º valor igual a 3 e o 101º igual a 4: 60 + m = 100, m = 40 e n = 55. Moda = 4; média = 670/200 = 3,35; diferença = 0,65.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 0,35 resultaria de média ou moda diferentes; a mediana 3,5 fixa m = 40 e n = 55.",
+        "Errada: 0,50 não corresponde à diferença entre a moda 4 e a média 3,35.",
+        "Correta: m + n = 95 e a mediana 3,5 exige o 100º valor igual a 3 e o 101º igual a 4, logo m = 40 e n = 55. Moda = 4, média = 670/200 = 3,35 e a diferença é 0,65.",
+        "Errada: 0,30 é menor que a distância entre moda (4) e média (3,35).",
+        "Errada: 0,40 também não reproduz 4 − 3,35."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -466,7 +562,13 @@
       ],
       "answer": 0,
       "explanation": "Homens: 150(μ² + (0,04μ)²) = 3756 → μ² = 25, μ = 5 SM. Mulheres: 100(25 + σ²) = 2502,25 → σ² = 0,0225, σ = 0,15 SM.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: homens: 150(μ² + (0,04μ)²) = 3.756 dá μ = 5 SM; mulheres: 100(25 + σ²) = 2.502,25 dá σ² = 0,0225 e σ = 0,15 SM.",
+        "Errada: 0,25 é o desvio que resultaria de confundir variância com desvio padrão ou de usar outra média.",
+        "Errada: 0,20 é o desvio padrão dos homens (4% de 5), não o das mulheres.",
+        "Errada: 0,16 não satisfaz 100(25 + σ²) = 2.502,25.",
+        "Errada: 0,40 corresponderia a coeficiente de variação de 8%, incompatível com a soma de quadrados dada."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -493,7 +595,13 @@
       ],
       "answer": 3,
       "explanation": "Total C(10,3)=120. Com 1 economista: 5·C(5,2)=50; com 2: C(5,2)·5=50. Probabilidade = 100/120 = 5/6.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 1/2 subestima os casos favoráveis, que somam 100 dos 120 possíveis.",
+        "Errada: 3/4 contaria só parte dos casos com 1 ou 2 economistas.",
+        "Errada: 3/5 ignora que economistas são metade do setor e dominam as comissões de 3.",
+        "Correta: total C(10,3) = 120; com 1 economista, 5·C(5,2) = 50; com 2, C(5,2)·5 = 50; probabilidade = 100/120 = 5/6.",
+        "Errada: 2/3 corresponderia a 80 casos favoráveis, mas há 100."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -520,7 +628,13 @@
       ],
       "answer": 4,
       "explanation": "A semiamplitude inicial é 0,49 = z·1,5/6, logo z = 1,96. Com n=100: semiamplitude = 1,96·1,5/10 = 0,294; limite superior = 21,294.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 21,706 usa semiamplitude maior, como se n continuasse pequeno.",
+        "Errada: 21,490 apenas soma a semiamplitude antiga (0,49) à nova média, sem ajustar pelo tamanho da amostra.",
+        "Errada: 22,392 dobra indevidamente a margem do intervalo.",
+        "Errada: 21,510 não decorre de z = 1,96 com n = 100 e σ = 1,5.",
+        "Correta: a semiamplitude inicial 0,49 = z·1,5/6 revela z = 1,96; com n = 100, a semiamplitude cai para 1,96·1,5/10 = 0,294 e o limite superior é 21 + 0,294 = 21,294."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -547,7 +661,13 @@
       ],
       "answer": 4,
       "explanation": "É o art. 160 da CF: vedada a retenção/condição na entrega das parcelas, ressalvadas as hipóteses de créditos do ente (inclusive autarquias) e dos limites de saúde (e educação, na redação atual). IPVA municipal é 50% e ITR municipal é 50% (100% se fiscalizar/cobrar).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: aos Municípios pertencem 50% do IPVA de veículos licenciados em seus territórios (art. 158, III, CF), não 60%.",
+        "Errada: o IR retido na fonte pertencente a Estados e Municípios é o incidente sobre rendimentos pagos por eles, suas autarquias e fundações (arts. 157, I, e 158, I); não alcança estatais da Administração indireta, segundo o STF.",
+        "Errada: o ITR cabe aos Municípios em 50%, e em 100% se optarem por fiscalizar e cobrar (art. 158, II); não são 30%.",
+        "Errada: o valor adicionado do ICMS é definido por lei complementar federal (art. 161, I, CF e LC 63/1990); lei ordinária estadual não pode dispor sobre o cálculo.",
+        "Correta: o art. 160 da CF veda reter ou condicionar a entrega das parcelas da repartição, ressalvando o pagamento de créditos do ente, inclusive autarquias, e o cumprimento dos limites de saúde (e educação)."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -574,7 +694,13 @@
       ],
       "answer": 2,
       "explanation": "O art. 102, I, a, da CF reserva a ADC a lei ou ato normativo federal; a Lei Orgânica do DF não é ato federal. O Governador do DF é legitimado (art. 103), mas o objeto é inadmissível, e não cabe desistência em ação de controle concentrado.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: nem mesmo a parte 'estadual' da competência do DF torna a Lei Orgânica lei federal; o objeto continua inadmissível em ADC.",
+        "Errada: o Governador do DF é legitimado do art. 103 da CF; o problema não é a legitimidade, e sim o objeto.",
+        "Correta: pelo art. 102, I, a, da CF, a ADC só pode ter por objeto lei ou ato normativo federal; a Lei Orgânica do DF não o é.",
+        "Errada: no controle concentrado não cabe desistência da ação já proposta (Lei 9.868/1999, arts. 5º e 16).",
+        "Errada: repercussão geral é requisito do recurso extraordinário, não da ADC; e não sanaria o objeto inadmissível."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -601,7 +727,13 @@
       ],
       "answer": 0,
       "explanation": "A Constituição de PE (art. 96 e ADCT) trata Fernando de Noronha como Distrito Estadual, com Administrador-Geral nomeado pelo Governador após aprovação da Assembleia Legislativa; não é município.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: a Constituição de PE trata Fernando de Noronha como Distrito Estadual, com Administrador-Geral nomeado pelo Governador após aprovação da Assembleia Legislativa.",
+        "Errada: Fernando de Noronha não é município e não tem prefeito eleito.",
+        "Errada: é Distrito Estadual, mas o Administrador-Geral é nomeado pelo Governador, não eleito diretamente.",
+        "Errada: o Conselho Distrital existe como órgão colegiado, mas não escolhe o Administrador-Geral; a nomeação é do Governador com aprovação da Assembleia.",
+        "Errada: não há município nem Câmara Municipal no arquipélago; o regime é o de Distrito Estadual."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -628,7 +760,13 @@
       ],
       "answer": 1,
       "explanation": "O STF (ADPF 324 e RE 958.252) reconheceu a licitude da terceirização de atividades-meio e fim, fundada na livre iniciativa. As demais alternativas invertem entendimentos consolidados (Súmula Vinculante 49, Lei Seca das rodovias, vedação municipal a aplicativos).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: ofende sim — a Súmula Vinculante 49 declara inconstitucional lei municipal que impede instalação de estabelecimentos do mesmo ramo em determinada área.",
+        "Correta: STF, ADPF 324 e RE 958.252 (Tema 725): é lícita a terceirização de atividades-meio e atividades-fim, com fundamento na livre iniciativa e na livre concorrência.",
+        "Errada: a vedação de venda de bebida alcoólica às margens de rodovias federais foi considerada constitucional pelo STF, em proteção à vida e à segurança no trânsito.",
+        "Errada: obrigar restaurantes a ofertar marcas estaduais interfere indevidamente na livre iniciativa e foi afastada pela jurisprudência do STF.",
+        "Errada: o STF declarou inconstitucional a proibição ou restrição municipal ao transporte individual por aplicativo (RE 1.054.110 e ADPF 449)."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -655,7 +793,13 @@
       ],
       "answer": 0,
       "explanation": "I: o divórcio no curso do mandato não afasta a inelegibilidade reflexa do cônjuge (art. 14, §7º; Súmula Vinculante 18). II: Jorge já exerceu dois mandatos consecutivos (substituição + eleição), vedado terceiro. III: com a morte da titular, cessa o vínculo gerador da inelegibilidade do viúvo.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: I tem inelegibilidade reflexa — o divórcio no curso do mandato não a afasta (art. 14, §7º, CF; Súmula Vinculante 18). II também: Jorge já exerceu dois mandatos consecutivos (substituição + eleição), vedado o terceiro. III não: com a morte da titular, cessa o vínculo que gerava a inelegibilidade do viúvo.",
+        "Errada: inclui III, em que a morte de Maria extingue a inelegibilidade reflexa de Ricardo, e exclui I, em que ela subsiste apesar do divórcio.",
+        "Errada: omite II, pois Jorge já completou dois mandatos consecutivos e não pode disputar o terceiro seguido.",
+        "Errada: omite I, em que o divórcio durante o mandato não afasta a inelegibilidade de Rose.",
+        "Errada: inclui III, sem inelegibilidade, e omite II, com vedação ao terceiro mandato consecutivo."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -682,7 +826,13 @@
       ],
       "answer": 3,
       "explanation": "A Constituição estadual exige lei complementar, de iniciativa do Executivo e aprovação por maioria absoluta, para remissão/anistia de crédito tributário estadual — quórum reforçado pela renúncia de receita envolvida.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: a Constituição de PE exige lei complementar, não ordinária de maioria simples, para remissão ou anistia de crédito tributário estadual.",
+        "Errada: além de ser lei complementar, o quórum é de maioria absoluta, não dois turnos de maioria simples.",
+        "Errada: a iniciativa é reservada ao Poder Executivo, não a qualquer membro ou comissão da Assembleia.",
+        "Correta: remissão ou anistia de crédito tributário e acessórios, no Estado, depende de lei complementar de iniciativa do Executivo, aprovada por maioria absoluta da Assembleia Legislativa.",
+        "Errada: lei ordinária de iniciativa parlamentar e maioria simples não atende à exigência constitucional estadual."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -709,7 +859,13 @@
       ],
       "answer": 2,
       "explanation": "Precatório apresentado até 2 de abril entra no orçamento do ano seguinte; apresentado em 29/06/2022, vai ao orçamento de 2024 (art. 100, §5º, CF, redação da EC 114/2021). Pago no prazo constitucional, não incidem juros de mora, só atualização monetária.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: apresentado em 29/06/2022, depois do marco de 2 de abril, o precatório não entra no orçamento de 2023.",
+        "Errada: além do ano errado, pago no prazo constitucional não incidem juros de mora.",
+        "Correta: pelo art. 100, §5º, da CF (EC 114/2021), precatório apresentado até 2 de abril é pago até o fim do exercício seguinte; apresentado em junho de 2022, vai ao orçamento de 2024, com atualização monetária e sem juros de mora se pago no prazo.",
+        "Errada: o ano é 2024, mas juros de mora só incidem se houver atraso além do prazo constitucional de pagamento.",
+        "Errada: não há pagamento já em 2022; o precatório segue a ordem cronológica e o ciclo orçamentário do art. 100 da CF."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -736,7 +892,13 @@
       ],
       "answer": 4,
       "explanation": "É a literalidade do art. 18, §4º, da CF: lei estadual, no período de lei complementar federal, com plebiscito prévio e estudos de viabilidade municipal.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: o período é fixado por lei complementar federal, não estadual, e a consulta é plebiscito prévio, não referendo.",
+        "Errada: a lei que cria, incorpora, funde ou desmembra município é estadual, não federal.",
+        "Errada: acerta a lei estadual e o plebiscito, mas o período é determinado por lei complementar federal.",
+        "Errada: erra nos três pontos: lei federal, referendo e período de lei complementar federal como se a lei fosse federal.",
+        "Correta: é a literalidade do art. 18, §4º, da CF: lei estadual, dentro do período de lei complementar federal, com plebiscito prévio e estudos de viabilidade municipal publicados."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -763,7 +925,13 @@
       ],
       "answer": 4,
       "explanation": "Art. 5º, LI, CF: naturalizado só é extraditado por crime comum anterior à naturalização (I) ou tráfico ilícito de entorpecentes (III). Crime político não autoriza extradição de estrangeiro (art. 5º, LII), logo II é falsa.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: inclui II, falsa porque estrangeiro não é extraditado por crime político (art. 5º, LII, CF), e exclui III, verdadeira.",
+        "Errada: omite I, verdadeira: naturalizado pode ser extraditado por crime comum anterior à naturalização (art. 5º, LI).",
+        "Errada: omite III, verdadeira: o tráfico ilícito de entorpecentes é a outra hipótese de extradição do naturalizado.",
+        "Errada: II é falsa (crime político veda a extradição do estrangeiro) e falta I, verdadeira.",
+        "Correta: I e III são as duas hipóteses do art. 5º, LI, da CF — crime comum antes da naturalização e tráfico de drogas; casamento e filho brasileiro não criam óbice. II é falsa pelo art. 5º, LII."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -790,7 +958,13 @@
       ],
       "answer": 1,
       "explanation": "Na hipótese do art. 34, III (grave comprometimento da ordem pública), o Presidente decreta de ofício, ouvidos os Conselhos da República e de Defesa Nacional, sem autorização prévia do Congresso — que aprecia o decreto depois (art. 36, §1º).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: solicitação do Legislativo ou Executivo local é hipótese de intervenção para garantir o livre exercício dos Poderes (art. 34, IV), não a de grave comprometimento da ordem pública.",
+        "Correta: na hipótese do art. 34, III, da CF, o Presidente decreta a intervenção de ofício, ouvidos os Conselhos da República e de Defesa Nacional, sem autorização prévia do Congresso, que aprecia o decreto depois (art. 36, §1º).",
+        "Errada: provimento de representação do PGR pelo STF é a via da intervenção por descumprimento de princípios constitucionais sensíveis (art. 34, VII), não a do caso.",
+        "Errada: requisição do Tribunal de Justiça cabe para garantir o livre exercício do Judiciário local, não para grave comprometimento da ordem pública.",
+        "Errada: não há autorização prévia do Congresso nessa hipótese; o controle congressual é posterior ao decreto."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -817,7 +991,13 @@
       ],
       "answer": 3,
       "explanation": "A Lei 14.133/2021 admite leilão para alienação de bens móveis e imóveis (art. 31); na Lei 8.666/93, imóveis em regra exigiam concorrência, com leilão restrito. Locação/aquisição de imóvel já tinham hipóteses próprias no regime anterior e o SRP não é exclusivo do pregão.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: a locação de imóvel já admitia dispensa na Lei 8.666/93 (art. 24, X, na redação antiga); não era só inexigibilidade.",
+        "Errada: a aquisição de imóveis também já tinha hipótese de dispensa no regime anterior, quando destinada ao atendimento das finalidades precípuas da Administração.",
+        "Errada: a Lei 8.666/93 já previa revogação por conveniência e oportunidade (art. 49), além da anulação.",
+        "Correta: a Lei 14.133/2021, art. 31, admite o leilão para alienação de bens móveis e imóveis; na Lei 8.666/93, imóveis em regra exigiam concorrência, com leilão em hipóteses restritas.",
+        "Errada: o sistema de registro de preços pode ser precedido de pregão ou concorrência (art. 82 da Lei 14.133/2021); não há exclusividade do pregão."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -844,7 +1024,13 @@
       ],
       "answer": 1,
       "explanation": "A Lei 13.019/2014 (art. 83-A, incluído na disciplina das parcerias) trata como improbidade a declaração intencional e inverídica de impossibilidade de chamamento para favorecer OSC. As demais alternativas restringem ou ampliam indevidamente sanções e fiscalização.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: as sanções da Lei 13.019/2014 pressupõem descumprimento de obrigações da parceria e observância do devido processo; não são automáticas fora do plano de trabalho.",
+        "Correta: declarar intencional e inveridicamente a impossibilidade de chamamento público para favorecer OSC é tratado como ato de improbidade na disciplina das parcerias da Lei 13.019/2014.",
+        "Errada: a fiscalização pelos Tribunais de Contas não depende de chamamento prévio nem se limita a parcerias com repasse; alcança a aplicação de recursos públicos em geral.",
+        "Errada: as sanções têm prazos e prescrição próprios; não correm 'independentemente de prescrição' a partir da prestação de contas.",
+        "Errada: a improbidade não se restringe a parcerias com repasse ou a desvios do cronograma; alcança também, por exemplo, o favorecimento no chamamento."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -871,7 +1057,13 @@
       ],
       "answer": 2,
       "explanation": "O tombamento é ato discricionário quanto ao mérito (valor cultural), sujeito a controle judicial de legalidade: competência, procedimento, estudos técnicos e contraditório. Ente pode tombar bem de outro ente, sem transferência de titularidade.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: ente federado pode tombar bem público de outro ente, sem transferência de titularidade; não há abuso de poder só por isso.",
+        "Errada: o Judiciário não revoga o tombamento nem reavalia o mérito histórico-arquitetônico; controla a legalidade do ato.",
+        "Correta: o mérito do tombamento (valor cultural) é discricionário e insuscetível de controle judicial; admite-se controle de legalidade — competência, estudos técnicos, procedimento e contraditório.",
+        "Errada: não se exige autorização legislativa nem ciência ao Tribunal de Contas, e não há hierarquia entre entes federados.",
+        "Errada: embora o tombamento de bem público de outro ente seja possível, a alternativa nega qualquer óbice ou indenização de forma absoluta, desconsiderando limites e eventual prejuízo indenizável."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -898,7 +1090,13 @@
       ],
       "answer": 3,
       "explanation": "Art. 37, §6º, CF e Tema 777 do STF: Estado responde objetivamente pelos atos de notários/registradores delegados, com regresso contra o delegatário em caso de dolo ou culpa, sob pena de improbidade se não ajuizar.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: a responsabilidade do Estado é objetiva (art. 37, §6º, CF), não subjetiva dependente de falha.",
+        "Errada: inverte os regimes: o Estado responde objetivamente e o delegatário, em regresso, por dolo ou culpa.",
+        "Errada: há sim direito de regresso contra tabeliães e registradores delegatários, em caso de dolo ou culpa.",
+        "Correta: pelo art. 37, §6º, da CF e pelo Tema 777 do STF (RE 842.846), o Estado, titular do serviço delegado, responde objetivamente, com regresso contra o delegatário por dolo ou culpa.",
+        "Errada: a vítima não precisa comprovar dolo ou culpa do delegatário para responsabilizar o Estado; isso só importa no regresso."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -925,7 +1123,13 @@
       ],
       "answer": 2,
       "explanation": "A reforma de 2021 exigiu dolo para todas as modalidades de improbidade, inclusive as do art. 11 (princípios), e extinguiu a modalidade culposa. Particulares continuam alcançados quando induzem ou concorrem dolosamente.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: quem exerce cargo ou função transitoriamente continua sujeito ativo da improbidade; não se exige concurso com servidor efetivo.",
+        "Errada: a Lei 14.230/2021 extinguiu a modalidade culposa também no enriquecimento ilícito; exige-se dolo.",
+        "Correta: após a reforma, os atos contra os princípios da Administração (art. 11 da Lei 8.429/1992) exigem conduta dolosa, como todas as modalidades de improbidade.",
+        "Errada: o prejuízo ao erário culposo foi abolido; sem dolo comprovado, não há improbidade.",
+        "Errada: particulares continuam alcançados quando induzem ou concorrem dolosamente para o ato de improbidade."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -952,7 +1156,13 @@
       ],
       "answer": 3,
       "explanation": "Sociedade de economia mista é sociedade anônima: sua extinção segue o regime da Lei 6.404/1976, mas depende de lei autorizativa prévia, de iniciativa do Chefe do Executivo, por simetria com a autorização para sua criação (art. 37, XIX, CF).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: lei autorizativa é necessária, mas a extinção segue o rito das sociedades anônimas (dissolução, liquidação), não se resume à aprovação legislativa.",
+        "Errada: decreto do Executivo não extingue sociedade de economia mista; exige-se lei autorizativa e o procedimento societário.",
+        "Errada: estatuto social não pode afastar a exigência de lei autorizativa nem definir sozinho a forma de extinção.",
+        "Correta: sociedade de economia mista é sociedade anônima: dissolve-se e liquida-se pela Lei 6.404/1976, precedida de lei autorizativa de iniciativa do Chefe do Executivo, por simetria com a criação (art. 37, XIX, CF).",
+        "Errada: alienar o controle acionário não se confunde com dissolver a companhia, e decreto não substitui a lei autorizativa."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -979,7 +1189,13 @@
       ],
       "answer": 1,
       "explanation": "Art. 37, IX, CF: contratação temporária para necessidade temporária de excepcional interesse público dispensa concurso, mas não pode suprir necessidade permanente nem substituir o provimento efetivo das atividades finalísticas de forma ordinária. Cargos em comissão são exceção distinta, para direção/chefia/assessoramento.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: cargos de confiança (comissão) servem a direção, chefia e assessoramento, não a suprir déficit transitório de empregos na indireta.",
+        "Correta: o art. 37, IX, da CF excepciona do concurso a contratação por tempo determinado para necessidade temporária de excepcional interesse público, sem substituir de forma ordinária o provimento efetivo.",
+        "Errada: temporário não ocupa cargo de direção indispensável às atividades precípuas; isso é função de cargo em comissão ou efetivo.",
+        "Errada: fundações da Administração indireta também se submetem a concurso, ainda que o regime seja celetista.",
+        "Errada: cargos de confiança não aguardam provimento efetivo nem suprem lacunas da estrutura; destinam-se a direção, chefia e assessoramento (art. 37, V, CF)."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1006,7 +1222,13 @@
       ],
       "answer": 0,
       "explanation": "Pela Lei 9.637/1998, a OS firma contrato de gestão com metas e deve prestar informações e contas das atividades e serviços, sujeita a fiscalização. Não há delegação de titularidade de serviço público nem submissão integral ao regime licitatório da Administração.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: pela Lei 9.637/1998, a organização social firma contrato de gestão com metas e deve fornecer informações e prestar contas das atividades e serviços, sujeita à fiscalização do ente público.",
+        "Errada: a OS não se submete integralmente às regras de contratação da Administração; o STF reconheceu regime próprio, com regulamento de compras e pessoal.",
+        "Errada: a OS não se subordina aos limites da LRF como se fosse ente da Administração; o vínculo é contratual, via contrato de gestão.",
+        "Errada: o vínculo da OS é o contrato de gestão da Lei 9.637/1998, não as parcerias da Lei 13.019/2014.",
+        "Errada: não há delegação da titularidade de serviço público nem remuneração por execução unitária; há fomento e gestão por metas de atividade de interesse público."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1033,7 +1255,13 @@
       ],
       "answer": 3,
       "explanation": "Autarquias têm regime de direito público próximo ao da Administração Direta, inclusive bens impenhoráveis e execução por precatório. Estatais também se submetem a concurso e a licitação (regime próprio da Lei 13.303/2016), o que invalida as demais.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: empresas estatais também exigem concurso para seus empregados (art. 37, II, CF); não é facultativo.",
+        "Errada: estatais se submetem aos princípios do art. 37, caput, da CF, ainda que com regime jurídico próprio.",
+        "Errada: estatais não estão sob regime público integral; têm regime híbrido e licitação própria da Lei 13.303/2016, não o regime das autarquias.",
+        "Correta: autarquias têm regime de direito público próximo ao da Administração Direta, inclusive bens impenhoráveis, insuscetíveis de garantir execução de débitos, com pagamento por precatório.",
+        "Errada: fundações públicas também se submetem a licitação para alienar patrimônio, e seus bens têm proteção de regime público."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1060,7 +1288,13 @@
       ],
       "answer": 1,
       "explanation": "Art. 11 da Lei 6.404/1976: o estatuto fixa o número de ações em que se divide o capital e se terão ou não valor nominal. Companhia não se divide em quotas.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: companhia divide o capital em ações, não em quotas — quotas são das sociedades limitadas; e o valor nominal é facultativo.",
+        "Correta: art. 11 da Lei 6.404/1976: o estatuto fixa o número de ações em que se divide o capital social e estabelece se terão ou não valor nominal.",
+        "Errada: não há quotas na S.A., nem proibição de valor nominal na companhia aberta.",
+        "Errada: as ações podem ter valor nominal, se o estatuto assim estabelecer.",
+        "Errada: mistura quotas e ações; na sociedade anônima são sempre ações, aberta ou fechada."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1087,7 +1321,13 @@
       ],
       "answer": 0,
       "explanation": "É o art. 176, §3º, da Lei 6.404/1976: destinação dos lucros conforme proposta da administração, presumida a aprovação pela assembleia, com notas explicativas e quadros complementares. DVA é obrigatória para companhia aberta, não fechada.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: art. 176, §3º, da Lei 6.404/1976: as demonstrações registram a destinação dos lucros segundo a proposta da administração, presumida a aprovação da assembleia, e podem ser complementadas por notas explicativas e quadros analíticos.",
+        "Errada: a demonstração do valor adicionado é obrigatória para companhia aberta, não para a fechada; e a publicação não se limita às abertas.",
+        "Errada: o balanço patrimonial não supre as demais demonstrações (resultado, mutações, fluxos etc.), e não existem as demonstrações inventadas na alternativa.",
+        "Errada: a publicação é anual ao fim de cada exercício, não trienal.",
+        "Errada: contas semelhantes podem ser agrupadas; pequenos saldos podem ir a 'diversas contas' até um décimo do grupo, não um centésimo, e sem a vedação afirmada."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1114,7 +1354,13 @@
       ],
       "answer": 1,
       "explanation": "Art. 83 da Lei 11.101/2005: trabalhistas (até 150 SM) e acidente de trabalho, depois garantia real até o valor do bem, e só então os tributários (exceto multas). Logo, tributários estão abaixo da garantia real.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: antes dos tributários estão os trabalhistas até 150 salários-mínimos, os de acidente de trabalho e os com garantia real até o valor do bem (art. 83 da Lei 11.101/2005).",
+        "Correta: na ordem do art. 83 da Lei 11.101/2005, os créditos com garantia real, até o limite do bem gravado, vêm antes dos créditos tributários (exceto multas).",
+        "Errada: a preferência sobre quirografários não depende de anterioridade, e multas tributárias ficam em posição inferior, após os quirografários.",
+        "Errada: créditos subordinados são os últimos da ordem; tributários estão bem acima deles. O excedente trabalhista acima de 150 salários-mínimos é quirografário, não subordinado.",
+        "Errada: tributários preferem também a privilégios especiais/gerais e demais classes inferiores, não apenas aos quirografários descritos."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1141,7 +1387,13 @@
       ],
       "answer": 4,
       "explanation": "Arts. 1.180 a 1.184 do CC: autenticação é exigida (I falsa) e abreviaturas são admitidas se usuais (II falsa). Fichas substituem o Diário sem dispensar o livro de balanços (III) e o sistema pode não ser mecanizado (IV).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: I é falsa — os livros obrigatórios exigem autenticação no Registro Público de Empresas Mercantis (art. 1.181 do CC); II também é falsa.",
+        "Errada: I é falsa pela exigência de autenticação, embora III seja verdadeira.",
+        "Errada: II é falsa — abreviaturas usuais são admitidas (art. 1.183 do CC); só III está correta no par.",
+        "Errada: II é falsa; IV é verdadeira, mas o par não fecha.",
+        "Correta: III — fichas substituem o Diário na escrituração eletrônica sem dispensar o livro de balanços (art. 1.184, §2º, CC); IV — o sistema contábil não precisa ser mecanizado (art. 1.180 do CC). I e II são falsas."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1168,7 +1420,13 @@
       ],
       "answer": 3,
       "explanation": "Art. 191 do CC admite renúncia expressa ou tácita da prescrição consumada; o art. 209 veda a renúncia à decadência fixada em lei.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: a prescrição admite renúncia tácita também, e a decadência legal não admite renúncia alguma.",
+        "Errada: inverte os regimes: quem pode ser renunciada é a prescrição, não a decadência fixada em lei.",
+        "Errada: a decadência fixada em lei é irrenunciável (art. 209 do CC).",
+        "Correta: art. 191 do CC admite renúncia expressa ou tácita da prescrição já consumada; o art. 209 veda renunciar à decadência estabelecida em lei.",
+        "Errada: a prescrição consumada pode ser renunciada, expressa ou tacitamente."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1195,7 +1453,13 @@
       ],
       "answer": 0,
       "explanation": "Art. 7º da LINDB adota a lex domicilii para o estatuto pessoal: personalidade, nome, capacidade e direitos de família.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: art. 7º da LINDB adota a lei do domicílio (lex domicilii) para começo e fim da personalidade, nome, capacidade e direitos de família.",
+        "Errada: o Brasil não adota a lei da nacionalidade nem a do nascimento para o estatuto pessoal; adota a do domicílio.",
+        "Errada: a presença transitória não define o estatuto pessoal.",
+        "Errada: o local da morte não é o critério do art. 7º da LINDB.",
+        "Errada: o registro do nascimento não substitui o domicílio como elemento de conexão."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1222,7 +1486,13 @@
       ],
       "answer": 3,
       "explanation": "Art. 41 do CC elenca União, Estados, DF, Municípios, autarquias inclusive associações públicas e demais entidades de caráter público. Partidos políticos são pessoas jurídicas de direito privado e Estados estrangeiros, de direito público externo.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: partidos políticos são pessoas jurídicas de direito privado (art. 44, V, CC) e fundações, em regra, também; só associações públicas estão no rol público.",
+        "Errada: Estados estrangeiros são pessoas jurídicas de direito público externo (art. 42 do CC), não interno.",
+        "Errada: partidos políticos são de direito privado e sociedades controladas pela União não integram o rol do art. 41.",
+        "Correta: art. 41, IV, do CC: são pessoas jurídicas de direito público interno as autarquias, inclusive as associações públicas.",
+        "Errada: as associações públicas estão expressamente incluídas entre as autarquias de direito público interno, e fundações não entram genericamente no rol."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1249,7 +1519,13 @@
       ],
       "answer": 0,
       "explanation": "Menoridade é causa de inimputabilidade, elemento da culpabilidade (art. 27, CP). Legítima defesa, estado de necessidade, exercício regular de direito e estrito cumprimento de dever legal excluem a ilicitude (art. 23, CP).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: a menoridade penal é causa de inimputabilidade (art. 27 do CP), elemento da culpabilidade; logo, exclui a culpabilidade.",
+        "Errada: legítima defesa exclui a ilicitude (art. 23, II, CP), não a culpabilidade.",
+        "Errada: estado de necessidade é excludente de ilicitude (art. 23, I, CP).",
+        "Errada: exercício regular de direito exclui a ilicitude (art. 23, III, CP).",
+        "Errada: estrito cumprimento de dever legal também é excludente de ilicitude (art. 23, III, CP)."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1276,7 +1552,13 @@
       ],
       "answer": 3,
       "explanation": "Art. 3º, II, da Lei 8.137/1990: exigir, solicitar ou receber vantagem indevida para deixar de lançar ou cobrar tributo é crime funcional contra a ordem tributária, tipo especial em relação à corrupção passiva/concussão.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: extorsão exige violência ou grave ameaça para obter vantagem (art. 158 do CP), ausentes no caso.",
+        "Errada: embora pareça corrupção passiva, há tipo especial para o fiscal que solicita vantagem para não lançar tributo.",
+        "Errada: concussão é exigir vantagem indevida em razão da função (art. 316 do CP), mas o caso tem tipo especial na lei dos crimes contra a ordem tributária.",
+        "Correta: art. 3º, II, da Lei 8.137/1990: exigir, solicitar ou receber vantagem indevida para deixar de lançar ou cobrar tributo é crime funcional contra a ordem tributária.",
+        "Errada: corrupção ativa é o particular oferecer ou prometer vantagem ao funcionário (art. 333 do CP); aqui quem solicita é o auditor."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1303,7 +1585,13 @@
       ],
       "answer": 4,
       "explanation": "Excesso de exação é crime próprio de funcionário público (art. 327, CP), admitida coautoria/participação de particular que conheça a condição funcional. O núcleo é exigir tributo indevido ou, devido, empregar meio vexatório/gravoso; o §2º pune separadamente o desvio do recebido.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: desviar o que recebeu indevidamente é crime autônomo do art. 316, §2º, do CP, com pena própria, não mero exaurimento na mesma pena.",
+        "Errada: os núcleos do excesso de exação são exigir tributo indevido ou, sendo devido, empregar meio vexatório ou gravoso não autorizado; solicitar e sugerir são de outros tipos.",
+        "Errada: o crime se consuma com a exigência indevida, independentemente do recebimento; é formal, mas não exige o pagamento.",
+        "Errada: a jurisprudência afasta a insignificância nos crimes contra a Administração Pública, pela ofensa à moralidade administrativa.",
+        "Correta: é crime próprio de funcionário público (conceito do art. 327 do CP), ainda que fora da função ou antes de assumi-la, mas em razão dela; particular pode ser coautor ou partícipe se conhecer a condição funcional."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1330,7 +1618,13 @@
       ],
       "answer": 2,
       "explanation": "No individual, o investimento é registrado pelo custo de aquisição: R$ 55 milhões. No consolidado, goodwill = contraprestação 55 + não controladores (40% × 75 = 30) − valor justo líquido 75 = R$ 10 milhões.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 36 milhões seriam 60% do PL contábil de 60 milhões, ignorando o custo de aquisição; e 19 milhões não é o goodwill calculado.",
+        "Errada: o investimento individual é 55 milhões, mas no consolidado há goodwill positivo, não zero.",
+        "Correta: no balanço individual, investimento pelo custo: R$ 55 milhões. No consolidado, goodwill = 55 + participação dos não controladores (40% × 75 = 30) − valor justo líquido identificável 75 = R$ 10 milhões, no intangível.",
+        "Errada: 45 milhões seriam 60% do valor justo (75), que não é o custo no individual nem gera goodwill zero.",
+        "Errada: 30 milhões é a participação dos não controladores, não o goodwill; e 45 milhões não é o investimento individual."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1357,7 +1651,13 @@
       ],
       "answer": 0,
       "explanation": "Método indireto: 48.000 + depreciação 60.000 − equivalência 30.000 − lucro na venda de imóveis 70.000 + despesas financeiras não pagas 120.000 − aumento de clientes 200.000 − aumento de estoques 160.000 + aumento de fornecedores 97.000 = −135.000.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: método indireto — 48.000 + depreciação 60.000 − equivalência 30.000 − lucro na venda de imóveis 70.000 + despesas financeiras não pagas 120.000 − aumento de clientes 200.000 − aumento de estoques 160.000 + aumento de fornecedores 97.000 = −135.000.",
+        "Errada: −65.000 omite algum ajuste, como parte do aumento de estoques ou de clientes.",
+        "Errada: sinal positivo ignora que clientes e estoques absorveram 360.000 de caixa no ano.",
+        "Errada: 128.000 positivo trata como caixa itens sem efeito caixa ou de investimento/financiamento.",
+        "Errada: 55.000 positivo não desconta corretamente equivalência, lucro na venda de imóveis e capital de giro."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1384,7 +1684,13 @@
       ],
       "answer": 4,
       "explanation": "Saldo inicial líquido = 2.000.000 − 40.000 = 1.960.000. Encargos de dezembro pelo custo efetivo: 1.960.000 × 1,73% = 33.908. Saldo em 31/12 = 1.960.000 + 33.908 − 127.611,56 = 1.866.296,44.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 70.000 somaria juros contratuais e custos de transação de uma vez; o encargo de dezembro é pelo custo efetivo sobre o saldo líquido.",
+        "Errada: 74.600 e o saldo correspondente não aplicam 1,73% sobre 1.960.000 nem descontam a parcela corretamente.",
+        "Errada: acerta o encargo de 33.908, mas o saldo esquece de deduzir a parcela de 127.611,56 paga no mês.",
+        "Errada: 73.908 mistura encargo de mais de um mês ou juros contratuais com custos; em 2021 há só dezembro.",
+        "Correta: saldo inicial líquido = 2.000.000 − 40.000 = 1.960.000; encargos de dezembro = 1.960.000 × 1,73% = 33.908; saldo em 31/12 = 1.960.000 + 33.908 − 127.611,56 = 1.866.296,44."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1411,7 +1717,13 @@
       ],
       "answer": 1,
       "explanation": "Valor recuperável é o maior entre valor em uso (1.050.000) e valor justo líquido de venda (1.000.000): R$ 1.050.000, com perda adicional de R$ 100.000 sobre o contábil de 1.150.000 (CPC 01).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 1.000.000 é só o valor justo líquido de venda; o recuperável é o maior entre ele e o valor em uso.",
+        "Correta: pelo CPC 01, valor recuperável é o maior entre valor em uso (1.050.000) e valor justo líquido de despesas de venda (1.000.000): R$ 1.050.000, com perda adicional de 100.000 sobre o contábil de 1.150.000.",
+        "Errada: manter 1.150.000 ignora que o recuperável caiu abaixo do valor contábil.",
+        "Errada: 1.400.000 é o custo histórico, sem considerar impairment anterior nem o novo teste.",
+        "Errada: 1.100.000 não corresponde nem ao valor em uso nem ao valor justo líquido."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1438,7 +1750,13 @@
       ],
       "answer": 4,
       "explanation": "Só se provisiona perda provável: 750.000 + 1.740.000 = 2.490.000 (possível é passivo contingente, apenas divulgado). No resultado: constituição de 1.740.000 menos reversões de 600.000 + 450.000 + 150.000 = despesa líquida de 540.000.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 4.650.000 soma também perdas apenas possíveis, que não se provisionam pelo CPC 25.",
+        "Errada: o total de 2.490.000 está certo, mas a variação no resultado não é só a constituição de 1.740.000; há reversões.",
+        "Errada: 2.160.000 mantém provisão de processo possível e exclui parte do provável.",
+        "Errada: total e variação estão ambos incorretos: possível não provisiona e reversões reduzem a despesa.",
+        "Correta: só perda provável provisiona: 750.000 + 1.740.000 = 2.490.000 (possível é passivo contingente, só divulgado). No resultado, constituição de 1.740.000 menos reversões de 600.000 + 450.000 + 150.000 = despesa líquida de 540.000."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1465,7 +1783,13 @@
       ],
       "answer": 3,
       "explanation": "Ativo: custo amortizado 242.400 (240.000×1,01) + VJORA 242.400 + VJR 247.200 = 732.000. Resultado: juros 2.400 + juros do VJORA 4.800 (ajuste de −2.400 vai ao patrimônio) + ganho do VJR 7.200 = 14.400.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 730.800 e 10.800 subavaliam o ativo e o resultado, sem tratar cada categoria do CPC 48 corretamente.",
+        "Errada: 740.400 aproxima o ativo usando valores justos onde cabe custo amortizado, e o resultado fica superestimado.",
+        "Errada: 741.600 soma valores justos das três aplicações, ignorando que custo amortizado não se ajusta ao valor justo.",
+        "Correta: ativo = custo amortizado 242.400 (240.000 × 1,01) + VJORA 242.400 + VJR 247.200 = 732.000. DRE = juros 2.400 + juros do VJORA 4.800 (ajuste de −2.400 vai a outros resultados abrangentes) + ganho do VJR 7.200 = 14.400.",
+        "Errada: o ativo de 732.000 está certo, mas o resultado de 12.000 omite parte dos juros/ganhos que vão à DRE."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1492,7 +1816,13 @@
       ],
       "answer": 4,
       "explanation": "Valor presente da venda a prazo = 805.000/1,15 = 700.000; receita de vendas = 700.000 + 800.000 = 1.500.000. Em dezembro apropria-se um mês de receita financeira: 700.000 × 0,94% = 6.580 (CPC 47/12).",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 1.605.000 soma o valor nominal a prazo (805.000) com a vista, sem ajustar a valor presente.",
+        "Errada: a receita de vendas é 1.500.000, mas falta reconhecer a receita financeira de dezembro.",
+        "Errada: 7.000 aproxima, mas a apropriação de um mês é 700.000 × 0,94% = 6.580.",
+        "Errada: trata só a venda à vista como receita e joga todo o juro do prazo (105.000) no resultado de 2021.",
+        "Correta: valor presente da venda a prazo = 805.000/1,15 = 700.000; receita de vendas = 700.000 + 800.000 = 1.500.000. Em dezembro, um mês de receita financeira: 700.000 × 0,94% = 6.580 (CPC 47 e ajuste a valor presente)."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1519,7 +1849,13 @@
       ],
       "answer": 2,
       "explanation": "Custo unitário = matéria-prima 15 + mão de obra 7 + custos fixos rateados 128.000/4.000 = 32, total R$ 54,00. Despesas (fixas, variáveis, comissões e impostos) não integram o custo de produção.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 22,00 soma só matéria-prima e mão de obra direta — seria custo variável, sem os fixos do custeio por absorção.",
+        "Errada: 32,00 é só o custo fixo unitário (128.000/4.000), sem os custos variáveis de produção.",
+        "Correta: custo unitário por absorção = matéria-prima 15 + mão de obra direta 7 + custos fixos rateados 128.000/4.000 = 32, total R$ 54,00. Despesas, comissões e impostos sobre vendas não são custo de produção.",
+        "Errada: 25,00 mistura despesas variáveis ou rateio errado e não inclui todos os custos de produção.",
+        "Errada: 60,00 inclui indevidamente despesas no custo unitário de produção."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1546,7 +1882,13 @@
       ],
       "answer": 4,
       "explanation": "Margem de contribuição unitária = 100 − 10 (impostos) − 30 = 60. Fixos totais = 324.000 + 180.000 = 504.000. Ponto de equilíbrio = 504.000/60 = 8.400 unidades.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: 3.600 cobriria só parte dos fixos, sem somar custos e despesas fixas.",
+        "Errada: 5.400 resulta de margem ou fixos incompletos; o equilíbrio exige 504.000/60.",
+        "Errada: 3.000 é muito abaixo do necessário para cobrir 504.000 de fixos com margem de 60.",
+        "Errada: 5.600 não fecha a divisão dos fixos totais pela margem de contribuição unitária.",
+        "Correta: margem de contribuição unitária = 100 − 10 de impostos − 30 de custos variáveis = 60; fixos totais = 324.000 + 180.000 = 504.000; ponto de equilíbrio = 504.000/60 = 8.400 unidades."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1573,7 +1915,13 @@
       ],
       "answer": 3,
       "explanation": "Pelo Guia Prático da EFD-ICMS/IPI, o C170 discrimina os itens do documento fiscal escriturado no C100, inclusive entradas com NF-e de terceiros.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: essa é, em linhas gerais, a função do registro C100, que escritura o documento fiscal, não a do C170.",
+        "Errada: informações complementares da NF-e são tratadas em registros próprios (como o C110), não no C170.",
+        "Errada: detalhes de importação têm registro específico (C120); o C170 trata dos itens.",
+        "Correta: pelo Guia Prático da EFD-ICMS/IPI, o C170 discrimina os itens da Nota Fiscal escriturada no C100, inclusive em entradas com NF-e de emissão de terceiros.",
+        "Errada: informações do DIFAL/FCP em operações interestaduais a consumidor final têm registros próprios, como o C101 e a apuração no E310."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1600,7 +1948,13 @@
       ],
       "answer": 1,
       "explanation": "O registro E310 apura o ICMS DIFAL/FCP da UF de origem/destino e é obrigatório mesmo sem movimento no período.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: o C176 trata de ressarcimento de ICMS-ST em operações com substituição tributária, não da apuração do DIFAL/FCP.",
+        "Correta: o registro E310 apura o ICMS diferencial de alíquota e o FCP por UF de origem/destino, sendo obrigatório mesmo em períodos sem movimento.",
+        "Errada: o 0150 é o cadastro de participantes (clientes, fornecedores etc.).",
+        "Errada: o C197 informa outras obrigações tributárias, ajustes e informações de valores provenientes de documento fiscal.",
+        "Errada: o 0200 é a tabela de identificação do item (produtos e serviços)."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1627,7 +1981,13 @@
       ],
       "answer": 0,
       "explanation": "O E210 é a apuração do ICMS-ST, devida mesmo em período sem movimento; totalização por CST/CFOP/alíquota é o C190 e alteração de item é o 0205.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: o E210 informa a apuração do ICMS de substituição tributária, devida mesmo em períodos sem movimento.",
+        "Errada: transportadores e documentos de transporte são tratados no bloco D, não no E210.",
+        "Errada: a totalização por CST, CFOP e alíquota é o registro C190.",
+        "Errada: detalhes de importação têm registros próprios no bloco C; o E210 é apuração de ICMS-ST.",
+        "Errada: alteração na descrição ou codificação do item é o registro 0205."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1654,7 +2014,13 @@
       ],
       "answer": 2,
       "explanation": "No leiaute da EFD-ICMS/IPI, o bloco E reúne a apuração do ICMS e do IPI; inventário é o bloco H, CIAP o bloco G e produção/estoque o bloco K.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: inventário físico é o bloco H da EFD-ICMS/IPI.",
+        "Errada: a EFD-ICMS/IPI não apura ISS; o bloco E é de ICMS e IPI.",
+        "Correta: no leiaute da EFD-ICMS/IPI, o bloco E reúne a apuração do ICMS e do IPI.",
+        "Errada: o controle do crédito de ICMS do ativo permanente (CIAP) é o bloco G.",
+        "Errada: controle da produção e do estoque é o bloco K."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1681,7 +2047,13 @@
       ],
       "answer": 4,
       "explanation": "A chave natural é formada por UF, CNPJ/CPF do emitente, série, número, modelo do documento e ambiente de autorização, identificando univocamente a NF-e.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: nome do emitente e data de emissão não compõem a chave natural da NF-e.",
+        "Errada: nomes e endereços de emitente e destinatário não identificam univocamente o documento na chave natural.",
+        "Errada: data, forma e tipo de emissão e a própria chave de acesso não fazem parte da chave natural.",
+        "Errada: nome, endereço e datas não compõem a chave natural definida no Manual de Orientação do Contribuinte.",
+        "Correta: a chave natural é formada por UF, CNPJ ou CPF do emitente, série, número da NF-e, modelo do documento fiscal eletrônico e ambiente de autorização."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1708,7 +2080,13 @@
       ],
       "answer": 0,
       "explanation": "A sintaxe SQL padrão é INSERT INTO tabela VALUES (...), com os valores na ordem das colunas. APPEND, ADD e INSERT TO não são comandos SQL válidos.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: a sintaxe SQL padrão é INSERT INTO tabela VALUES (...), com os nove valores na ordem das colunas da tabela nfe.",
+        "Errada: APPEND TO não é comando SQL de inserção.",
+        "Errada: falta a palavra VALUES antes da lista de valores.",
+        "Errada: o correto é INSERT INTO, não INSERT TO.",
+        "Errada: ADD INTO não existe em SQL; o comando é INSERT INTO ... VALUES."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1735,7 +2113,13 @@
       ],
       "answer": 1,
       "explanation": "No SQL, o curinga do LIKE para qualquer sequência de caracteres é o %, logo 'S%' casa valores iniciados por S. O asterisco é curinga de outros ambientes, não do LIKE padrão.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: CONTAINS não é o operador padrão para esse padrão de busca e '*' não é o curinga do LIKE.",
+        "Correta: no SQL, LIKE 'S%' casa qualquer valor iniciado por S, pois % representa qualquer sequência de caracteres.",
+        "Errada: no LIKE padrão o curinga é %, não * — o asterisco é de outros ambientes, como planilhas e sistemas de arquivos.",
+        "Errada: com '=' a comparação é literal; 'S%' seria buscado como texto exato, sem efeito de curinga.",
+        "Errada: '%S' casa valores terminados em S, não iniciados por S."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1762,7 +2146,13 @@
       ],
       "answer": 1,
       "explanation": "O leiaute da NF-e exige codificação UTF-8 no XML, conforme o Manual de Orientação do Contribuinte.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: ISO-8859-1 não é a codificação exigida para o XML da NF-e.",
+        "Correta: o Manual de Orientação do Contribuinte da NF-e exige codificação UTF-8 no documento XML, conforme a recomendação W3C para XML 1.0.",
+        "Errada: PT-BR é identificação de idioma/região, não codificação de caracteres.",
+        "Errada: EN-Default não é codificação prevista no leiaute da NF-e.",
+        "Errada: ASCII (grafado ACS-II) não é a codificação exigida; é UTF-8."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1789,7 +2179,13 @@
       ],
       "answer": 2,
       "explanation": "O A3 guarda a chave privada em mídia criptográfica (cartão, token ou nuvem/HSM) e tem validade de até 3 anos; o A1 é arquivo no computador, com validade de 1 ano. Ambos assinam digitalmente.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: armazenado no computador ou smartphone é o certificado A1, em arquivo.",
+        "Errada: validade de até 1 ano é a do A1; o A3 pode valer até 3 anos.",
+        "Correta: o A3 guarda a chave privada em cartão, token criptográfico ou nuvem (HSM), com validade de até 3 anos.",
+        "Errada: carimbo de tempo é serviço distinto, que atesta data e hora; não é o certificado A3.",
+        "Errada: A1 e A3 servem à assinatura digital e à autenticação no sistema da NF-e."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1816,7 +2212,13 @@
       ],
       "answer": 4,
       "explanation": "As quatro dimensões do ITIL 4 são: organizações e pessoas; informação e tecnologia; parceiros e fornecedores; fluxos de valor e processos.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: mistura práticas de gestão, mas não são as quatro dimensões do ITIL 4.",
+        "Errada: planejar, executar, controlar e melhorar lembra o PDCA, não as dimensões do ITIL 4.",
+        "Errada: análise de negócio e melhoria contínua não compõem, nesses termos, as quatro dimensões.",
+        "Errada: estratégia, portfólio, arquitetura e finanças são práticas de gestão do ITIL, não as quatro dimensões.",
+        "Correta: as quatro dimensões do ITIL 4 são organizações e pessoas; informação e tecnologia; parceiros e fornecedores; e fluxos de valor e processos."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1843,7 +2245,13 @@
       ],
       "answer": 0,
       "explanation": "O princípio da exclusividade (art. 165, §8º, CF) veda matéria estranha à previsão de receita e fixação de despesa na LOA, ressalvadas autorização de créditos suplementares e operações de crédito.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: o princípio da exclusividade (art. 165, §8º, CF) veda matéria estranha à previsão da receita e à fixação da despesa na LOA, ressalvadas autorização de créditos suplementares e operações de crédito.",
+        "Errada: unidade (ou totalidade) exige orçamento único por ente, não trata de matéria estranha.",
+        "Errada: discriminação ou especialização exige detalhar receitas e despesas, sem dotações globais genéricas.",
+        "Errada: orçamento bruto exige registrar receitas e despesas pelos valores totais, sem deduções.",
+        "Errada: publicidade é a divulgação transparente do orçamento, não o conteúdo da LOA."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1870,7 +2278,13 @@
       ],
       "answer": 3,
       "explanation": "No orçamento base zero cada despesa deve ser justificada como nova, sem partir automaticamente do orçamento anterior — oposto do incremental.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: o orçamento tradicional é apenas instrumento de controle contábil-financeiro, sem essa rejustificação total.",
+        "Errada: o incremental parte do orçamento anterior e ajusta percentuais — o oposto de tratar tudo como novo.",
+        "Errada: o orçamento-programa organiza por programas, objetivos e metas, sem exigir justificativa de cada despesa como nova.",
+        "Correta: no orçamento base zero, cada despesa é tratada como nova e precisa ser justificada do zero, sem partir automaticamente do exercício anterior.",
+        "Errada: o orçamento de desempenho foca resultados e eficiência das unidades, mas não a rejustificação integral de cada despesa."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1897,7 +2311,13 @@
       ],
       "answer": 4,
       "explanation": "Crédito extraordinário atende despesas urgentes e imprevisíveis, como guerra, comoção interna ou calamidade pública (art. 167, §3º, CF), aberto por medida provisória/decreto do Executivo.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: crédito adicional não é 'extraorçamentário' nem aberto pelo Legislativo; calamidade pede crédito extraordinário do Executivo.",
+        "Errada: crédito especial atende despesa sem dotação específica e depende de lei; não é o instrumento típico da calamidade urgente.",
+        "Errada: crédito suplementar reforça dotação já existente, com autorização legislativa; não atende, por si, a urgência da calamidade.",
+        "Errada: 'crédito bancário' não é modalidade de crédito adicional da Lei 4.320/1964.",
+        "Correta: crédito extraordinário atende despesas urgentes e imprevisíveis — guerra, comoção interna ou calamidade pública (art. 167, §3º, CF) — aberto pelo Poder Executivo, por medida provisória ou decreto conforme o ente."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1924,7 +2344,13 @@
       ],
       "answer": 0,
       "explanation": "Art. 167, III, CF: operações de crédito não podem exceder as despesas de capital, salvo autorização por maioria absoluta do Legislativo, via créditos suplementares ou especiais com finalidade precisa.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: art. 167, III, da CF: operações de crédito não podem exceder as despesas de capital, salvo autorização legislativa por maioria absoluta, mediante créditos suplementares ou especiais com finalidade precisa.",
+        "Errada: a regra de ouro não impede financiar despesa de capital com crédito; ela limita o crédito ao montante das despesas de capital.",
+        "Errada: financiar despesa corrente com operação de crédito é justamente o que a regra veda como regra.",
+        "Errada: a regra impede que operações de crédito superem as despesas de capital, salvo a exceção qualificada.",
+        "Errada: o limite compara operações de crédito com despesas de capital, não despesas de capital com despesas correntes."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1951,7 +2377,13 @@
       ],
       "answer": 2,
       "explanation": "Governo Geral: receita primária = 1.093.215 − 83.217 = 1.009.998; despesa primária = 1.189.532 − 224.835 = 964.697; superávit primário de 45.301, resultado positivo.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: com os dados de um único trimestre não se conclui aumento; além disso, os Municípios tiveram superávit primário no período.",
+        "Errada: o Governo Central teve resultado nominal negativo: receita total 772.485 menor que despesa total 897.279.",
+        "Correta: Governo Geral — receita primária = 1.093.215 − 83.217 = 1.009.998; despesa primária = 1.189.532 − 224.835 = 964.697; superávit primário de 45.301, resultado positivo.",
+        "Errada: não há série anterior para afirmar aumento, e os Estados também fecharam com superávit primário no trimestre.",
+        "Errada: sem comparação com período anterior, não se afirma diminuição; e o nominal do Governo Central foi deficitário."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -1978,7 +2410,13 @@
       ],
       "answer": 0,
       "explanation": "Mesmo com falhas (externalidades, bens públicos, poder de mercado), o sistema de preços é reconhecido como mecanismo eficaz de alocação de recursos escassos. Imprimir moeda não elimina escassez real.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: mesmo com falhas — externalidades, bens públicos, poder de mercado —, o sistema de preços é reconhecido como mecanismo muito eficaz de alocação de recursos escassos.",
+        "Errada: imprimir moeda não elimina a escassez real de recursos; apenas altera valores nominais e pode gerar inflação.",
+        "Errada: leis trabalhistas regulam a jornada, mas não eliminam a escolha individual entre lazer e trabalho.",
+        "Errada: na microeconomia neoclássica, a intervenção se justifica para corrigir falhas de mercado e melhorar a eficiência, não para escolher paternalisticamente o melhor pelos cidadãos.",
+        "Errada: ter opções restritas pela escassez não equivale a não ter poder de escolha; o problema econômico é justamente escolher entre alternativas."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -2005,7 +2443,13 @@
       ],
       "answer": 3,
       "explanation": "Com demanda se deslocando de forma lenta e previsível, a oferta tem tempo de ajustar capacidade, apresentando alta elasticidade-preço. Quanto maior a resposta da quantidade ao preço, mais elástica é a demanda, e mais concorrência tende a elevar a elasticidade.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: é o inverso — quanto maior a resposta da quantidade a uma mudança de preço, mais elástica é a demanda.",
+        "Errada: no curto prazo a oferta tende a ser menos elástica, pela dificuldade de ajustar capacidade.",
+        "Errada: nem todo mercado tem oferta muito elástica no longo prazo; depende de custos, insumos escassos e tecnologia.",
+        "Correta: se a demanda se desloca de forma lenta e previsível, a oferta tem tempo de ajustar capacidade e insumos, apresentando alta elasticidade-preço.",
+        "Errada: mais concorrência e substitutos próximos tendem a aumentar, não reduzir, a elasticidade-preço da demanda."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -2032,7 +2476,13 @@
       ],
       "answer": 4,
       "explanation": "É o imposto pigouviano: tributar a externalidade negativa internaliza o custo social, alinhando benefício marginal privado e custo marginal social. Risco moral, e não seleção adversa, descreve a conduta após o seguro.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: fornecimento de energia elétrica é exemplo clássico de monopólio natural, não de assimetria de informação.",
+        "Errada: falhas de mercado afetam sim a eficiência alocativa do sistema de preços, justificando correções.",
+        "Errada: externalidades positivas também são geradas por agentes privados, como educação e vacinação.",
+        "Errada: mudar o comportamento após contratar o seguro é risco moral (moral hazard); seleção adversa é o problema de informação antes do contrato.",
+        "Correta: o imposto pigouviano sobre a externalidade negativa internaliza o custo social, alinhando benefício marginal privado e custo marginal social."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -2059,7 +2509,13 @@
       ],
       "answer": 0,
       "explanation": "Resposta após alteração oficial de gabarito (preliminar B → definitiva A): imposto proporcional à renda reduz o multiplicador, pois o denominador passa a incluir o vazamento tributário, diminuindo a renda de equilíbrio. Expansão fiscal desloca a IS e eleva juros; armadilha da liquidez é LM horizontal.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Correta: gabarito definitivo após alteração oficial (preliminar B para A): imposto proporcional à renda cria vazamento que reduz o multiplicador keynesiano, diminuindo a renda de equilíbrio.",
+        "Errada: política fiscal expansionista desloca a IS para a direita e eleva a taxa de juros (crowding out parcial), sem deslocar a LM.",
+        "Errada: em economia aberta há vazamento adicional para importações, e o multiplicador é menor que o da economia fechada.",
+        "Errada: contração monetária desloca a LM e eleva juros, reduzindo investimento; não reduz gastos do governo nem desloca a IS.",
+        "Errada: armadilha da liquidez é LM horizontal, com política monetária ineficaz; LM vertical é o caso clássico, de política fiscal ineficaz."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
@@ -2086,7 +2542,13 @@
       ],
       "answer": 2,
       "explanation": "Em economias agrárias, terra (extensão e qualidade) é fator de produção central e determinante do crescimento. Países ricos têm alto capital per capita e infraestrutura eleva a produtividade agregada.",
-      "optionExplanations": [],
+      "optionExplanations": [
+        "Errada: qualidade institucional não se mede por facilidade de obter vantagens em negócios com o governo; a associação é com instituições que protegem direitos e reduzem custos de transação.",
+        "Errada: países ricos têm, em regra, altos valores de capital físico e humano per capita.",
+        "Correta: em economias dependentes da agricultura, extensão e qualidade da terra são fator de produção central e determinante importante do crescimento.",
+        "Errada: infraestrutura de energia e transportes eleva a produtividade agregada e afeta positivamente o crescimento, mesmo sem uso direto por todos os setores.",
+        "Errada: pesquisa e desenvolvimento geram externalidades positivas e são tratados como bens com características públicas, justificando política pública, não como bens puramente privados."
+      ],
       "ano": 2022,
       "orgao": "Secretaria da Fazenda do Estado de Pernambuco (SEFAZ-PE)",
       "cargo": "Auditor Fiscal do Tesouro Estadual (AFTE)",
