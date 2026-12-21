@@ -8,6 +8,11 @@
   // (gabarito logicamente inconsistente: "nem todo x é y" não implica
   // "algum y não é x"). Termos sublinhados das questões 8 e 9 reproduzidos
   // entre colchetes. Explicações próprias do Game Guess.
+  // Rodada 21/12/2026 (frente OE): optionExplanations preenchidas nas 67
+  // questões (335 explicações por alternativa, próprias), sem alterar
+  // enunciado, alternativas, gabarito ou demais campos. Este arquivo
+  // SUBSTITUI academy-bank-tecenf-abreulima24.js na raiz do repo;
+  // não adicionar como banco novo (duplicaria as 67 questões).
   const questions = [
   {
     "id": "tecenf-abreulima24-001",
@@ -27,7 +32,13 @@
     ],
     "answer": 1,
     "explanation": "Para quem escreve, o valor principal do dicionário está em revelar os vários significados (acepções) de cada vocábulo, permitindo escolher o sentido preciso em cada contexto; grafia, origem e separação silábica são informações acessórias.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Grafia também consta do dicionário, mas não é o valor principal destacado para o escritor.",
+          "Correta: conhecer as várias acepções permite escolher o sentido preciso de cada palavra ao escrever.",
+          "Etimologia é informação acessória do verbete, não a razão central da frase.",
+          "Classificação gramatical ajuda, mas não é o principal ganho para quem escreve.",
+          "Separação silábica é dado secundário diante dos significados oferecidos."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -54,7 +65,13 @@
     ],
     "answer": 2,
     "explanation": "“Pior obra” é a obra de menor qualidade, o superlativo de inferioridade; “a obra que não é a melhor” pode ser qualquer obra intermediária, logo não equivale ao original. As demais reescritas preservam o sentido.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Reescrita adequada: 'enquanto viver' equivale a 'durante a vida'.",
+          "Reescrita adequada: a voz passiva preserva quem julga e o que é julgado.",
+          "Inadequada: 'pior obra' é a de menor qualidade; 'não é a melhor' pode ser uma obra intermediária.",
+          "Reescrita adequada: 'uma vez morto' significa após a morte.",
+          "Reescrita adequada: 'iremos julgar' equivale a 'vamos julgar', e o pronome retoma o escritor."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -81,7 +98,13 @@
     ],
     "answer": 2,
     "explanation": "“Na qual” e “em que” são ambas formas corretas do pronome relativo com preposição; não há erro a corrigir nesse trecho. Os demais itens corrigem erros reais: vírgula indevida, falta de acento, concordância verbal e paralelismo de número.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Correção necessária: a vírgula após 'Confusa' separa indevidamente o adjetivo do nome.",
+          "Correção necessária: 'época' é proparoxítona e exige acento gráfico.",
+          "Correção inadequada: 'na qual' e 'em que' são ambas formas corretas; não há erro aqui.",
+          "Correção necessária: o sujeito 'os museus' pede o verbo no plural, 'convertem'.",
+          "Correção necessária: o paralelismo com 'museus' pede 'igrejas', no plural."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -108,7 +131,13 @@
     ],
     "answer": 3,
     "explanation": "Em “bofetada” e “cadeirada”, -ada indica golpe dado com a mão/cadeira. Nas demais, indica coletivo (cachorrada), doce/prato (goiabada, feijoada) ou ação (caminhada).",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Aqui -ada tem valor coletivo: conjunto de cachorros, de meninos.",
+          "Aqui -ada forma nome de doce feito da fruta, não golpe.",
+          "Aqui -ada forma nome de prato típico, não pancada.",
+          "Correta: bofetada e cadeirada são golpes dados com a mão e com a cadeira.",
+          "Aqui -ada indica ação ou ato de caminhar, de olhar."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -135,7 +164,13 @@
     ],
     "answer": 2,
     "explanation": "Em “testemunha-chave”, só o primeiro elemento varia: testemunhas-chave. Cidadão→cidadãos, corrimão→corrimões/corrimãos, couve-flor→couves-flores e qualquer→quaisquer.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Errado: 'cidadão' faz plural em 'cidadãos'.",
+          "Errado: 'corrimão' faz 'corrimões' ou 'corrimãos', nunca 'corrimães'.",
+          "Correta: em composto com 'chave' invariável, só o primeiro elemento vai ao plural.",
+          "Errado: os dois elementos variam: 'couves-flores'.",
+          "Errado: o plural de 'qualquer' é 'quaisquer', sem acréscimo de -es."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -162,7 +197,13 @@
     ],
     "answer": 0,
     "explanation": "Em “é melhor se o fazem”, o “se” introduz oração subordinada condicional, função de conjunção. Nas demais é pronome (apassivador, reflexivo ou recíproco).",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Correta: 'se' introduz condição ('caso o façam'), função de conjunção subordinativa.",
+          "Aqui 'se' é pronome apassivador: a ideia é posta em prática.",
+          "Aqui 'se' é pronome reflexivo ligado a 'fazer'.",
+          "Aqui 'se' é pronome apassivador: impostos são pagos.",
+          "Aqui 'se' é pronome recíproco: um abraçou o outro."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -189,7 +230,13 @@
     ],
     "answer": 0,
     "explanation": "“Animal” é hiperônimo (termo genérico) de “anta”, substituindo a repetição. Nas demais há pronome (ele), perífrase descritiva, expressão referencial ou sinônimo (fingimento), não hiperônimo.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Correta: 'animal' é termo genérico (hiperônimo) que substitui 'anta' sem repetir.",
+          "A repetição foi evitada por pronome ('ele'), não por hiperônimo.",
+          "Houve perífrase descritiva dos ratos, não um termo genérico único.",
+          "Houve expressão referencial ao autor, não hiperônimo de 'livros'.",
+          "'Fingimento' é sinônimo de 'simulação', não termo genérico dela."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -216,7 +263,13 @@
     ],
     "answer": 3,
     "explanation": "“Difícil” é predicativo do sujeito (“a fase seguinte”), ligado pelo verbo “é”, e não predicativo do objeto — não há objeto na frase. Por isso a observação D é a incorreta.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Observação correta: a comparação com o videogame caracteriza 'criar filhos', com valor adjetivo.",
+          "Observação correta: a segunda parte explica a analogia, falando das fases.",
+          "Observação correta: 'seguinte' modifica 'fase', função de adjunto adnominal.",
+          "Incorreta: 'difícil' é predicativo do sujeito 'a fase seguinte', ligado por 'é'; não há objeto.",
+          "Observação aceita pela banca: no contexto, a analogia sugere tarefa problemática, dificultosa."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -243,7 +296,13 @@
     ],
     "answer": 3,
     "explanation": "No primeiro “doido” o sentido é o de pessoa com transtorno mental; no segundo, o de pessoa extravagante, fora do padrão — sentidos diferentes. Nas demais o termo repetido mantém o mesmo sentido.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "'Boas' mantém o mesmo sentido de habilidosas nas duas ocorrências.",
+          "'Cérebro(s)' mantém o sentido de capacidade mental nas duas ocorrências.",
+          "'Opinião' repete o mesmo sentido; o contraste é com 'heresia'.",
+          "Correta: o primeiro 'doido' é a pessoa com transtorno; o segundo, a pessoa extravagante.",
+          "'Ninguém' mantém o mesmo sentido de nenhuma pessoa nas duas ocorrências."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -270,7 +329,13 @@
     ],
     "answer": 1,
     "explanation": "Só em B a frase usa “buraco” no sentido definido (cavidade). Nas demais a frase emprega outra acepção da palavra (casa do botão, camisa de força, tênis calçado, remédio figurado).",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "A frase usa 'casa' como encaixe do botão, não como moradia.",
+          "Correta: o buraco da estrada é exatamente uma cavidade.",
+          "A frase usa 'camisa de força', outra acepção, não a vestimenta comum.",
+          "A frase usa 'tênis' como calçado, não como esporte.",
+          "A frase usa 'remédio' em sentido figurado (solução), não medicamento."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -297,7 +362,13 @@
     ],
     "answer": 3,
     "explanation": "Cada termo é a soma dos dois anteriores (2+3=5, 3+5=8, ...). Logo, 13+21=34.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "28 não é a soma dos dois termos anteriores (13+21).",
+          "30 não resulta da regra de somar os dois anteriores.",
+          "32 seria 13+19, mas o termo anterior a 13 é 21.",
+          "Correta: cada termo soma os dois anteriores; 13+21=34.",
+          "36 ultrapassa a soma 13+21 exigida pela regra."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -324,7 +395,13 @@
     ],
     "answer": 2,
     "explanation": "Sejam P e Q as idades atuais: P+13=Q e Q+23=2P. Substituindo, P+36=2P, logo P=36 e Q=49. O produto é 36×49=1.764.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "946 não corresponde ao produto das idades que satisfazem as duas condições.",
+          "1.402 não resulta de Pedro com 36 e Quincas com 49 anos.",
+          "Correta: Pedro tem 36 e Quincas 49; 36×49=1.764.",
+          "1.820 não é o produto das idades encontradas pelas equações.",
+          "1.938 não satisfaz as relações de idade do enunciado."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -351,7 +428,13 @@
     ],
     "answer": 3,
     "explanation": "AZUL tem 4 letras distintas; o número de anagramas é 4! = 4×3×2×1 = 24.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "16 seria 4², mas anagramas contam permutações, não potência.",
+          "18 não é o fatorial do número de letras.",
+          "20 é 4×5, conta que não corresponde às permutações de 4 letras.",
+          "Correta: 4 letras distintas geram 4! = 24 anagramas.",
+          "32 seria 2⁵, sem relação com as permutações de AZUL."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -378,7 +461,13 @@
     ],
     "answer": 0,
     "explanation": "Para restar 1 campeã entre 10 equipes, é preciso eliminar 9; como cada jogo elimina uma equipe, são 9 jogos.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Correta: eliminar 9 das 10 equipes exige 9 jogos, um eliminado por jogo.",
+          "24 contaria confrontos repetidos, incompatíveis com o mata-mata.",
+          "30 excede o necessário: cada jogo elimina exatamente uma equipe.",
+          "64 seria potência de 2, sem relação com 10 equipes.",
+          "90 seria todos contra todos em ida e volta, não mata-mata."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -405,7 +494,13 @@
     ],
     "answer": 3,
     "explanation": "A negação de “A e B” é “não A ou não B”: João pode não pagar aluguel e ainda assim morar num apartamento. Logo, é verdade que ele pode morar num apartamento; as demais afirmam mais do que a negação permite.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Não se conclui: ele pode morar em apartamento e apenas não pagar aluguel.",
+          "Não se conclui: ele pode pagar aluguel morando em casa, por exemplo.",
+          "Não se conclui: a negação não fixa tipo de moradia nem propriedade.",
+          "Correta: negando 'apartamento e aluguel', basta falhar um dos dois; morar em apartamento continua possível.",
+          "Exagera a negação: 'não A ou não B' não é 'não A e não B'."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -432,7 +527,13 @@
     ],
     "answer": 4,
     "explanation": "No pior caso, Janete retira primeiro todas as 5 brancas e as 5 verdes (10 bolas) sem nenhuma azul; a 11ª bola será necessariamente azul. Logo, 11 bolas garantem as três cores.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "4 bolas podem sair todas da mesma cor; não há certeza.",
+          "6 bolas podem ser só brancas e verdes, sem azul.",
+          "8 bolas ainda podem evitar uma das cores no pior caso.",
+          "9 bolas podem ser 5 de uma cor e 4 de outra, faltando a terceira.",
+          "Correta: no pior caso saem 5 brancas e 5 verdes; a 11ª é necessariamente azul."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -459,7 +560,13 @@
     ],
     "answer": 1,
     "explanation": "Beth é mais velha que Elisa e que Aline; Elisa é mais velha que Carla, que é mais velha que Denise. Assim, Beth supera todas as outras: é a mais velha.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Aline é mais nova que Beth, logo não é a mais velha.",
+          "Correta: Beth supera Elisa e Aline, e Elisa supera Carla e Denise.",
+          "Carla é mais nova que Elisa, portanto não é a mais velha.",
+          "Denise é a mais nova da cadeia, não a mais velha.",
+          "Elisa é mais nova que Beth e que Aline."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -486,7 +593,13 @@
     ],
     "answer": 0,
     "explanation": "Representando os deslocamentos em coordenadas (casa na origem): após o percurso até Maria e o retorno parcial, Pedro volta à sua rua a 20m da casa. A conta dos trechos perpendiculares se cancela até restarem 20m.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Correta: somando os deslocamentos por eixo, Pedro volta à sua rua a 20m de casa.",
+          "40m dobraria o saldo final dos trechos no eixo da rua dele.",
+          "60m é um trecho isolado do percurso, não a distância final.",
+          "80m não corresponde ao saldo dos deslocamentos perpendiculares.",
+          "120m é o segundo trecho andado, não a posição final."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -513,7 +626,13 @@
     ],
     "answer": 3,
     "explanation": "A idade mínima exigida é de 18 anos (art. 5º da Lei 8.112/1990 e estatutos correlatos), não 21. Os demais são requisitos básicos de investidura.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Nacionalidade brasileira é requisito básico de investidura.",
+          "Gozo dos direitos políticos é requisito básico de investidura.",
+          "Quitação militar e eleitoral é requisito básico de investidura.",
+          "Exceção correta: a idade mínima exigida é 18 anos, não 21.",
+          "Aptidão física e mental é requisito básico de investidura."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -540,7 +659,13 @@
     ],
     "answer": 2,
     "explanation": "Pela Lei Municipal 598/2007, servidor público é a pessoa legalmente investida em cargo público, na mesma linha do art. 2º da Lei 8.112/1990.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "'Funcionário público' é termo genérico, não a denominação legal pedida.",
+          "'Estatutário' qualifica o regime, não denomina a pessoa investida.",
+          "Correta: a lei chama de servidor público a pessoa legalmente investida em cargo público.",
+          "'Funcionário civil' não é a denominação do estatuto municipal.",
+          "'Titular público' não é termo usado pela Lei 598/2007."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -567,7 +692,13 @@
     ],
     "answer": 1,
     "explanation": "O estágio probatório é de 3 anos, prazo ao fim do qual o servidor adquire estabilidade (art. 41 da CF/1988).",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "2 anos era o prazo antigo; hoje o estágio probatório é maior.",
+          "Correta: o estágio probatório dura 3 anos, até a estabilidade do art. 41 da CF.",
+          "4 anos excede o prazo constitucional do estágio probatório.",
+          "5 anos não corresponde ao prazo de aquisição da estabilidade.",
+          "6 anos não tem previsão como estágio probatório."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -594,7 +725,13 @@
     ],
     "answer": 4,
     "explanation": "Todos os itens reproduzem deveres clássicos do servidor previstos no estatuto municipal: assiduidade, pontualidade, discrição, urbanidade e lealdade/respeito às instituições.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Incompleta: urbanidade e lealdade também são deveres do servidor.",
+          "Incompleta: assiduidade e pontualidade também são deveres.",
+          "Incompleta: falta incluir a lealdade e o respeito às instituições.",
+          "Incompleta: falta incluir a assiduidade entre os deveres.",
+          "Correta: os cinco itens reproduzem deveres previstos no estatuto municipal."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -621,7 +758,13 @@
     ],
     "answer": 1,
     "explanation": "São proibições estatutárias os itens I, III e IV. Dar fé a documentos públicos (II) não é proibição: é atributo inerente a certas funções públicas.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Inclui o item II, que não é proibição, e omite o IV, que é.",
+          "Correta: são proibidos I, III e IV; dar fé a documentos não é proibição.",
+          "Incompleta: o item IV também é proibição estatutária.",
+          "Errada: II não é proibido e I e III também são proibições.",
+          "Inclui o item II indevidamente: dar fé a documentos públicos não é proibido."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -648,7 +791,13 @@
     ],
     "answer": 4,
     "explanation": "Os três itens correspondem a meios previstos na Lei Orgânica para efetivar o direito à saúde, em consonância com o art. 196 da CF/1988 e com os determinantes sociais da saúde.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Incompleta: meio ambiente e acesso universal também são meios previstos.",
+          "Incompleta: falta o acesso universal e igualitário sem discriminação.",
+          "Incompleta: falta o respeito ao meio ambiente e o controle da poluição.",
+          "Incompleta: faltam as condições dignas de vida do item I.",
+          "Correta: os três itens são meios previstos na Lei Orgânica para efetivar a saúde."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -675,7 +824,13 @@
     ],
     "answer": 2,
     "explanation": "São os cinco princípios expressos do art. 37, caput, da CF/1988: legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE).",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Incompleta: a eficiência também é princípio expresso do art. 37.",
+          "Incompleta: faltam legalidade e publicidade.",
+          "Correta: legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE).",
+          "Incompleta: falta a legalidade entre os princípios.",
+          "Incompleta: faltam impessoalidade e publicidade."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -702,7 +857,13 @@
     ],
     "answer": 2,
     "explanation": "O art. 37, III, da CF prevê validade de até dois anos, prorrogável uma única vez por igual período — não até três vezes. As demais reproduzem o texto constitucional.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Reproduz o art. 37, I, da CF: acesso a brasileiros e, na forma da lei, a estrangeiros.",
+          "Reproduz o art. 37, II, da CF: concurso público, ressalvado cargo em comissão.",
+          "Exceção correta: a validade é de até 2 anos, prorrogável uma única vez, não três.",
+          "Reproduz o art. 37, V, da CF sobre funções de confiança e cargos em comissão.",
+          "Reproduz o art. 37, VI, da CF: livre associação sindical do servidor civil."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -729,7 +890,13 @@
     ],
     "answer": 1,
     "explanation": "A responsabilidade civil decorre de ato comissivo ou omissivo, doloso ou culposo, com prejuízo ao erário ou a terceiros, e o servidor responde regressivamente perante a Fazenda. A terceira é falsa: a obrigação de reparar estende-se aos sucessores até o limite do valor da herança (art. 122, §3º, da Lei 8.112/1990).",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "A terceira é falsa: a reparação se estende aos sucessores até o limite da herança.",
+          "Correta: V, V e F — há responsabilidade e regresso, mas a obrigação alcança os sucessores.",
+          "As duas primeiras são verdadeiras, não falsas.",
+          "Inverte os julgamentos: as duas primeiras são verdadeiras e a última, falsa.",
+          "A segunda é verdadeira e a terceira, falsa; a sequência não fecha."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -756,7 +923,13 @@
     ],
     "answer": 2,
     "explanation": "O art. 9º, III, da Lei 8.429/1992 fala em facilitar aquisição/permuta/locação ou contratação por preço superior ao valor de mercado (na alienação, inferior). Preço inferior na aquisição não configura a hipótese, por isso é a exceção.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "É hipótese de enriquecimento ilícito do art. 9º da Lei 8.429/1992.",
+          "É hipótese de enriquecimento ilícito: vantagem para tolerar atividade ilícita.",
+          "Exceção correta: a lei fala em preço superior ao de mercado na aquisição; inferior não configura.",
+          "É hipótese de enriquecimento ilícito, ainda que a vantagem seja indireta.",
+          "É hipótese de enriquecimento ilícito: consultoria a interessado durante a atividade."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -783,7 +956,13 @@
     ],
     "answer": 1,
     "explanation": "O INAMPS atendia apenas os segurados da previdência (trabalhadores formais), sem atendimento secundário ao restante da população — primeira falsa. A VIII CNS (1986) abriu participação à sociedade civil e a Lei Eloi Chaves (1923) criou as CAPs: verdadeiras.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "A primeira é falsa: o INAMPS atendia só segurados, sem atendimento secundário aos demais.",
+          "Correta: F, V e V — VIII Conferência com sociedade civil e Lei Eloi Chaves criando as CAPs.",
+          "Inverte: a primeira é falsa e as duas últimas são verdadeiras.",
+          "A terceira é verdadeira: a Lei Eloi Chaves (1923) criou as CAPs.",
+          "A primeira é falsa e a segunda, verdadeira; a sequência não fecha."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -810,7 +989,13 @@
     ],
     "answer": 4,
     "explanation": "A Lei 14.847/2024 acrescentou à Lei 8.080/1990 disposições sobre acolhimento e atendimento a mulheres vítimas de violência no SUS, reforçando o princípio da integralidade/equidade.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Capacidade de resolução já era princípio antigo da Lei 8.080/1990, sem acréscimo em 2024.",
+          "Integração saúde-ambiente-saneamento já constava da lei original.",
+          "Divulgação de informações já era princípio previsto desde 1990.",
+          "Uso da epidemiologia já era princípio antigo, não acréscimo de 2024.",
+          "Correta: a Lei 14.847/2024 incluiu acolhimento a mulheres vítimas de violência no SUS."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -837,7 +1022,13 @@
     ],
     "answer": 3,
     "explanation": "Hemodinâmica (cateterismo, angioplastia) é serviço de alta complexidade, típico da atenção terciária. Ambulatório especializado e ultrassonografia são atenção secundária; UPA é urgência; CAPS é atenção psicossocial especializada.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Ambulatório de neurologia é atenção secundária (especializada).",
+          "UPA é serviço de urgência, não de atenção terciária.",
+          "CAPS é atenção psicossocial especializada, não terciária hospitalar.",
+          "Correta: hemodinâmica é alta complexidade, típica da atenção terciária.",
+          "Ultrassonografia é exame de média complexidade, da atenção secundária."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -864,7 +1055,13 @@
     ],
     "answer": 2,
     "explanation": "A Carta dos Direitos dos Usuários garante recusar/permitir procedimentos e atendimento em urgência/emergência com encaminhamento se necessário. A exceção do item III não consta nesses termos: cabe à pessoa decidir sobre a informação a familiares.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Inclui o item III, cuja exceção não consta nos direitos dos usuários.",
+          "Incompleta: o item II, do atendimento em urgência, também está correto.",
+          "Correta: recusar/permitir procedimentos e ser atendido na urgência são direitos garantidos.",
+          "Inclui o III indevidamente e omite o II, que está correto.",
+          "Omite o I, correto, e inclui o III, incorreto."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -891,7 +1088,13 @@
     ],
     "answer": 0,
     "explanation": "O Cuida Mais Brasil atua na Atenção Primária à Saúde, fortalecendo o cuidado à saúde da mulher e materno-infantil nas UBS.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Correta: o Cuida Mais Brasil fortalece saúde da mulher e materno-infantil na atenção primária.",
+          "O programa não é voltado à atenção secundária especializada.",
+          "O programa não atua na atenção terciária hospitalar.",
+          "O foco não é a atenção psicossocial, e sim a saúde materno-infantil na APS.",
+          "Alta complexidade não é o âmbito do Cuida Mais Brasil."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -918,7 +1121,13 @@
     ],
     "answer": 3,
     "explanation": "Paridade significa 50% para os usuários e 50% para os demais segmentos somados (governo, prestadores e trabalhadores): a soma dos usuários iguala a dos demais.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "25% quebraria a paridade: usuários teriam metade dos demais segmentos.",
+          "40% ainda deixa os usuários em minoria frente aos demais somados.",
+          "60% daria maioria aos usuários, o que não é paridade.",
+          "Correta: paridade é 50% de usuários e 50% dos demais segmentos somados.",
+          "Menor que os demais é o oposto da representação paritária."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -945,7 +1154,13 @@
     ],
     "answer": 4,
     "explanation": "Segundo a PNAB, é atribuição específica do técnico/auxiliar de enfermagem participar do gerenciamento dos insumos da UBS. As demais são atribuições comuns ou de outros profissionais (cadastramento é do ACS).",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "É atribuição comum da equipe, não específica do técnico de enfermagem.",
+          "É atribuição comum dos profissionais da atenção básica.",
+          "Cadastramento das famílias é atribuição típica do ACS.",
+          "Territorialização é atribuição comum de toda a equipe.",
+          "Correta: pela PNAB, o técnico de enfermagem participa do gerenciamento dos insumos da UBS."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -972,7 +1187,13 @@
     ],
     "answer": 2,
     "explanation": "Na PNH, a defesa dos direitos dos usuários é uma diretriz (ao lado de acolhimento, gestão participativa, ambiência, clínica ampliada e valorização do trabalhador).",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Metas não são o aspecto da PNH que reúne a defesa dos direitos dos usuários.",
+          "Objetivos descrevem finalidades gerais, não essa diretriz específica.",
+          "Correta: defesa dos direitos dos usuários é diretriz da Política Nacional de Humanização.",
+          "Princípios são transversalidade, indissociabilidade e autonomia, não esse item.",
+          "Valores não correspondem à classificação desse aspecto na PNH."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -999,7 +1220,13 @@
     ],
     "answer": 1,
     "explanation": "O planejamento é ascendente e integrado e o acesso é ordenado pela atenção primária (art. 8º do Decreto 7.508/2011). A segunda é falsa: serviços hospitalares e ambulatoriais especializados devem ser referenciados pela atenção primária, não pelas Redes.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "As afirmativas do planejamento e do acesso ordenado são verdadeiras.",
+          "Correta: V, F e V — a referência dos serviços especializados é feita pela atenção primária.",
+          "Inverte os julgamentos das três afirmativas.",
+          "A segunda é falsa: quem referencia é a atenção primária, não as Redes.",
+          "A primeira é verdadeira: o planejamento é ascendente e integrado."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1026,7 +1253,13 @@
     ],
     "answer": 0,
     "explanation": "A pulseira de identificação deve ser branca (cores são para alertas) e recomenda-se no mínimo 2 identificadores. É verdadeiro que os dados podem ser impressos ou manuscritos, de forma legível.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Correta: F, F e V — pulseira branca, mínimo de 2 identificadores e registro impresso ou manuscrito.",
+          "A primeira é falsa: pulseiras coloridas são de alerta, não de identificação.",
+          "A segunda é falsa (mínimo de 2) e a terceira é verdadeira.",
+          "As duas primeiras são falsas, logo nem todas são verdadeiras.",
+          "A terceira é verdadeira: o registro pode ser impresso ou manuscrito legível."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1053,7 +1286,13 @@
     ],
     "answer": 1,
     "explanation": "No mapa de riscos: marrom = risco biológico, amarelo = ergonômico e verde = físico. Vermelho é químico e azul é risco de acidente/mecânico.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Inverte as cores: marrom não é físico nem amarelo é químico.",
+          "Correta: marrom é biológico, amarelo é ergonômico e verde é físico.",
+          "Troca marrom e amarelo: biológico é marrom, ergonômico é amarelo.",
+          "Químico é vermelho e biológico é marrom; a sequência não fecha.",
+          "Mecânico/acidente é azul, e verde é físico, não ergonômico."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1080,7 +1319,13 @@
     ],
     "answer": 3,
     "explanation": "O arco cirúrgico (arco em C) é o fluoroscópio móvel que gera imagens radiológicas dinâmicas em tempo real durante a cirurgia.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Eletrocautério corta e coagula tecidos, não gera imagens.",
+          "Negatoscópio apenas ilumina radiografias já prontas para leitura.",
+          "Foco cirúrgico ilumina o campo operatório, sem produzir imagem.",
+          "Correta: o arco cirúrgico (arco em C) faz fluoroscopia dinâmica em tempo real.",
+          "Arco de narcose sustenta campos sobre o paciente, não gera imagens."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1107,7 +1352,13 @@
     ],
     "answer": 3,
     "explanation": "A RDC ANVISA 15/2012 exige lavadora ultrassônica com conector para canulados de lúmen <5mm. Semicríticos exigem no mínimo desinfecção de alto nível, e o rótulo deve conter também data-limite de uso e responsável, entre outros itens.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Desinfecção química exige sala exclusiva, não podendo ir para a área de limpeza.",
+          "Caixas sem furos impedem a penetração do agente esterilizante; não é só emergência.",
+          "Semicríticos exigem no mínimo desinfecção de alto nível, não intermediário.",
+          "Correta: lúmen menor que 5mm exige lavadora ultrassônica com conector para canulados (RDC 15/2012).",
+          "Rótulo incompleto: faltam data-limite de uso, responsável e método, entre outros itens."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1134,7 +1385,13 @@
     ],
     "answer": 4,
     "explanation": "Na etapa de saída (sign out), a equipe confirma a contagem de instrumentais/compressas, a identificação de amostras cirúrgicas e problemas com equipamentos, antes de o paciente deixar a sala.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Profilaxia antimicrobiana é verificada antes da incisão, não na saída.",
+          "Nível de consciência não é passo da revisão de saída da sala.",
+          "Monitoramento é cuidado contínuo, não item específico do sign out.",
+          "Perda sanguínea é avaliada durante a cirurgia, não é o passo pedido.",
+          "Correta: na saída, confirma-se a identificação de amostras cirúrgicas obtidas."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1161,7 +1418,13 @@
     ],
     "answer": 2,
     "explanation": "A sala de guarda de equipamentos é área semirrestrita (circulação com roupa privativa) e os vestiários são área irrestrita/não restrita, de acesso livre com roupa comum.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Inverte as classificações: guarda de equipamentos não é restrita.",
+          "Guarda de equipamentos exige roupa privativa, logo é semirrestrita.",
+          "Correta: guarda de equipamentos é semirrestrita e vestiários são irrestritos.",
+          "Nenhuma das duas é restrita; restrita é a sala de cirurgia.",
+          "Vestiário é área de acesso com roupa comum, não restrita."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1188,7 +1451,13 @@
     ],
     "answer": 0,
     "explanation": "Para cirurgia de abdome superior, a área de tricotomia vai da linha dos mamilos até acima do púbis, conforme o manual de prevenção de infecção de sítio cirúrgico da ANVISA.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Correta: no abdome superior, tricotomia da linha dos mamilos até acima do púbis.",
+          "Do pescoço ao umbigo não cobre toda a área recomendada para abdome superior.",
+          "Do ombro à coxa é área de outro procedimento, excessiva aqui.",
+          "Começar acima do umbigo deixa de fora parte do abdome superior.",
+          "Da axila ao umbigo é área insuficiente para a cirurgia descrita."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1215,7 +1484,13 @@
     ],
     "answer": 3,
     "explanation": "O sistema fechado de aspiração endotraqueal deve ser trocado a cada 72 horas ou antes, se houver sujidade ou mau funcionamento (medidas de prevenção de pneumonia associada à ventilação).",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "24 horas é troca mais frequente que a recomendada para o sistema fechado.",
+          "36 horas não é o intervalo previsto nas recomendações da ANVISA.",
+          "48 horas ainda está abaixo do prazo máximo recomendado.",
+          "Correta: troca a cada 72 horas, ou antes se houver sujidade ou mau funcionamento.",
+          "96 horas ultrapassa o prazo máximo recomendado de troca."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1242,7 +1517,13 @@
     ],
     "answer": 0,
     "explanation": "Bradpneia no adulto é frequência respiratória abaixo de 12 incursões por minuto (normal: 12–20/min).",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Correta: bradpneia no adulto é frequência respiratória abaixo de 12/min.",
+          "14/min está dentro da faixa normal de 12 a 20/min.",
+          "15/min é frequência respiratória normal no adulto.",
+          "18/min é frequência normal, longe de caracterizar bradpneia.",
+          "20/min é o limite superior da normalidade, não bradpneia."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1269,7 +1550,13 @@
     ],
     "answer": 1,
     "explanation": "Hipertermia maligna é reação farmacogenética a anestésicos voláteis e succinilcolina, com hipermetabolismo muscular e elevação rápida da temperatura.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Hipertermia séptica liga-se a infecção, não a anestésicos em suscetíveis.",
+          "Correta: hipertermia maligna é reação farmacogenética a anestésicos voláteis e succinilcolina.",
+          "Hipertermia clássica não é o nome dessa reação anestésica.",
+          "Contínua descreve padrão de febre, não essa emergência anestésica.",
+          "Ondulante descreve padrão febril, não a reação a anestésicos."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1296,7 +1583,13 @@
     ],
     "answer": 3,
     "explanation": "Pausas ergonômicas contam como tempo de trabalho efetivo e quartos de isolamento devem ter lavatório interno (NR-32). Luvas, mesmo estéreis, nunca substituem a higienização das mãos.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "A terceira é verdadeira: isolamento deve ter lavatório no interior (NR-32).",
+          "A segunda é falsa: luvas nunca substituem a higienização das mãos.",
+          "A primeira e a terceira são verdadeiras, não falsas.",
+          "Correta: V, F e V — pausas contam como trabalho efetivo e isolamento tem lavatório.",
+          "Inverte: pausas ergonômicas contam como tempo efetivo e luvas não substituem lavagem."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1323,7 +1616,13 @@
     ],
     "answer": 4,
     "explanation": "Esfacelo é tecido desvitalizado, de aspecto fibroso/amarelado, formado por células mortas e exsudato, que deve ser removido (desbridamento) para a cicatrização. Tecido róseo brilhante é granulação/epitelização; borda esbranquiçada é maceração.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Descreve tecido de granulação, róseo e rico em colágeno, não esfacelo.",
+          "Descreve epitelização a partir das bordas, não esfacelo.",
+          "Descreve maceração da borda por excesso de umidade, não esfacelo.",
+          "Descreve necrose com perda irreversível, conceito diverso do esfacelo.",
+          "Correta: esfacelo é tecido inviável, membrana fibrosa de células mortas no exsudato."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1350,7 +1649,13 @@
     ],
     "answer": 2,
     "explanation": "A triagem auditiva neonatal deve ser realizada preferencialmente entre 24 e 48 horas de vida, ainda na maternidade, e no máximo até o primeiro mês.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "6 a 12h é cedo demais para a janela preferencial do teste da orelhinha.",
+          "12 a 24h ainda antecede a janela preferencial recomendada.",
+          "Correta: triagem auditiva neonatal preferencialmente entre 24 e 48h de vida.",
+          "48 a 72h já passa da janela preferencial na maternidade.",
+          "72 a 96h é tardio para o período preferencial do exame."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1377,7 +1682,13 @@
     ],
     "answer": 2,
     "explanation": "Inibidores da ECA como o captopril podem potencializar o efeito hipoglicemiante da insulina, exigindo monitoramento da glicemia pelo risco de hipoglicemia.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "A interação clássica não é hipotensão severa pelo captopril.",
+          "Insulina não diminui o efeito anti-hipertensivo do captopril.",
+          "Correta: captopril pode potencializar o efeito hipoglicemiante da insulina.",
+          "O efeito é o oposto: aumenta-se o risco de hipoglicemia.",
+          "Não é o aumento do efeito anti-hipertensivo a interação destacada."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1404,7 +1715,13 @@
     ],
     "answer": 4,
     "explanation": "Infusão rápida é de 1 a 30 minutos; penicilina procaína é intramuscular (não endovenosa); e o diazepam EV não deve ser diluído em água destilada, pois precipita — administra-se lento, sem diluição ou conforme orientação específica. Todas falsas.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "A primeira também é falsa: infusão rápida vai de 1 a 30 minutos.",
+          "Penicilina procaína é intramuscular, e as demais também são falsas.",
+          "A segunda e a terceira são falsas: procaína é IM e diazepam precipita em água destilada.",
+          "Nenhuma das três afirmativas está correta.",
+          "Correta: F, F e F — tempos, via da procaína e diluição do diazepam estão errados."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1431,7 +1748,13 @@
     ],
     "answer": 2,
     "explanation": "As diretrizes atuais da AHA recomendam controle direcionado de temperatura entre 32°C e 37,5°C no pós-PCR do adulto que permanece comatoso.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "31 a 35°C está abaixo da faixa recomendada pela AHA no pós-PCR.",
+          "32 a 36°C estreita a faixa: o limite superior atual é 37,5°C.",
+          "Correta: controle direcionado de temperatura entre 32°C e 37,5°C no pós-PCR.",
+          "33 a 35,5°C é faixa antiga e estreita de hipotermia terapêutica.",
+          "33 a 36,5°C não corresponde à faixa atual recomendada."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1458,7 +1781,13 @@
     ],
     "answer": 1,
     "explanation": "Com via aérea avançada na PCR do adulto, ventila-se 10 vezes por minuto (1 ventilação a cada 6 segundos), sem interromper as compressões torácicas contínuas.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Seis ventilações por minuto é pouco para a PCR com via aérea avançada.",
+          "Correta: 10 ventilações por minuto, sem interromper as compressões contínuas.",
+          "Doze por minuto hiperventila o paciente em PCR.",
+          "Uma a cada 8 segundos equivale a 7,5/min, abaixo do recomendado.",
+          "Uma a cada 10 segundos equivale a 6/min, insuficiente."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1485,7 +1814,13 @@
     ],
     "answer": 4,
     "explanation": "Queimadura de 1º grau atinge só a epiderme: pele seca, vermelha (hiperemiada), dolorosa e sem bolhas. Bolhas caracterizam o 2º grau; pele pálida/preta e inelástica, o 3º grau.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Atingir fáscia, músculo e osso é queimadura profunda de 4º grau.",
+          "Pele pálida a preta, inelástica e endurecida é queimadura de 3º grau.",
+          "Atingir epiderme e derme com regeneração descreve o 2º grau.",
+          "Bolhas, edema e erosão caracterizam queimadura de 2º grau.",
+          "Correta: 1º grau atinge só a epiderme — pele seca, hiperemiada, dolorosa e sem bolhas."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1512,7 +1847,13 @@
     ],
     "answer": 3,
     "explanation": "No afogamento grau 3 há muita espuma na boca/nariz com pulso radial palpável. Sem pulso radial é grau 4; parada respiratória grau 5; parada cardiorrespiratória grau 6.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Parada cardiorrespiratória é afogamento grau 6, o mais grave.",
+          "Tosse sem espuma é grau 2, quadro mais leve.",
+          "Muita espuma sem pulso radial é grau 4, mais grave que o 3.",
+          "Correta: grau 3 tem muita espuma na boca/nariz com pulso radial palpável.",
+          "Parada respiratória com circulação presente é grau 5."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1539,7 +1880,13 @@
     ],
     "answer": 3,
     "explanation": "A vacina varicela atenuada não deve ser administrada em menores de 9 meses; no calendário do PNI ela é aplicada aos 15 meses e aos 4 anos.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Maiores de 4 anos recebem a segunda dose; não há contraindicação por idade.",
+          "Menores de 2 anos incluem crianças de 15 meses, que recebem a vacina.",
+          "Maiores de 7 anos podem ser vacinados; não é contraindicação.",
+          "Correta: a vacina varicela atenuada é contraindicada abaixo de 9 meses.",
+          "12 meses já passou do limite: a contraindicação é abaixo de 9 meses."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1566,7 +1913,13 @@
     ],
     "answer": 2,
     "explanation": "Suor, secreções nasais e urina sem sangue não transmitem HIV, e lesão por agulha é exposição percutânea. A profilaxia para hepatite B depende da situação vacinal e do anti-HBs do profissional, não é automática.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "A segunda também é verdadeira: lesão por agulha é exposição percutânea.",
+          "A primeira é verdadeira: suor, secreção nasal e urina sem sangue não transmitem HIV.",
+          "Correta: V, V e F — profilaxia de hepatite B depende da vacinação e do anti-HBs.",
+          "As duas primeiras são verdadeiras e a terceira, falsa.",
+          "A terceira é falsa: a conduta para hepatite B não é automática."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1593,7 +1946,13 @@
     ],
     "answer": 1,
     "explanation": "A cetoacidose diabética cursa com desidratação, respiração de Kussmaul, hálito cetônico e alteração do nível de consciência, como letargia, podendo evoluir para coma.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Febre não é sinal característico da cetoacidose diabética.",
+          "Correta: letargia reflete a alteração do nível de consciência na cetoacidose.",
+          "Cefaleia não é sinal típico destacado da cetoacidose.",
+          "Mialgia não caracteriza o quadro de cetoacidose diabética.",
+          "Na cetoacidose há desidratação e tendência a hipotensão, não hipertensão."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1620,7 +1979,13 @@
     ],
     "answer": 3,
     "explanation": "Hipertensão na gestação é PA ≥140/90 mmHg em duas medidas com intervalo mínimo de 4 horas, após a 20ª semana, em gestante previamente normotensa.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Uma hora é intervalo curto demais para confirmar a hipertensão gestacional.",
+          "Duas horas não atingem o intervalo mínimo exigido.",
+          "Três horas ainda ficam abaixo do intervalo mínimo definido.",
+          "Correta: duas medidas de PA ≥140/90 com pelo menos 4 horas de intervalo.",
+          "Cinco horas excedem o mínimo, mas o critério definido é de 4 horas."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1647,7 +2012,13 @@
     ],
     "answer": 3,
     "explanation": "A máscara de Venturi entrega FiO2 precisa e controlada (24% a 50%) pelo princípio de arrastamento de ar, sendo a indicada quando se exige controle exato.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Cânula nasal entrega FiO2 variável, sem controle exato.",
+          "Cateter nasal também não controla a FiO2 com precisão.",
+          "Máscara simples tem FiO2 imprecisa, dependente da respiração.",
+          "Correta: a máscara de Venturi entrega FiO2 precisa pelo arrastamento de ar.",
+          "Máscara não reinalante entrega FiO2 alta, mas sem o controle exato da Venturi."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1674,7 +2045,13 @@
     ],
     "answer": 0,
     "explanation": "A dopamina é fotossensível e deve ser protegida da luz; soluções escurecidas indicam degradação e não devem ser utilizadas.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Correta: dopamina é fotossensível; proteger da luz e descartar solução escurecida.",
+          "Aminofilina não é o medicamento fotossensível destacado na questão.",
+          "Ampicilina não exige essa proteção específica contra a luz.",
+          "Dexametasona não é o fármaco fotossensível do enunciado.",
+          "Diclofenaco de sódio não é o medicamento a proteger da luz aqui."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1701,7 +2078,13 @@
     ],
     "answer": 1,
     "explanation": "O uso de radiofármacos contraindica temporariamente a amamentação, pelo risco de exposição do lactente à radiação. Dengue, hepatite B (com imunoprofilaxia do RN) e tuberculose não contraindicam por si só.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Dengue materna não contraindica a amamentação.",
+          "Correta: radiofármacos contraindicam temporariamente, pelo risco de radiação ao lactente.",
+          "Hepatite B não contraindica, com imunoprofilaxia do recém-nascido.",
+          "Antibiótico em geral não contraindica amamentar.",
+          "Tuberculose não contraindica por si só, com as precauções indicadas."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1728,7 +2111,13 @@
     ],
     "answer": 4,
     "explanation": "Na definição adotada pela questão (Manual de Recomendações para o Controle da Tuberculose), sintomático respiratório é a pessoa com tosse por 3 semanas ou mais, alvo prioritário da busca ativa.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "5 dias de tosse é período curto demais para definir sintomático respiratório.",
+          "7 dias ainda não atingem o período da definição adotada.",
+          "10 dias ficam abaixo do período definido para busca ativa.",
+          "2 semanas é critério usado em grupos específicos, não o da definição da questão.",
+          "Correta: na definição adotada, sintomático respiratório tem tosse por 3 semanas ou mais."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1755,7 +2144,13 @@
     ],
     "answer": 2,
     "explanation": "Pré-natal do parceiro, busca ativa na comunidade e prevenção de violências/acidentes (causas externas, maior mortalidade masculina) são estratégias/eixos da PNAISH: todas verdadeiras.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "A segunda também é verdadeira: busca ativa de homens é ação de promoção.",
+          "A primeira e a terceira são verdadeiras: pré-natal do parceiro e violências/acidentes.",
+          "Correta: V, V e V — as três são estratégias/eixos da PNAISH.",
+          "Nenhuma é falsa: as três afirmativas descrevem ações da política.",
+          "A terceira é verdadeira: violências e acidentes são eixo prioritário da PNAISH."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1782,7 +2177,13 @@
     ],
     "answer": 1,
     "explanation": "Acidentes por animais peçonhentos, incluindo escorpionismo, são de notificação compulsória imediata, em até 24 horas (Portaria de Consolidação GM/MS nº 4/2017).",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "12 horas é prazo menor que o definido para a notificação imediata.",
+          "Correta: acidente por animal peçonhento é notificação compulsória em até 24 horas.",
+          "48 horas ultrapassa o prazo de notificação imediata.",
+          "7 dias é prazo de notificação semanal, não imediata.",
+          "15 dias excede em muito o prazo compulsório do escorpionismo."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",
@@ -1809,7 +2210,13 @@
     ],
     "answer": 0,
     "explanation": "Assistência sem discriminação é dever ético e, na suspensão/cassação, a carteira é retida em todas as categorias. A terceira é falsa: censura é competência do Conselho Regional; cassação, do Conselho Federal.",
-    "optionExplanations": [],
+    "optionExplanations": [
+          "Correta: V, V e F — censura é do Conselho Regional e cassação, do Federal.",
+          "A primeira é verdadeira: assistência sem discriminação é dever ético.",
+          "A segunda é verdadeira e a terceira, falsa; a sequência não fecha.",
+          "A terceira é falsa: as competências de censura e cassação são distintas.",
+          "As duas primeiras são verdadeiras, não falsas."
+    ],
     "ano": 2024,
     "orgao": "Prefeitura de Abreu e Lima-PE",
     "cargo": "Técnico em Enfermagem",

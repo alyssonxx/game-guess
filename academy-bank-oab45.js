@@ -1,0 +1,2497 @@
+(() => {
+  'use strict';
+  // Banco OAB 45º Exame (1ª fase, FGV, aplicada em 21/12/2025) — 80 questões reais
+  // da prova oficial (caderno Tipo 1 – Branca), gabarito oficial definitivo de
+  // 19/01/2026 conferido no documento oficial da OAB
+  // (https://s.oab.org.br/arquivos/2026/01/038bd1b7-d255-4323-ac1f-c59351757484.pdf).
+  // Nenhuma questão foi anulada no gabarito definitivo e nenhuma questão
+  // dependente de figura não reproduzível foi identificada; as 80 questões
+  // foram importadas e os ids preservam o número original no caderno.
+  // Caderno oficial: https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf
+  // Explicações próprias do Game Guess.
+  const questions = [
+  {
+    "id": "oab45-001",
+    "subject": "Ética Profissional",
+    "topic": "Divulgação conjunta da advocacia com outra atividade",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 1) Os irmãos, Matilde, advogada, e Frederico, consultor de empresas, decidiram firmar sociedade para prestar serviços jurídicos e de consultoria empresarial na capital mineira. Para isso, montaram um escritório em conjunto na cidade de Belo Horizonte, MG, divulgando seus serviços por meio de panfletos e redes sociais (Instagram e LinkedIn), ressaltando a natureza jurídica e empresarial das atividades como um ponto de destaque do escritório. Em relação às regras sobre a atividade privativa de advocacia e à publicidade de serviços advocatícios, conforme o Estatuto da Advocacia e da Ordem dos Advogados do Brasil, assinale a afirmativa correta.",
+    "options": [
+      "É vedada a divulgação dos serviços advocatícios em conjunto com qualquer outra atividade, inclusive a de consultoria empresarial.",
+      "A publicidade conjunta dos serviços advocatícios e empresariais é permitida apenas quando realizada por meio de plataformas digitais, como redes sociais.",
+      "Matilde e Frederico podem atuar conjuntamente, já que as atividades jurídicas e de consultoria empresarial possuem afinidade e se complementam.",
+      "A divulgação dos serviços advocatícios juntamente com atividades de consultoria empresarial é permitida, desde que os materiais de publicidade sejam sóbrios e não induzam ao erro."
+    ],
+    "answer": 0,
+    "explanation": "O art. 1º, § 3º, do Estatuto da Advocacia (Lei 8.906/1994) veda expressamente a divulgação da advocacia em conjunto com qualquer outra atividade. A consultoria empresarial de Frederico não pode ser anunciada junto aos serviços jurídicos de Matilde, em panfletos ou redes sociais.",
+    "optionExplanations": [
+      "Correta: a divulgação conjunta é vedada pelo art. 1º, § 3º, do Estatuto, inclusive com consultoria empresarial.",
+      "A vedação alcança qualquer meio, também plataformas digitais e redes sociais.",
+      "Afinidade entre as atividades não autoriza a atuação ou divulgação conjunta.",
+      "Sobriedade publicitária não supre a proibição expressa de divulgação conjunta."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-002",
+    "subject": "Ética Profissional",
+    "topic": "Nulidade dos atos de não inscrito e de advogado suspenso",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 2) Helena concluiu seu mestrado em Administração Pública e acumulou significativo conhecimento jurídico, mas não possui formação em Direito nem inscrição nos quadros da OAB. Apesar disso, ela passou a oferecer consultoria jurídica e a atuar em audiências representando clientes. André, por sua vez, era advogado regularmente inscrito na OAB, porém foi suspenso do exercício profissional por prática de infração disciplinar. Mesmo suspenso, ele continuou a realizar atos privativos da advocacia, tais como peticionar e participar de audiências. Com base nessas situações hipotéticas, assinale a afirmativa correta.",
+    "options": [
+      "Os atos praticados por André, após a sua suspensão da OAB, são nulos, pois ele está impedido de exercer a advocacia enquanto durar a suspensão.",
+      "Os atos privativos da advocacia praticados por Helena, que não possui inscrição na OAB, são válidos, desde que seus clientes a autorizem expressamente, ratificando os atos por ela praticados.",
+      "Os atos praticados por Helena são válidos, desde que restritos à consultoria extrajudicial e relacionados à administração pública, uma vez que ela não representa clientes em processos judiciais.",
+      "Tanto os atos praticados por Helena quanto os atos praticados por André são anuláveis, porém sujeitos à convalidação, pois a atuação em audiências e a prática de consultoria jurídica, embora preferencialmente exercidas por advogados, podem, excepcionalmente, ser exercidas por pessoa com conhecimento jurídico."
+    ],
+    "answer": 0,
+    "explanation": "Pelo art. 4º do Estatuto, são nulos os atos privativos de advogado praticados por pessoa não inscrita na OAB e, pelo parágrafo único, também os praticados por advogado suspenso. Logo, os atos de André após a suspensão são nulos (e os de Helena igualmente).",
+    "optionExplanations": [
+      "Correta: atos privativos praticados durante a suspensão são nulos (art. 4º, parágrafo único, do Estatuto).",
+      "Autorização ou ratificação do cliente não valida ato privativo de quem não é inscrito na OAB.",
+      "Consultoria jurídica é atividade privativa (art. 1º, II); sem inscrição, os atos são nulos.",
+      "Não se trata de anulabilidade convalidável: a lei comina nulidade."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-003",
+    "subject": "Ética Profissional",
+    "topic": "Incompatibilidade do titular de serventia notarial e registral",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 3) Tarcísio, advogado trabalhista com mais de 20 anos de experiência, prestou concurso público para a Outorga de Delegações de Serventias Notariais e Registrais e, após aprovação, assumiu um Tabelionato de Notas e Ofício de Registro Civil em uma comarca do mesmo Estado. Ele deseja saber se poderá continuar exercendo a advocacia em causa própria e, além disso, pretende patrocinar uma ação contra a empresa pública estadual responsável pelo fornecimento de água. Sobre incompatibilidades e impedimentos, com base nas disposições do Estatuto da OAB, assinale a afirmativa correta.",
+    "options": [
+      "Tarcísio poderá exercer a advocacia apenas em causa própria, conforme prevê o Estatuto da OAB, mas estará impedido de advogar contra a empresa pública estadual de fornecimento de água.",
+      "Tarcísio poderá advogar livremente, inclusive contra a empresa pública estadual de fornecimento de água, uma vez que o exercício da atividade notarial não gera impedimento para o exercício da advocacia.",
+      "Tarcísio está em situação de incompatibilidade total com o exercício da advocacia, sendo vedada a atuação em qualquer causa, inclusive em causa própria, em razão de seu cargo como titular de serventia notarial e registral.",
+      "Tarcísio poderá continuar exercendo a advocacia, desde que em causas particulares que não envolvam empresas públicas ou concessionárias de serviço público, estando livre de impedimentos em ações de interesse pessoal."
+    ],
+    "answer": 2,
+    "explanation": "O art. 28, IV, do Estatuto declara incompatíveis com a advocacia os ocupantes de cargos ou funções vinculados a serviços notariais e de registro. A incompatibilidade é total, vedando advogar inclusive em causa própria.",
+    "optionExplanations": [
+      "A incompatibilidade é total e não admite sequer a advocacia em causa própria.",
+      "A atividade notarial gera incompatibilidade, não mero impedimento.",
+      "Correta: incompatibilidade total, inclusive em causa própria (art. 28, IV, do Estatuto).",
+      "Não é impedimento parcial: Tarcísio não pode advogar em causa alguma."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-004",
+    "subject": "Ética Profissional",
+    "topic": "Jornada e horas extras do advogado empregado",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 4) A advogada Jéssica foi contratada pela sociedade empresária de telefonia Alfa para trabalhar 10 horas contínuas por dia, de segunda a quinta-feira, totalizando 40 horas semanais. Além disso, o contrato escrito firmado entre Jéssica e a sociedade empresária prevê que, em situações excepcionais, ela deverá trabalhar horas extras, sendo remunerada com um adicional de 50% sobre o valor da hora normal. Jéssica questiona a validade dessas condições contratuais, especialmente em relação à duração da jornada de trabalho e à remuneração das horas extras. Com base no Art. 20 do Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+    "options": [
+      "O contrato de Jéssica é válido, pois a jornada semanal não ultrapassa 40 horas, e as horas extras podem ser remuneradas com um adicional de 50% conforme estipulado no contrato.",
+      "A sociedade empresária está correta ao fixar 10 horas de trabalho por dia, desde que Jéssica cumpra apenas quatro dias de trabalho por semana, sem a necessidade de pagamento de horas extras.",
+      "O contrato de Jéssica é inválido, pois a jornada diária não pode exceder 8 horas contínuas, e as horas extras devem ser remuneradas com um adicional de 100%, conforme previsto no Estatuto da OAB, independentemente do contrato firmado.",
+      "A sociedade empresária está agindo corretamente, pois Jéssica pode trabalhar até 10 horas por dia desde que sua jornada semanal não ultrapasse 40 horas, mas a remuneração das horas extras deveria ser de 100% sobre o valor da hora normal, independentemente do contrato escrito."
+    ],
+    "answer": 2,
+    "explanation": "O art. 20 do Estatuto limita a jornada do advogado empregado a 8 horas diárias e 40 semanais e prevê adicional de 100% para as horas extras. A jornada de 10 horas contínuas e o adicional de 50% contrariam a lei.",
+    "optionExplanations": [
+      "A jornada diária de 10 horas excede o limite de 8 horas e o adicional legal é de 100%.",
+      "Quatro dias semanais não autorizam 10 horas diárias contínuas.",
+      "Correta: limite diário de 8 horas e horas extras com adicional de 100% (art. 20 do Estatuto).",
+      "O limite é diário (8 horas), ainda que a semana some 40 horas."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-005",
+    "subject": "Ética Profissional",
+    "topic": "Falsa prova para inscrição: exclusão e quórum",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 5) O jovem Marcos foi contratado como auxiliar de escritório por renomada banca de advocacia. Autodidata e talentoso, Marcos aproveitava os momentos de folga para estudar os processos judiciais patrocinados pelo escritório e, apesar de nunca ter frequentado o curso de graduação em Direito, tornou-se relativamente conhecedor prático de muitos temas jurídicos. Com esse conhecimento, Marcos resolveu se inscrever no Exame da Ordem dos Advogados do Brasil, apresentando, para tanto, diploma falsificado de bacharel em Direito. Após a aprovação, Marcos se inscreveu como advogado na OAB, novamente fazendo uso do referido documento falso. Seis anos após esses fatos, uma denúncia anônima a respeito do ilícito ensejou a instauração do competente processo administrativo disciplinar. Considerando o enunciado e o Estatuto da Advocacia e da Ordem dos Advogados do Brasil, assinale a afirmativa correta.",
+    "options": [
+      "A gravidade da conduta atribuída a Marcos atrai a competência do Conselho Federal da Ordem dos Advogados do Brasil para apurar e punir a infração disciplinar.",
+      "Para a aplicação da sanção correspondente prevista em lei é necessária a manifestação de dois terços dos membros do Conselho Seccional competente.",
+      "A sanção disciplinar prevista para a conduta de Marcos é a de suspensão, que deve perdurar até que seja apresentado documento idôneo, cumulada com a aplicação de multa.",
+      "A pretensão à punibilidade da infração disciplinar encontra-se prescrita, uma vez que foi ultrapassado o prazo legal de cinco anos, contado da última data em que Marcos fez uso do documento falso."
+    ],
+    "answer": 1,
+    "explanation": "Fazer falsa prova de requisito para inscrição na OAB é infração do art. 34, XXVI, do Estatuto, punida com exclusão (art. 38, II), cuja aplicação exige manifestação de dois terços dos membros do Conselho Seccional competente (art. 38, parágrafo único).",
+    "optionExplanations": [
+      "A competência é do Conselho Seccional, não do Conselho Federal.",
+      "Correta: a exclusão exige dois terços dos membros do Conselho Seccional.",
+      "A sanção é a exclusão, não suspensão até apresentação de documento idôneo.",
+      "A prescrição de 5 anos conta da constatação oficial do fato (art. 43, § 1º), não do uso do documento."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-006",
+    "subject": "Ética Profissional",
+    "topic": "Sigilo profissional e recusa de depor",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 6) Durante muitos anos, João representou Pedro, na condição de seu advogado, em diversas causas. Recentemente, após encerrados todos os vínculos contratuais existentes entre si, Pedro passou a ser investigado pelo suposto cometimento de ilícitos tributários. Sobre esse contexto, de acordo com o Estatuto da Ordem e com o Código de Ética e Disciplina da Ordem dos Advogados do Brasil, assinale a afirmativa correta.",
+    "options": [
+      "João não poderá ser obrigado a depor como testemunha no curso de eventual processo judicial em face de Pedro, ainda que este expressamente o autorize ou solicite o depoimento do ex-advogado.",
+      "João não poderá ser obrigado a depor como testemunha no curso de eventual processo judicial em face de Pedro, exceto se este expressamente o autorizar, ou no caso de solicitação do próprio ex-constituinte.",
+      "João poderá ser obrigado a depor sobre fatos que constituam sigilo profissional caso seu depoimento seja considerado imprescindível para a instrução em processos criminais que apurem a prática de crimes dolosos contra a vida.",
+      "Considerando que a investigação se iniciou após a extinção da relação profissional existente entre João e Pedro, não há qualquer prerrogativa em favor de João que o escuse da obrigação de depor como testemunha no curso de processo judicial sobre fato relacionado com pessoa de quem já foi advogado."
+    ],
+    "answer": 0,
+    "explanation": "O art. 7º, XIX, do Estatuto assegura ao advogado recusar-se a depor sobre fato sigiloso, mesmo quando autorizado ou solicitado pelo constituinte ou ex-constituinte. O sigilo sobrevive ao fim da relação profissional.",
+    "optionExplanations": [
+      "Correta: a recusa de depor é direito do advogado ainda que o ex-cliente autorize (art. 7º, XIX).",
+      "A autorização do ex-constituinte não obriga o advogado a depor sobre fato sigiloso.",
+      "Não há exceção que imponha o depoimento em crimes dolosos contra a vida.",
+      "O sigilo e a prerrogativa persistem após a extinção do vínculo profissional."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-007",
+    "subject": "Ética Profissional",
+    "topic": "Direitos da advogada lactante",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 7) Ana é advogada e acaba de dar à luz seu primeiro filho, a quem ainda amamenta. Ela foi cientificada de que a Sexta Câmara Cível deverá julgar um caso em que é uma das advogadas constituídas pelo recorrente. Sobre a hipótese, assinale a opção que indica o direito que Ana tem assegurado.",
+    "options": [
+      "Vaga reservada na garagem do Fórum.",
+      "Suspensão de prazos processuais, desde que haja notificação por escrito ao cliente.",
+      "Entrada em tribunais sem ser submetida a detectores de metais e aparelhos de raios X.",
+      "Acesso a creche, onde houver, ou a local adequado para o atendimento das necessidades do bebê."
+    ],
+    "answer": 3,
+    "explanation": "A Lei 13.363/2016 incluiu no art. 7º do Estatuto direitos da advogada gestante, lactante ou adotante; à lactante é assegurado acesso a creche, onde houver, ou a local adequado às necessidades do bebê.",
+    "optionExplanations": [
+      "Vaga reservada na garagem é direito da advogada gestante, não a hipótese descrita.",
+      "A suspensão de prazos liga-se à maternidade/adoção, com notificação ao cliente; não é o direito da lactante no julgamento.",
+      "A dispensa de detectores e raios X é direito da gestante.",
+      "Correta: acesso a creche ou local adequado ao bebê é direito da advogada lactante."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-008",
+    "subject": "Ética Profissional",
+    "topic": "Participação em mais de uma sociedade de advogados",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 8) Pedro é advogado regularmente inscrito no Conselho Seccional da OAB do Estado Alfa e constituiu uma Sociedade Unipessoal de Advocacia registrada e ativa na mesma unidade federativa. Recentemente, ele foi convidado pelo renomado advogado Abraão para integrar uma Sociedade de Advogados, também com sede no Estado Alfa, na qualidade de sócio. Pedro considerou a proposta promissora e cogita aceitá-la, acreditando que pode participar de ambas as sociedades, desde que evite atuar nos mesmos processos ou contra os interesses de clientes de uma delas. Sobre a decisão de Pedro, com base no Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+    "options": [
+      "Pedro poderá integrar ambas as sociedades, desde que atue em processos distintos e jamais represente partes com interesses opostos.",
+      "Pedro poderá aceitar o convite de Abraão apenas se encerrar formalmente a Sociedade Unipessoal de Advocacia que já possui no Estado Alfa.",
+      "Pedro poderá participar das duas sociedades se firmar declaração formal de que manterá independência profissional e não haverá conflito de interesses.",
+      "Pedro poderá manter a sua sociedade unipessoal e, ao mesmo tempo, integrar a sociedade de Abraão desde que a nova sociedade registre filial em outra área territorial, ainda que continue atuando no Estado Alfa."
+    ],
+    "answer": 1,
+    "explanation": "O art. 15, § 4º, do Estatuto veda ao advogado integrar mais de uma sociedade de advogados, constituir sociedade unipessoal ou integrar sociedade já constituída com sede ou filial na mesma área territorial do respectivo Conselho Seccional. Pedro deve encerrar a unipessoal para ingressar na sociedade de Abraão.",
+    "optionExplanations": [
+      "Atuar em processos distintos não afasta a vedação legal na mesma área territorial.",
+      "Correta: só pode ingressar encerrando formalmente a sociedade unipessoal no mesmo Estado.",
+      "Declaração de independência ou ausência de conflito não supre a proibição do art. 15, § 4º.",
+      "Filial em outra área não resolve se a atuação e a sede permanecem no mesmo Estado Alfa."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-009",
+    "subject": "Filosofia do Direito",
+    "topic": "Rousseau e o contrato social",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 9) Leia o fragmento a seguir. Encontrar uma forma de associação que defenda e proteja as pessoas e os bens de cada associado com toda a força comum, e pela qual cada um, unindo-se a todos, só obedece a si mesmo, permanecendo, assim, tão livre quanto antes. (Jean-Jacques Rousseau) Assinale a opção que indica a forma de associação que, segundo Rousseau, responde a esse problema.",
+    "options": [
+      "Luta de Classes.",
+      "Contrato Social.",
+      "União das Nações.",
+      "Utilitarismo de Regras."
+    ],
+    "answer": 1,
+    "explanation": "No fragmento de O Contrato Social, Rousseau formula o problema de uma associação que proteja cada associado com a força comum e na qual cada um, unindo-se a todos, só obedeça a si mesmo: é o pacto ou contrato social.",
+    "optionExplanations": [
+      "Luta de classes é conceito marxista, não a resposta de Rousseau.",
+      "Correta: a forma de associação descrita é o contrato social.",
+      "União das Nações não corresponde à associação política rousseauniana.",
+      "Utilitarismo de regras é doutrina diversa, estranha ao fragmento."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-010",
+    "subject": "Filosofia do Direito",
+    "topic": "Interpretação restritiva, especificadora e extensiva",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 10) Considere hipoteticamente que determinado Tribunal, no julgamento de três casos diversos, profere as seguintes decisões: I. Ao analisar determinada lei que diz ser “proibida a entrada de animais em estabelecimentos comerciais”, o Tribunal decide que cães-guias de pessoas com deficiência visual não estão abrangidos pela norma. II. Interpretando lei segundo a qual “é proibido fumar em ambientes fechados”, o Tribunal considera que a proibição deve se limitar ao que está textualmente contido na norma. III. Com base em lei que prevê o “benefício da licença-maternidade à mãe biológica”, o Tribunal defere esse benefício a uma mãe adotiva. Assinale a opção que indica corretamente os tipos de interpretação adotados pelo Tribunal nos casos I, II e III, respectivamente.",
+    "options": [
+      "Extensiva, teleológica e axiológica.",
+      "Axiológica, restritiva e especificadora.",
+      "Restritiva, especificadora e extensiva.",
+      "Especificadora, restritiva e teleológica."
+    ],
+    "answer": 2,
+    "explanation": "No caso I, excluir o cão-guia da proibição é interpretação restritiva; no II, ater-se ao texto é interpretação especificadora (declarativa); no III, estender o benefício da mãe biológica à adotiva é interpretação extensiva.",
+    "optionExplanations": [
+      "A ordem indicada não corresponde aos três casos.",
+      "A sequência correta é restritiva, especificadora e extensiva.",
+      "Correta: I restritiva, II especificadora e III extensiva.",
+      "O caso I não é especificador nem o III meramente teleológico na classificação pedida."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-011",
+    "subject": "Direito Constitucional",
+    "topic": "Igualdade material e ações afirmativas",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 11) A Faculdade de Direito da Universidade do Estado Beta, pela primeira vez, publicou edital para o ingresso nos cursos de mestrado e doutorado, contendo sistema de cotas para graduados negros, indígenas, quilombolas e pessoas com deficiência. O edital baseia-se em lei estadual, promulgada no ano passado, que garante, pelo prazo de cinco anos, o acesso diferenciado aos programas de mestrado e doutorado. Indignado com essa regra, um graduado apresentou pedido administrativo visando à modificação do edital, com a exclusão do sistema de cotas. Para tanto, argumentou que ele viola o princípio da isonomia. Diante da polêmica, a Diretora da Faculdade consultou o corpo de advogados da Universidade. Sobre a hipótese apresentada, segundo o sistema jurídico-constitucional brasileiro, assinale a opção que indica o parecer correto que deve ser apresentado.",
+    "options": [
+      "O acesso diferenciado, como apresentado no edital, só pode ser admitido para as educações básica e superior, sendo expressamente vedada a sua utilização em cursos de pós-graduação.",
+      "A diretoria da Faculdade de Direito tem discricionariedade para, livremente, estabelecer critérios para o acesso aos cursos de graduação e pós-graduação para quaisquer grupos sociais, com base na autonomia didático-científica e administrativa de que gozam as universidades públicas.",
+      "A realização da dimensão material do princípio da igualdade coaduna-se com a adoção de ações afirmativas que atinja grupos sociais determinados, atribuindo-lhes certas vantagens, normalmente por tempo definido, com vistas à superação de desigualdades decorrentes de situações históricas.",
+      "O edital elaborado pela Faculdade de Direito viola o princípio da isonomia formal, princípio constitucional elementar, que tem por função garantir idênticas condições de acesso ao ensino de pós-graduação a todos, relativizando possíveis diferenças culturais, de raça ou mesmo por deficiência."
+    ],
+    "answer": 2,
+    "explanation": "A igualdade material admite ações afirmativas temporárias em favor de grupos historicamente desfavorecidos, como cotas para negros, indígenas, quilombolas e pessoas com deficiência, inclusive na pós-graduação, conforme a jurisprudência do STF sobre políticas de cotas.",
+    "optionExplanations": [
+      "Não há vedação constitucional a cotas na pós-graduação.",
+      "Autonomia universitária não é discricionariedade livre para qualquer critério.",
+      "Correta: ações afirmativas realizam a igualdade material e podem ter prazo definido.",
+      "Isonomia formal isolada não invalida política afirmativa voltada a superar desigualdades históricas."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-012",
+    "subject": "Direito Constitucional",
+    "topic": "Livre concorrência e distância mínima entre estabelecimentos",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 12) Romualdo, empresário do ramo de supermercados, dirige-se à Prefeitura do Município Alfa e solicita licença para instalar uma loja da sua rede em um bairro específico da cidade. O pedido é negado sob a justificativa de que já existia outro estabelecimento do mesmo ramo na região. Segundo a Prefeitura de Alfa, a concessão de licença afrontaria a Lei Complementar Municipal nº X (LC X/2024), que exige distância mínima de mil metros entre estabelecimentos que comercializem produtos semelhantes. Romualdo, então, procura você, como advogado(a), para analisar a situação com base na ordem jurídico-constitucional brasileira. Assinale a opção que apresenta, corretamente, sua análise sobre a hipótese narrada.",
+    "options": [
+      "A norma municipal deve ser observada, em respeito à autonomia municipal garantida pela ordem jurídica brasileira.",
+      "A LC X é inconstitucional, já que Alfa, por não ser ente federativo, não possui competência legislativa para produzir leis complementares.",
+      "A existência de norma legal federal sobre a questão deve ser avaliada, porque, pelo critério hierárquico, esta última prevaleceria sobre a norma municipal.",
+      "A abertura do negócio em questão não deve ser restringida, porque a LC X, ao adotar o referido critério geográfico, viola o princípio constitucional da livre concorrência."
+    ],
+    "answer": 3,
+    "explanation": "A Súmula Vinculante 49 declara ofensiva à livre concorrência a lei municipal que impede a instalação de estabelecimentos comerciais do mesmo ramo em determinada área. A exigência de distância mínima de mil metros viola o art. 170, IV, da CF.",
+    "optionExplanations": [
+      "Autonomia municipal não autoriza violar a livre concorrência.",
+      "Município é ente federativo e pode editar lei complementar em sua competência.",
+      "Não há hierarquia simples entre lei federal e municipal; a questão é de competência e de livre concorrência.",
+      "Correta: o critério geográfico viola a livre concorrência (Súmula Vinculante 49)."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-013",
+    "subject": "Direito Constitucional",
+    "topic": "Precatórios e prioridade etária",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 13) Marcos, que tem 56 anos de idade, é amigo de Joana, que já completou 58 anos de idade. Ambos, em disputas judiciais contra o Estado Alfa, tiveram reconhecidos seus respectivos direitos ao recebimento de valores em face do mencionado ente. Após os trâmites executórios, foi autorizada pelo Presidente do Tribunal de Justiça de Alfa a expedição do precatório de Marcos e, dois meses depois, pela mesma autoridade, autorizada a expedição do precatório de Joana. Ciente de que nenhum dos dois casos caracteriza débito de natureza alimentícia, Joana consultou você, como advogado(a), para saber se ela tem prioridade de recebimento por ser mais velha que Marcos. Assinale a opção que indica, corretamente, sua resposta.",
+    "options": [
+      "A CRFB/88 não estabelece critérios de prioridade cronológica para o recebimento dos precatórios, quando os créditos não têm natureza alimentícia.",
+      "Tanto Joana quanto Marcos, por terem menos de 60 anos, devem receber seus créditos na ordem cronológica de apresentação dos precatórios.",
+      "Ambos, em razão da idade, terão direito ao recebimento imediato, sem se submeter à ordem cronológica estabelecida para a sistemática de precatórios pela CRFB/88.",
+      "Joana, por ter idade superior à de Marcos, possui prioridade etária sobre ele e, por isso, receberá seus créditos em data anterior à realização do pagamento a Marcos."
+    ],
+    "answer": 1,
+    "explanation": "A prioridade por idade no pagamento de precatórios (art. 100, § 2º, da CF) alcança credores com 60 anos ou mais em débitos de natureza alimentícia. Marcos (56) e Joana (58), com créditos não alimentícios, seguem a ordem cronológica de apresentação.",
+    "optionExplanations": [
+      "A CF estabelece ordem cronológica e prioridades específicas para precatórios.",
+      "Correta: ambos têm menos de 60 anos e recebem na ordem cronológica de apresentação.",
+      "Idade inferior a 60 anos não gera recebimento imediato fora da ordem.",
+      "Ser mais velha que Marcos não confere prioridade a Joana antes dos 60 anos."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-014",
+    "subject": "Direito Constitucional",
+    "topic": "Competência legislativa residual dos Estados",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 14) Carlos Frederico, Deputado Estadual no Estado Alfa, apresentou projeto de lei que versa sobre tema que, embora considerado de grande relevância, não se enquadra no rol de matérias de competência legislativa expressa de qualquer dos entes federativos (União, Estados, Distrito Federal e Municípios). Por essa razão, alguns dos seus colegas deputados suscitaram a possível incompetência da Assembleia Legislativa de Alfa para legislar sobre o tema. Para esclarecer a dúvida, o Procurador-Geral da Assembleia Legislativa foi chamado a se manifestar. Assinale a opção que apresenta, segundo o sistema jurídico-constitucional brasileiro, o esclarecimento prestado.",
+    "options": [
+      "A Assembleia Legislativa do Estado Alfa pode legislar sobre a matéria.",
+      "O projeto de lei é inconstitucional, porque a competência legislativa sobre a matéria é exclusiva da União.",
+      "A omissão constitucional permite concluir que se está diante de matéria de interesse local, de competência municipal.",
+      "A constitucionalidade do projeto de lei somente será reconhecida se, aprioristicamente, a Assembleia Legislativa de Alfa solicitar autorização ao Congresso Nacional para a respectiva tramitação."
+    ],
+    "answer": 0,
+    "explanation": "Não havendo competência expressa da União, dos Estados, do DF ou dos Municípios, a matéria recai na competência residual dos Estados (art. 25, § 1º, da CF), cabendo à Assembleia Legislativa estadual legislar.",
+    "optionExplanations": [
+      "Correta: a competência residual é dos Estados (art. 25, § 1º, da CF).",
+      "Sem previsão expressa, a matéria não é exclusiva da União.",
+      "Interesse local municipal não se presume da mera omissão constitucional.",
+      "Não se exige autorização prévia do Congresso para o Estado exercer competência residual."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-015",
+    "subject": "Direito Constitucional",
+    "topic": "ADI contra lei pré-constitucional e fungibilidade",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 15) A Lei Federal nº 1.079/1950 define os crimes de responsabilidade praticados pelo Presidente da República e traz normas regulando o respectivo processo. Há poucos meses, o Diretório Nacional do Partido Político Alfa consultou você, como advogado(a), sobre a possibilidade de ingressar com Ação Direta de Inconstitucionalidade (ADI) para impugnar alguns dispositivos da Lei nº 1.079/1950 que considerava incompatíveis com a ordem constitucional. Sobre a hipótese apresentada, assinale a afirmativa correta.",
+    "options": [
+      "Como a Lei nº 1.079/1950 foi recepcionada pela ordem constitucional vigente, continuando a produzir efeitos nas últimas décadas, a Ação Direta de Inconstitucionalidade é a via de controle objetivo adequada para impugná-la.",
+      "Diante da fungibilidade reconhecida pelo Supremo Tribunal Federal entre a Ação Direta de Inconstitucionalidade e a Arguição de Descumprimento de Preceito Fundamental, admite-se, em qualquer caso, a conversão de uma via impugnativa em outra.",
+      "Embora seja cabível o ajuizamento de Ação Declaratória de Constitucionalidade em face da Lei nº 1.079/1950, para reconhecer a compatibilidade de seus dispositivos com a CRFB/88, a Ação Direta de Inconstitucionalidade não se presta a impugnar dispositivos de lei pré-constitucional.",
+      "A Ação Direta de Inconstitucionalidade não é a via de controle objetivo adequada para impugnar os dispositivos da Lei nº 1.079/1950, e, por se tratar de erro grosseiro, o Supremo Tribunal Federal não admite sua fungibilidade com a Arguição de Descumprimento de Preceito Fundamental."
+    ],
+    "answer": 3,
+    "explanation": "Lei anterior à CF/1988 não é impugnável por ADI, pois o juízo é de recepção ou não recepção; a via é a ADPF. Segundo o STF, propor ADI contra norma pré-constitucional é erro grosseiro, que impede a fungibilidade com a ADPF.",
+    "optionExplanations": [
+      "Recepção não torna a ADI via adequada contra lei pré-constitucional.",
+      "Fungibilidade não é admitida em qualquer caso, sobretudo diante de erro grosseiro.",
+      "ADC também não se presta a declarar compatibilidade de lei pré-constitucional com a CF.",
+      "Correta: ADI é inadequada e não há fungibilidade por erro grosseiro."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-016",
+    "subject": "Direito Constitucional",
+    "topic": "Perda da nacionalidade e pedido expresso",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 16) Mariana, que nasceu no Brasil, decidiu adquirir a nacionalidade de um país asiático. Embora este país não tivesse imposto condições para sua permanência no respectivo território ou para o exercício dos direitos civis, ela acreditava que essa decisão facilitaria sua circulação pelo continente asiático, já que tinha o propósito de explorar vários sítios montanhosos. No entanto, ao retornar ao Brasil neste mês, Mariana foi informada de que essa escolha pode resultar na perda de sua nacionalidade brasileira. Preocupada, ela consultou você, como advogado(a), para esclarecer a sua situação, explicando que nunca realizou qualquer pedido expresso para abdicar da nacionalidade brasileira. Sobre a situação de Mariana, de acordo com o sistema jurídico-constitucional brasileiro, assinale a afirmativa correta.",
+    "options": [
+      "Ela mantém a nacionalidade brasileira, pois, no caso em análise, apenas o pedido expresso de perda da nacionalidade pode gerar tal consequência.",
+      "Ela não perde a nacionalidade brasileira, desde que comunique previamente ao governo brasileiro que não deseja renunciar a ela ao adquirir a nova nacionalidade.",
+      "Ela perde a nacionalidade brasileira apenas se deixar de exercer direitos políticos e civis no Brasil, como o voto ou a manutenção de propriedades, após adquirir a nova nacionalidade.",
+      "Ela perde a nacionalidade brasileira, pois ao adquirir voluntariamente outra nacionalidade, sem imposição do Estado estrangeiro, ela perde automaticamente a nacionalidade originária."
+    ],
+    "answer": 0,
+    "explanation": "Após a EC 131/2023, a aquisição voluntária de outra nacionalidade não acarreta, por si, a perda da brasileira; o art. 12, § 4º, da CF exige pedido expresso de perda da nacionalidade, ressalvadas as hipóteses constitucionais. Mariana, que nada pediu, mantém a nacionalidade.",
+    "optionExplanations": [
+      "Correta: sem pedido expresso de perda, Mariana mantém a nacionalidade brasileira.",
+      "Não se exige comunicação prévia de não renúncia para manter a nacionalidade.",
+      "Deixar de exercer direitos políticos ou civis não é causa de perda prevista.",
+      "A aquisição voluntária de outra nacionalidade não gera perda automática após a EC 131/2023."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-017",
+    "subject": "Direitos Humanos",
+    "topic": "Terras tradicionalmente ocupadas e Convenção 169 da OIT",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 17) Na condição de advogado(a) especializado(a) na defesa de Direitos Humanos, você é procurado(a) por membros de uma comunidade de povos originários, interessados em regularizar a situação das terras por eles tradicionalmente ocupadas. A referida comunidade pretende obter esclarecimentos acerca do seu eventual direito de propriedade, bem como quanto à forma de sua utilização. Em relação ao tema, de acordo com o sistema regional americano e o ordenamento jurídico nacional, assinale a opção que apresenta, corretamente, o seu esclarecimento.",
+    "options": [
+      "De acordo com o ordenamento jurídico interno, aos povos originários é assegurado o usufruto exclusivo das riquezas do solo por eles tradicionamente ocupado. Nesse sentido, pode a comunidade, exercendo o seu direito à autodeterminação, cultivar organismos geneticamente modificados em suas terras.",
+      "A Convenção nº 169, da Organização Internacional do Trabalho, reconhece expressamente o direito de propriedade dos povos originários em relação às terras que tradicionalmente ocupam.",
+      "Ao reconhecer, em favor das comunidades de povos originários, os direitos originários sobre as terras que tradicionalmente ocupam, o ordenamento jurídico nacional admite que tais áreas possam ser objeto de contrato de arrendamento, desde que celebrado pelos próprios, adequadamente representados e informados.",
+      "Embora a Corte Interamericana de Direitos Humanos não reconheça o direito de propriedade coletiva em favor das comunidades de povos originários quanto às terras que tradicionalmente ocupam, a Constituição Federal de 1988 expressamente determinou a outorga do título de propriedade aos povos originários, desde que demonstrada a tradicionalidade da sua ocupação."
+    ],
+    "answer": 1,
+    "explanation": "A Convenção 169 da OIT, em seu art. 14, reconhece aos povos indígenas e tribais os direitos de propriedade e de posse sobre as terras que tradicionalmente ocupam. No Brasil, as terras indígenas são bens da União, com usufruto exclusivo dos povos originários (art. 231 da CF), inalienáveis e indisponíveis.",
+    "optionExplanations": [
+      "O usufruto exclusivo não autoriza cultivo de transgênicos em terra indígena, vedado por lei.",
+      "Correta: a Convenção 169 da OIT reconhece propriedade e posse das terras tradicionalmente ocupadas.",
+      "Terras indígenas são inalienáveis e indisponíveis, não arrendáveis pelos ocupantes.",
+      "A Corte IDH reconhece a propriedade coletiva indígena e a CF não outorga título de propriedade aos povos originários."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-018",
+    "subject": "Direitos Humanos",
+    "topic": "Proteção judicial efetiva na Corte Interamericana",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 18) De acordo com a jurisprudência da Corte Interamericana de Direitos Humanos, em relação ao Direito à Proteção Judicial, previsto no Art. 25 do Pacto de São José da Costa Rica, assinale a afirmativa correta.",
+    "options": [
+      "O direito à proteção judicial não se exaure na prestação da tutela judicial cognitiva, sendo imprescindível que o Estado garanta os meios para executar, de maneira efetiva, as suas decisões definitivas.",
+      "Trata-se de direito que impõe obrigação meramente instrumental aos Estados-parte. Nesse sentido, é suficiente a previsão de recursos no plano formal para que a garantia seja considerada efetivamente observada.",
+      "Com vistas à preservação da soberania dos Estados-parte, caso sejam necessários esclarecimentos quanto à violação ou não por determinado Estado, de suas obrigações internacionais em virtude das atuações de seus órgãos judiciais, não poderá a Corte IDH examinar os processos judiciais internos, devendo se valer de outros elementos de análise.",
+      "Nos casos em que se verificou uma situação de graves violações a Direitos Humanos, é obrigação do Estado-parte promover a devida apuração e responsabilização de todos os envolvidos, sejam autoridades oficiais ou particulares. Admite-se, como única justificativa legítima ao não sancionamento dos responsáveis, a concessão de anistia, quando prevista em lei, devidamente aprovada pelo Poder Legislativo competente."
+    ],
+    "answer": 0,
+    "explanation": "Para a Corte IDH, o art. 25 da Convenção Americana exige recurso simples, rápido e efetivo, o que inclui a execução efetiva das decisões definitivas; a proteção judicial não se exaure na sentença cognitiva.",
+    "optionExplanations": [
+      "Correta: o Estado deve garantir meios de executar efetivamente as decisões definitivas.",
+      "Previsão formal de recursos não basta; a garantia deve ser efetiva.",
+      "A Corte IDH pode examinar processos internos para aferir violações da Convenção.",
+      "Anistias a graves violações de direitos humanos são inadmissíveis na jurisprudência interamericana."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-019",
+    "subject": "Direito Eleitoral",
+    "topic": "Cessão de bem público para convenção partidária",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 19) João, prefeito do Município Alfa, no ano em que seriam realizadas eleições municipais, cedeu, de maneira gratuita, o uso de um prédio público, mais especificamente de uma escola pública, fora do horário de aulas, para que os partidos políticos pudessem promover as convenções partidárias nas quais seriam escolhidos os candidatos ao pleito. Ana, cidadã com elevado senso cívico, consultou você, como advogado(a), sobre a compatibilidade dessa medida com a legislação eleitoral. Em relação à atitude de João, assinale a afirmativa correta.",
+    "options": [
+      "A decisão proferida gera prejuízo ao erário, pois, embora o prédio público possa ser utilizado pelos partidos políticos para a finalidade indicada, deveria ser pago aluguel.",
+      "João decidiu de maneira harmônica com a legislação eleitoral, pois o prédio público não pode ser utilizado para finalidades privadas, estando configurada uma conduta vedada aos agentes públicos em campanhas eleitorais.",
+      "A decisão de João mostra-se correta, pois, embora exista a regra geral de que os agentes públicos não podem ceder imóveis públicos em benefício dos partidos políticos, é ressalvada a realização de convenção partidária.",
+      "A decisão de João está ajustada à sistemática legal, pois, em prol do princípio democrático, os imóveis públicos devem ser cedidos, para fins exclusivamente eleitorais, aos candidatos, aos partidos e às coligações que os solicitem."
+    ],
+    "answer": 2,
+    "explanation": "O art. 73, I, da Lei 9.504/1997 veda ceder ou usar bens públicos em benefício de candidato, partido ou coligação, ressalvada expressamente a realização de convenção partidária. A cessão gratuita da escola fora do horário de aulas é, portanto, lícita.",
+    "optionExplanations": [
+      "Para convenção partidária a cessão é ressalvada e não exige aluguel.",
+      "A conduta não é vedada, pois a lei excepciona a convenção partidária.",
+      "Correta: a regra geral veda a cessão, mas ressalva a convenção partidária.",
+      "Não há cessão ampla para fins eleitorais a candidatos e coligações."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-020",
+    "subject": "Direito Eleitoral",
+    "topic": "Fundo Partidário: destinação e prestação de contas",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 20) João, que acabara de assumir a função de tesoureiro do partido político Alfa, solicitou explicações ao(à) advogado(a) do partido a respeito dos cuidados que deveria ter na aplicação dos recursos oriundos do Fundo Especial de Assistência Financeira aos Partidos Políticos (Fundo Partidário), mais especificamente em relação à existência de plena liberdade valorativa do partido político na aplicação desses recursos e à necessidade, ou não, de prestação de contas. Sobre a hipótese formulada, assinale a afirmativa correta.",
+    "options": [
+      "Os recursos devem ser aplicados por Alfa, nas finalidades autorizadas em lei, sendo objeto de prestação de contas à Justiça Eleitoral, embora o referido Fundo receba tanto valores de origem pública como privada.",
+      "Os recursos recebidos por Alfa devem ser aplicados nas finalidades autorizadas em lei, sendo objeto de prestação de contas apenas ao seu órgão de direção nacional, embora o referido Fundo seja formado a partir das sobras da arrecadação da União.",
+      "Como Alfa tem personalidade jurídica de direito privado, pode aplicar livremente os recursos recebidos nas finalidades previstas em seu estatuto e deve prestar contas à Justiça Eleitoral, quando se comprometer a realizar um projeto de interesse público.",
+      "Os recursos devem ser aplicados por Alfa nas finalidades livremente autorizadas em seu estatuto, mas, como os valores remetidos ao referido Fundo são captados pela Justiça Eleitoral com as multas eleitorais e as dotações da União, deve haver prestação de contas ao Tribunal de Contas da União."
+    ],
+    "answer": 0,
+    "explanation": "Os recursos do Fundo Partidário (Lei 9.096/1995, arts. 38 e 44) só podem ser aplicados nas finalidades autorizadas em lei e são objeto de prestação de contas à Justiça Eleitoral, ainda que o fundo reúna recursos públicos e privados.",
+    "optionExplanations": [
+      "Correta: aplicação nas finalidades legais e prestação de contas à Justiça Eleitoral.",
+      "A prestação de contas é à Justiça Eleitoral, não apenas ao órgão nacional do partido.",
+      "Personalidade de direito privado não dá liberdade total sobre recursos do Fundo.",
+      "A destinação é a prevista em lei, e o controle é da Justiça Eleitoral, não do TCU."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-021",
+    "subject": "Direito Internacional",
+    "topic": "Repatriação de estrangeiro impedido de ingressar",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 21) Hector, cidadão espanhol, chega ao Brasil, em janeiro de 2024, para passar as férias de verão em Salvador. Contudo, é proibido de ingressar no país pela Polícia Federal do Aeroporto Internacional de Salvador, porque, em janeiro de 2020, Hector foi expulso do Brasil e tal medida fora conjugada com o impedimento de reingresso por cinco anos. Sobre a hipótese apresentada, assinale a opção que indica, corretamente, a medida de retirada compulsória a ser aplicada a Hector.",
+    "options": [
+      "Extradição.",
+      "Expulsão.",
+      "Deportação.",
+      "Repatriação."
+    ],
+    "answer": 3,
+    "explanation": "Pela Lei de Migração (Lei 13.445/2017, art. 49), a repatriação é a medida de retirada compulsória de quem se encontra em situação de impedimento de ingresso no país, como Hector, expulso anteriormente com proibição de reingresso ainda vigente.",
+    "optionExplanations": [
+      "Extradição é a entrega de pessoa a Estado estrangeiro requerente para processo ou pena.",
+      "Expulsão retira do país quem aqui se encontra; Hector foi impedido de ingressar.",
+      "Deportação alcança quem ingressou ou permanece irregularmente no território.",
+      "Correta: impedido de ingressar, Hector deve ser repatriado."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-022",
+    "subject": "Direito Internacional",
+    "topic": "Visto temporário para atividade religiosa ou voluntária",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 22) Sobre a concessão de visto, com base na Lei de Migração e na Constituição da República, assinale a afirmativa correta.",
+    "options": [
+      "O visto de visita poderá ser concedido ao imigrante que venha ao Brasil com o intuito de estabelecer residência por tempo indeterminado para tratar de sua saúde.",
+      "O visto de visita não será exigido do estrangeiro em caso de escala ou conexão em território nacional, ainda que o visitante deixe a área de trânsito internacional por algumas horas.",
+      "Entre as hipóteses de concessão do visto temporário está a do imigrante que vem ao Brasil com o intuito de estabelecer residência por tempo determinado e que venha praticar atividade religiosa ou serviço voluntário.",
+      "O visto diplomático não poderá ser estendido aos dependentes das autoridades e funcionários estrangeiros que viajem ao Brasil em missão oficial de caráter transitório ou permanente, representando Estado estrangeiro ou organismo internacional."
+    ],
+    "answer": 2,
+    "explanation": "O art. 12 da Lei de Migração prevê o visto temporário para quem vem residir por tempo determinado, inclusive para atividade religiosa ou serviço voluntário (inciso V).",
+    "optionExplanations": [
+      "Residência por tempo indeterminado para tratamento de saúde não é hipótese de visto de visita.",
+      "A dispensa de visto em trânsito vale apenas se o viajante não deixar a área de trânsito internacional.",
+      "Correta: atividade religiosa ou serviço voluntário é hipótese de visto temporário.",
+      "O visto diplomático pode ser estendido a dependentes da autoridade em missão oficial."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-023",
+    "subject": "Direito Financeiro",
+    "topic": "Empenho, liquidação e pagamento da despesa pública",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 23) Apesar de todas as despesas realizadas no primeiro semestre do ano pela Secretaria de Obras do Estado Alfa estarem devidamente previstas na sua lei orçamentária anual, o procedimento formal para sua realização não vinha atendendo integralmente as etapas e regras da legislação vigente, uma vez que todos os pagamentos aos fornecedores e empreiteiros estavam sendo realizados de maneira direta e antecipada ao vencedor da licitação, logo após a conclusão do edital de licitação. Diante desse cenário, à luz da Lei nº 4.320/1964, assinale a afirmativa correta.",
+    "options": [
+      "Inicialmente deve ser feito o empenho da despesa contratada e, em seguida, salvo casos especiais previstos em legislação específica, a emissão da nota de empenho; após a verificação da entrega do material e da conclusão integral da obra deve haver a liquidação; por último, será emitida a ordem de pagamento para a empresa credora.",
+      "Após a entrega do material e a conclusão da obra certificada pelo servidor público responsável, será emitida a ordem de pagamento, a qual será utilizada pelo credor para sacar o valor devido na instituição bancária oficial, não sendo nos dias de hoje mais necessário o empenho e a liquidação.",
+      "Tendo havido licitação regular para a contratação de uma empresa para a realização de obras, sendo esta de notória reputação, ficam dispensados empenho e a liquidação, bastando que seja assinado o contrato da obra e apresentada a planilha de custos para que o pagamento seja feito antecipadamente, ficando a contratada responsável pela imediata devolução caso a obra não seja concluída.",
+      "Após a realização da licitação regular e contratação formal, mas antes do início da obra, deverá ser obtida autorização prévia do Tribunal de Contas para que este órgão fiscalizador realize o empenho e emita a nota de empenho; em seguida, o órgão contratante deverá acompanhar a entrega do material e a realização da obra, ficando a cargo deste apenas a liquidação e emissão da ordem de pagamento."
+    ],
+    "answer": 0,
+    "explanation": "A Lei 4.320/1964 ordena a execução da despesa em empenho (arts. 58 a 61), liquidação, que verifica o direito do credor após a entrega do material ou a conclusão da obra (art. 63), e pagamento mediante ordem de pagamento (art. 64). Pagamento direto e antecipado viola esse rito.",
+    "optionExplanations": [
+      "Correta: empenho, depois liquidação após entrega/conclusão e, por fim, ordem de pagamento.",
+      "Empenho e liquidação continuam exigíveis; não basta a ordem de pagamento.",
+      "Licitação regular e reputação da contratada não dispensam empenho e liquidação.",
+      "Quem empenha é o próprio órgão ordenador, não o Tribunal de Contas."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-024",
+    "subject": "Direito Financeiro",
+    "topic": "Limitação de empenho na LRF",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 24) O Estado Alfa, ao final do segundo bimestre de um determinado exercício financeiro, percebeu que a realização da receita poderia não comportar o cumprimento das metas de resultado primário estabelecidas no Anexo de Metas Fiscais. Em razão disso, o Poder Executivo teve de realizar, nos trinta dias subsequentes, limitação de empenho e movimentação financeira. Diante desse cenário, assinale a opção que apresenta, corretamente, a despesa que poderia ser objeto de tal limitação de empenho.",
+    "options": [
+      "A despesa que constitua obrigação legal do ente estadual.",
+      "A despesa com o pagamento do serviço da dívida estadual.",
+      "A despesa com desenvolvimento científico custeada por fundo criado para tal finalidade.",
+      "A despesa com aquisição de material de consumo para setores administrativos do Poder Executivo."
+    ],
+    "answer": 3,
+    "explanation": "O art. 9º da LRF impõe limitação de empenho e movimentação financeira quando a receita pode não comportar as metas fiscais, mas o § 2º exclui despesas que constituam obrigações constitucionais e legais e as destinadas ao pagamento do serviço da dívida, além das ressalvadas pela LDO. Material de consumo administrativo pode ser limitado.",
+    "optionExplanations": [
+      "Obrigação legal do ente é excluída da limitação pelo art. 9º, § 2º, da LRF.",
+      "Pagamento do serviço da dívida também é excluído da limitação.",
+      "Despesa custeada por fundo específico de desenvolvimento científico é ressalvada.",
+      "Correta: aquisição de material de consumo pode sofrer limitação de empenho."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-025",
+    "subject": "Direito Tributário",
+    "topic": "Vacatio legis sem previsão expressa",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 25) Nova lei federal, ampliando o prazo de pagamento de certo tributo federal, foi publicada em 15/06/2023. Contudo, seu texto foi omisso quanto ao momento em que entraria em vigor. Diante desse cenário de omissão, assinale a opção que indica, corretamente, o momento em que tal lei tributária entrará em vigor, em todo o país.",
+    "options": [
+      "30 dias depois de oficialmente publicada.",
+      "45 dias depois de oficialmente publicada.",
+      "90 dias depois de oficialmente publicada.",
+      "no 1º dia do exercício seguinte àquele em que foi oficialmente publicada."
+    ],
+    "answer": 1,
+    "explanation": "Omitindo a lei o momento de entrada em vigor, aplica-se o art. 1º da LINDB: a lei começa a vigorar 45 dias depois de oficialmente publicada, em todo o país. Ampliar prazo de pagamento não atrai anterioridade tributária.",
+    "optionExplanations": [
+      "O prazo supletivo da LINDB é de 45 dias, não 30.",
+      "Correta: sem previsão expressa, vigência 45 dias após a publicação (art. 1º da LINDB).",
+      "Noventa dias é a anterioridade nonagesimal para instituição ou majoração de tributo, não o caso.",
+      "Anterioridade anual vale para instituição ou majoração, não para lei que amplia prazo de pagamento."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-026",
+    "subject": "Direito Tributário",
+    "topic": "IPVA sobre veículos aéreos e aquáticos e anterioridade nonagesimal",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 26) O Estado Alfa publicou, em 29/12/2024, uma nova lei ordinária, instituindo a incidência de IPVA sobre a propriedade de veículos automotores aéreos e aquáticos, com fato gerador ocorrendo no dia 1º de janeiro de cada ano. A partir do mês de janeiro de 2025, o Fisco Estadual começou a enviar aos contribuintes carnês de pagamento de IPVA incidente sobre tais veículos aéreos e aquáticos, com data de pagamento até o final de fevereiro de 2025. Acerca deste cenário, assinale a afirmativa correta.",
+    "options": [
+      "A cobrança poderia ser feita a partir de 01/01/2025.",
+      "As novas hipóteses de incidência de IPVA são inconstitucionais.",
+      "A cobrança poderia ser feita apenas decorridos 90 dias da data em que foi publicada a nova lei.",
+      "A lei somente poderia instituir a incidência de IPVA sobre a propriedade de veículos automotores aquáticos."
+    ],
+    "answer": 2,
+    "explanation": "A EC 132/2023 passou a admitir IPVA sobre veículos automotores terrestres, aquáticos e aéreos (art. 155, § 6º, da CF). A nova incidência, porém, só pode ser cobrada decorridos 90 dias da publicação da lei, pela anterioridade nonagesimal (art. 150, III, c).",
+    "optionExplanations": [
+      "Cobrar já em 01/01/2025 viola a anterioridade nonagesimal.",
+      "Após a EC 132/2023, a incidência sobre veículos aéreos e aquáticos é constitucional.",
+      "Correta: cobrança apenas após 90 dias da publicação da lei.",
+      "A Constituição admite IPVA também sobre veículos aéreos, não só aquáticos."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-027",
+    "subject": "Direito Tributário",
+    "topic": "Prescrição do ITCMD lançado por homologação",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 27) No Estado Alfa, a lei estadual do Imposto sobre a Transmissão Causa Mortis e Doações (ITCMD) determina que o lançamento deste tributo se faz por homologação via Internet. Por isso, dentro do prazo previsto em lei para comunicar o óbito à Secretaria Estadual de Fazenda, Júlia, filha e única herdeira de Maria, apresentou ao Fisco estadual a declaração correta de todos os bens que recebera a título de transmissão causa mortis de sua mãe, sendo o tributo integralmente devido ao Estado Alfa. O sistema on-line da Secretaria de Fazenda Estadual gerou a guia de pagamento do ITCMD, com vencimento em 07/03/2024. Contudo, o pagamento dessa guia não foi efetuado. Diante deste inadimplemento, assinale a opção que indica a partir de quando é contado o prazo prescricional para cobrança deste tributo.",
+    "options": [
+      "Da data do óbito da mãe de Júlia, seu fato gerador.",
+      "Do dia seguinte ao vencimento previsto na guia de pagamento.",
+      "Do primeiro dia do exercício seguinte àquele do óbito da autora da herança.",
+      "Da data em que Júlia entrega a declaração ao Fisco estadual, seu fato gerador."
+    ],
+    "answer": 1,
+    "explanation": "Declarado corretamente o ITCMD pelo contribuinte e gerada a guia sem pagamento, o crédito está constituído e o prazo prescricional de cobrança (art. 174 do CTN) conta do dia seguinte ao vencimento previsto na guia.",
+    "optionExplanations": [
+      "O fato gerador (óbito) não é o termo inicial quando houve declaração e guia com vencimento.",
+      "Correta: a prescrição conta do dia seguinte ao vencimento da guia de pagamento.",
+      "Primeiro dia do exercício seguinte é termo de decadência em lançamento de ofício, não o caso.",
+      "A entrega da declaração constitui o crédito, mas a exigibilidade surge no vencimento da guia."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-028",
+    "subject": "Direito Tributário",
+    "topic": "Imunidade e responsabilidade pela retenção do ISS",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 28) Educando 100%, associação civil sem fins lucrativos, portadora de Certificado de Entidade Beneficente de Assistência Social (CEBAS), contratou a Construtora ABC Ltda. a fim de que esta realizasse a construção de um novo edifício para a entidade beneficente. Sobre o serviço de realização de obras incide o Imposto sobre Serviços (ISS), e a lei local, instituidora do tributo, estabeleceu que é obrigação da tomadora do serviço a retenção do ISS devido. Contudo, Educando 100% não reteve o ISS devido sobre a obra. A construtora prestadora do serviço também não efetuou o pagamento do ISS devido. Sobre a pretensão do Fisco de fazer a cobrança da dívida tributária, assinale a afirmativa correta.",
+    "options": [
+      "A imunidade de Educando 100% impede que incida o ISS nessa prestação de serviços de obras.",
+      "Como responsável tributária pela retenção do ISS devido, Educando 100% pode ser cobrada pelo Fisco municipal.",
+      "Educando 100%, na condição de contribuinte, pode ser cobrada pelo Fisco municipal quanto a tais débitos de ISS.",
+      "Educando 100% é uma entidade imune, de modo que não se aplica a ela a lei local que estabelece a obrigação de o tomador do serviço reter o ISS."
+    ],
+    "answer": 1,
+    "explanation": "A imunidade da entidade beneficente protege o seu patrimônio, renda e serviços, mas não afasta a responsabilidade tributária de reter o ISS devido pelo prestador quando a lei local impõe a retenção ao tomador. Não retendo, Educando 100% responde como responsável tributária.",
+    "optionExplanations": [
+      "O ISS incide sobre o serviço da construtora; a imunidade da tomadora não afasta a incidência.",
+      "Correta: como responsável pela retenção, a entidade pode ser cobrada pelo Fisco municipal.",
+      "Contribuinte do ISS é a prestadora do serviço; a entidade responde como responsável.",
+      "A imunidade não a exime do dever legal de reter tributo devido por terceiro."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-029",
+    "subject": "Direito Tributário",
+    "topic": "Competência tributária municipal taxativa",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 29) O Município Alfa, desejando aumentar sua arrecadação tributária, instituiu por lei ordinária municipal, publicada em 10/07/2025, um novo imposto sobre a concessão de autorizações para localização e funcionamento de estabelecimentos comerciais. A lei estabelece que produziria efeitos a partir de 01/01/2026. A sociedade empresária ABC Ltda., com estabelecimento comercial no Município Alfa, irresignada com a nova exação, contratou você, como advogado(a), para ajuizar ação declaratória tributária antes do início da vigência da nova lei, visando garantir que não seja cobrada quanto ao novo imposto municipal. Diante desse cenário, assinale a afirmativa correta.",
+    "options": [
+      "A ação correta a ser manejada seria a ação anulatória tributária.",
+      "O novo imposto só pode ser criado por meio de uma lei complementar municipal, e não por mera lei ordinária.",
+      "A anterioridade nonagesimal não foi obedecida, pois a lei apenas entraria em vigor 90 dias após 01/01/2026.",
+      "O Município Alfa não pode criar esse novo imposto, por não estar compreendido em sua competência tributária constitucional."
+    ],
+    "answer": 3,
+    "explanation": "Os Municípios só podem instituir os impostos do art. 156 da CF (IPTU, ITBI e ISS); imposto novo sobre autorizações de localização e funcionamento não está em sua competência. Competência residual para novos impostos é da União, por lei complementar (art. 154, I).",
+    "optionExplanations": [
+      "O vício é de competência tributária; a ação declaratória é cabível para afastar a cobrança.",
+      "Lei complementar municipal não supre a falta de competência constitucional.",
+      "Publicada em julho de 2025 com efeitos em 01/01/2026, a anterioridade foi formalmente respeitada.",
+      "Correta: o Município não pode criar imposto fora de sua competência constitucional."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-030",
+    "subject": "Direito Administrativo",
+    "topic": "Invalidação de ato administrativo na LINDB",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 30) José é servidor público estadual lotado em um cargo que exerce o controle interno de determinado órgão administrativo. No exercício de suas atribuições, ele se deparou com um processo administrativo, no qual foi questionada a validade de certo ato administrativo que beneficia a sociedade empresária Calêndula, o qual apresentou vício na sua constituição, mas que está produzindo seus efeitos. Em razão disso, ele tem fundadas dúvidas acerca da necessidade de invalidar o ato administrativo e sobre as providências necessárias para tanto, dúvidas essas que levaram José a consultar a sua assessoria jurídica. À luz do disposto no Decreto-Lei nº 4.657/1942 (LINDB), com a redação conferida pela Lei nº 13.655/2018, que introduziu as disposições sobre segurança jurídica e eficiência na criação e na aplicação do direito público no ordenamento pátrio, assinale a opção que indica o esclarecimento correto prestado pela assessoria jurídica.",
+    "options": [
+      "A existência de vício exige que a Administração decrete a invalidação do ato administrativo, com efeitos retroativos, ainda que tal decisão imponha aos sujeitos atingidos ônus e perdas que, em função das peculiaridades do caso, sejam anormais ou excessivos.",
+      "Constatado que o vício é insanável, a decisão na esfera administrativa que venha a decretar a invalidação de tal ato administrativo, que ainda não exauriu os seus efeitos, deverá indicar de modo expresso as suas consequências jurídicas e administrativas.",
+      "A verificação de qualquer vício em ato administrativo deve ensejar necessariamente a sua invalidação, independentemente do momento em que for verificado e de possíveis alternativas para melhor atender ao interesse público, ainda que tais alternativas possam justificar a sua convalidação.",
+      "No âmbito da esfera controladora, observado o vício, é imperiosa a anulação do ato, a ser prontamente realizada de ofício pela Administração, o que prescinde da observância da ampla defesa e do contraditório, bem como da justificação acerca da necessidade e adequação de tal invalidação."
+    ],
+    "answer": 1,
+    "explanation": "O art. 21 da LINDB exige que a decisão administrativa, controladora ou judicial que decretar a invalidação de ato, contrato ou norma indique expressamente suas consequências jurídicas e administrativas, sem impor ônus anormais ou excessivos.",
+    "optionExplanations": [
+      "A LINDB veda impor ônus ou perdas anormais ou excessivos aos atingidos.",
+      "Correta: a invalidação de ato ainda eficaz deve indicar expressamente suas consequências.",
+      "Vício sanável pode ser convalidado; nem todo vício impõe invalidação.",
+      "Anulação exige contraditório e motivação quanto à necessidade e adequação da medida."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-031",
+    "subject": "Direito Administrativo",
+    "topic": "Suspensão injustificada e extinção do contrato administrativo",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 31) A sociedade empresária XYZ, após o regular processo licitatório, celebrou contrato administrativo com o Estado Alfa, sem previsão de cláusula compromissória ou compromisso arbitral. Contudo, sem qualquer justificativa, a Administração Pública, por meio de uma ordem escrita, suspendeu a execução do contrato, o que já perdura por seis meses. Sendo assim, a entidade privada procurou você, para, na qualidade de advogado(a) auxiliá-la a equacionar a questão posta. Nesse cenário, considerando as disposições da Lei nº 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a afirmativa correta.",
+    "options": [
+      "A extinção do contrato administrativo não é juridicamente cabível, pois a suspensão da sua execução não ultrapassou o prazo de 12 meses.",
+      "A sociedade empresária XYZ não tem direito à extinção do contrato administrativo, pois, como o Estado Alfa suspendeu a sua execução, inexiste inadimplemento contratual.",
+      "A extinção do contrato administrativo de forma consensual é vedada por expressa previsão legal, a qual impede o emprego da conciliação e da mediação no âmbito da Administração Pública.",
+      "A entidade privada contratada tem direito à extinção do contrato administrativo, que poderá ser consensual, por acordo entre as partes, por conciliação, por mediação ou por comitê de resolução de disputas, desde que haja interesse da Administração ou, ainda, por meio de decisão judicial."
+    ],
+    "answer": 3,
+    "explanation": "A suspensão da execução do contrato por ordem escrita da Administração, sem justificativa e por seis meses, confere ao contratado direito à extinção do contrato (Lei 14.133/2021, art. 137), que pode ser consensual, inclusive por conciliação, mediação ou comitê de resolução de disputas (art. 138, II), ou judicial.",
+    "optionExplanations": [
+      "Não é preciso aguardar 12 meses; a suspensão injustificada prolongada já gera o direito.",
+      "Suspender sem justificativa é descumprimento da Administração e gera direito à extinção.",
+      "A Lei 14.133/2021 admite expressamente conciliação e mediação com a Administração.",
+      "Correta: extinção consensual por acordo, conciliação, mediação ou comitê, ou por decisão judicial."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-032",
+    "subject": "Direito Administrativo",
+    "topic": "Agravo contra rejeição de preliminares na improbidade",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 32) Caio, político em primeira legislatura, responde, em Juízo, por ato doloso de improbidade administrativa que teria causado prejuízo ao erário. Registre-se que os fatos apurados remontam a fevereiro de 2024. No curso da demanda, após apresentar contestação, suscitando questões preliminares, Caio foi informado de que o Ministério Público requereu a decretação de indisponibilidade de todos os seus bens, englobando, inclusive, o imóvel onde reside, tido como bem de família e adquirido licitamente. Nesse contexto, preocupado com as consequências que um potencial resultado desfavorável na ação judicial geraria na sua carreira política, Caio procurou você, como advogado(a), afirmando que estaria disposto a celebrar um acordo de não persecução cível com o Ministério Público e que possui condições financeiras de ressarcir até 80% do dano causado ao erário. Buscou, ainda, a sua orientação jurídica sobre o processo em curso. Nesse cenário, considerando as disposições da Lei nº 8.429/1992 (Lei de Improbidade Administrativa), assinale a opção que apresenta, corretamente, sua orientação.",
+    "options": [
+      "A defesa técnica poderá interpor agravo de instrumento, caso o Juiz afaste as questões preliminares suscitadas por Caio em sua contestação.",
+      "O Juiz poderá, convencido da probabilidade da ocorrência do ato de improbidade administrativa descrito na petição inicial, decretar a indisponibilidade dos bens de Caio, inclusive o bem de família.",
+      "Caio sendo condenado em sentença transitada em julgado, além da perda dos valores acrescidos ilicitamente ao patrimônio, estará sujeito à perda da função pública desempenhada e à cassação dos direitos políticos.",
+      "O Ministério Público e Caio poderão celebrar acordo de não persecução cível, desde que, além do ressarcimento de 80% do dano causado ao erário, o acusado confesse, formalmente, a prática do ato ímprobo."
+    ],
+    "answer": 0,
+    "explanation": "Na ação de improbidade, da decisão que rejeita as questões preliminares suscitadas pelo réu cabe agravo de instrumento (Lei 8.429/1992, art. 17, § 9º, com a redação da Lei 14.230/2021).",
+    "optionExplanations": [
+      "Correta: cabe agravo de instrumento contra a rejeição das preliminares.",
+      "É vedada a indisponibilidade de bem de família do réu (art. 16, § 13).",
+      "A lei não prevê cassação de direitos políticos como sanção de improbidade.",
+      "O acordo de não persecução cível exige ressarcimento integral do dano, não apenas 80%."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-033",
+    "subject": "Direito Administrativo",
+    "topic": "Servidor federal investido em mandato de prefeito",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 33) Matheus, servidor público federal estável, ocupante de cargo público no Ministério do Meio Ambiente, externou o desejo de concorrer, nas próximas eleições, ao cargo de Prefeito do Município Alfa, cidade onde nasceu. Encorajado pelos amigos, Matheus, leigo na seara jurídica, entrou em contato com você para que, na qualidade de advogado(a), o orientasse sobre o exercício do mandato de prefeito e sua condição de servidor público federal. Nesse cenário, considerando as disposições da Lei nº 8.112/1990, que dispõe sobre o regime jurídico dos servidores civis da União, das autarquias e das funções públicas federais, assinale a afirmativa correta.",
+    "options": [
+      "Investido no mandato de Prefeito do Município Alfa, Matheus ficará afastado do cargo público ocupado no Ministério do Meio Ambiente, sendo-lhe facultado optar pela sua remuneração.",
+      "Como os servidores públicos federais não podem dispor de filiação político-partidária, Matheus deverá exonerar-se do cargo público ocupado no Ministério do Meio Ambiente para que possa concorrer nas eleições municipais.",
+      "Havendo compatibilidade de horários e sendo investido no mandato de Prefeito do Município Alfa, Matheus perceberá as vantagens do cargo público ocupado no Ministério do Meio Ambiente, sem prejuízo da remuneração do cargo eletivo.",
+      "Matheus, a partir do dia primeiro de janeiro do ano da eleição, terá direito, por se tratar de servidor público federal estável, à licença para o exercício de atividade política, que perdurará até o dia subsequente à data da eleição, assegurados os vencimentos do cargo efetivo."
+    ],
+    "answer": 0,
+    "explanation": "Investido em mandato eletivo de prefeito, o servidor fica afastado do cargo efetivo, facultada a opção pela remuneração (art. 38, II, da CF e art. 94 da Lei 8.112/1990).",
+    "optionExplanations": [
+      "Correta: afastamento do cargo federal, com opção pela remuneração.",
+      "Servidor pode filiar-se a partido e concorrer; não precisa exonerar-se.",
+      "Prefeito não acumula vantagens do cargo com a remuneração do mandato, ainda que haja compatibilidade.",
+      "Licença para atividade política não começa em 1º de janeiro nem assegura vencimentos por todo o período."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-034",
+    "subject": "Direito Administrativo",
+    "topic": "Dispensa de licitação para manutenção de veículos",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 34) Lucas, servidor público estatutário do Município Alfa, procurou Rodrigo, proprietário do estabelecimento comercial XYZ, especializado na manutenção de automóveis, para saber se ele tinha interesse em firmar um contrato administrativo, no valor de R$ 60.000,00 (sessenta mil reais), para a prestação de serviços de manutenção de veículos automotores de propriedade do Município. Antes de prosseguir nas tratativas, Rodrigo entrou em contato com você para, na qualidade de advogado(a), prestar-lhe a adequada consultoria jurídica. Considerando as disposições da Lei nº 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a afirmativa que apresenta, corretamente, a sua orientação.",
+    "options": [
+      "Em razão da inexigibilidade da licitação, é admissível a contratação direta entre o Município Alfa e o particular Rodrigo, desde que seja apresentada justificativa de preço.",
+      "O Município Alfa deverá realizar o processo licitatório para celebrar o contrato administrativo, vedando-se a contratação direta no cenário narrado, por ausência de previsão legal.",
+      "Admitir-se-á a contratação direta entre o Município Alfa e o particular Rodrigo, desde que o estabelecimento comercial XYZ esteja situado nos limites territoriais do ente federativo contratante.",
+      "É possível a contratação direta entre o Município Alfa e o particular Rodrigo, para a prestação de serviços de manutenção de veículos automotores de propriedade do ente federativo, por ser caso de licitação dispensável."
+    ],
+    "answer": 3,
+    "explanation": "A Lei 14.133/2021 prevê licitação dispensável para contratação de serviços de manutenção de veículos automotores de propriedade do ente federativo dentro do limite legal de valor (art. 75, § 7º), hipótese do contrato de R$ 60.000,00.",
+    "optionExplanations": [
+      "Não é inexigibilidade, pois há competição possível; é dispensa prevista em lei.",
+      "Há previsão legal expressa de contratação direta para manutenção de veículos até o limite.",
+      "A lei não condiciona a dispensa à localização do estabelecimento no Município.",
+      "Correta: manutenção de veículos do ente é caso de licitação dispensável no limite legal."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-035",
+    "subject": "Direito Ambiental",
+    "topic": "Responsabilidade civil ambiental e obrigação propter rem",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 35) A sociedade empresária Algoz, ao realizar o tratamento de determinados produtos químicos, causou danos ambientais que comprometeram o solo de sua propriedade, sendo certo que tanto o Estado X quanto o Município Y foram omissos no dever de fiscalização. Após a poluidora mascarar os aludidos danos, a propriedade foi vendida para a sociedade empresária Crédula, que não tinha conhecimento de tais fatos. Diante da situação descrita, o Ministério Público ajuizou ação civil pública com vistas a obter a responsabilização civil em decorrência dos danos ambientais, sendo certo que incluiu no polo passivo da demanda a sociedade empresária Crédula, atual proprietária, a sociedade Algoz, que praticou a conduta lesiva ao meio ambiente, bem como o Estado X e o Município Y, pela omissão deles no dever de fiscalização. Considerando os dados apresentados, assinale a afirmativa correta.",
+    "options": [
+      "Os entes federativos têm legitimidade passiva para a demanda, na medida em que sua conduta omissiva não pode ensejar a responsabilização civil.",
+      "Apenas a sociedade empresária Algoz tem legitimidade passiva para a demanda, na medida em que foi a única que praticou a conduta comissiva que ensejou o dano ambiental.",
+      "A sociedade empresária Crédula não pode ser civilmente responsabilizada pelos danos ambientais em comento, de modo que não poderia constar do polo passivo da demanda.",
+      "Tanto as referidas sociedades quanto os entes federativos têm legitimidade passiva para a demanda, pois são passíveis de responsabilização civil todos aqueles que concorrerem para o dano ambiental, comissiva ou omissivamente, sendo certo que a obrigação ambiental é de natureza propter rem."
+    ],
+    "answer": 3,
+    "explanation": "A responsabilidade civil por dano ambiental é objetiva e solidária de todos que concorrem para o dano, por ação ou omissão, inclusive entes federativos omissos na fiscalização; a obrigação de reparar é propter rem e alcança o atual proprietário (Súmula 623 do STJ).",
+    "optionExplanations": [
+      "A omissão fiscalizatória pode ensejar responsabilização dos entes federativos.",
+      "Não responde só quem praticou a conduta comissiva; há solidariedade ambiental.",
+      "A atual proprietária responde pela obrigação propter rem, ainda que de boa-fé.",
+      "Correta: sociedades e entes federativos podem figurar no polo passivo da ação civil pública."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-036",
+    "subject": "Direito Ambiental",
+    "topic": "Licenciamento ambiental de atividade em dois Estados",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 36) A sociedade empresária XYZ, com sede no Estado Alfa, pretende desenvolver atividade econômica potencialmente causadora de significativa degradação ambiental nos territórios dos Estados Alfa e Beta. Dessa forma, com o objetivo de cumprir a legislação ambiental, a entidade contratou você para, na qualidade de advogado(a), dar entrada com o requerimento de licenciamento ambiental junto ao(s) órgão(s) competente(s), auxiliando-a a obter todas as licenças ambientais necessárias. Nesse cenário, considerando as disposições da Resolução nº 237/1997 do Conselho Nacional do Meio Ambiente (Conama), que versa sobre o licenciamento ambiental, assinale a opção que apresenta, corretamente, a sua orientação.",
+    "options": [
+      "O licenciamento ambiental deverá ser realizado pelo órgão ambiental competente do Estado Alfa, onde está localizada a sede da sociedade empresária XYZ.",
+      "Caberá aos órgãos ambientais dos Estados Alfa e Beta, em conjunto, procederem ao licenciamento ambiental da atividade econômica que a sociedade empresária XYZ pretende desenvolver.",
+      "Compete ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), autarquia de natureza federal, o licenciamento ambiental da atividade econômica que será desenvolvida pela sociedade empresária XYZ.",
+      "A sociedade empresária XYZ poderá, a seu critério, requerer o licenciamento ambiental junto ao órgão ambiental competente do Estado Alfa ou do Estado Beta, já que a atividade econômica será desenvolvida nos dois entes federativos."
+    ],
+    "answer": 2,
+    "explanation": "Pela Resolução Conama 237/1997, art. 4º, compete ao Ibama licenciar atividades e empreendimentos com significativo impacto ambiental de âmbito nacional ou regional, inclusive os localizados ou desenvolvidos em dois ou mais Estados.",
+    "optionExplanations": [
+      "A sede da empresa não define a competência quando a atividade abrange dois Estados.",
+      "Não há licenciamento conjunto dos dois Estados para atividade interestadual.",
+      "Correta: atividade desenvolvida em dois Estados é licenciada pelo Ibama.",
+      "A empresa não escolhe o órgão licenciador a seu critério."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-037",
+    "subject": "Direito Civil",
+    "topic": "Condição suspensiva implementada",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 37) Dagoberto celebrou contrato por meio do qual se comprometeu a comprar a casa de Marina, se seu investimento em ações atingisse um rendimento acima de 10% no dia 20 daquele mês. No dia indicado por Dagoberto, restou comprovado que suas ações renderam 15%, mas ele se negou a comprar o imóvel. Em razão disso, Marina procurou você, como advogado(a), para saber como proceder frente ao caso narrado. Assinale a opção que indica a correta orientação jurídica que você prestou.",
+    "options": [
+      "Ela pode exigir a compra da casa, porque o encargo foi cumprido.",
+      "Ela não pode exigir a compra da casa, por se tratar de termo incerto.",
+      "Ela pode exigir a compra da casa, já que se implementou a condição suspensiva.",
+      "Ela não pode exigir a compra da casa, pois a condição do negócio é puramente potestativa."
+    ],
+    "answer": 2,
+    "explanation": "O compromisso de comprar se o investimento rendesse acima de 10% é negócio sob condição suspensiva (art. 121 do CC); implementada a condição com rendimento de 15%, o negócio torna-se eficaz e Marina pode exigir a compra.",
+    "optionExplanations": [
+      "Não se trata de encargo, mas de condição suspensiva.",
+      "O evento era incerto, mas ocorreu; não é termo incerto impeditivo.",
+      "Correta: implementada a condição suspensiva, a compra pode ser exigida.",
+      "A condição depende de fato externo (rendimento), não da pura vontade de Dagoberto."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-038",
+    "subject": "Direito Civil",
+    "topic": "Herdeiros de devedor solidário e obrigação divisível",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 38) Mateus e Pedro adquiriram um veículo de Joana, figurando ambos como devedores solidários. Foi pactuado que o pagamento seria feito no prazo de 30 dias, contado da data da celebração do contrato. Ocorre que, dez dias após o acordo, Mateus faleceu, deixando dois herdeiros. Sobre as obrigações de cada um dos herdeiros de Mateus, assinale a afirmativa correta.",
+    "options": [
+      "Estão obrigados a pagar a dívida como um todo, se a obrigação for divisível, com direito de ação regressiva contra Pedro.",
+      "Estão desobrigados de qualquer pagamento, pois a responsabilidade pelo pagamento não é transmitida aos herdeiros.",
+      "São obrigados, individualmente, a pagar a dívida que corresponder ao devedor solidário falecido, pois a obrigação é divisível.",
+      "São obrigados a pagar apenas a parte que corresponder à sua cota hereditária, pois a obrigação é divisível."
+    ],
+    "answer": 3,
+    "explanation": "Pelo art. 276 do CC, se um devedor solidário morre deixando herdeiros, cada herdeiro só é obrigado a pagar a quota que corresponde ao seu quinhão hereditário, salvo se a obrigação for indivisível. A dívida em dinheiro é divisível.",
+    "optionExplanations": [
+      "Sendo divisível, cada herdeiro responde apenas por sua cota hereditária.",
+      "A obrigação se transmite aos herdeiros nos limites da herança.",
+      "Nenhum herdeiro paga sozinho toda a parte do falecido em obrigação divisível.",
+      "Correta: cada herdeiro paga apenas a parte correspondente à sua cota hereditária."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-039",
+    "subject": "Direito Civil",
+    "topic": "Cumulação de dano moral e dano estético",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 39) No último domingo, após uma partida de futebol, Ariano ofereceu carona em seu carro a João, seu fraterno amigo. Ao transitar por certa avenida em velocidade muito acima da permitida, o veículo conduzido por Ariano colidiu com um poste. João, com a colisão, sofreu graves lesões por todo corpo, tendo inclusive que amputar uma perna. A esposa de João, que está grávida, ficou extremamente abalada, encontrando-se internada em Unidade de Terapia Intensiva em um hospital público. A respeito do tema da responsabilidade civil de indenizar, com base nas súmulas do Superior Tribunal de Justiça, assinale a afirmativa correta.",
+    "options": [
+      "É possível a cumulação das indenizações de dano estético e dano moral eventualmente sofridos por João, em razão das graves lesões sofridas no acidente.",
+      "A legitimidade para pleitear a indenização por dano moral é exclusiva de João, sendo inadmissível que sua esposa venha a pleitear perdas e danos pelo acidente.",
+      "Mesmo que o transporte realizado por Ariano tenha sido desinteressado e de simples cortesia, ele responde objetivamente pelos danos sofridos por João.",
+      "Como se trata de responsabilidade civil extracontratual, os eventuais danos sofridos por João geram juros moratórios e correção monetária a partir do trânsito em julgado da sentença."
+    ],
+    "answer": 0,
+    "explanation": "A Súmula 387 do STJ admite a cumulação das indenizações de dano estético e dano moral, ainda que decorrentes do mesmo fato, pois tutelam bens distintos. João, que amputou uma perna, pode pleitear ambas.",
+    "optionExplanations": [
+      "Correta: dano moral e dano estético são cumuláveis (Súmula 387 do STJ).",
+      "A esposa pode pleitear dano moral reflexo ou por ricochete.",
+      "Transporte gratuito e de cortesia gera responsabilidade subjetiva, não objetiva (Súmula 145 do STJ).",
+      "Em responsabilidade extracontratual, juros e correção correm do evento danoso (Súmula 54 do STJ)."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-040",
+    "subject": "Direito Civil",
+    "topic": "Doação a descendente e dispensa de colação em testamento",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 40) Gustavo, viúvo, é pai de Heitor e Gabriela. Gustavo tem uma relação harmoniosa com sua filha e extremamente conturbada com o filho. Por essa razão, Gustavo doou para sua filha uma casa que, ao tempo da liberalidade, correspondia a uma pequena fração de seu patrimônio. No contrato de doação, inexistiu qualquer cláusula especial. Dois anos após o referido contrato, Gustavo elaborou seu testamento, dispensando Gabriela de colacionar o bem. Com a morte de Gustavo e a abertura de seu testamento, Heitor está questionando a validade do contrato de doação e da dispensa de colação. Sobre a situação apresentada, assinale a afirmativa correta.",
+    "options": [
+      "O contrato de doação é válido, e Gabriela está dispensada de colacionar o bem por força do testamento.",
+      "O contrato de doação é válido, mas a dispensa de colação é nula. Essa dispensa só pode ocorrer no próprio contrato de doação.",
+      "O contrato de doação é nulo, uma vez que a doação de ascendente para um descendente exige o consentimento dos demais descendentes.",
+      "O contrato de doação é anulável, uma vez que a doação de ascendente para um descendente exige o consentimento dos demais descendentes."
+    ],
+    "answer": 0,
+    "explanation": "A doação de ascendente a descendente importa adiantamento da legítima (art. 544 do CC), mas o doador pode dispensar a colação no próprio título da liberalidade ou em testamento (arts. 2.005 e 2.006 do CC). Consentimento dos demais descendentes só é exigido na venda (art. 496).",
+    "optionExplanations": [
+      "Correta: a doação é válida e a dispensa de colação em testamento é eficaz.",
+      "A dispensa pode constar do testamento, não apenas do contrato de doação.",
+      "Doação a descendente não exige consentimento dos demais descendentes.",
+      "Não há anulabilidade por falta de consentimento em doação a descendente."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-041",
+    "subject": "Direito Civil",
+    "topic": "Compartilhamento de dados sensíveis de saúde na LGPD",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 41) A Farmácia Vida+, participante de um programa de descontos vinculado à operadora de planos de saúde MedSaúde S.A., compartilhou com a operadora informações detalhadas sobre as compras de seus clientes, incluindo medicamentos adquiridos, frequência das compras e histórico de uso de fármacos. Esse compartilhamento foi realizado sem o consentimento explícito dos clientes, sob a justificativa de que a MedSaúde S.A. poderia utilizar os dados para oferecer benefícios personalizados e otimizar seus serviços de saúde. Ao tomar conhecimento da prática, Cristina, uma das clientes da farmácia, procurou você, como advogado(a) para emitir parecer sobre o caso, especialmente sobre a configuração da violação de algum direito. Diante dessa situação e com base na Lei Geral de Proteção de Dados (LGPD), assinale a opção que apresenta, corretamente, o parecer emitido.",
+    "options": [
+      "O compartilhamento de dados foi legal, pois tanto a farmácia como a operadora de saúde são autorizadas a tratar os dados pessoais de saúde para a execução dos seus contratos.",
+      "A Farmácia Vida+ violou a LGPD ao compartilhar dados pessoais sensíveis sem o consentimento dos titulares, estando sujeita a sanções e obrigada a eliminar os dados compartilhados.",
+      "O compartilhamento de dados foi lícito, pois a operadora de saúde tem interesse legítimo na obtenção dessas informações para aprimorar os seus serviços e oferecer benefícios aos clientes.",
+      "O compartilhamento de dados foi ilegal, mas a Farmácia Vida+ não pode ser responsabilizada, pois a operadora de planos de saúde é a responsável final pelo tratamento das informações, mas ambas são obrigadas a eliminar os dados."
+    ],
+    "answer": 1,
+    "explanation": "Dados de saúde são dados pessoais sensíveis (art. 5º, II, da LGPD) e seu tratamento exige, em regra, consentimento específico e destacado (art. 11, I); é ainda vedada a comunicação de dados sensíveis de saúde entre controladores para obtenção de vantagem econômica (art. 11, § 4º). O compartilhamento sem consentimento viola a LGPD e expõe a farmácia a sanções e à eliminação dos dados.",
+    "optionExplanations": [
+      "Execução de contrato não autoriza compartilhar histórico de medicamentos sem base legal.",
+      "Correta: houve violação da LGPD, com sanções e eliminação dos dados compartilhados.",
+      "Legítimo interesse não ampara tratamento de dados sensíveis de saúde dessa forma.",
+      "A farmácia que compartilhou também responde pelo tratamento irregular."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-042",
+    "subject": "Direito Civil",
+    "topic": "Servidão não aparente e usucapião",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 42) Ruth é proprietária do Sítio Felicidade, localizado na zona rural do município de Ribeirão Corrente (SP). Há 15 anos, ela mantém canos subterrâneos de irrigação que atravessam o Sítio da Lua, de propriedade de Demétrio, para captar água de uma nascente situada dentro desse último. O uso sempre foi contínuo e sem oposição, mas invisível a olho nu, já que o sistema está instalado sob o solo. Nunca houve registro da servidão no Cartório de Registro de Imóveis, tampouco um contrato formal entre os antigos proprietários. Em novembro de 2025, Pedro, novo dono do Sítio da Lua, ao descobrir as tubulações, notificou Ruth para interromper o uso da água, alegando que a servidão não se constituiu validamente por ausência de registro. Considerando o caso concreto e as normas do Código Civil sobre a constituição e aquisição de servidões, assinale a afirmativa correta.",
+    "options": [
+      "A usucapião da servidão poderia ser reconhecida após cinco anos de uso contínuo, dada a boa-fé e a posse qualificada de Ruth.",
+      "Ruth adquiriu a servidão por usucapião, pois o uso foi contínuo e incontestado por mais de dez anos, ainda que não fosse visível.",
+      "O direito de Ruth configura mera detenção tolerada, mas poderia ser convertido em servidão após 20 anos de utilização contínua.",
+      "Ruth não adquiriu a servidão, pois, não sendo aparente, exige registro no Cartório de Imóveis para a sua constituição válida, não admitindo usucapião."
+    ],
+    "answer": 3,
+    "explanation": "Servidões não aparentes, como canos subterrâneos invisíveis, só se constituem por registro no Cartório de Registro de Imóveis e não admitem usucapião, reservada às servidões aparentes (art. 1.379 do CC). Sem registro, Ruth não adquiriu a servidão.",
+    "optionExplanations": [
+      "Não há usucapião quinquenal de servidão não aparente.",
+      "Usucapião de servidão exige aparência; uso invisível não basta.",
+      "Não é mera detenção conversível após 20 anos.",
+      "Correta: servidão não aparente exige registro e não admite usucapião."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-043",
+    "subject": "Estatuto da Criança e do Adolescente",
+    "topic": "Viagem nacional de adolescente com um dos genitores",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 43) Maria e José, ambos com 45 anos, possuem um filho em comum, Paulo, que, hoje, tem 17 anos. Quando Paulo tinha 12 anos, Maria e José se divorciaram e foi estipulada judicialmente a guarda unilateral para Maria, sendo certo que José sempre usou o seu direito de convivência com o adolescente em finais de semanas alternados. Após muito esforço, Maria conseguiu angariar recursos para fazer uma viagem dentro do território nacional com Paulo. A viagem será de uma semana e não afetará o direito de visitação de José. Ocorre que o genitor se opõe à viagem, mesmo sem apresentar qualquer justificativa para isso. Preocupada, Maria procura você, como advogado(a), para que lhe preste a solução jurídica adequada. De acordo com o ECA, assinale a opção que, corretamente, indica a sua orientação.",
+    "options": [
+      "Maria deverá buscar o Juízo da Infância e Juventude e obter alvará para a autorização de viagem.",
+      "José só pode se opor à viagem se tivesse sido estipulada a guarda compartilhada, o que não é a hipótese apresentada.",
+      "Maria só pode fazer essa viagem com expressa autorização de José, já que ambos são detentores do poder familiar.",
+      "Maria não precisa da anuência do genitor, nem de autorização judicial, uma vez que a viagem é dentro do território nacional."
+    ],
+    "answer": 3,
+    "explanation": "O art. 83 do ECA exige autorização para viagem de criança ou adolescente desacompanhado ou ao exterior; em viagem nacional acompanhado da mãe detentora da guarda, não se exige anuência do outro genitor nem autorização judicial.",
+    "optionExplanations": [
+      "Alvará judicial não é necessário para viagem nacional com a mãe.",
+      "A oposição de José não impede a viagem nacional, com ou sem guarda compartilhada.",
+      "Poder familiar comum não impõe autorização expressa para viagem nacional com um genitor.",
+      "Correta: viagem dentro do território nacional dispensa anuência do genitor e autorização judicial."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-044",
+    "subject": "Estatuto da Criança e do Adolescente",
+    "topic": "Defesa técnica no ECA sem procuração",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 44) Marcos, 17 anos, responde a processo de apuração de ato infracional. Segundo a representação, o adolescente foi apreendido quando estava subtraindo bens de um estabelecimento comercial. Assim, foi-lhe imputada a conduta análoga ao Art. 155 do Código Penal (furto). Mariana, 40 anos, mãe de Marcos, o(a) procura, na condição de advogado(a), para fazer a defesa. Designada audiência de apresentação, estavam presentes Marcos, Mariana e as testemunhas de acusação. Tanto Marcos quanto Mariana confirmaram, perante a autoridade judiciária, que você fará a defesa técnica naquele processo. Entretanto, o Juízo verificou que não há procuração juntada aos autos. Por isso, o excluiu do feito e nomeou a Defensoria Pública para patrocinar os interesses do adolescente, contra a vontade deste e de sua genitora. Considerando o caso acima narrado, assinale a afirmativa correta.",
+    "options": [
+      "O Magistrado errou ao nomear a Defensoria Pública, pois deveria ter adiado a audiência e dado um prazo razoável para a juntada da procuração.",
+      "Considerando a ausência de procuração, o adolescente estava indefeso, de modo que o Juízo agiu corretamente ao nomear a Defensoria Pública.",
+      "O Magistrado errou, uma vez que é dispensada a outorga de mandato quando o advogado(a) constituído(a) tiver sido indicado(a) por ocasião de ato formal com a presença da autoridade judiciária.",
+      "O Juízo errou, pois deveria adiar o ato e oficiar à OAB para a apuração de eventual infração disciplinar, já que o advogado(a) não poderia se apresentar na audiência sem a juntada da respectiva procuração."
+    ],
+    "answer": 2,
+    "explanation": "No procedimento de apuração de ato infracional, é dispensada a outorga de mandato quando o defensor constituído é indicado pelo adolescente ou seu responsável em ato formal com a presença da autoridade judiciária. Confirmada a indicação em audiência, o juiz não podia excluir o advogado e impor a Defensoria contra a vontade do adolescente e da mãe.",
+    "optionExplanations": [
+      "Não era caso de adiar para juntar procuração, pois o mandato é dispensado na hipótese.",
+      "O adolescente não estava indefeso: tinha defensor constituído indicado em audiência.",
+      "Correta: a indicação em ato formal perante o juiz dispensa a procuração.",
+      "Não há infração disciplinar a apurar pela ausência de procuração dispensada por lei."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-045",
+    "subject": "Direito do Consumidor",
+    "topic": "Contrato de adesão e interpretação favorável ao consumidor",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 45) Augusto assinou um contrato de adesão com a sociedade empresária AquaLimpa, fornecedora de água e esgoto em sua cidade, para o fornecimento de água em sua residência. Após meses de uso regular, Augusto foi surpreendido por uma cobrança inesperada no valor de R$ 2.500,00 (dois mil e quinhentos reais), sendo alegado um “ajuste de consumo retroativo”. A sociedade empresária AquaLimpa informou que o valor deveria ser pago imediatamente para evitar o corte no fornecimento de água. No entanto, Augusto verificou que o contrato não mencionava essa possibilidade de ajuste retroativo, nem qualquer explicação prévia sobre o cálculo desse valor. Diante da situação hipotética narrada e com base no Código de Defesa do Consumidor, assinale a afirmativa correta.",
+    "options": [
+      "Por ser um contrato escrito, Augusto não tem direito de contestar a cobrança, já que os termos do contrato foram previamente estipulados pela sociedade empresária e aceitos por ele.",
+      "Augusto deve questionar judicialmente a cobrança, uma vez que o contrato de adesão deve ser interpretado da forma mais favorável ao consumidor quando houver cláusulas ambíguas, contraditórias ou omissas.",
+      "Como o fornecimento de água é um serviço essencial, a sociedade empresária AquaLimpa não pode cortar o fornecimento de água, embora possa realizar a cobrança dos valores retroativos nos termos pactuados.",
+      "A sociedade empresária AquaLimpa pode cortar o fornecimento de água imediatamente se Augusto não pagar a dívida, pois a imediata interrupção no fornecimento de serviços em razão de inadimplência, independentemente de notificação, é lícita."
+    ],
+    "answer": 1,
+    "explanation": "Nos contratos de adesão, cláusulas ambíguas, contraditórias ou omissas interpretam-se da forma mais favorável ao consumidor (art. 47 do CDC). A cobrança retroativa sem previsão nem explicação pode ser questionada judicialmente por Augusto.",
+    "optionExplanations": [
+      "Contrato de adesão escrito não impede contestar cobrança sem previsão ou abusiva.",
+      "Correta: a interpretação mais favorável ao consumidor ampara o questionamento judicial.",
+      "Serviço essencial pode ser interrompido por inadimplência com aviso prévio, e a cobrança omissa é questionável.",
+      "Corte imediato sem notificação prévia é ilícito."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-046",
+    "subject": "Direito do Consumidor",
+    "topic": "Fato do produto e responsabilidade objetiva do fabricante",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 46) Maria adquiriu um aquecedor elétrico de uma marca renomada. Após uma semana de uso, o aquecedor apresentou um curto-circuito, causando um incêndio que danificou parte de sua residência. Após investigações, constatou-se que o defeito era decorrente de uma falha de fabricação, já relatada por outros consumidores. Ao buscar uma solução com o fabricante, este alegou que o acidente foi causado pelo uso inadequado do produto e negou responsabilidade. Sobre o fato narrado, com base no Código de Defesa do Consumidor, assinale a afirmativa correta.",
+    "options": [
+      "No caso, não há que se falar em responsabilidade do fornecedor, pois o risco de curto-circuito é inerente a todos os produtos elétricos.",
+      "O fabricante só será responsabilizado se Maria provar que o acidente não decorreu de uso inadequado, independentemente da constatação do defeito do produto.",
+      "O fabricante poderá ser responsabilizado se Maria provar que utilizou o aquecedor conforme as instruções do manual de uso, bem como demonstrar a adequação de suas instalações elétricas.",
+      "O fabricante é responsável pelos danos causados pelo aquecedor defeituoso, independentemente de culpa e, comprovado o nexo causal entre o defeito e os danos, responderá de forma objetiva."
+    ],
+    "answer": 3,
+    "explanation": "O art. 12 do CDC impõe ao fabricante responsabilidade objetiva, independentemente de culpa, pelos danos causados por defeito do produto. Comprovados o defeito de fabricação e o nexo causal com o incêndio, o fabricante responde.",
+    "optionExplanations": [
+      "Curto-circuito por falha de fabricação não é risco inerente que exclua a responsabilidade.",
+      "Não cabe a Maria provar que não houve uso inadequado como condição da responsabilidade.",
+      "A responsabilidade não depende de prova de uso conforme o manual e de instalações adequadas.",
+      "Correta: responsabilidade objetiva do fabricante pelo produto defeituoso, com nexo causal comprovado."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-047",
+    "subject": "Direito Empresarial",
+    "topic": "Voto na assembleia de credores na recuperação judicial",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 47) À Assembleia de Credores, convocada para deliberação sobre o plano de recuperação judicial apresentado por Atacado Têxtil Itapemirim Ltda., compareceram os credores Afonso Fundão e Viana & Cia. Ltda. O primeiro é sócio da recuperanda e credor por empréstimo fornecido a ela; o segundo é credor por duplicatas, cujo valor e condições de pagamento não serão alterados pelo plano. Com base nessas informações e nas disposições sobre a participação e o voto nas Assembleias de Credores (Lei nº 11.101/2005), assinale a afirmativa correta.",
+    "options": [
+      "Apenas Afonso Fundão poderá votar, já que se trata de credor subordinado, integrante da classe III; Viana & Cia. Ltda. não poderá votar, porque o plano não alterou o valor ou as condições originais de pagamento.",
+      "Nenhum dos credores poderá votar na Assembleia, em razão de o primeiro ser sócio da devedora, e o segundo não ter alterado o valor ou as condições originais de pagamento.",
+      "Ambos poderão votar, em razão de o primeiro ser credor subordinado e o segundo credor quirografário, integrando a classe III na composição da Assembleia.",
+      "Apenas Viana & Cia. Ltda. poderá votar na Assembleia por ser credor quirografário, integrando a classe III; Afonso Fundão não poderá votar, em razão de ser sócio da devedora."
+    ],
+    "answer": 1,
+    "explanation": "O art. 43 da Lei 11.101/2005 veda o voto do sócio da devedora na assembleia de credores, e o art. 45, § 3º, nega voto ao credor cujo valor ou condições de pagamento o plano não altera. Afonso, sócio, e Viana, não alterada pelo plano, não votam.",
+    "optionExplanations": [
+      "Afonso, sócio da recuperanda, está impedido de votar.",
+      "Correta: nenhum dos dois pode votar, um por ser sócio e o outro por não ser afetado pelo plano.",
+      "Ambos estão impedidos, ainda que credores de classe III.",
+      "Viana também não vota, pois o plano não altera seu crédito."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-048",
+    "subject": "Direito Empresarial",
+    "topic": "Sociedade entre cônjuges em comunhão parcial",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 48) Pedro e Vitória são casados desde 2005 no regime de comunhão parcial de bens e pretendem constituir sociedade simples com seus filhos Carlos e Conceição. De acordo com as regras do Código Civil para a participação de pessoas casadas em sociedade, assinale a afirmativa correta.",
+    "options": [
+      "É possível a constituição de sociedade simples simultaneamente entre os cônjuges e seus filhos, tendo em vista não ser a sociedade empresária.",
+      "É defeso a constituição de sociedade simples simultaneamente entre os cônjuges e seus filhos, qualquer que seja o regime de bens do casamento.",
+      "É possível a constituição de sociedade simples entre os cônjuges e seus filhos simultaneamente, tendo em vista ser o regime de bens do casamento de comunhão parcial.",
+      "É defeso a constituição de sociedade simples simultaneamente entre os cônjuges e seus filhos, pois o casamento foi celebrado em regime de bens diferente do da separação absoluta."
+    ],
+    "answer": 2,
+    "explanation": "O art. 977 do CC veda sociedade entre cônjuges apenas nos regimes de comunhão universal e de separação obrigatória. Na comunhão parcial, Pedro e Vitória podem constituir sociedade simples entre si e com os filhos.",
+    "optionExplanations": [
+      "A possibilidade decorre do regime de bens, não de ser sociedade simples.",
+      "Não há vedação absoluta à sociedade entre cônjuges e filhos.",
+      "Correta: na comunhão parcial, a sociedade entre cônjuges e filhos é permitida.",
+      "A vedação alcança comunhão universal e separação obrigatória, não a comunhão parcial."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-049",
+    "subject": "Direito Empresarial",
+    "topic": "Alienação fiduciária de veículos e venda pelo credor",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 49) A sociedade empresária Brasilândia Materiais de Construção contraiu empréstimo junto ao Banco Figueirão S.A. garantido pela alienação fiduciária de seis veículos automotores. O contrato tem prazo de vigência de 36 meses e, após o decurso de 17 meses, a devedora fiduciante deixou de pagar as prestações do empréstimo, sendo a mora comprovada por carta registrada com aviso de recebimento devidamente entregue. Diante da mora no adimplemento das obrigações contratuais, assinale a opção que indica a prerrogativa que o Banco Figueirão tem, na condição de proprietário fiduciário dos veículos automotores.",
+    "options": [
+      "Poderá vendê-los a terceiros, independentemente de leilão, hasta pública, avaliação prévia ou qualquer outra medida judicial ou extrajudicial, salvo disposição expressa em contrário prevista no contrato.",
+      "Deverá ajuizar ação declaratória para positivar a mora da fiduciante e, após a avaliação dos bens e alvará judicial, poderá vendê-los a terceiros, devendo aplicar o preço da venda no pagamento de seu crédito e das despesas decorrentes.",
+      "Poderá vendê-los a terceiros desde que interpele previamente a devedora fiduciante para que realize o pagamento no prazo improrrogável de 15 dias, findo o qual a propriedade estará consolidada se não for realizado o pagamento integral do saldo devedor.",
+      "Deverá ajuizar ação de execução por quantia certa em face da fiduciante para cobrar o crédito, que abrange o principal, a correção monetária, os juros, as comissões, as taxas e a cláusula penal, podendo requerer, liminarmente, uma autorização judicial para a venda do bem em sede de tutela de evidência."
+    ],
+    "answer": 0,
+    "explanation": "Comprovada a mora do devedor fiduciante, o proprietário fiduciário pode vender o bem a terceiros independentemente de leilão, hasta pública, avaliação prévia ou medida judicial ou extrajudicial, salvo disposição contratual em contrário (Decreto-Lei 911/1969, art. 2º).",
+    "optionExplanations": [
+      "Correta: o credor fiduciário pode vender os veículos sem leilão ou avaliação prévia, salvo cláusula contrária.",
+      "Não se exige ação declaratória nem alvará judicial para a venda.",
+      "Não há interpelação com prazo de 15 dias para consolidação como na alienação fiduciária de imóvel.",
+      "A via própria não é execução por quantia certa com autorização liminar de venda."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-050",
+    "subject": "Direito Empresarial",
+    "topic": "Ação renovatória e proposta de terceiro",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 50) A sociedade empresária Elétrica Passa Sete Ltda., por meio de seu administrador, ajuizou tempestivamente ação renovatória de locação não residencial referente ao imóvel onde está localizada a filial na cidade de Varginha, MG. Na petição inicial, a autora indicou as condições oferecidas para a renovação da locação, especialmente o novo valor do aluguel proposto. Apresentada a contestação, o locador informou que recebeu proposta de terceiro para a nova locação em condições melhores do que aquelas propostas pela locatária na petição inicial, sendo o valor locativo do imóvel 12% maior do que o oferecido pela locatária. Considerados os fatos narrados, assinale a afirmativa correta.",
+    "options": [
+      "O locador não pode apresentar na contestação proposta de terceiro para a locação, ainda que em condições melhores, diante do direito potestativo do locatário à renovação compulsória.",
+      "A proposta de terceiro pode ser apresentada em documento público ou particular. Caso o documento seja particular e esteja com assinatura autenticada, é dispensável a intervenção de testemunhas.",
+      "O locatário poderá, em réplica, manifestar ao locador que aceita as condições apresentadas por terceiro para obter a renovação pretendida.",
+      "O ramo de negócio a ser explorado pelo terceiro proponente pode ou não ser o mesmo do locatário, desde que seja explorado continuadamente nos últimos três anos."
+    ],
+    "answer": 2,
+    "explanation": "Na ação renovatória de locação não residencial, o locador pode apresentar proposta de terceiro em melhores condições, e o locatário pode, em réplica, aceitar as condições oferecidas pelo terceiro para obter a renovação (Lei 8.245/1991, arts. 72 e 75).",
+    "optionExplanations": [
+      "A proposta de terceiro é expressamente admitida na contestação.",
+      "A proposta de terceiro exige instrumento público ou particular assinado por duas testemunhas.",
+      "Correta: em réplica, o locatário pode aceitar as condições do terceiro.",
+      "O terceiro deve explorar o mesmo ramo do locatário, e não ramo qualquer."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-051",
+    "subject": "Direito Processual Civil",
+    "topic": "Recurso contra tutela provisória de urgência",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 51) José ajuizou ação de indenização por danos materiais e morais contra Ana. Na petição inicial, José formulou requerimento de tutela provisória de urgência para que fosse determinado o bloqueio imediato de bens detidos por Ana, até o valor pleiteado por José no processo judicial, como forma de resguardar uma futura indenização para José, se forem julgados procedentes os seus pedidos de danos materiais e morais. Após realizar a admissibilidade da petição inicial, o magistrado concedeu a tutela provisória de urgência em favor de José. Nessa situação hipotética, assinale a opção que indica o recurso a ser interposto por Ana.",
+    "options": [
+      "Não cabe recurso imediato contra a decisão que defere a tutela provisória de urgência.",
+      "Agravo de instrumento, uma vez que a decisão que defere a tutela provisória de urgência é decisão interlocutória impugnável por tal recurso.",
+      "Apelação, tendo em vista que a decisão que defere a tutela provisória de urgência tem natureza de sentença, passível de impugnação por tal recurso.",
+      "Apelação, tendo em vista que a decisão que defere a tutela provisória de urgência é decisão interlocutória passível de impugnação por tal recurso."
+    ],
+    "answer": 1,
+    "explanation": "A decisão que concede tutela provisória é interlocutória e impugnável por agravo de instrumento, conforme o art. 1.015, I, do CPC.",
+    "optionExplanations": [
+      "Cabe recurso imediato: agravo de instrumento.",
+      "Correta: agravo de instrumento contra decisão interlocutória de tutela provisória.",
+      "A decisão não tem natureza de sentença, logo não cabe apelação.",
+      "Apelação não impugna decisão interlocutória de tutela provisória."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-052",
+    "subject": "Direito Processual Civil",
+    "topic": "Reconvenção contra autor e terceiro",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 52) Joana ajuizou ação declaratória de nulidade de negócio jurídico em face de João e Regina, alegando ter sido vítima de dolo de ambos na celebração de contrato de compra e venda de imóvel. Em sede de contestação, além de negarem os fatos alegados por Joana, João e Regina procuram você, como advogado(a), para propor reconvenção contra Joana e Marcelo, seu fiador, para cobrar valores alegadamente em atraso, referentes às parcelas do contrato de compra e venda firmado pelas partes. Sobre o caso acima, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+    "options": [
+      "Joana poderá desistir da ação para impedir o prosseguimento da reconvenção.",
+      "Joana, com a propositura da reconvenção, será citada pessoalmente e deverá apresentar resposta no prazo de 15 dias.",
+      "Não há óbice à propositura da reconvenção em face de Joana e de Marcelo, ainda que este não tenha sido o autor do processo originário.",
+      "A reconvenção somente poderá ser admitida porque João e Regina contestaram o pedido, não sendo lícita a propositura de reconvenção sem que o réu ofereça contestação."
+    ],
+    "answer": 2,
+    "explanation": "O art. 343 do CPC admite reconvenção contra o autor e também contra terceiro, ainda que não seja autor da ação originária, como Marcelo, fiador. A desistência da ação não impede a reconvenção, e o reconvindo é intimado na pessoa do advogado.",
+    "optionExplanations": [
+      "A desistência da ação principal não obsta o prosseguimento da reconvenção.",
+      "Joana é intimada na pessoa de seu advogado, não citada pessoalmente.",
+      "Correta: a reconvenção pode incluir terceiro que não era autor originário.",
+      "Reconvenção pode ser proposta independentemente de contestação (art. 343, § 6º, do CPC)."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-053",
+    "subject": "Direito Processual Civil",
+    "topic": "Cumprimento de sentença de alimentos e desconto em folha",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 53) Lucas requereu o cumprimento de sentença de obrigação de pagar alimentos, decorrente de sentença condenatória proferida em desfavor de Leonardo, seu pai, que é servidor público, condenado ao pagamento de alimentos, no percentual de 20% de seus rendimentos líquidos. Regularmente intimado, Leonardo não pagou o débito cobrado, porém apresentou petição alegando que enfrenta dificuldades financeiras que impossibilitam o cumprimento da obrigação, requerendo ao Juízo a concessão de maior prazo para pagar a dívida. Sobre o caso apresentado, assinale a afirmativa correta.",
+    "options": [
+      "A comprovação de que Leonardo poderá cumprir parcialmente a obrigação alimentar justificará o inadimplemento em absoluto.",
+      "Não acolhida a defesa de Leonardo, o Juiz decretará a sua prisão pelo prazo de dois a seis meses, que, se cumprida, o eximirá do pagamento das prestações vencidas.",
+      "O Juiz poderá ordenar a prisão civil de Leonardo em razão do inadimplemento das obrigações referentes às cinco prestações anteriores ao ajuizamento da execução e as que vencerem no curso do processo.",
+      "Lucas poderá requerer o desconto em folha de pagamento da importância da prestação alimentícia, buscando o pagamento dos alimentos vencidos e vincendos devidos por Leonardo, até o limite de 50% dos ganhos líquidos do executado."
+    ],
+    "answer": 3,
+    "explanation": "No cumprimento de sentença de alimentos, o exequente pode requerer o desconto em folha de pagamento das prestações vencidas e vincendas, até 50% dos ganhos líquidos do executado servidor público (art. 529, § 3º, do CPC).",
+    "optionExplanations": [
+      "Cumprimento parcial não justifica inadimplemento absoluto dos alimentos.",
+      "A prisão civil por alimentos é de 1 a 3 meses e não exime do pagamento das vencidas.",
+      "A prisão alcança até as 3 prestações anteriores ao ajuizamento e as que vencerem no curso do processo.",
+      "Correta: desconto em folha de vencidas e vincendas até 50% dos ganhos líquidos."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-054",
+    "subject": "Direito Processual Civil",
+    "topic": "Inventário extrajudicial consensual",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 54) Marta faleceu, deixando três filhos, cônjuge e bens a inventariar. Nenhum dos herdeiros é incapaz, há consenso sobre a partilha, e eles desejam realizar o inventário da forma mais rápida possível. Considerando os procedimentos judiciais e extrajudiciais que regem o inventário e a partilha, assinale a afirmativa que apresenta a providência a ser adotada pelos herdeiros.",
+    "options": [
+      "Realizar o inventário extrajudicial por meio de escritura pública, sendo necessária a assistência de um(a) advogado(a).",
+      "Realizar o inventário extrajudicial por meio de escritura pública, exigindo-se assistência de um(a) advogado(a) e a intervenção do Ministério Público a fim de controlar a legalidade da partilha.",
+      "Ajuizar ação pelo procedimento comum de inventário e partilha, os quais necessariamente devem ocorrer pela via judicial, independentemente da existência de consenso entre os herdeiros.",
+      "Comparecer perante o Tabelionato e realizar o inventário e a partilha mediante escritura pública, dispensada a assistência de um(a) advogado(a) por haver acordo sobre a partilha."
+    ],
+    "answer": 0,
+    "explanation": "Sendo todos os herdeiros capazes e havendo consenso, o inventário pode ser feito por escritura pública em tabelionato, com assistência obrigatória de advogado (art. 610, §§ 1º e 2º, do CPC), sem intervenção do Ministério Público.",
+    "optionExplanations": [
+      "Correta: inventário extrajudicial por escritura pública, com assistência de advogado.",
+      "Sem incapazes, não se exige intervenção do Ministério Público.",
+      "Consenso e capacidade permitem a via extrajudicial, sem ação judicial.",
+      "A assistência de advogado é indispensável também no inventário extrajudicial."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-055",
+    "subject": "Direito Processual Civil",
+    "topic": "Prazo da impugnação ao cumprimento de sentença",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 55) Glauco ingressou com uma ação contra Alex que, após o trânsito em julgado da sentença condenatória, deu início ao cumprimento de sentença. Alex foi devidamente intimado para pagar o débito no prazo legal, mas não realizou o pagamento. Seis dias após o término do prazo para o pagamento, ao ser questionado sobre a apresentação da impugnação ao cumprimento de sentença, Alex afirmou que ainda aguardava uma intimação específica para impugnar, pois acreditava que o prazo para se manifestar só começaria a contar após essa nova intimação. Diante dessa situação, assinale a afirmativa correta.",
+    "options": [
+      "Alex está correto, pois o prazo para impugnação ao cumprimento de sentença só se inicia após uma nova intimação específica para esse fim.",
+      "O prazo para impugnação ao cumprimento de sentença tem início após o transcurso do prazo para o pagamento voluntário, independentemente de nova intimação.",
+      "Alex pode apresentar a impugnação a qualquer momento durante a execução, pois não há prazo específico para essa manifestação, em razão do princípio da ampla defesa, devendo ser apresentada em autos apartados.",
+      "O prazo para a impugnação ao cumprimento de sentença tem início antes do prazo para o pagamento voluntário, isto é, primeiro Alex é intimado para impugnar e, caso a impugnação não seja acolhida, ele é intimado para efetuar o pagamento do débito."
+    ],
+    "answer": 1,
+    "explanation": "Transcorrido o prazo de 15 dias para pagamento voluntário sem pagamento, inicia-se automaticamente o prazo de 15 dias para impugnação ao cumprimento de sentença, independentemente de nova intimação (art. 525 do CPC).",
+    "optionExplanations": [
+      "Não há nova intimação específica para impugnar.",
+      "Correta: o prazo da impugnação corre após o prazo de pagamento, sem nova intimação.",
+      "Há prazo legal de 15 dias para impugnar; não é a qualquer momento.",
+      "Primeiro corre o prazo de pagamento voluntário, depois o da impugnação."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-056",
+    "subject": "Direito Processual Civil",
+    "topic": "Coisa julgada material",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 56) Joana ajuizou ação em face de Pietra, cirurgiã plástica, requerendo a sua condenação ao pagamento de danos morais e estéticos, resultantes de procedimento estético malsucedido. Ocorre que, anteriormente, em decisão transitada em julgado, fundada na mesma causa de pedir e contra a mesma profissional, um pedido idêntico de Joana foi julgado improcedente em face de Pietra, sob o fundamento de que não restou comprovada conduta negligente de Pietra, a ensejar a sua condenação. Em tal hipótese, assinale a opção que indica o fenômeno processual cabível para extinguir a ação proposta por Joana.",
+    "options": [
+      "Conexão, por ser comum o pedido e a causa de pedir.",
+      "Litispendência, por se repetir ação já proposta e em curso.",
+      "Perempção, por ter havido extinção de ação anteriormente proposta por Joana.",
+      "Coisa julgada, por haver decisão de mérito transitada em julgado com as mesmas partes, causa de pedir e pedido."
+    ],
+    "answer": 3,
+    "explanation": "Repetida ação com as mesmas partes, causa de pedir e pedido já julgados improcedentes por decisão de mérito transitada em julgado, configura-se coisa julgada material (arts. 337 e 485, V, do CPC), que extingue a nova ação sem resolução do mérito.",
+    "optionExplanations": [
+      "Conexão pressupõe ações em curso com pedido ou causa de pedir comuns.",
+      "Litispendência exige ação idêntica ainda em curso, não já julgada.",
+      "Perempção decorre de extinções repetidas por abandono do autor.",
+      "Correta: há coisa julgada, com identidade de partes, causa de pedir e pedido."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-057",
+    "subject": "Direito Penal",
+    "topic": "Crime em aeronave brasileira privada em território estrangeiro",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 57) Waldir, cidadão brasileiro, depois de anos de poupança, conseguiu realizar o sonho de infância e comprou um pacote de viagem para conhecer a cidade de Orlando, nos EUA. Como nunca havia viajado em avião, Waldir irritou-se com as condições precárias disponibilizadas na classe econômica da aeronave privada registrada sob bandeira brasileira e desistiu da viagem durante o voo, exigindo, aos gritos, o imediato retorno ao aeroporto de origem. Ao ser advertido pela tripulação, Waldir agrediu fisicamente o comissário de bordo, de nacionalidade brasileira, causando-lhe lesão corporal grave, quando o avião já sobrevoava território estrangeiro. Sobre essa situação hipotética, assinale a afirmativa correta.",
+    "options": [
+      "O fato está incondicionalmente sujeito à legislação brasileira, tendo em vista a nacionalidade do autor e da vítima do delito.",
+      "O fato está sujeito, simultaneamente, à legislação brasileira e à legislação estrangeira, sendo aplicável a teoria da ubiquidade quanto ao tempo do delito.",
+      "O fato está sujeito exclusivamente à legislação estrangeira, haja vista que a aeronave privada estava em território estrangeiro quando ocorreu a prática do delito.",
+      "O fato estará sujeito à legislação brasileira, caso não seja julgado no país estrangeiro em cujo território se encontrava a aeronave no momento da prática do delito."
+    ],
+    "answer": 3,
+    "explanation": "Crime praticado em aeronave brasileira de propriedade privada que se encontra em território estrangeiro fica sujeito à lei brasileira apenas se não for julgado no país estrangeiro (art. 7º, II, c, do CP), hipótese de extraterritorialidade condicionada.",
+    "optionExplanations": [
+      "A aplicação da lei brasileira é condicionada, não incondicional.",
+      "Ubiquidade trata do lugar do crime, não dessa hipótese de extraterritorialidade.",
+      "Não é exclusivamente a lei estrangeira; a brasileira pode incidir se não houver julgamento lá.",
+      "Correta: lei brasileira se o fato não for julgado no país estrangeiro."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-058",
+    "subject": "Direito Penal",
+    "topic": "Especialidade e lesão corporal culposa na direção de veículo",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 58) Na noite em que completou 19 anos de idade, Júnior, morador do bairro Leblon, RJ, resolveu testar o Bugatti Chiron de seu pai, que é o carro mais caro do Brasil, avaliado em cerca de 10 milhões de reais. Júnior esqueceu a sua carteira de habilitação em casa e saiu com o veículo, mas, por desconhecer a extraordinária potência do motor, perdeu o controle da direção e abalroou José, morador de rua, que foi socorrido, mas teve as pernas amputadas. Diante de tal situação hipotética, com base nos princípios aplicáveis ao conflito aparente de normas penais, assinale a afirmativa correta.",
+    "options": [
+      "Por força do princípio da consunção, Júnior deverá responder pelo delito de tentativa de homicídio culposo.",
+      "Por força do princípio da subsidiariedade, Júnior deverá responder pelo delito de lesão corporal de natureza grave.",
+      "Por força do princípio da especialidade, Júnior deverá responder pelo delito de lesão corporal culposa na direção de veículo automotor.",
+      "Por força do princípio da alternatividade, Júnior deverá responder pelo delito de dirigir veículo automotor, em via pública, sem a devida habilitação, ou pelo delito de lesão corporal culposa."
+    ],
+    "answer": 2,
+    "explanation": "A lesão corporal culposa na direção de veículo automotor (art. 303 do CTB) é norma especial em relação à lesão corporal do Código Penal, prevalecendo pelo princípio da especialidade. Não há tentativa de homicídio culposo.",
+    "optionExplanations": [
+      "Não existe tentativa de homicídio culposo.",
+      "Não é subsidiariedade, mas especialidade da norma do CTB.",
+      "Correta: pelo princípio da especialidade, responde por lesão corporal culposa na direção de veículo.",
+      "Alternatividade não resolve o conflito; a norma especial do CTB prevalece."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-059",
+    "subject": "Direito Penal",
+    "topic": "Desistência voluntária e violação de domicílio consumada",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 59) João é missionário, e Pedro é pastor, ambos da mesma igreja. O primeiro planejou apropriar-se do dinheiro dos dízimos que Pedro costumava guardar em uma urna em seu quarto, localizado nos fundos da igreja. Quando Pedro se ausentou durante a noite, João pulou o muro e arrombou a fechadura, mas, ao se aproximar da urna, foi tomado por um sentimento sobrenatural, orou para livrar-se dos maus pensamentos e foi embora. Sobre a ação praticada por João, assinale a afirmativa correta.",
+    "options": [
+      "João percorreu as fases da cogitação, preparação e execução, que integram o iter criminis, mas não exauriu a conduta, o que era imprescindível para a caracterização da tentativa.",
+      "João praticou tentativa de furto e ser-lhe-á aplicada a pena do crime consumado a ser reduzida, dentro das margens legais, segundo o trecho do iter criminis que foi percorrido.",
+      "João praticou tentativa imperfeita de furto, pois, apesar de ter praticado todos os atos executórios, o resultado não foi atingido por circunstâncias sobrenaturais avessas à vontade do agente.",
+      "João consumou o crime de violação de domicílio, pois, de maneira livre e consciente, ingressou na casa alheia contra a vontade de quem de direito."
+    ],
+    "answer": 3,
+    "explanation": "João desistiu voluntariamente de furtar, respondendo apenas pelos atos já praticados (art. 15 do CP). Ao pular o muro e ingressar no quarto dos fundos da igreja contra a vontade do morador, consumou o crime de violação de domicílio (art. 150 do CP).",
+    "optionExplanations": [
+      "A tentativa se caracteriza com o início da execução; o problema é a desistência voluntária.",
+      "Desistindo voluntariamente, não responde por tentativa de furto.",
+      "Não foi tentativa imperfeita: a desistência foi voluntária, por arrependimento.",
+      "Correta: consumou violação de domicílio ao ingressar na casa alheia contra a vontade de quem de direito."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-060",
+    "subject": "Direito Penal",
+    "topic": "Crime permanente e lei penal mais grave superveniente",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 60) Abelardo pegou a filha de Geraldo na saída do colégio e a manteve sob seu poder durante cinco dias, liberando-a após ter sido cumprida a exigência de pagamento da quantia de R$ 100.000,00 (cem mil reais). No terceiro dia do encarceramento, entrou em vigor uma nova lei que dobrou a pena aplicável ao crime de extorsão mediante sequestro. Sobre a aplicabilidade da nova lei ao caso narrado, assinale a afirmativa correta.",
+    "options": [
+      "É inaplicável, por força do princípio da retroatividade da lei penal.",
+      "É aplicável, por força do princípio da alternatividade da lei penal.",
+      "É aplicável, por força do princípio da continuidade das leis.",
+      "É inaplicável, por força do princípio da ubiquidade da lei penal."
+    ],
+    "answer": 2,
+    "explanation": "A extorsão mediante sequestro é crime permanente; a lei mais grave que entra em vigor durante a permanência aplica-se ao fato, pois a execução se prolonga no tempo (Súmula 711 do STF).",
+    "optionExplanations": [
+      "A lei nova se aplica porque o crime permanente ainda estava em execução.",
+      "Alternatividade não é o princípio que fundamenta a aplicação da lei nova.",
+      "Correta: por ser crime permanente, a lei vigente durante a permanência se aplica.",
+      "Ubiquidade trata do lugar do crime, não da lei penal no tempo."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-061",
+    "subject": "Direito Penal",
+    "topic": "Erro de tipo invencível",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 61) Em 1º de abril, dia da mentira, Maria resolveu “pregar uma peça” em Pedro, coveiro no cemitério Paz Eterna. Maria pediu a José que divulgasse nas redes sociais que ela falecera após ter sofrido um infarto. Como parte da encenação, Maria sedou-se e deitou-se em um caixão, que foi lacrado e encaminhado por José, com documentos sofisticadamente falsificados, para a sede do Paz Eterna. Sem ser avisado ou desconfiar da farsa, Pedro ficou muito triste e, após orar pela alma de Maria, cumpriu seu dever profissional, realizando a cremação e guardando as cinzas num pote de vidro, que se quebrou. Sobre o procedimento de Pedro, assinale a afirmativa correta.",
+    "options": [
+      "Ele não praticou crime, pois agiu com base em erro de tipo invencível.",
+      "Ele praticou apenas o delito de vilipêndio culposo das cinzas do cadáver de Maria.",
+      "Ele praticou o delito de homicídio culposo por descumprir dever de cuidado objetivo.",
+      "Ele praticou o delito de homicídio qualificado pela impossibilidade de reação da vítima."
+    ],
+    "answer": 0,
+    "explanation": "Pedro crematou Maria acreditando, de forma invencível diante da encenação e dos documentos falsificados, tratar-se de cadáver. O erro de tipo invencível exclui dolo e culpa (art. 20 do CP), de modo que ele não praticou crime.",
+    "optionExplanations": [
+      "Correta: erro de tipo invencível exclui dolo e culpa; Pedro não praticou crime.",
+      "Vilipêndio a cadáver exige dolo, ausente no erro invencível.",
+      "Não há homicídio culposo sem violação de dever objetivo de cuidado.",
+      "Homicídio qualificado exigiria dolo de matar, inexistente."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-062",
+    "subject": "Direito Penal",
+    "topic": "Inexigibilidade de conduta diversa",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 62) Bernardo é gerente bancário e teve seu filho levado por terceiros, que lhe exigiram o pagamento de um milhão de reais para devolvê-lo com vida. Bernardo, valendo-se de sua condição de gerente de banco, foi à agência em que trabalhava e subtraiu a quantia, sendo, entretanto, flagrado quando chegava em sua casa portando o dinheiro subtraído. Sobre a situação de Bernardo no fato hipotético, assinale a afirmativa correta.",
+    "options": [
+      "Agiu amparado por exercício regular de direito.",
+      "Está isento de pena por inexigibilidade de conduta diversa.",
+      "Agiu em legítima defesa de terceiro e está excluída a antijuridicidade da conduta.",
+      "Deve responder pelo crime de furto consumado, pois chegou a ter posse pacífica do dinheiro."
+    ],
+    "answer": 1,
+    "explanation": "Bernardo subtraiu dinheiro do banco sob a pressão de ter o filho sequestrado e ameaçado de morte. Embora típica e ilícita a subtração, não era exigível conduta diversa nas circunstâncias, o que exclui a culpabilidade e isenta de pena.",
+    "optionExplanations": [
+      "Não há exercício regular de direito em subtrair dinheiro do banco.",
+      "Correta: inexigibilidade de conduta diversa exclui a culpabilidade e isenta de pena.",
+      "Legítima defesa de terceiro exige agressão injusta atual ou iminente repelida contra o agressor.",
+      "A inexigibilidade de conduta diversa afasta a pena, ainda que consumada a subtração."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-063",
+    "subject": "Direito Processual Penal",
+    "topic": "Competência federal e nulidade dos atos decisórios",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 63) Lucas era investigado por estupro de vulnerável, pois, de acordo com as investigações, teria mantido relações sexuais com pessoa menor de 14 anos. A partir de indícios concretos, a 1ª Vara Criminal da Comarca correspondente ao local dos fatos expediu mandado de busca e apreensão de aparelhos eletrônicos de Lucas, após regular requerimento do Ministério Público. Nos dispositivos eletrônicos apreendidos foram localizados diversos arquivos, cujo conteúdo apresentava abuso sexual infantil, armazenados e compartilhados nas redes sociais, acessíveis de qualquer lugar do país e do exterior, sem se confirmar, contudo, a hipótese inicial de estupro de vulnerável. Assim, Lucas foi denunciado como incurso nas penas do Art. 241-A e do Art. 241-B, ambos do ECA (divulgação e armazenamento de conteúdo pornográfico envolvendo criança ou adolescente). A sentença foi proferida pelo Juiz de Direito da 1ª Vara Criminal da Comarca, tendo sido confirmada pelo Tribunal de Justiça correspondente, e transitada em julgado, condenando Lucas a 5 anos de reclusão, em regime semiaberto. A respeito dos fatos, assinale a opção que apresenta, corretamente, a providência de Direito Processual Penal que o(a) advogado(a) deve adotar.",
+    "options": [
+      "A ocorrência do trânsito em julgado impede que sejam suscitadas questões processuais atinentes à nulidade ou à incompetência absoluta, admitindo-se a rediscussão dos fatos apenas se for baseada em prova nova, mediante revisão criminal.",
+      "Pode ser alegada a nulidade da busca e apreensão e de todos os atos dela decorrentes, diante da incompetência absoluta do Juízo que determinou a diligência, impetrando-se habeas corpus.",
+      "Pode ser impetrado habeas corpus, alegando a nulidade da sentença e de todos os atos decisórios posteriores à realização da busca e apreensão, diante da incompetência absoluta do Juízo.",
+      "Tendo em vista que a busca e apreensão foi deferida apenas para a investigação de estupro de vulnerável, é incabível a utilização das provas na persecução penal relativa a fato diverso, o que pode ser alegado pela impetração de um mandado de segurança."
+    ],
+    "answer": 2,
+    "explanation": "Divulgação e armazenamento de pornografia infantil pela internet, acessível do exterior, configuram crime transnacional de competência da Justiça Federal (art. 109, V, da CF). A sentença da Justiça Estadual é nula por incompetência absoluta, nulidade arguível por habeas corpus mesmo após o trânsito em julgado, atingindo os atos decisórios posteriores à busca e apreensão.",
+    "optionExplanations": [
+      "Incompetência absoluta pode ser alegada após o trânsito em julgado, inclusive por habeas corpus.",
+      "A busca e apreensão regularmente deferida não é o ato nulo; nulos são os atos decisórios do juízo incompetente.",
+      "Correta: habeas corpus por incompetência absoluta, com nulidade da sentença e dos atos decisórios posteriores à busca.",
+      "Prova obtida em busca regular pode ser usada em fato diverso descoberto fortuitamente; a via não é mandado de segurança."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-064",
+    "subject": "Direito Processual Penal",
+    "topic": "Agravo em execução contra indeferimento de indulto",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 64) Arthur está cumprindo pena privativa de liberdade pela prática do crime de furto qualificado. Durante o curso da execução penal sofreu uma queda e ficou tetraplégico, atestado em laudo médico oficial. No final do ano, o Presidente da República concedeu indulto natalino via Decreto, abrangendo os casos de tetraplegia superveniente à prática do delito, desde que o crime tivesse sido praticado sem violência ou grave ameaça. Sendo assim, você, como advogado(a) de Arthur, formulou o pedido de declaração da extinção da punibilidade ao Juízo da Execução, que indeferiu o pedido, sem apresentar fundamentação. Diante do caso narrado, na qualidade de advogado(a) de Arthur, você deve interpor",
+    "options": [
+      "agravo em execução, no prazo de cinco dias. Sem prejuízo, pode ser impetrado habeas corpus.",
+      "recurso de apelação, no prazo de cinco dias. Sem prejuízo, pode ser impetrado habeas corpus.",
+      "agravo em execução, no prazo de cinco dias. Apenas em caso de não ser interposto recurso, pode-se optar pela via do habeas corpus.",
+      "recurso em sentido estrito, no prazo de cinco dias. Diante da unirecorribilidade das decisões, de forma alternativa, pode-se optar pela via do habeas corpus."
+    ],
+    "answer": 0,
+    "explanation": "Das decisões do juízo da execução penal cabe agravo em execução no prazo de 5 dias (art. 197 da LEP e Súmula 700 do STF). Sem prejuízo, tratando-se de liberdade, também é cabível habeas corpus.",
+    "optionExplanations": [
+      "Correta: agravo em execução em 5 dias, sem prejuízo de habeas corpus.",
+      "O recurso contra decisão da execução é o agravo em execução, não apelação.",
+      "Habeas corpus pode ser impetrado independentemente da interposição do agravo.",
+      "Não cabe recurso em sentido estrito contra decisão do juízo da execução."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-065",
+    "subject": "Direito Processual Penal",
+    "topic": "Injúria como crime de ação penal privada",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 65) Túlio abriu sua geladeira, retirou sua água com gás e, ao beber, sentiu um gosto estranho, posteriormente vindo a descobrir que se tratava de solvente. Em seguida, Túlio entrou no quarto e chamou sua esposa, Felícia, de “assassina”. Após o esclarecimento de que o solvente tinha sido colocado por equívoco na geladeira por seu filho Thor, Túlio pediu desculpas à Felícia. Alguns dias depois, Felícia contou, em uma roda informal, para a sua amiga Promotora de Justiça, que o marido a havia chamado de “assassina”. Diante de tais fatos, o Ministério Público ofereceu a denúncia por crime de injúria em desfavor de Túlio. Sobre o caso narrado, como advogado(a) de Túlio, assinale a afirmativa correta.",
+    "options": [
+      "Em razão de envolver violência doméstica, o crime é de ação penal pública incondicionada, cabendo apenas se defender quanto ao mérito da acusação.",
+      "O crime é de ação penal privada, devendo ser alegada a ilegitimidade do Ministério Público para a propositura da ação.",
+      "O crime é de ação penal pública condicionada à representação, e essa conversa informal já vale como representação, cabendo apenas se defender quanto ao mérito da acusação.",
+      "O crime é de ação pública condicionada à representação, mas a conversa informal não pode ser aceita como exercício do direito de representar."
+    ],
+    "answer": 1,
+    "explanation": "A injúria simples é crime de ação penal privada (art. 145 do CP), cabendo queixa-crime da ofendida. O Ministério Público é parte ilegítima para denunciar Túlio, ainda que a conversa tenha chegado a uma promotora.",
+    "optionExplanations": [
+      "Injúria simples não se torna ação pública incondicionada por ocorrer entre cônjuges.",
+      "Correta: ação penal privada, com ilegitimidade do Ministério Público.",
+      "Não é ação pública condicionada à representação na injúria simples.",
+      "A injúria simples não depende de representação; depende de queixa da ofendida."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-066",
+    "subject": "Direito Processual Penal",
+    "topic": "Medidas protetivas da Lei Henry Borel",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 66) Joaquim, menor impúbere de 8 anos de idade, sofreu castigos físicos imoderados praticados por seu pai, Geraldo. Diante do fato, a mãe de Joaquim, representando-o, constituiu você como advogado(a) do menor. Assinale a opção que apresenta, corretamente, o requerimento que você, como advogado(a) de Joaquim, deve apresentar.",
+    "options": [
+      "A fixação de medida cautelar do Código de Processo Penal, pois ausente um regramento específico em favor de vítimas do sexo masculino.",
+      "A destituição de guarda, no âmbito cível, e, somente então, haverá legitimidade de Joaquim para postular qualquer medida no âmbito criminal.",
+      "A fixação de medida protetiva de urgência de proibição de contato e aproximação, com base na lei específica de prevenção e enfrentamento à violência doméstica e familiar contra a criança e o adolescente.",
+      "A fixação de medida protetiva de urgência de alimentos provisórios, com base na lei de violência doméstica e familiar contra a mulher, por analogia, ante a ausência de lei específica que ampare a pretensão de Joaquim."
+    ],
+    "answer": 2,
+    "explanation": "A Lei 14.344/2022 (Lei Henry Borel) prevê medidas protetivas de urgência em favor de criança ou adolescente vítima de violência doméstica e familiar, inclusive proibição de contato e de aproximação do agressor.",
+    "optionExplanations": [
+      "Há lei específica de proteção à criança e ao adolescente vítima de violência doméstica.",
+      "Não é preciso destituir a guarda para postular medida protetiva criminal.",
+      "Correta: medida protetiva de proibição de contato e aproximação com base na Lei 14.344/2022.",
+      "A lei específica é a Lei Henry Borel, não a Lei Maria da Penha por analogia."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-067",
+    "subject": "Direito Processual Penal",
+    "topic": "Quebra da cadeia de custódia e nexo de causalidade",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 67) Caim, desejando matar Abel, lhe ofereceu um pastel de camarão durante uma festa, sabendo que esse alimento lhe causaria severa alergia. Abel consumiu o pastel oferecido por Caim, além de diversos outros salgados e, em sequência, teve uma violenta crise alérgica, vindo a falecer. Acionada a polícia, os investigadores recolheram, em um mesmo invólucro, todos os alimentos da festa, os quais foram submetidos à perícia, que concluiu que “todos os alimentos periciados contêm traços de camarão em quantidade suficiente para causar a morte da vítima, da forma como ocorreu, não se podendo precisar se a contaminação de tais alimentos ocorreu durante o preparo, na cozinha, ou durante o recolhimento pela Polícia.” A necropsia revelou que o consumo de substância alergênica causou a morte de Abel. Sabe-se, ainda, que não é mais possível repetir a colheita de vestígios e a perícia dos alimentos. Assim, Caim foi denunciado pelo homicídio doloso de Abel. Como advogado de Caim, é correto afirmar que a quebra da cadeia de custódia enseja",
+    "options": [
+      "a ausência de fiabilidade do laudo de necrópsia.",
+      "a ausência de prova fiável do nexo de causalidade.",
+      "a nulidade absoluta do processo, atingindo todas as provas produzidas.",
+      "a nulidade da prova pericial, a qual deve ser desentranhada do processo."
+    ],
+    "answer": 1,
+    "explanation": "O recolhimento conjunto e a contaminação cruzada dos alimentos quebraram a cadeia de custódia (arts. 158-A e seguintes do CPP) e impedem provar com fiabilidade que o pastel oferecido por Caim causou a morte. A consequência é a ausência de prova fiável do nexo de causalidade, não nulidade absoluta automática de todo o processo.",
+    "optionExplanations": [
+      "A necropsia, que apontou a causa da morte, não perde fiabilidade pela contaminação dos alimentos.",
+      "Correta: sem prova fiável de que o alimento de Caim causou a morte, falta nexo de causalidade comprovado.",
+      "Quebra da cadeia de custódia não gera nulidade absoluta de todas as provas.",
+      "A jurisprudência não impõe desentranhamento automático; avalia-se a fiabilidade da prova."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-068",
+    "subject": "Direito Processual Penal",
+    "topic": "Desaforamento do julgamento pelo júri",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 68) Flávia foi pronunciada pela suposta prática de crime de aborto. O processo estava tramitando na cidade de Salgados, PA, e teve grande repercussão no local, havendo, inclusive, várias ameaças de populares contra a ré. A sessão de julgamento pelo júri popular já foi designada, tendo a defesa sido intimada da referida designação. Sobre a hipótese, assinale a opção que indica o modo adequado de você, como advogado(a) da ré, requerer que o julgamento ocorra em outra Comarca.",
+    "options": [
+      "Suscitar incidente de deslocamento de competência para a Justiça Federal.",
+      "Apresentar um pedido de Revisão Criminal.",
+      "Oferecer exceção de incompetência territorial.",
+      "Pedir o desaforamento do júri."
+    ],
+    "answer": 3,
+    "explanation": "Havendo dúvida sobre a imparcialidade do júri ou risco à segurança pessoal do réu por ameaças e repercussão local, cabe pedir o desaforamento do julgamento para outra comarca (art. 427 do CPP).",
+    "optionExplanations": [
+      "Deslocamento para a Justiça Federal é hipótese diversa, de grave violação de direitos humanos.",
+      "Revisão criminal é ação contra condenação transitada em julgado.",
+      "Exceção de incompetência não transfere júri por imparcialidade ou segurança.",
+      "Correta: o pedido adequado é o desaforamento do júri."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-069",
+    "subject": "Direito Previdenciário",
+    "topic": "Aposentadoria por incapacidade permanente e período de graça",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 69) Joana Silva, empregada doméstica, prestando serviço aos mesmos empregadores por cinco anos consecutivos, é demitida por justa causa, devido à prática de ilícito prontamente comprovado em ambiente laboral. Joana, seis meses após o desligamento, sofreu um acidente de trânsito, restando incapacitada permanentemente para qualquer atividade remunerada. Nesse contexto, assinale a afirmativa correta.",
+    "options": [
+      "Joana poderá obter o benefício previdenciário de aposentadoria por incapacidade permanente.",
+      "Joana não possui direito a qualquer prestação previdenciária, haja vista o desligamento por justa causa.",
+      "Joana, caso comprove ter efetuado recolhimentos como facultativa, pode obter a concessão do benefício previdenciário.",
+      "Joana somente pode obter o benefício previdenciário se o acidente tiver ocorrido no prazo de três meses após a demissão."
+    ],
+    "answer": 0,
+    "explanation": "Após 5 anos de contribuição, Joana cumpriu a carência e, seis meses após o desligamento, ainda mantinha a qualidade de segurada no período de graça (art. 15 da Lei 8.213/1991). Incapacitada permanentemente, pode obter aposentadoria por incapacidade permanente; a justa causa é irrelevante.",
+    "optionExplanations": [
+      "Correta: mantida a qualidade de segurada e cumprida a carência, cabe aposentadoria por incapacidade permanente.",
+      "Demissão por justa causa não retira direitos previdenciários já adquiridos.",
+      "Não precisa recolher como facultativa, pois estava no período de graça.",
+      "O período de graça é de, no mínimo, 12 meses, não apenas 3 meses."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-070",
+    "subject": "Direito Previdenciário",
+    "topic": "Acidente de trabalho, recuperação plena e estabilidade provisória",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 70) Sílvia Lima, empregada segurada do Regime Geral da Previdência Social (RGPS), desempenha suas funções em atividades externas, mediante entregas de produtos elaborados por seu empregador. Em uma de suas entregas, logo após deixar a mercadoria e já no retorno ao seu posto de trabalho, foi atingida por um veículo em alta velocidade, que transitava em desacordo com os limites da via. Em virtude do ocorrido, Sílvia permaneceu afastada por um ano, em gozo de benefício previdenciário por incapacidade temporária, tendo se recuperado plenamente para as suas atividades. Sobre a situação de Sílvia, segundo o RGPS, assinale a afirmativa correta.",
+    "options": [
+      "Ela poderá se aposentar por incapacidade permanente.",
+      "Ela tem direito ao auxílio-acidente após o retorno às atividades.",
+      "Ela, durante o afastamento, deve continuar a receber salários, normalmente.",
+      "Ela, após o retorno à sua atividade, gozará de estabilidade provisória de 12 meses no emprego."
+    ],
+    "answer": 3,
+    "explanation": "O acidente no retorno da entrega é acidente de trabalho. Recuperada plenamente, sem sequela que reduza a capacidade, Sílvia não tem direito a auxílio-acidente nem a aposentadoria por incapacidade permanente, mas goza de estabilidade provisória de 12 meses após o retorno (art. 118 da Lei 8.213/1991).",
+    "optionExplanations": [
+      "Recuperada plenamente, não cabe aposentadoria por incapacidade permanente.",
+      "Sem sequela redutora da capacidade, não há auxílio-acidente.",
+      "Durante o afastamento recebe benefício previdenciário, não salários normalmente.",
+      "Correta: estabilidade provisória de 12 meses após o retorno ao trabalho."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-071",
+    "subject": "Direito do Trabalho",
+    "topic": "Aprendizes e estagiários em teletrabalho",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 71) A sociedade empresária Bons Caminhos Ltda. consultou você, como advogado(a), porque pretendia contratar, em setembro de 2025, alguns aprendizes e estagiários com 18 anos de idade para que realizassem atividades na modalidade de teletrabalho. A sociedade empresária deseja saber se tal pretensão era válida. Em resposta à demanda da sociedade empresária, considerando os termos da CLT, assinale a afirmativa correta.",
+    "options": [
+      "É permitido contratar aprendizes e estagiários para realizarem atividades na modalidade de teletrabalho.",
+      "É permitido contratar aprendizes na modalidade de teletrabalho, mas não estagiários, por desvirtuar a filosofia do estágio.",
+      "É permitido contratar estagiários na modalidade de teletrabalho, mas não aprendizes, porque o contrato de trabalho deles é especial.",
+      "Somente é permitido contratar aprendizes e estagiários em regime de teletrabalho se houver autorização dos seus pais ou responsáveis."
+    ],
+    "answer": 0,
+    "explanation": "O art. 75-B, § 6º, da CLT, incluído pela Lei 14.442/2022, permite expressamente o teletrabalho ou trabalho remoto para estagiários e aprendizes.",
+    "optionExplanations": [
+      "Correta: aprendizes e estagiários podem atuar em teletrabalho (art. 75-B, § 6º, da CLT).",
+      "Estagiários também podem atuar em teletrabalho.",
+      "Aprendizes também podem atuar em teletrabalho, apesar do contrato especial.",
+      "Não se exige autorização dos pais ou responsáveis para o teletrabalho de maiores de 18 anos."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-072",
+    "subject": "Direito do Trabalho",
+    "topic": "Atraso na entrega de documentos rescisórios",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 72) Em outubro de 2023, a sociedade empresária Plantas Ornamentais Ltda. dispensou o empregado Josimar, sem justa causa, após dois anos de contrato de trabalho. A sociedade calculou as verbas resilitórias e depositou-as na conta do trabalhador em cinco dias e, no mesmo dia, fez o recolhimento da indenização de 40% sobre o FGTS. Ocorre que, por equívoco do setor de Recursos Humanos da sociedade empresária, as guias para o saque do FGTS e os formulários para o requerimento do seguro-desemprego somente foram entregues 60 dias após o término do aviso prévio. Sobre a hipótese, considerando os termos da CLT, assinale a afirmativa correta.",
+    "options": [
+      "Não se cogitará qualquer multa ou penalidade pela ausência de prejuízo, já que as verbas foram depositadas na conta de Josimar no prazo legal.",
+      "A sociedade empresária pagará uma multa de 50% do valor das verbas resilitórias, em razão do atraso na entrega dos documentos do FGTS e do seguro-desemprego.",
+      "A situação gerou enorme prejuízo ao trabalhador, daí porque as verbas referentes à saída deverão ser pagas em dobro como forma de punição da sociedade empresária.",
+      "A sociedade empresária pagará multa pelo atraso na entrega dos documentos do FGTS e do seguro-desemprego em favor do trabalhador, no valor equivalente ao seu salário."
+    ],
+    "answer": 3,
+    "explanation": "O art. 477, § 6º, da CLT fixa prazo de 10 dias para pagamento das verbas rescisórias e entrega dos documentos que comprovam a comunicação da extinção aos órgãos competentes. O atraso na entrega das guias do FGTS e do seguro-desemprego gera multa em favor do empregado equivalente ao seu salário (§ 8º).",
+    "optionExplanations": [
+      "Há multa legal pelo atraso documental, ainda que as verbas tenham sido pagas no prazo.",
+      "A multa é equivalente a um salário, não a 50% das verbas rescisórias.",
+      "Não há pagamento em dobro das verbas de saída como punição.",
+      "Correta: multa equivalente ao salário pelo atraso na entrega dos documentos."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-073",
+    "subject": "Direito do Trabalho",
+    "topic": "Gestante afastada de atividade insalubre e adicional",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 73) Jéssica trabalha em um hospital particular de Belo Horizonte, no setor de tratamento de pacientes com doenças infectocontagiosas, recebendo adicional de insalubridade em grau máximo. Em 2024, Jessica engravidou e deu ciência do fato ao seu chefe, que imediatamente a transferiu para o setor de convênios, localizado em um prédio diferente do hospital, ocupando uma confortável e arejada sala comercial na qual cinco funcionários negociam com os planos de saúde conveniados, por telefone, a tabela de valores pelos atendimentos e procedimentos, sem atendimento presencial do público externo. Sobre a situação apresentada e os termos da CLT, assinale a afirmativa correta.",
+    "options": [
+      "A empregada, durante a gestação, fez jus ao adicional de insalubridade, que cessará após o nascimento da criança, não se estendendo ao período de lactação.",
+      "O direito ao adicional de insalubridade, até o retorno, deverá cessar porque a transferência foi uma necessidade para a qual a sociedade empresária não colaborou.",
+      "Jéssica, de acordo com a norma de regência, terá direito à metade do valor do adicional de insalubridade que recebia, enquanto estiver em local sem agente agressor à saúde.",
+      "A sociedade empresária deve pagar o adicional de insalubridade à gestante enquanto ela estiver no setor de convênios, fazendo a compensação desse valor na cota-parte do INSS."
+    ],
+    "answer": 3,
+    "explanation": "A gestante deve ser afastada de atividades insalubres (art. 394-A da CLT), mas continua a receber o adicional de insalubridade, que a empresa compensa na cota-parte do INSS. Jéssica, transferida para setor sem agente insalubre, mantém o adicional durante a gestação.",
+    "optionExplanations": [
+      "O adicional é mantido no afastamento e alcança também a lactação nas hipóteses legais.",
+      "A transferência por imposição legal não faz cessar o adicional.",
+      "Não há redução à metade do adicional durante o afastamento.",
+      "Correta: pagamento do adicional à gestante afastada, com compensação na cota-parte do INSS."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-074",
+    "subject": "Direito do Trabalho",
+    "topic": "Intervalo intrajornada em jornada de 6 horas",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 74) Luana Moreira trabalha em uma sociedade empresária do setor de cosméticos das 7h às 13h15min e desfruta de 15 minutos de intervalo que ocorre das 10h às 10h15min, mas está pressionando sua chefia, aduzindo que teria direito a 1 hora, no mínimo, razão pela qual pretende receber 1 hora como extraordinária, com repercussão nas demais parcelas salariais do contrato. A sociedade empresária consultou você, como advogado(a), para saber como agir. Sobre a hipótese apresentada, de acordo com a legislação trabalhista em vigor, assinale a afirmativa que, corretamente, apresenta a sua resposta.",
+    "options": [
+      "Luana deverá receber o restante do período do intervalo para inteirar 1 hora de forma indenizatória.",
+      "Luana não tem direito ao pagamento do intervalo, considerando que a jornada não excede 6 horas e os 15 minutos são de intervalo.",
+      "Luana deverá receber o valor correspondente a uma hora integral, com os devidos reflexos nas parcelas salariais do contrato de trabalho.",
+      "Luana deverá receber a diferença de 45 minutos de forma indenizatória, com repercussão nas parcelas salariais do contrato de trabalho."
+    ],
+    "answer": 1,
+    "explanation": "Luana trabalha 6 horas diárias (7h às 13h15, descontados 15 minutos de intervalo). Para jornada superior a 4 e até 6 horas, o intervalo é de 15 minutos (art. 71, § 1º, da CLT), já concedido; não há direito a 1 hora nem a pagamento de intervalo.",
+    "optionExplanations": [
+      "Não há restante a indenizar: o intervalo legal é de 15 minutos.",
+      "Correta: jornada de 6 horas de trabalho tem intervalo de 15 minutos, já usufruído.",
+      "Intervalo de 1 hora é para jornada superior a 6 horas de trabalho.",
+      "Não há diferença de 45 minutos a pagar, com ou sem reflexos."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-075",
+    "subject": "Direito do Trabalho",
+    "topic": "Tornozeleira eletrônica cautelar e contrato de trabalho",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 75) Reginaldo trabalha para a sociedade empresária Móveis Modulados Ltda. desde 2021 como montador, sendo considerado um empregado exemplar. Em agosto de 2024, Reginaldo compareceu ao trabalho com uma tornozeleira eletrônica, fato que se tornou o comentário geral na sociedade empresária, pois todos especulavam o que Reginaldo teria feito de errado. A sociedade empresária, que nunca havia se deparado com tal situação, o(a) consultou, como advogado(a), para obter um parecer sobre o que deverá ocorrer com o contrato de trabalho de Reginaldo. Você verifica pelo sistema processual que a tornozeleira foi colocada de modo cautelar, pois o processo de Reginaldo ainda está no início e refere-se a vias de fato que teve com um torcedor de time adversário quando estava em um estádio, no final de semana, assistindo a uma partida de futebol. Sobre o contrato de trabalho de Reginaldo, considerando os fatos e a legislação em vigor, assinale a opção correta.",
+    "options": [
+      "Será interrompido, sendo garantido a Reginaldo 50% do seu salário.",
+      "Será suspenso, até que haja decisão final da justiça criminal.",
+      "Será rompido por justa causa, em razão do mau procedimento.",
+      "Não sofrerá qualquer consequência."
+    ],
+    "answer": 3,
+    "explanation": "A tornozeleira cautelar, sem prisão e sem condenação, não suspende nem interrompe o contrato de trabalho, nem configura justa causa. Justa causa por condenação criminal exige sentença transitada em julgado sem suspensão da execução da pena (art. 482, d, da CLT).",
+    "optionExplanations": [
+      "Não há interrupção com pagamento de 50% do salário.",
+      "Suspensão do contrato ocorre com a prisão do empregado, não com tornozeleira cautelar.",
+      "Mau procedimento não se configura por medida cautelar em processo no início.",
+      "Correta: o contrato de trabalho não sofre qualquer consequência."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-076",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Exceção de incompetência territorial na Justiça do Trabalho",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 76) João Paulo trabalhou como vendedor em uma loja de calçados de 20/02/2022 a 30/01/2023, situada próxima de sua residência, no município de Duque de Caxias, RJ. Pela proximidade, menos de 50 m de distância, João Paulo ia a pé para o serviço e não optou por receber vale-transporte. Ocorre que, ao ser dispensado, ajuizou ação trabalhista reclamando a concessão do benefício, ação que seu advogado distribuiu para o Município do Rio de Janeiro, indo para a 100ª Vara do Trabalho (VT) do Rio de Janeiro, que designou uma audiência presencial. A loja está localizada em Duque de Caxias e você, advogado(a) da loja, tem seu escritório na mesma cidade. Sobre a competência territorial e a medida processual a ser adotada, assinale a afirmativa correta.",
+    "options": [
+      "A ação poderá transcorrer no Rio de Janeiro, tendo sido essa a opção do empregado, pelo que se prorrogou a competência.",
+      "Deverá ser apresentada exceção de incompetência territorial em preliminar de contestação, podendo também ser suscitada oralmente no momento da audiência, antes da defesa.",
+      "Deverá ser apresentada petição de exceção de incompetência territorial até cinco dias após o recebimento da notificação citatória, em peça autônoma e antes da audiência.",
+      "Deverá ser apresentada exceção de incompetência territorial no ato da audiência em peça autônoma, mas junto com a apresentação da defesa, de modo a evitar eventual preclusão."
+    ],
+    "answer": 2,
+    "explanation": "A competência territorial é a do local da prestação de serviços (art. 651 da CLT), Duque de Caxias. A exceção de incompetência territorial deve ser apresentada em peça autônoma, no prazo de 5 dias após a notificação citatória e antes da audiência (art. 800 da CLT).",
+    "optionExplanations": [
+      "Competência territorial trabalhista não se prorroga pela escolha do empregado.",
+      "Não é preliminar de contestação nem pode ser suscitada oralmente na audiência.",
+      "Correta: petição autônoma de exceção em até 5 dias da notificação, antes da audiência.",
+      "A exceção não é apresentada na audiência junto com a defesa."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-077",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Gratuidade de justiça de ofício na Justiça do Trabalho",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 77) Lorena trabalha como tosadora de animais em um pet-shop desde 2022, recebendo um salário mínimo nacional mensalmente. Ainda com o contrato de trabalho em vigor, Lorena pediu que você, como advogado(a), ajuizasse, em 2024, reclamação trabalhista postulando o pagamento de adicional noturno, pois ela trabalha até 22h30. Na petição inicial, você não requereu gratuidade de justiça, nem juntou declaração de miserabilidade ou necessidade jurídica. O pedido foi julgado totalmente improcedente, mas o Juiz concedeu, de ofício, a gratuidade de justiça. Considerando os fatos narrados, a previsão contida na CLT e o entendimento consolidado do TST, assinale a afirmativa correta.",
+    "options": [
+      "A lei é omissa quanto aos critérios para deferir a gratuidade de justiça, podendo o Juiz concedê-la ou não.",
+      "O Juiz está correto, porque o nível salarial de Lorena autoriza a concessão da gratuidade de justiça de ofício.",
+      "A parte não requereu gratuidade de justiça, caracterizando, assim, julgamento extra petita, vedado na hipótese.",
+      "A gratuidade de justiça na Justiça do Trabalho é um pedido implícito, devendo ser automaticamente concedida a qualquer trabalhador."
+    ],
+    "answer": 1,
+    "explanation": "O art. 790, § 3º, da CLT faculta ao juiz conceder, de ofício ou a requerimento, gratuidade de justiça a quem perceber salário igual ou inferior a 40% do teto do RGPS. Lorena recebe um salário mínimo, logo a concessão de ofício é correta.",
+    "optionExplanations": [
+      "A lei fixa critério salarial objetivo para a gratuidade de ofício.",
+      "Correta: o salário de Lorena autoriza a gratuidade de justiça concedida de ofício.",
+      "Concessão de ofício prevista em lei não é julgamento extra petita.",
+      "Gratuidade não é automática para qualquer trabalhador; depende do critério legal ou de prova de insuficiência."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-078",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Perícia de insalubridade por médico ou engenheiro do trabalho",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 78) Jean ajuizou reclamação trabalhista, em 2024, contra o seu ex-empregador, requerendo o pagamento do adicional de insalubridade. Após contestada, o Juiz determinou a realização de perícia a cargo de um engenheiro do trabalho. A ré apresentou seu protesto sob a alegação de que, para tal perícia, somente um médico do trabalho poderia realizá-la. Considerando os termos da CLT e da jurisprudência consolidada do TST, assinale a afirmativa correta.",
+    "options": [
+      "A sociedade empresária está correta, porque a realização de perícia de insalubridade é ato privativo de médico do trabalho, conforme prevê a CLT.",
+      "A sociedade empresária está equivocada, porque a perícia pode ser realizada por médico do trabalho ou engenheiro do trabalho registrados no Ministério do Trabalho.",
+      "Sendo da confiança do Juiz, qualquer profissional poderá ser nomeado perito para a realização de perícia de insalubridade, cabendo à empresa antecipar os honorários.",
+      "A perícia para fins de insalubridade somente pode ser realizada por engenheiro do trabalho, desde que registrado no Ministério do Trabalho."
+    ],
+    "answer": 1,
+    "explanation": "O art. 195, § 2º, da CLT prevê que a perícia de insalubridade e periculosidade seja realizada por médico do trabalho ou engenheiro do trabalho, registrados no Ministério do Trabalho. A nomeação de engenheiro é regular.",
+    "optionExplanations": [
+      "A perícia não é ato privativo de médico do trabalho.",
+      "Correta: médico do trabalho ou engenheiro do trabalho podem realizar a perícia.",
+      "Não é qualquer profissional da confiança do juiz; a CLT exige médico ou engenheiro do trabalho.",
+      "Engenheiro do trabalho não é o único habilitado; o médico do trabalho também pode periciar."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-079",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Recurso ordinário em dissídio coletivo",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 79) Um sindicato de classe dos empregados ajuizou, perante o Tribunal Regional do Trabalho competente, dissídio coletivo de natureza econômica com alcance municipal. Após ser devidamente contestado, o processo foi extinto sem a resolução do mérito, não havendo margem para a oposição de embargos de declaração. Considerando esses fatos e que você é o(a) advogado(a) do sindicato autor, assinale a opção que indica o recurso cabível e o respectivo prazo.",
+    "options": [
+      "Recurso ordinário, no prazo de 8 dias.",
+      "Recurso de revista, no prazo de 8 dias.",
+      "Agravo de petição, no prazo de 15 dias.",
+      "Recurso extraordinário, no prazo de 15 dias."
+    ],
+    "answer": 0,
+    "explanation": "Contra decisão do TRT em dissídio coletivo cabe recurso ordinário para o TST no prazo de 8 dias (art. 895, II, da CLT), ainda que a extinção tenha sido sem resolução do mérito.",
+    "optionExplanations": [
+      "Correta: recurso ordinário no prazo de 8 dias.",
+      "Recurso de revista é contra acórdão de TRT em dissídio individual, não coletivo.",
+      "Agravo de petição é recurso da execução trabalhista.",
+      "Recurso extraordinário ao STF não é o recurso cabível contra decisão em dissídio coletivo."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "oab45-080",
+    "subject": "Direito Processual do Trabalho",
+    "topic": "Competência da Justiça do Trabalho em disputa sindical",
+    "banca": "FGV",
+    "level": "Superior",
+    "curso": "OAB",
+    "difficulty": "Alta",
+    "question": "(OAB 45º Exame, questão 80) Você foi procurado(a) por um Sindicato de Empregados que deseja ajuizar uma ação em face de outro Sindicato de Empregados, com o objetivo de discutir a legitimidade para receber as contribuições sindicais oriundas de uma determinada sociedade empresária. Sobre a hipótese, assinale a afirmativa correta.",
+    "options": [
+      "A ação deverá ser ajuizada na Justiça do Trabalho.",
+      "A ação deverá ser ajuizada na Justiça Comum Federal.",
+      "A ação deverá ser ajuizada na Justiça Comum Estadual.",
+      "Não caberá ajuizamento de ação judicial, mas apenas procedimento administrativo no Ministério do Trabalho e Emprego."
+    ],
+    "answer": 0,
+    "explanation": "Compete à Justiça do Trabalho processar e julgar ações entre sindicatos e sobre representação sindical (art. 114, III, da CF), inclusive a disputa sobre legitimidade para receber contribuições sindicais.",
+    "optionExplanations": [
+      "Correta: a ação entre sindicatos é da competência da Justiça do Trabalho.",
+      "Não é competência da Justiça Federal comum.",
+      "Não é competência da Justiça estadual comum.",
+      "A disputa sindical é judicializável, não apenas procedimento administrativo no Ministério do Trabalho."
+    ],
+    "ano": 2025,
+    "orgao": "OAB",
+    "cargo": "Exame de Ordem 45",
+    "source": "Prova oficial do 45º Exame de Ordem Unificado (OAB/FGV), 1ª fase objetiva, caderno Tipo 1 – Branca, aplicada em 21/12/2025; gabarito oficial definitivo publicado em 19/01/2026 (nenhuma questão anulada)",
+    "sourceUrl": "https://s.oab.org.br/arquivos/2025/12/d092ea6d-5bdc-435e-a043-31520b8cdc95.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  }
+];
+  window.GameGuessAcademyBankOab45 = { questions };
+  const v5 = window.GameGuessAcademyContentV5;
+  if (v5 && Array.isArray(v5.questions)) v5.questions.push(...questions);
+})();
