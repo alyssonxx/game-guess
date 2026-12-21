@@ -1,0 +1,676 @@
+// Banco SES-PE 2018 — Instituto AOCP, Edital nº 001/2018,
+// Assistente em Saúde — Técnico em Farmácia
+// (Diarista/Plantonista), nível médio, Prova 1 (manhã),
+// 21/10/2018. SÓ específicas q21-40: 20 de 20 importadas,
+// nenhuma anulada. Gabarito pós-recursos q21-40:
+// C D A C A B C E B E D A B B C C C D E E.
+// Núcleo comum q1-20 já em academy-bank-sespe-tecenf-2018.js
+// — não duplicado. Explicações próprias do Game Guess.
+(() => {
+  'use strict';
+  const questions = [
+  {
+    "id": "sespe2018-tecnico-farmacia-021",
+    "subject": "Farmácia / Farmacotécnica",
+    "topic": "Formas farmacêuticas sólidas",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 21) Qual das alternativas apresenta apenas formas farmacêuticas sólidas?",
+    "options": [
+      "Pastilhas, elixires e cápsulas.",
+      "Suspensões, colutórios e comprimidos.",
+      "Pós, granulados e comprimidos.",
+      "Soluções, pós e pomadas.",
+      "Emulsões, comprimidos e cápsulas."
+    ],
+    "answer": 2,
+    "explanation": "Pós, granulados e comprimidos são formas sólidas; elixires, suspensões, colutórios, soluções e emulsões são líquidos e pomadas são semissólidas.",
+    "optionExplanations": [
+      "Errada: elixires são líquidos.",
+      "Errada: suspensões e colutórios são líquidos.",
+      "Correta: pós, granulados e comprimidos.",
+      "Errada: soluções são líquidas e pomadas semissólidas.",
+      "Errada: emulsões são líquidas/semissólidas."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-022",
+    "subject": "Farmácia / Farmacotécnica",
+    "topic": "Formas farmacêuticas de uso tópico",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 22) Qual das alternativas apresenta apenas formas farmacêuticas que são utilizadas por via tópica?",
+    "options": [
+      "Loções, pastas e óvulos.",
+      "Géis, soluções e comprimidos.",
+      "Cremes, cápsulas e elixires.",
+      "Pomadas, loções e linimentos.",
+      "Colutórios, pomadas e óvulos."
+    ],
+    "answer": 3,
+    "explanation": "Pomadas, loções e linimentos são formas de aplicação tópica (sobre a pele); óvulos são de uso vaginal, comprimidos/cápsulas/elixires são orais e colutórios são bucais.",
+    "optionExplanations": [
+      "Errada: óvulos são de uso vaginal.",
+      "Errada: comprimidos são de uso oral.",
+      "Errada: cápsulas e elixires são de uso oral.",
+      "Correta: pomadas, loções e linimentos.",
+      "Errada: colutórios são de uso bucal e óvulos vaginais."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-023",
+    "subject": "Farmácia / Conceitos",
+    "topic": "Conceito de droga",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 23) “Qualquer substância que cause alguma alteração no funcionamento do organismo por ações químicas, com ou sem intenção benéfica”. Esse é o conceito de",
+    "options": [
+      "droga.",
+      "fármaco.",
+      "medicamento.",
+      "especialidade farmacêutica.",
+      "medicação."
+    ],
+    "answer": 0,
+    "explanation": "Droga é qualquer substância que altera o funcionamento do organismo por ação química, com ou sem intenção benéfica.",
+    "optionExplanations": [
+      "Correta: conceito de droga.",
+      "Errada: fármaco é a substância ativa com efeito terapêutico.",
+      "Errada: medicamento é o produto farmacêutico elaborado.",
+      "Errada: especialidade farmacêutica é o medicamento industrializado registrado.",
+      "Errada: medicação é o ato/uso de medicamentos."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-024",
+    "subject": "Farmácia / Farmacotécnica",
+    "topic": "Componentes da forma farmacêutica",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 24) São considerados componentes de uma forma farmacêutica, EXCETO",
+    "options": [
+      "corante.",
+      "estabilizante.",
+      "comprimido.",
+      "emulsificante.",
+      "tensoativo."
+    ],
+    "answer": 2,
+    "explanation": "Corante, estabilizante, emulsificante e tensoativo são adjuvantes/componentes; comprimido é a própria forma farmacêutica, não um componente.",
+    "optionExplanations": [
+      "É componente (adjuvante), logo não é a exceção.",
+      "É componente (adjuvante), logo não é a exceção.",
+      "Correta (EXCETO): comprimido é forma farmacêutica, não componente.",
+      "É componente (adjuvante), logo não é a exceção.",
+      "É componente (adjuvante), logo não é a exceção."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-025",
+    "subject": "Farmácia / Farmacotécnica",
+    "topic": "Medicamentos estéreis",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Média",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 25) Sobre cuidados no preparo de medicamentos estéreis, assinale a alternativa correta.",
+    "options": [
+      "Colírios, injetáveis e nutrição parenteral são classes de medicamentos que necessitam de esterilidade como requisito absoluto.",
+      "A água utilizada no preparo de medicamentos estéreis é a água filtrada de torneira.",
+      "O processo de fabricação de produtos estéreis, como colírios e injetáveis, pode ser realizado na bancada, sem necessidade de cabines de fluxo laminar.",
+      "Não é necessário vestimenta especial para a manipulação de medicamentos estéreis.",
+      "A esterilização de colírios é realizada utilizando-se autoclave."
+    ],
+    "answer": 0,
+    "explanation": "Colírios, injetáveis e nutrição parenteral exigem esterilidade absoluta, por serem aplicados em tecidos normalmente estéreis ou diretamente na corrente sanguínea.",
+    "optionExplanations": [
+      "Correta: esterilidade é requisito absoluto nessas classes.",
+      "Errada: usa-se água para injetáveis/estéril, não água de torneira filtrada.",
+      "Errada: exige área limpa/cabine de fluxo laminar.",
+      "Errada: vestimenta especial é obrigatória.",
+      "Errada: colírios são esterilizados por filtração, não em autoclave como regra."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-026",
+    "subject": "Farmácia / Cálculos",
+    "topic": "Percentual p/p — extrato seco",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 26) Foi solicitado para o técnico de farmácia preparar 5kg de extrato seco de gengibre. Sabendo que um extrato seco de gengibre possui 30% p/p de princípio ativo, quantos gramas de princípio ativo terão nesse extrato?",
+    "options": [
+      "900.",
+      "1500.",
+      "1000.",
+      "500.",
+      "150."
+    ],
+    "answer": 1,
+    "explanation": "30% de 5 kg = 0,30 × 5.000 g = 1.500 g de princípio ativo.",
+    "optionExplanations": [
+      "Errada: 900 g seria 18% de 5 kg.",
+      "Correta: 1.500 g.",
+      "Errada: 1.000 g seria 20%.",
+      "Errada: 500 g seria 10%.",
+      "Errada: 150 g seria 3%."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-027",
+    "subject": "Farmácia / Cálculos",
+    "topic": "Percentual p/v — solução de glicose",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 27) O serviço de emergência de um hospital utiliza rotineiramente solução de glicose para administração de medicamentos em seus pacientes. Sabendo-se que para o preparo de uma solução de glicose, utilizam-se 25 gramas de glicose para 500 ml de água destilada, qual é a porcentagem p/v dessa solução?",
+    "options": [
+      "1.",
+      "0,25.",
+      "5.",
+      "2,5.",
+      "0,5."
+    ],
+    "answer": 2,
+    "explanation": "25 g em 500 ml equivalem a 5 g em 100 ml, ou seja, solução a 5% p/v.",
+    "optionExplanations": [
+      "Errada: 1% seria 5 g em 500 ml.",
+      "Errada: 0,25% seria 1,25 g em 500 ml.",
+      "Correta: 5%.",
+      "Errada: 2,5% seria 12,5 g em 500 ml.",
+      "Errada: 0,5% seria 2,5 g em 500 ml."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-028",
+    "subject": "Farmácia / Laboratório",
+    "topic": "Vidrarias",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 28) São vidrarias utilizadas no preparo de medicamentos, EXCETO",
+    "options": [
+      "Béquer.",
+      "Erlenmeyer.",
+      "balão volumétrico.",
+      "pipeta.",
+      "bico de Bunsen."
+    ],
+    "answer": 4,
+    "explanation": "Béquer, erlenmeyer, balão volumétrico e pipeta são vidrarias; o bico de Bunsen é um queimador a gás, não vidraria.",
+    "optionExplanations": [
+      "É vidraria, logo não é a exceção.",
+      "É vidraria, logo não é a exceção.",
+      "É vidraria, logo não é a exceção.",
+      "É vidraria, logo não é a exceção.",
+      "Correta (EXCETO): bico de Bunsen não é vidraria."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-029",
+    "subject": "Farmácia / Biossegurança",
+    "topic": "Conceito de esterilização",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 29) “Método que destrói todos os organismos patogênicos (bactérias, fungos, esporos e vírus) mediante a aplicação de agentes físicos, químicos e físico-químicos”. Esse é o conceito de",
+    "options": [
+      "limpeza.",
+      "esterilização.",
+      "lavagem.",
+      "desinfecção.",
+      "antissepsia."
+    ],
+    "answer": 1,
+    "explanation": "Esterilização é o processo que destrói todas as formas de vida microbiana, incluindo esporos, por agentes físicos, químicos ou físico-químicos.",
+    "optionExplanations": [
+      "Errada: limpeza remove sujidade, não destrói todos os microrganismos.",
+      "Correta: esterilização.",
+      "Errada: lavagem é etapa de limpeza.",
+      "Errada: desinfecção não elimina necessariamente esporos.",
+      "Errada: antissepsia é desinfecção de tecido vivo."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-030",
+    "subject": "Farmácia / Biossegurança",
+    "topic": "EPI na manipulação",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Média",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 30) EPI’s são equipamentos de proteção individual e devem ser utilizados na manipulação de medicamentos. São considerados EPI’s, EXCETO",
+    "options": [
+      "jaleco.",
+      "luvas.",
+      "máscara.",
+      "óculos de segurança.",
+      "touca com elástico."
+    ],
+    "answer": 4,
+    "explanation": "Segundo o gabarito oficial, jaleco, luvas, máscara e óculos de segurança são EPI na manipulação, e a touca com elástico foi apontada como a exceção (item de paramentação/higiene).",
+    "optionExplanations": [
+      "É EPI segundo o gabarito, logo não é a exceção.",
+      "É EPI, logo não é a exceção.",
+      "É EPI, logo não é a exceção.",
+      "É EPI, logo não é a exceção.",
+      "Correta (EXCETO, gabarito oficial): touca com elástico."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-031",
+    "subject": "Farmácia / Farmacologia",
+    "topic": "Classes terapêuticas",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Média",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 31) Considerando os medicamentos e sua ação farmacológica, relacione as colunas e assinale a alternativa com a sequência correta. 1. Atenolol. 2. Hidroclorotiazida. 3. Dipirona. 4. Prednisona. 5. Glibenclamida. ( ) Antitérmico. ( ) Hipoglicemiante. ( ) Diurético. ( ) Corticoide. ( ) Anti-hipertensivo.",
+    "options": [
+      "1 – 5 – 2 – 4 – 3.",
+      "3 – 2 – 5 – 4 – 1.",
+      "3 – 5 – 1 – 4 – 2.",
+      "3 – 5 – 2 – 4 – 1.",
+      "1 – 5 – 2 – 3 – 4."
+    ],
+    "answer": 3,
+    "explanation": "Dipirona (3) é antitérmico; glibenclamida (5) hipoglicemiante; hidroclorotiazida (2) diurético; prednisona (4) corticoide; atenolol (1) anti-hipertensivo. Sequência 3-5-2-4-1.",
+    "optionExplanations": [
+      "Errada: antitérmico é a dipirona (3).",
+      "Errada: hipoglicemiante é a glibenclamida (5).",
+      "Errada: diurético é a hidroclorotiazida (2).",
+      "Correta: 3 – 5 – 2 – 4 – 1.",
+      "Errada: corticoide é a prednisona (4)."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-032",
+    "subject": "Farmácia / Cálculos",
+    "topic": "Dose total da prescrição",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Média",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 32) Um paciente chegou à farmácia com uma prescrição médica e foi solicitado para o técnico de farmácia realizar a manipulação do medicamento Paracetamol. Foi solicitada pelo prescritor 1 cápsula contendo 15 mg de paracetamol a cada 6 horas por 5 dias. Sendo assim, quantos gramas de Paracetamol serão necessários para atender a prescrição completa?",
+    "options": [
+      "300.",
+      "75.",
+      "60.",
+      "150.",
+      "450."
+    ],
+    "answer": 0,
+    "explanation": "A cada 6 horas são 4 cápsulas/dia; em 5 dias, 20 cápsulas de 15 mg = 300 mg no total (0,3 g). O gabarito oficial é 300, valor correspondente aos miligramas, embora o enunciado pergunte em gramas.",
+    "optionExplanations": [
+      "Correta (gabarito oficial): 300 — total em miligramas (0,3 g).",
+      "Errada: 75 mg é um dia de tratamento.",
+      "Errada: 60 mg são 4 cápsulas.",
+      "Errada: 150 mg é metade do total.",
+      "Errada: 450 mg excede a prescrição."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-033",
+    "subject": "Farmácia / Legislação",
+    "topic": "Notificação de receita B — Portaria nº 344/98",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Média",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 33) Quais das seguintes listas necessitam de notificação de receita B (cor azul)?",
+    "options": [
+      "A1, A2 e A3.",
+      "B1 e B2.",
+      "C1 e C2.",
+      "D1 e D2.",
+      "A1 e C1."
+    ],
+    "answer": 1,
+    "explanation": "Na Portaria SVS/MS nº 344/98, as listas B1 (psicotrópicos) e B2 (psicotrópicos anorexígenos) exigem Notificação de Receita B, de cor azul.",
+    "optionExplanations": [
+      "Errada: listas A usam notificação A, amarela.",
+      "Correta: B1 e B2, notificação azul.",
+      "Errada: listas C usam receita de controle especial.",
+      "Errada: listas D são de precursores/insumos.",
+      "Errada: mistura listas de notificações diferentes."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-034",
+    "subject": "Farmácia / Cálculos",
+    "topic": "Ampolas de dipirona",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 34) Um médico prescreveu 2g de Dipirona injetável. Sabendo que a ampola de Dipirona injetável tem 500mg/mL, e a ampola que será utilizada tem 2 mL, quantas ampolas devem ser dispensadas para atender a prescrição corretamente?",
+    "options": [
+      "1.",
+      "2.",
+      "3.",
+      "4.",
+      "8."
+    ],
+    "answer": 1,
+    "explanation": "Cada ampola tem 500 mg/ml × 2 ml = 1.000 mg = 1 g. Para 2 g, são necessárias 2 ampolas.",
+    "optionExplanations": [
+      "Errada: 1 ampola fornece só 1 g.",
+      "Correta: 2 ampolas.",
+      "Errada: 3 ampolas forneceriam 3 g.",
+      "Errada: 4 ampolas forneceriam 4 g.",
+      "Errada: 8 ampolas é excesso."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-035",
+    "subject": "Farmácia / Legislação",
+    "topic": "Listas da Portaria nº 344/98",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Difícil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 35) Informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta. ( ) Imunossupressores são substâncias que podem determinar dependência física ou psíquica. ( ) Os medicamentos psicotrópicos são aqueles pertencentes às listas A3, B1 e B2. ( ) Os medicamentos imunossupressores são os pertencentes à lista D1. ( ) Os medicamentos entorpecentes são os pertencentes às listas A1 e A2.",
+    "options": [
+      "V – V – V – V.",
+      "F – V – V – F.",
+      "F – V – F – V.",
+      "F – F – F – F.",
+      "V – F – V – V."
+    ],
+    "answer": 2,
+    "explanation": "Imunossupressores não determinam dependência (F); psicotrópicos são das listas A3, B1 e B2 (V); imunossupressores são da lista C3, não D1 (F); entorpecentes são A1 e A2 (V). Sequência F-V-F-V.",
+    "optionExplanations": [
+      "Errada: primeira e terceira são falsas.",
+      "Errada: terceira é falsa e quarta é verdadeira.",
+      "Correta: F – V – F – V.",
+      "Errada: segunda e quarta são verdadeiras.",
+      "Errada: primeira é falsa e segunda é verdadeira."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-036",
+    "subject": "Farmácia / Farmacologia",
+    "topic": "Antibiótico — ampicilina",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 36) Você atende uma ligação de um médico perguntando qual antibiótico tinha disponível na farmácia. Dentre os seguintes medicamentos, qual deles é antibiótico?",
+    "options": [
+      "Dexametasona.",
+      "Diclofenaco.",
+      "Ampicilina.",
+      "Paracetamol.",
+      "Ibuprofeno."
+    ],
+    "answer": 2,
+    "explanation": "A ampicilina é um antibiótico betalactâmico (aminopenicilina); os demais são corticoide, anti-inflamatórios e analgésico/antitérmico.",
+    "optionExplanations": [
+      "Errada: dexametasona é corticoide.",
+      "Errada: diclofenaco é anti-inflamatório.",
+      "Correta: ampicilina é antibiótico.",
+      "Errada: paracetamol é analgésico/antitérmico.",
+      "Errada: ibuprofeno é anti-inflamatório."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-037",
+    "subject": "Farmácia / Cálculos",
+    "topic": "Gotas de paracetamol",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 37) Observando a bula do medicamento Paracetamol, nota-se a seguinte informação: Cada 1 mL de solução oral (20 gotas) contém 100 mg de paracetamol. O médico prescreveu 150 mg de paracetamol. Quantas gotas o paciente deve receber?",
+    "options": [
+      "20.",
+      "25.",
+      "30.",
+      "40.",
+      "50."
+    ],
+    "answer": 2,
+    "explanation": "100 mg = 20 gotas; logo 150 mg = 30 gotas (regra de três: 150 × 20 ÷ 100).",
+    "optionExplanations": [
+      "Errada: 20 gotas são 100 mg.",
+      "Errada: 25 gotas são 125 mg.",
+      "Correta: 30 gotas.",
+      "Errada: 40 gotas são 200 mg.",
+      "Errada: 50 gotas são 250 mg."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-038",
+    "subject": "Farmácia / Biossegurança",
+    "topic": "Riscos biológicos",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 38) As normas de biossegurança englobam medidas que visam evitar riscos físicos, químicos, biológicos e ergonômicos. Assinale a alternativa que trata dos riscos biológicos.",
+    "options": [
+      "Abrange os riscos relacionados aos produtos (gases, líquidos ou sólidos) que podem penetrar no organismo por via respiratória, pela pele ou por ingestão.",
+      "Abrange os riscos que possam interferir nas características do trabalhador, causando desconforto ou afetando sua saúde, como: problemas com a altura da bancada de trabalho e cadeira desconfortável.",
+      "Abrange os riscos de acidentes com o profissional, que possam afetar sua integridade física, como: probabilidade de incêndio e/ou explosões.",
+      "Abrange os riscos relacionados ao manuseio de amostras provenientes de seres vivos (sangue, urina, entre outros).",
+      "Abrange os riscos derivados das diversas formas de energia, originadas de equipamentos ou do ambiente do laboratório, como: ruídos, radiações e temperaturas extremas."
+    ],
+    "answer": 3,
+    "explanation": "Riscos biológicos são os ligados ao manuseio de amostras de seres vivos (sangue, urina etc.) e microrganismos.",
+    "optionExplanations": [
+      "Errada: isso descreve riscos químicos.",
+      "Errada: isso descreve riscos ergonômicos.",
+      "Errada: isso descreve riscos de acidentes/mecânicos.",
+      "Correta: amostras provenientes de seres vivos.",
+      "Errada: isso descreve riscos físicos."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-039",
+    "subject": "Farmácia / Assistência Farmacêutica",
+    "topic": "Armazenamento de medicamentos",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 39) “Garantir as características físico-químicas e microbiológicas dos produtos durante o período de estocagem, evitando possíveis perdas por desvio de qualidade ou por vencimento”. Esse é o objetivo de",
+    "options": [
+      "aquisição de medicamentos.",
+      "licitação de medicamentos.",
+      "dispensação de medicamentos.",
+      "distribuição de medicamentos.",
+      "armazenamento de medicamentos."
+    ],
+    "answer": 4,
+    "explanation": "Garantir as características dos produtos durante a estocagem, evitando perdas por qualidade ou vencimento, é o objetivo do armazenamento de medicamentos.",
+    "optionExplanations": [
+      "Errada: aquisição é a compra dos medicamentos.",
+      "Errada: licitação é o processo de compra pública.",
+      "Errada: dispensação é a entrega ao usuário com orientação.",
+      "Errada: distribuição é o transporte às unidades.",
+      "Correta: armazenamento."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  },
+  {
+    "id": "sespe2018-tecnico-farmacia-040",
+    "subject": "Farmácia / Assistência Farmacêutica",
+    "topic": "Fracionamento de medicamentos",
+    "banca": "Instituto AOCP",
+    "level": "Técnico",
+    "curso": "Farmácia",
+    "difficulty": "Fácil",
+    "question": "(SES-PE 2018 — Assistente em Saúde – Técnico em Farmácia (Diarista/Plantonista), Instituto AOCP, Prova 1 (manhã), questão 40) “Individualizar medicamentos a partir de embalagens especialmente desenvolvidas para essa finalidade de modo que possam ser dispensados em quantidades individualizadas para atender às necessidades terapêuticas dos consumidores e usuários”. Esse é o conceito de",
+    "options": [
+      "distribuição de medicamentos.",
+      "aquisição de medicamentos.",
+      "dispensação de medicamentos.",
+      "armazenamento de medicamentos.",
+      "fracionamento de medicamentos."
+    ],
+    "answer": 4,
+    "explanation": "Individualizar medicamentos a partir de embalagens próprias para dispensar quantidades individualizadas é o conceito de fracionamento de medicamentos.",
+    "optionExplanations": [
+      "Errada: distribuição é o transporte às unidades.",
+      "Errada: aquisição é a compra.",
+      "Errada: dispensação é a entrega orientada ao usuário.",
+      "Errada: armazenamento é a estocagem.",
+      "Correta: fracionamento."
+    ],
+    "ano": 2018,
+    "orgao": "Secretaria Estadual de Saúde de Pernambuco (SES-PE)",
+    "cargo": "Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista)",
+    "source": "Prova oficial SES-PE — Instituto AOCP (Concurso Público Edital nº 001/2018, Assistente em Saúde — Técnico em Farmácia (Diarista/Plantonista), nível médio, Prova 1, manhã, 21/10/2018; gabarito pós-recursos da manhã q21-40 C D A C A B C E B E D A B B C C C D E E, sem anulada nem alteração nas específicas — não há parecer de deferimento para o cargo nos pareceres oficiais da manhã; ressalvas: q30 gabarito oficial aponta touca com elástico como não-EPI e q32 pede gramas mas o gabarito oficial é 300, valor em miligramas — mantidos como oficiais). Núcleo comum q1-20 já importado em academy-bank-sespe-tecenf-2018.js. Gabarito pós-recursos (manhã, ao fim do caderno): https://www.passeidireto.com/arquivo/117711049/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-tecnico- Pareceres: https://arquivos-site.institutoaocp.org.br/publicacoes/sespe_pareceresmanha.pdf",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/65901/instituto-aocp-2018-ses-pe-tecnico-em-farmacia-prova.pdf",
+    "license": "Prova pública oficial",
+    "origin": "prova-anterior"
+  }
+];
+  window.GameGuessAcademyBankSespe2018TecnicoFarmacia = { questions };
+  const v5 = window.GameGuessAcademyContentV5;
+  if (v5 && Array.isArray(v5.questions)) v5.questions.push(...questions);
+})();
