@@ -1,0 +1,81 @@
+/* Academia V23 — 🧭 Radar de Concursos. Mobile-first, camada aditiva: só
+   classes .gga23-*, mesma linguagem visual da V17–V22 (superfícies
+   translúcidas sobre o fundo escuro da Academia). Alvos de toque >= 44px. */
+.gga23 { max-width: 760px; margin: 0 auto; padding: 4px 2px 32px; }
+.gga23-head h3 { margin: 8px 0 10px; font-size: 1.35rem; }
+.gga23-head p { line-height: 1.55; margin: 0 0 10px; }
+.gga23-meta { opacity: .82; font-size: .88rem; line-height: 1.55; }
+.gga23-warn { padding: 10px 12px; border-radius: 12px; font-size: .9rem; line-height: 1.5;
+  border: 1px solid rgba(255, 193, 7, .45); background: rgba(255, 193, 7, .10); }
+
+/* resumo acionável */
+.gga23-hero { padding: 14px; border-radius: 18px; margin: 14px 0;
+  border: 1px solid rgba(104,242,219,.40);
+  background: linear-gradient(160deg, rgba(104,242,219,.14), rgba(255,255,255,.04)); }
+.gga23-hero p { margin: 0 0 8px; line-height: 1.55; }
+.gga23-hero p:last-child { margin-bottom: 0; }
+
+/* simulador de horas */
+.gga23-sim { padding: 14px; border-radius: 18px; margin: 0 0 14px;
+  border: 1px solid rgba(255,255,255,.22);
+  background: linear-gradient(160deg, rgba(255,255,255,.09), rgba(255,255,255,.03)); }
+.gga23-sim label { display: block; line-height: 1.5; margin-bottom: 6px; }
+.gga23-sim input[type="range"] { width: 100%; min-height: 44px; accent-color: #37d6a4; }
+
+/* matérias-coringa */
+.gga23-coringa { padding: 14px; border-radius: 18px; margin: 0 0 14px;
+  border: 1px solid rgba(255, 193, 7, .40); background: rgba(255, 193, 7, .08); }
+.gga23-coringa h4 { margin: 0 0 10px; font-size: 1.05rem; }
+.gga23-coringa-row { display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; flex-wrap: wrap; padding: 8px 0; line-height: 1.45;
+  border-top: 1px solid rgba(255,255,255,.14); }
+.gga23-coringa-row:first-of-type { border-top: 0; }
+.gga23-coringa-btns { display: flex; gap: 8px; flex: 0 0 auto; }
+.gga23-mini { min-height: 44px; padding: 10px 14px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.32); background: rgba(255,255,255,.08);
+  color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+
+/* ordenação */
+.gga23-sort { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 12px;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.gga23-sort::-webkit-scrollbar { display: none; }
+.gga23-chip { flex: 0 0 auto; min-height: 44px; padding: 10px 14px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.28); background: rgba(255,255,255,.06);
+  color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+.gga23-chip.on { border-color: rgba(104,242,219,.8); background: rgba(104,242,219,.16); }
+
+/* cartão por concurso */
+.gga23-card { padding: 14px; border-radius: 18px; margin: 0 0 12px;
+  border: 1px solid rgba(255,255,255,.22);
+  background: linear-gradient(160deg, rgba(255,255,255,.09), rgba(255,255,255,.03)); }
+.gga23-card.current { border-color: rgba(104,242,219,.65); }
+.gga23-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.gga23-card-head h4 { margin: 0 0 4px; font-size: 1.08rem; line-height: 1.35; }
+.gga23-card-head p { margin: 0; }
+.gga23-tag { font-size: .72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  border: 1px solid rgba(104,242,219,.55); background: rgba(104,242,219,.14);
+  white-space: nowrap; vertical-align: middle; }
+.gga23-pct { font-size: 1.5rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.gga23-bar { height: 10px; border-radius: 999px; overflow: hidden;
+  background: rgba(255,255,255,.14); margin: 8px 0; }
+.gga23-bar i { display: block; height: 100%; border-radius: 999px;
+  background: linear-gradient(90deg, #37d6a4, #68f2db); transition: width .4s ease; }
+.gga23-verdict { font-weight: 700; margin: 6px 0; line-height: 1.45; }
+.gga23-verdict.v-inviavel, .gga23-verdict.v-passou { color: #ff9d9d; }
+.gga23-verdict.v-apertado, .gga23-verdict.v-sem-data { color: #ffd479; }
+.gga23-verdict.v-folgado, .gga23-verdict.v-viavel, .gga23-verdict.v-fechado { color: #7df0c8; }
+.gga23-attack { line-height: 1.5; margin: 8px 0 0; }
+.gga23-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.gga23-btn { min-height: 44px; padding: 10px 14px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.32); background: rgba(255,255,255,.08);
+  color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+.gga23-btn.primary { border-color: rgba(104,242,219,.8); background: rgba(104,242,219,.18); }
+.gga23-foot { margin-top: 14px; }
+
+@media (max-width: 480px) {
+  .gga23-card-head h4 { font-size: 1rem; }
+  .gga23-pct { font-size: 1.3rem; }
+  .gga23-actions .gga23-btn { flex: 1 1 100%; }
+  .gga23-coringa-row { flex-direction: column; align-items: stretch; }
+  .gga23-coringa-btns .gga23-mini { flex: 1 1 0; }
+}
