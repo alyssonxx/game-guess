@@ -210,6 +210,7 @@
       <div class="gga11-tasks">${tasks.map(([k, label]) =>
         `<label class="gga11-task"><input type="checkbox" data-gga11-check="${esc(day.date)}|${esc(k)}" ${isChecked(day.date, k) ? 'checked' : ''}><span>${esc(label)}</span></label>`).join('')}
       </div>
+      ${isToday && !day.rest && day.main ? `<button type="button" class="gga11-now" data-gga12-lesson="${esc(day.main)}">📖 Aula do dia — ${esc(day.main)} (ensina do zero, com dicas)</button>` : ''}
       ${isToday && !day.rest ? `<button type="button" class="gga11-now" id="gga11Now">▶ Estudar agora${day.main ? ' — ' + esc(day.main) : ' — simulado'}</button>` : ''}
     </article>`;
   }
@@ -355,6 +356,11 @@
           Math.min(20, todayDay.questions || 15), `Estudar agora — ${todayDay.main} (${target.banca})`, false);
       }
     });
+    if (!window.__gga12TrainBound) { window.__gga12TrainBound = true;
+      document.addEventListener('gg-train-subject', e => {
+        const t = currentTarget();
+        startQuiz([e.detail.subject], t.banca, 15, `Questões — ${e.detail.subject}`, false);
+      }); }
     $('gga11Sim')?.addEventListener('click', () =>
       startQuiz(target.materias.map(([m]) => m), target.banca, 30, `Simulado misto ${target.orgao}`, true));
     $('gga11Reset')?.addEventListener('click', () => { store.checks = {}; save(store); render(); });
