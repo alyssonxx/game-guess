@@ -45,7 +45,7 @@
     return [...seen.values()];
   }
 
-  const state = { filters: { subject: '', topic: '', banca: '', level: '', curso: '', difficulty: '', search: '' }, queue: [], index: 0, picked: null, hits: 0, done: 0 };
+  const state = { filters: { subject: '', topic: '', banca: '', level: '', curso: '', difficulty: '', periodo: '', search: '' }, queue: [], index: 0, picked: null, hits: 0, done: 0 };
 
   function facets(pool) {
     const uniq = key => [...new Set(pool.map(q => q[key]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
@@ -61,6 +61,7 @@
       (!f.level || q.level === f.level) &&
       (!f.curso || q.curso === f.curso) &&
       (!f.difficulty || q.difficulty === f.difficulty) &&
+      (!f.periodo || (f.periodo === 'recentes' ? Number(q.ano) >= 2023 : f.periodo === '2020' ? Number(q.ano) >= 2020 : Number(q.ano) > 0 && Number(q.ano) <= 2019)) &&
       (!term || norm(q.question + ' ' + q.subject + ' ' + q.topic).includes(term))
     );
   }
@@ -83,6 +84,7 @@
         ${selectHtml('gga9Level', 'Nível', f.levels, state.filters.level)}
         ${selectHtml('gga9Curso', 'Curso / área', f.cursos, state.filters.curso)}
         ${selectHtml('gga9Difficulty', 'Dificuldade', f.difficulties, state.filters.difficulty)}
+        <label class="gga9-field"><span>Período</span><select id="gga9Periodo"><option value="">Todas</option><option value="recentes"${state.filters.periodo==='recentes'?' selected':''}>🔥 Recentes (2023+)</option><option value="2020"${state.filters.periodo==='2020'?' selected':''}>2020 em diante</option><option value="antigas"${state.filters.periodo==='antigas'?' selected':''}>Até 2019</option></select></label>
         <label class="gga9-field gga9-search"><span>Buscar no enunciado</span><input id="gga9Search" type="search" value="${esc(state.filters.search)}" placeholder="Ex.: crase, DHCP, licitação"></label>
       </div>
       <div class="gga9-actions">
@@ -99,14 +101,14 @@
   function stageHtml(list) {
     if (!state.queue.length) {
       return list.length
-        ? `<div class="gga9-list">${list.slice(0, 20).map(q => `<article class="gga9-card"><small>${esc(q.subject)} • ${esc(q.topic)} • ${esc(q.banca)} • ${esc(q.level)}${q.ano ? ' • ' + q.ano : ''}</small><p>${esc(q.question)}</p></article>`).join('')}${list.length > 20 ? `<p class="gga9-more">Mostrando 20 de ${list.length}. Use os filtros ou inicie o treino.</p>` : ''}</div>`
+        ? `<div class="gga9-list">${list.slice(0, 20).map(q => `<article class="gga9-card"><small>${esc(q.subject)} • ${esc(q.topic)} • ${esc(q.banca)} • ${esc(q.level)}${q.ano ? ' • ' + q.ano : ''}${Number(q.ano) >= 2023 ? ' • 🔥 recente' : ''}</small><p>${esc(q.question)}</p></article>`).join('')}${list.length > 20 ? `<p class="gga9-more">Mostrando 20 de ${list.length}. Use os filtros ou inicie o treino.</p>` : ''}</div>`
         : '<p class="gga9-empty">Nenhuma questão com esses filtros ainda. Limpe um filtro ou aguarde novas questões dessa banca/curso.</p>';
     }
     const q = state.queue[state.index];
     if (!q) return `<div class="gga9-done"><h4>Treino concluído</h4><p>Você acertou ${state.hits} de ${state.done} questões.</p><button type="button" class="gga9-btn primary" id="gga9Again">Voltar aos filtros</button></div>`;
     const letters = ['A', 'B', 'C', 'D', 'E'];
     return `<article class="gga9-question">
-      <small>Questão ${state.index + 1} de ${state.queue.length} • ${esc(q.subject)} • ${esc(q.topic)} • ${esc(q.banca)} • ${esc(q.level)} • ${esc(q.difficulty)}</small>
+      <small>Questão ${state.index + 1} de ${state.queue.length} • ${esc(q.subject)} • ${esc(q.topic)} • ${esc(q.banca)} • ${esc(q.level)} • ${esc(q.difficulty)}${q.ano ? ' • ' + q.ano : ''}${Number(q.ano) >= 2023 ? ' • 🔥 recente' : ''}</small>
       <h4>${esc(q.question)}</h4>
       <div class="gga9-options">${q.options.map((o, i) => {
         let cls = '';
@@ -119,7 +121,7 @@
   }
 
   function bind(list) {
-    const map = { gga9Subject: 'subject', gga9Topic: 'topic', gga9Banca: 'banca', gga9Level: 'level', gga9Curso: 'curso', gga9Difficulty: 'difficulty' };
+    const map = { gga9Subject: 'subject', gga9Topic: 'topic', gga9Banca: 'banca', gga9Level: 'level', gga9Curso: 'curso', gga9Difficulty: 'difficulty', gga9Periodo: 'periodo' };
     Object.entries(map).forEach(([id, key]) => $(id)?.addEventListener('change', e => {
       state.filters[key] = e.target.value;
       if (key === 'subject') state.filters.topic = '';
@@ -127,7 +129,7 @@
       render();
     }));
     $('gga9Search')?.addEventListener('input', e => { state.filters.search = e.target.value; state.queue = []; render(); const s = $('gga9Search'); s.focus(); s.setSelectionRange(s.value.length, s.value.length); });
-    $('gga9Clear')?.addEventListener('click', () => { state.filters = { subject: '', topic: '', banca: '', level: '', curso: '', difficulty: '', search: '' }; state.queue = []; render(); });
+    $('gga9Clear')?.addEventListener('click', () => { state.filters = { subject: '', topic: '', banca: '', level: '', curso: '', difficulty: '', periodo: '', search: '' }; state.queue = []; render(); });
     $('gga9Start')?.addEventListener('click', () => {
       state.queue = [...list].sort(() => Math.random() - 0.5).slice(0, 10);
       state.index = 0; state.picked = null; state.hits = 0; state.done = 0;
