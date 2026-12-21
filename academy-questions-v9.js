@@ -5,7 +5,9 @@
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const norm = v => String(v || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
-  // Taxonomia oficial. Questões novas devem usar estes valores.
+  // Taxonomia-semente (grafia preferida p/ questões novas). O filtro de bancas
+  // NÃO usa esta lista: é gerado do pool real (bancaFacets), então banca nova
+  // importada aparece sozinha, com contagem, sem editar código.
   const TAXONOMY = {
     bancas: ['Autoral Game Guess', 'Cebraspe', 'FGV', 'FCC', 'Vunesp', 'IBFC', 'Instituto AOCP', 'Quadrix', 'Consulplan', 'Fundatec', 'Outra'],
     niveis: ['Fundamental', 'Médio', 'Técnico', 'Superior'],
@@ -29,7 +31,7 @@
         topic: q.topic || 'Geral',
         level: q.level || 'Médio',
         difficulty: q.difficulty || 'Média',
-        banca: q.banca || 'Autoral Game Guess',
+        banca: String(q.banca || '').trim() || 'Autoral Game Guess',
         curso: q.curso || q.course || 'Base geral',
         cargo: q.cargo || '',
         orgao: q.orgao || '',
@@ -47,9 +49,28 @@
 
   const state = { filters: { subject: '', topic: '', banca: '', level: '', curso: '', difficulty: '', periodo: '', search: '' }, queue: [], index: 0, picked: null, hits: 0, done: 0 };
 
+  // Taxonomia de bancas gerada do banco: só bancas presentes no pool, com
+  // contagem, ordenadas por nº de questões (desempate alfabético pt-BR).
+  // O value continua sendo a string exata da questão, então applyFilters e
+  // state.filters.banca não mudam. Variantes de grafia (ex.: 'ADM&TEC' x
+  // 'Instituto ADM&TEC') NÃO são fundidas aqui de propósito: fundir mudaria
+  // o agrupamento do filtro; canonicalizar é decisão à parte, nos bancos.
+  // `current` fora do pool entra com 0 p/ a seleção nunca ficar invisível.
+  function bancaFacets(pool, current) {
+    const counts = new Map();
+    (Array.isArray(pool) ? pool : rawPool()).forEach(q => {
+      const banca = String(q?.banca || '').trim() || 'Autoral Game Guess';
+      counts.set(banca, (counts.get(banca) || 0) + 1);
+    });
+    if (current && !counts.has(current)) counts.set(current, 0);
+    return [...counts.entries()]
+      .map(([value, count]) => ({ value, count, label: `${value} (${count.toLocaleString('pt-BR')})` }))
+      .sort((a, b) => b.count - a.count || a.value.localeCompare(b.value, 'pt-BR'));
+  }
+
   function facets(pool) {
     const uniq = key => [...new Set(pool.map(q => q[key]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
-    return { subjects: uniq('subject'), topics: uniq('topic'), bancas: uniq('banca'), levels: uniq('level'), cursos: uniq('curso'), difficulties: uniq('difficulty') };
+    return { subjects: uniq('subject'), topics: uniq('topic'), bancas: bancaFacets(pool, state.filters.banca), levels: uniq('level'), cursos: uniq('curso'), difficulties: uniq('difficulty') };
   }
 
   function applyFilters(pool) {
@@ -66,9 +87,14 @@
     );
   }
 
-  function selectHtml(id, label, values, current) {
-    return `<label class="gga9-field"><span>${label}</span><select id="${id}"><option value="">Todas</option>` +
-      values.map(v => `<option value="${esc(v)}"${v === current ? ' selected' : ''}>${esc(v)}</option>`).join('') + '</select></label>';
+  // values: strings (demais filtros) ou {value,label} (bancas, com contagem).
+  function selectHtml(id, label, values, current, allLabel = 'Todas') {
+    return `<label class="gga9-field"><span>${label}</span><select id="${id}"><option value="">${esc(allLabel)}</option>` +
+      values.map(v => {
+        const value = typeof v === 'string' ? v : v.value;
+        const text = typeof v === 'string' ? v : (v.label || v.value);
+        return `<option value="${esc(value)}"${value === current ? ' selected' : ''}>${esc(text)}</option>`;
+      }).join('') + '</select></label>';
   }
 
   function render() {
@@ -80,7 +106,7 @@
       <div class="gga9-filters">
         ${selectHtml('gga9Subject', 'Matéria', f.subjects, state.filters.subject)}
         ${selectHtml('gga9Topic', 'Assunto', topics, state.filters.topic)}
-        ${selectHtml('gga9Banca', 'Banca', f.bancas, state.filters.banca)}
+        ${selectHtml('gga9Banca', 'Banca', f.bancas, state.filters.banca, `Todas (${pool.length.toLocaleString('pt-BR')})`)}
         ${selectHtml('gga9Level', 'Nível', f.levels, state.filters.level)}
         ${selectHtml('gga9Curso', 'Curso / área', f.cursos, state.filters.curso)}
         ${selectHtml('gga9Difficulty', 'Dificuldade', f.difficulties, state.filters.difficulty)}
@@ -161,5 +187,5 @@
 
   new MutationObserver(mount).observe(document.documentElement, { childList: true, subtree: true });
   document.addEventListener('DOMContentLoaded', mount);
-  window.GameGuessAcademyQuestionsV9 = { TAXONOMY, pool: rawPool, filter: applyFilters, render };
+  window.GameGuessAcademyQuestionsV9 = { TAXONOMY, pool: rawPool, filter: applyFilters, render, bancas: bancaFacets };
 })();
