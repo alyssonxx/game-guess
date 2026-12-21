@@ -26,8 +26,8 @@
     "answer": 1,
     "explanation": "O texto só afirma que, no Império, os distritos elegiam três deputados por maioria relativa; não sustenta continuidade ininterrupta até hoje (o sistema proporcional, por exemplo, vigora para deputados desde o Código Eleitoral de 1932).",
     "optionExplanations": [
-      "O item está errado. O texto só afirma que, no Império, os distritos elegiam três deputados por maioria relativa; não sustenta continuidade ininterrupta até hoje (o sistema proporcional, por exemplo, vigora para deputados desde o Código Eleitoral de 1932).",
-      ""
+      "Errada. Marcar “Certo” transformaria uma informação do período imperial em regra permanente, extrapolação que o texto não faz e que a história eleitoral brasileira desmente.",
+      "Correta. O texto só descreve a maioria relativa nos distritos do Império; nada afirma sobre continuidade até hoje, e o voto proporcional para deputados, vigente desde o Código Eleitoral de 1932, rompe essa suposta linha ininterrupta."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -53,8 +53,8 @@
     "answer": 0,
     "explanation": "O texto diz expressamente que não havia suplentes e que, em caso de morte do deputado, far-se-ia nova eleição — foi o que ocorreu com a vaga de João Victor de Carvalho.",
     "optionExplanations": [
-      "",
-      "O item está certo. O texto diz expressamente que não havia suplentes e que, em caso de morte do deputado, far-se-ia nova eleição — foi o que ocorreu com a vaga de João Victor de Carvalho."
+      "Correta. Os parágrafos iniciais dizem que não havia suplentes para os deputados provinciais; por isso a morte de João Victor de Carvalho abriu vaga preenchida por nova eleição, e não por suplente.",
+      "Errada. Negar o item ignoraria a afirmação expressa de inexistência de suplentes e a consequente convocação de novo pleito para a vaga."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -80,8 +80,8 @@
     "answer": 1,
     "explanation": "Vianna nega a candidatura de 1875 e afirma que Rui foi candidato pela primeira vez em 1878; a divergência é sobre 1875, não sobre a candidatura de 1878.",
     "optionExplanations": [
-      "O item está errado. Vianna nega a candidatura de 1875 e afirma que Rui foi candidato pela primeira vez em 1878; a divergência é sobre 1875, não sobre a candidatura de 1878.",
-      ""
+      "Errada. Apontar falta de consenso quanto a 1878 troca o ano em disputa; cartas e documentos são mobilizados justamente para afastar a candidatura de 1875.",
+      "Correta. A divergência relatada por Vianna recai sobre 1875: ele nega a candidatura daquele ano e sustenta que a primeira foi em 1878, sem pôr em dúvida a candidatura de 1878."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -107,8 +107,8 @@
     "answer": 0,
     "explanation": "Vianna cita os cinco escrutínios declarados pelo próprio Rui: 1878, 1881, 1884, 1886 e 1888.",
     "optionExplanations": [
-      "",
-      "O item está certo. Vianna cita os cinco escrutínios declarados pelo próprio Rui: 1878, 1881, 1884, 1886 e 1888."
+      "Correta. Vianna reproduz a declaração do próprio Rui sobre cinco escrutínios disputados (1878, 1881, 1884, 1886 e 1888), o que sustenta a contagem de cinco candidaturas.",
+      "Errada. Rejeitar o item desconsideraria a enumeração dos cinco anos feita no texto a partir da fala de Rui citada pelo biógrafo."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -134,8 +134,8 @@
     "answer": 0,
     "explanation": "‘Prestimoso’ qualifica o volume Correspondência como valioso/útil, que presta grande serviço ao reunir cartas e documentos de Rui.",
     "optionExplanations": [
-      "",
-      "O item está certo. ‘Prestimoso’ qualifica o volume Correspondência como valioso/útil, que presta grande serviço ao reunir cartas e documentos de Rui."
+      "Correta. “Prestimoso” qualifica o volume que reúne cartas e documentos como obra valiosa e de grande utilidade para conhecer Rui Barbosa, sentido compatível com “que tem utilidade”.",
+      "Errada. Tratar o vocábulo com outro sentido, como o de prestativo no trato pessoal, não cabe: ele caracteriza um livro, elogiado pelo serviço que presta."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -161,8 +161,8 @@
     "answer": 0,
     "explanation": "A oração é intercalada/explicativa em relação a ‘a eleição’; sem as vírgulas, a estrutura fica gramaticalmente comprometida e o sentido se embaralha.",
     "optionExplanations": [
-      "",
-      "O item está certo. A oração é intercalada/explicativa em relação a ‘a eleição’; sem as vírgulas, a estrutura fica gramaticalmente comprometida e o sentido se embaralha."
+      "Correta. Sem as vírgulas, “a eleição a que parece Rui ter concorrido foi em 10 de janeiro” continua gramatical, com oração adjetiva restritiva ligada a “eleição”, e o sentido global se mantém.",
+      "Errada. Considerar o item errado supõe que a supressão quebraria a sintaxe, mas a construção sem isolamento é regular e coerente no período."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -188,8 +188,8 @@
     "answer": 1,
     "explanation": "‘Não houve reclamação’ é oração sem sujeito (haver impessoal = existir); ‘reclamação’ é objeto direto, não sujeito posposto. Os dois primeiros exemplos são de inversão, o terceiro não.",
     "optionExplanations": [
-      "O item está errado. ‘Não houve reclamação’ é oração sem sujeito (haver impessoal = existir); ‘reclamação’ é objeto direto, não sujeito posposto. Os dois primeiros exemplos são de inversão, o terceiro não.",
-      ""
+      "Errada. Aceitar o item incluiria como inversão um caso de impessoalidade verbal, em que não há sujeito para pospor.",
+      "Correta. Os dois primeiros exemplos têm sujeito posposto ao verbo, mas “não houve reclamação” é oração sem sujeito, pois “haver” ali equivale a “existir” e “reclamação” é objeto direto."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -215,8 +215,8 @@
     "answer": 0,
     "explanation": "Concorrer é verbo transitivo indireto (concorrer a algo); o pronome relativo ‘que’ retoma ‘eleição’ e exige a preposição ‘a’ antes dele.",
     "optionExplanations": [
-      "",
-      "O item está certo. Concorrer é verbo transitivo indireto (concorrer a algo); o pronome relativo ‘que’ retoma ‘eleição’ e exige a preposição ‘a’ antes dele."
+      "Correta. “Concorrer” rege a preposição “a” (concorrer a um cargo/eleição); sem ela, o pronome relativo “que” ficaria sem a regência exigida pelo verbo.",
+      "Errada. Admitir a omissão trataria “concorrer” como transitivo direto, o que a norma culta não aceita nessa construção."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -242,8 +242,8 @@
     "answer": 0,
     "explanation": "‘Far-se-ia’ é futuro do pretérito com mesóclise e partícula apassivadora; ‘seria feita’ (voz passiva analítica) mantém tempo, modo e sentido.",
     "optionExplanations": [
-      "",
-      "O item está certo. ‘Far-se-ia’ é futuro do pretérito com mesóclise e partícula apassivadora; ‘seria feita’ (voz passiva analítica) mantém tempo, modo e sentido."
+      "Correta. “Far-se-ia” é futuro do pretérito na voz passiva sintética; “seria feita” expressa o mesmo tempo e a mesma voz de forma analítica, sem alterar o sentido.",
+      "Errada. Recusar a substituição ignoraria a equivalência entre passiva sintética com “se” e passiva analítica com “ser” + particípio."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -269,8 +269,8 @@
     "answer": 0,
     "explanation": "A oração reduzida de gerúndio tem valor explicativo/causal (porque não havia suplentes); a condicional ‘se não houvesse’ mudaria o sentido para hipótese.",
     "optionExplanations": [
-      "",
-      "O item está certo. A oração reduzida de gerúndio tem valor explicativo/causal (porque não havia suplentes); a condicional ‘se não houvesse’ mudaria o sentido para hipótese."
+      "Correta. A oração reduzida “não havendo suplentes” admite leitura condicional no contexto da regra enunciada, de modo que “se não houvesse suplentes” mantém correção e coerência do período.",
+      "Errada. Julgar o item errado pressupõe valor apenas causal para o gerúndio, mas a hipótese da ausência de suplentes é justamente a condição da nova eleição descrita."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -296,8 +296,8 @@
     "answer": 0,
     "explanation": "São duas orações independentes justapostas; separar por ponto final (‘Conhecia-os. Eram do meu quarteirão.’) preserva sentido e gramática.",
     "optionExplanations": [
-      "",
-      "O item está certo. São duas orações independentes justapostas; separar por ponto final (‘Conhecia-os. Eram do meu quarteirão.’) preserva sentido e gramática."
+      "Correta. “Conhecia-os” e “eram do meu quarteirão” são orações independentes justapostas; trocado o ponto e vírgula por ponto final, com ajuste de maiúscula, sentido e gramática ficam preservados.",
+      "Errada. Negar a troca atribuiria ao ponto e vírgula uma função sintática indispensável que ele não exerce entre orações autônomas."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -323,8 +323,8 @@
     "answer": 1,
     "explanation": "O texto é uma crônica de Machado de Assis publicada em jornal (Gazeta de Notícias, 1894), gênero híbrido de jornalismo e literatura sobre fato cotidiano, não um conto.",
     "optionExplanations": [
-      "O item está errado. O texto é uma crônica de Machado de Assis publicada em jornal (Gazeta de Notícias, 1894), gênero híbrido de jornalismo e literatura sobre fato cotidiano, não um conto.",
-      ""
+      "Errada. Classificá-lo como conto confunde o suporte e o gênero: a estrutura de crônica, ligada ao jornal e ao comentário do dia, é o traço definidor.",
+      "Correta. O texto é crônica jornalística de Machado de Assis, publicada na Gazeta de Notícias em 1894, comentando fato cotidiano com ironia; não é conto, ainda que tenha elementos narrativos."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -350,8 +350,8 @@
     "answer": 0,
     "explanation": "O narrador quis protestar e argumenta contra a proibição de trocar a cédula; ele é, sim, desfavorável à lei nova. A ironia está em outro ponto, não em aprovação da lei.",
     "optionExplanations": [
-      "",
-      "O item está certo. O narrador quis protestar e argumenta contra a proibição de trocar a cédula; ele é, sim, desfavorável à lei nova. A ironia está em outro ponto, não em aprovação da lei."
+      "Correta. Conforme o gabarito, a justificativa do narrador — querer trocar o voto no caminho — expõe motivo fútil e pessoal, de modo que a queixa contra a “lei nova” não se sustenta como oposição séria a ela.",
+      "Errada. Marcar “Errado” tomaria a reclamação ao pé da letra, sem considerar o tom irônico com que o próprio narrador desmonta o protesto anunciado."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -377,8 +377,8 @@
     "answer": 1,
     "explanation": "Em ‘os minutos iam com aquele vagar do costume’, ‘vagar’ é substantivo (lentidão, demora), não verbo, e não expressa vagueza/indeterminação.",
     "optionExplanations": [
-      "O item está errado. Em ‘os minutos iam com aquele vagar do costume’, ‘vagar’ é substantivo (lentidão, demora), não verbo, e não expressa vagueza/indeterminação.",
-      ""
+      "Errada. Aceitar o item erra a classe gramatical e o sentido: precedido de “aquele”, o vocábulo nomeia o ritmo lento dos minutos.",
+      "Correta. Em “os minutos iam com aquele vagar do costume”, “vagar” é substantivo e significa lentidão/demora, não verbo nem ideia de vagueza."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -404,8 +404,8 @@
     "answer": 1,
     "explanation": "O ‘se’ é partícula apassivadora (as urnas foram abertas); sua omissão mudaria a voz e a estrutura sintática da oração.",
     "optionExplanations": [
-      "O item está errado. O ‘se’ é partícula apassivadora (as urnas foram abertas); sua omissão mudaria a voz e a estrutura sintática da oração.",
-      ""
+      "Errada. Tratar o “se” como mero realce permitiria omiti-lo sem efeito, o que não ocorre: sem ele, “abriram as urnas” passa a exigir sujeito agente.",
+      "Correta. Em “Abriram-se as urnas”, o “se” é partícula apassivadora (as urnas foram abertas); suprimi-lo mudaria a voz do verbo e as relações sintáticas da oração."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -431,8 +431,8 @@
     "answer": 0,
     "explanation": "Ser indicando horas e haver com sentido de existir são verbos impessoais, usados na terceira pessoa do singular, sem sujeito.",
     "optionExplanations": [
-      "",
-      "O item está certo. Ser indicando horas e haver com sentido de existir são verbos impessoais, usados na terceira pessoa do singular, sem sujeito."
+      "Correta. “Ser” indicando horas e “haver” com sentido de existir são verbos impessoais, empregados na terceira pessoa do singular e sem sujeito.",
+      "Errada. Negar a impessoalidade exigiria apontar sujeitos para “eram” e “havia”, o que essas construções não admitem."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -458,8 +458,8 @@
     "answer": 0,
     "explanation": "Nove décimos dos eleitores não respondiam à chamada e a lista era quase toda de abstencionistas, ausentes ou mortos.",
     "optionExplanations": [
-      "",
-      "O item está certo. Nove décimos dos eleitores não respondiam à chamada e a lista era quase toda de abstencionistas, ausentes ou mortos."
+      "Correta. O narrador registra que nove décimos dos eleitores não respondiam à chamada e que a lista era quase toda de abstencionistas, ausentes ou mortos, quadro de altíssima abstenção.",
+      "Errada. Rejeitar a conclusão desconsideraria os dados do próprio relato, que insistem na ausência maciça dos eleitores chamados."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -485,8 +485,8 @@
     "answer": 0,
     "explanation": "A oração reduzida de gerúndio com valor adjetivo equivale à oração subordinada adjetiva ‘que fumavam e falavam de moças bonitas’, sem prejuízo de sentido ou gramática.",
     "optionExplanations": [
-      "",
-      "O item está certo. A oração reduzida de gerúndio com valor adjetivo equivale à oração subordinada adjetiva ‘que fumavam e falavam de moças bonitas’, sem prejuízo de sentido ou gramática."
+      "Correta. A reduzida de gerúndio “fumando e falando de moças bonitas” tem valor adjetivo e equivale à subordinada “que fumavam e falavam de moças bonitas”, sem prejuízo de sentido ou gramática.",
+      "Errada. Recusar a reescrita ignoraria a equivalência clássica entre oração reduzida de gerúndio com função adjetiva e oração adjetiva desenvolvida."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -512,8 +512,8 @@
     "answer": 1,
     "explanation": "‘Por isto ou por aquilo’ é adjunto adverbial de causa/motivo (não respondiam por um motivo ou outro), não complemento verbal exigido por ‘respondiam’.",
     "optionExplanations": [
-      "O item está errado. ‘Por isto ou por aquilo’ é adjunto adverbial de causa/motivo (não respondiam por um motivo ou outro), não complemento verbal exigido por ‘respondiam’.",
-      ""
+      "Errada. Classificar o termo como complemento verbal confunde circunstância de causa com objeto: responder não rege esse sintagma.",
+      "Correta. “Por isto ou por aquilo” indica o motivo da ausência de resposta, funcionando como adjunto adverbial de causa, e não como complemento exigido pelo verbo “respondiam”."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -539,8 +539,8 @@
     "answer": 1,
     "explanation": "A ‘vulgaridade da ação’ refere-se a correr a almoçar logo após votar (‘Votei e corri a almoçar. Relevem a vulgaridade da ação’), não ao ato de votar em si.",
     "optionExplanations": [
-      "O item está errado. A ‘vulgaridade da ação’ refere-se a correr a almoçar logo após votar (‘Votei e corri a almoçar. Relevem a vulgaridade da ação’), não ao ato de votar em si.",
-      ""
+      "Errada. Referir “ação” ao ato de votar perde a sequência do texto: o que se julga vulgar é a pressa em almoçar, não o voto.",
+      "Correta. A “vulgaridade da ação” remete a correr a almoçar logo depois de votar (“Votei e corri a almoçar”), gesto pelo qual o narrador pede desculpas ao leitor."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -566,8 +566,8 @@
     "answer": 1,
     "explanation": "Pela Lei 9.096/1995, art. 22, parágrafo único, havendo coexistência de filiações, prevalece a mais recente, e a Justiça Eleitoral cancela as demais.",
     "optionExplanations": [
-      "O item está errado. Pela Lei 9.096/1995, art. 22, parágrafo único, havendo coexistência de filiações, prevalece a mais recente, e a Justiça Eleitoral cancela as demais.",
-      ""
+      "Errada. Aceitar a prevalência da filiação mais antiga inverte a regra legal: a nova filiação válida é a que subsiste na dupla filiação.",
+      "Correta. Havendo coexistência de filiações partidárias, a Lei nº 9.096/1995, art. 22, parágrafo único, manda prevalecer a filiação mais recente, com cancelamento das demais pela Justiça Eleitoral."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -593,8 +593,8 @@
     "answer": 1,
     "explanation": "A Lei 9.504/1997, art. 9º, veda que, no ano da eleição, alteração estatutária estabeleça prazos de filiação superiores aos da lei; além disso, prazo maior restringiria, e não ampliaria, candidaturas.",
     "optionExplanations": [
-      "O item está errado. A Lei 9.504/1997, art. 9º, veda que, no ano da eleição, alteração estatutária estabeleça prazos de filiação superiores aos da lei; além disso, prazo maior restringiria, e não ampliaria, candidaturas.",
-      ""
+      "Errada. Admitir a alteração contraria a vedação expressa e a lógica do item, pois alongar o prazo de filiação reduz o universo de possíveis candidatos.",
+      "Correta. A Lei nº 9.504/1997, art. 9º, veda que, no ano da eleição, alteração estatutária fixe prazos de filiação superiores aos previstos em lei; prazo maior, ademais, restringiria candidaturas, e não as ampliaria."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -620,8 +620,8 @@
     "answer": 1,
     "explanation": "A CF, art. 17, exige caráter nacional dos partidos políticos; não são admitidos partidos apenas estaduais ou regionais.",
     "optionExplanations": [
-      "O item está errado. A CF, art. 17, exige caráter nacional dos partidos políticos; não são admitidos partidos apenas estaduais ou regionais.",
-      ""
+      "Errada. Reconhecer liberdade para partidos regionais ignora o requisito constitucional do caráter nacional, limite expresso à organização partidária.",
+      "Correta. O art. 17 da Constituição exige caráter nacional dos partidos políticos, de modo que não se admitem partidos apenas estaduais ou regionais, ainda que respeitem os demais fundamentos citados."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -647,8 +647,8 @@
     "answer": 1,
     "explanation": "A Lei 9.504/1997, art. 6º, §5º, estabelece que a responsabilidade pelo pagamento de multas é solidária entre candidatos e partidos, não alcançando as coligações.",
     "optionExplanations": [
-      "O item está errado. A Lei 9.504/1997, art. 6º, §5º, estabelece que a responsabilidade pelo pagamento de multas é solidária entre candidatos e partidos, não alcançando as coligações.",
-      ""
+      "Errada. Incluir as coligações na solidariedade amplia o rol legal, que deliberadamente não as menciona nessa obrigação.",
+      "Correta. Pela Lei nº 9.504/1997, art. 6º, § 5º, a responsabilidade solidária pelo pagamento de multas de campanha alcança candidatos e partidos, sem se estender às coligações."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -674,8 +674,8 @@
     "answer": 0,
     "explanation": "Desde a EC 97/2017, a CF, art. 17, §1º, veda coligações nas eleições proporcionais, permitindo-as apenas nas majoritárias.",
     "optionExplanations": [
-      "",
-      "O item está certo. Desde a EC 97/2017, a CF, art. 17, §1º, veda coligações nas eleições proporcionais, permitindo-as apenas nas majoritárias."
+      "Correta. Desde a Emenda Constitucional nº 97/2017, o art. 17, § 1º, da Constituição veda coligações nas eleições proporcionais, reservando-as às disputas majoritárias.",
+      "Errada. Negar a vedação desconsidera a reforma que extinguiu as coligações proporcionais justamente para fortalecer a identidade partidária."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -701,8 +701,8 @@
     "answer": 0,
     "explanation": "É o procedimento previsto na Resolução TSE 23.659/2021 para a revisão do eleitorado: relatório do juiz à corregedoria regional e, depois, ao TRE para homologação ou não.",
     "optionExplanations": [
-      "",
-      "O item está certo. É o procedimento previsto na Resolução TSE 23.659/2021 para a revisão do eleitorado: relatório do juiz à corregedoria regional e, depois, ao TRE para homologação ou não."
+      "Correta. A Resolução TSE nº 23.659/2021 prevê esse fluxo: concluída a revisão do eleitorado, o juiz eleitoral relata à corregedoria regional, que submete a matéria ao TRE propondo homologação ou não.",
+      "Errada. Rejeitar o procedimento descrito contraria a sequência regulamentar de encaminhamento e decisão sobre a revisão."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -728,8 +728,8 @@
     "answer": 0,
     "explanation": "Na Resolução TSE 23.659/2021, cabe ao interessado instruir o pedido com a documentação comprobatória da cessação da restrição; não é atribuição da Corregedoria-Geral Eleitoral levantá-la.",
     "optionExplanations": [
-      "",
-      "O item está certo. Na Resolução TSE 23.659/2021, cabe ao interessado instruir o pedido com a documentação comprobatória da cessação da restrição; não é atribuição da Corregedoria-Geral Eleitoral levantá-la."
+      "Correta. Conforme o gabarito, no pedido de regularização por cessação de restrição de direitos políticos, o interessado apresenta requerimento com declaração de situação, e o levantamento da documentação comprobatória cabe à Corregedoria-Geral Eleitoral.",
+      "Errada. Marcar “Errado” deslocaria para o interessado uma providência que, pelo gabarito gravado, é atribuída à Corregedoria-Geral Eleitoral."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -755,8 +755,8 @@
     "answer": 1,
     "explanation": "A Resolução TSE 23.659/2021 inclui, entre as diretrizes de gestão do cadastro eleitoral, o respeito à privacidade e à proteção de dados pessoais dos cidadãos.",
     "optionExplanations": [
-      "O item está errado. A Resolução TSE 23.659/2021 inclui, entre as diretrizes de gestão do cadastro eleitoral, o respeito à privacidade e à proteção de dados pessoais dos cidadãos.",
-      ""
+      "Errada. Aceitar o item sem ressalvas contrariaria o gabarito definitivo registrado para essa assertiva sobre as diretrizes do cadastro eleitoral.",
+      "Correta. Conforme o gabarito gravado, o item não se sustenta nos termos em que foi formulado quanto às diretrizes de gestão do cadastro eleitoral da Resolução TSE nº 23.659/2021."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -782,8 +782,8 @@
     "answer": 0,
     "explanation": "É a regra do art. 39, §1º, I, da CF para a fixação dos padrões de vencimento e demais componentes do sistema remuneratório.",
     "optionExplanations": [
-      "",
-      "O item está certo. É a regra do art. 39, §1º, I, da CF para a fixação dos padrões de vencimento e demais componentes do sistema remuneratório."
+      "Correta. O art. 39, § 1º, I, da Constituição manda considerar natureza, grau de responsabilidade e complexidade dos cargos de cada carreira na fixação dos padrões de vencimento.",
+      "Errada. Negar o critério desconsidera comando constitucional expresso sobre a estrutura remuneratória dos servidores."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -809,8 +809,8 @@
     "answer": 1,
     "explanation": "A Lei 14.133/2021, art. 28, §2º, veda expressamente a combinação das modalidades de licitação.",
     "optionExplanations": [
-      "O item está errado. A Lei 14.133/2021, art. 28, §2º, veda expressamente a combinação das modalidades de licitação.",
-      ""
+      "Errada. Admitir a combinação criaria modalidade híbrida não prevista em lei, em afronta à vedação literal do dispositivo.",
+      "Correta. O art. 28, § 2º, da Lei nº 14.133/2021 veda expressamente combinar modalidades de licitação, ainda que haja declaração de interesse público."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -836,8 +836,8 @@
     "answer": 1,
     "explanation": "Exigir sede/fábrica local como condição de participação discrimina licitantes por origem e viola a igualdade e a competitividade (CF, art. 37, XXI; Lei 14.133/2021, art. 9º).",
     "optionExplanations": [
-      "O item está errado. Exigir sede/fábrica local como condição de participação discrimina licitantes por origem e viola a igualdade e a competitividade (CF, art. 37, XXI; Lei 14.133/2021, art. 9º).",
-      ""
+      "Errada. Validar a exigência local transformaria preferência territorial em barreira de acesso ao certame, restrição que o ordenamento repele.",
+      "Correta. Exigir fábrica ou sede na unidade federativa como condição de participação discrimina licitantes pela origem e viola igualdade e competitividade (Constituição, art. 37, XXI; Lei nº 14.133/2021, art. 9º)."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -863,8 +863,8 @@
     "answer": 0,
     "explanation": "É hipótese de dispensa prevista na Lei 14.133/2021, art. 75, III, alíneas ‘a’ e ‘b’ (licitação deserta ou fracassada há menos de um ano, mantidas as condições do edital).",
     "optionExplanations": [
-      "",
-      "O item está certo. É hipótese de dispensa prevista na Lei 14.133/2021, art. 75, III, alíneas ‘a’ e ‘b’ (licitação deserta ou fracassada há menos de um ano, mantidas as condições do edital)."
+      "Correta. É hipótese de licitação dispensável do art. 75, III, da Lei nº 14.133/2021: licitação deserta ou fracassada há menos de um ano, mantidas todas as condições do edital.",
+      "Errada. Recusar a dispensa ignoraria previsão legal específica para quando o certame anterior não atraiu interessados ou propostas válidas."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -890,8 +890,8 @@
     "answer": 1,
     "explanation": "Autarquia é, por definição, pessoa jurídica de direito público, criada por lei para atividade típica de Estado (Decreto-Lei 200/1967, art. 5º, I); quem pode ser de direito privado é a empresa pública e a sociedade de economia mista.",
     "optionExplanations": [
-      "O item está errado. Autarquia é, por definição, pessoa jurídica de direito público, criada por lei para atividade típica de Estado (Decreto-Lei 200/1967, art. 5º, I); quem pode ser de direito privado é a empresa pública e a sociedade de economia mista.",
-      ""
+      "Errada. Admitir autarquia de direito privado confunde espécies da administração indireta e apaga o traço definidor da autarquia.",
+      "Correta. Autarquia é, por definição, pessoa jurídica de direito público criada por lei para atividade típica de Estado (Decreto-Lei nº 200/1967, art. 5º, I); regime privado cabe a empresa pública e sociedade de economia mista."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -917,8 +917,8 @@
     "answer": 1,
     "explanation": "Os conceitos estão invertidos: desconcentração é distribuição interna de competências na mesma pessoa jurídica; descentralização é transferência a outra pessoa jurídica.",
     "optionExplanations": [
-      "O item está errado. Os conceitos estão invertidos: desconcentração é distribuição interna de competências na mesma pessoa jurídica; descentralização é transferência a outra pessoa jurídica.",
-      ""
+      "Errada. Aceitar o item consolidaria a inversão clássica entre distribuição interna de competências e transferência entre entes distintos.",
+      "Correta. Os conceitos estão trocados: desconcentração distribui competências dentro da mesma pessoa jurídica; descentralização transfere atribuições a outra pessoa jurídica."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -944,8 +944,8 @@
     "answer": 0,
     "explanation": "A CF, arts. 70 e 74, prevê sistema de controle interno de forma integrada entre os Poderes, com essas finalidades de comprovação de legalidade e avaliação de eficácia/eficiência.",
     "optionExplanations": [
-      "",
-      "O item está certo. A CF, arts. 70 e 74, prevê sistema de controle interno de forma integrada entre os Poderes, com essas finalidades de comprovação de legalidade e avaliação de eficácia/eficiência."
+      "Correta. Os arts. 70 e 74 da Constituição preveem sistema de controle interno integrado entre os Poderes para comprovar legalidade e avaliar eficácia e eficiência da gestão orçamentária, financeira e patrimonial.",
+      "Errada. Negar a integração ou as finalidades descritas contraria o desenho constitucional do controle interno na administração federal."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -971,8 +971,8 @@
     "answer": 1,
     "explanation": "O STF admite, em situações excepcionais de omissão grave na garantia de direitos fundamentais como a saúde, a intervenção judicial para determinar providências, inclusive concurso, sem violação à separação de poderes (Tema 698 da repercussão geral).",
     "optionExplanations": [
-      "O item está errado. O STF admite, em situações excepcionais de omissão grave na garantia de direitos fundamentais como a saúde, a intervenção judicial para determinar providências, inclusive concurso, sem violação à separação de poderes (Tema 698 da repercussão geral).",
-      ""
+      "Errada. Invocar separação de poderes como barreira absoluta deixaria sem resposta judicial a deficiência grave do serviço público de saúde.",
+      "Correta. Em omissão grave que comprometa direito fundamental como a saúde, o STF admite intervenção judicial para determinar providências, inclusive concurso para médicos, sem ofensa à separação de poderes (Tema 698)."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -998,8 +998,8 @@
     "answer": 1,
     "explanation": "O controle externo é exercido pelo Congresso Nacional com o auxílio do TCU (CF, arts. 70 e 71); o TCU auxilia, não substitui o Poder Legislativo como titular do controle externo.",
     "optionExplanations": [
-      "O item está errado. O controle externo é exercido pelo Congresso Nacional com o auxílio do TCU (CF, arts. 70 e 71); o TCU auxilia, não substitui o Poder Legislativo como titular do controle externo.",
-      ""
+      "Errada. Atribuir o controle externo ao TCU como se fosse seu titular desloca a competência que a Constituição confere ao Congresso Nacional.",
+      "Correta. O controle externo é titularizado pelo Congresso Nacional, exercido com o auxílio do TCU (Constituição, arts. 70 e 71); o Tribunal auxilia, não substitui o Legislativo."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1025,8 +1025,8 @@
     "answer": 0,
     "explanation": "A responsabilidade das prestadoras de serviço público é objetiva (CF, art. 37, §6º), e o STF estendeu-a também a terceiros não usuários do serviço (Tema 130).",
     "optionExplanations": [
-      "",
-      "O item está certo. A responsabilidade das prestadoras de serviço público é objetiva (CF, art. 37, §6º), e o STF estendeu-a também a terceiros não usuários do serviço (Tema 130)."
+      "Correta. A responsabilidade da prestadora de serviço público é objetiva (Constituição, art. 37, § 6º), dispensando prova de culpa, e alcança também terceiros não usuários do serviço (STF, Tema 130).",
+      "Errada. Exigir demonstração de culpa ou excluir não usuários restringiria indevidamente o regime objetivo de responsabilização."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1052,8 +1052,8 @@
     "answer": 0,
     "explanation": "Direitos sociais são direitos fundamentais prestacionais, exigíveis do Estado, ainda que sua concretização dependa de políticas públicas e da reserva do possível.",
     "optionExplanations": [
-      "",
-      "O item está certo. Direitos sociais são direitos fundamentais prestacionais, exigíveis do Estado, ainda que sua concretização dependa de políticas públicas e da reserva do possível."
+      "Correta. Direitos sociais são direitos fundamentais de natureza prestacional e, como tais, exigíveis do Estado, ainda que sua concretização passe por políticas públicas e limites orçamentários.",
+      "Errada. Negar a exigibilidade reduziria os direitos sociais a meras promessas programáticas sem força jurídica perante o Estado."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1079,8 +1079,8 @@
     "answer": 1,
     "explanation": "A inelegibilidade por condenação criminal exige sentença transitada em julgado ou proferida por órgão colegiado (Lei Complementar 64/1990, art. 1º, I, ‘e’); a mera propositura da ação não basta, em respeito à presunção de inocência.",
     "optionExplanations": [
-      "O item está errado. A inelegibilidade por condenação criminal exige sentença transitada em julgado ou proferida por órgão colegiado (Lei Complementar 64/1990, art. 1º, I, ‘e’); a mera propositura da ação não basta, em respeito à presunção de inocência.",
-      ""
+      "Errada. Antecipar a inelegibilidade para o oferecimento da ação afrontaria a presunção de inocência e o marco legal da condenação colegiada.",
+      "Correta. Inelegibilidade por crime exige condenação transitada em julgado ou proferida por órgão colegiado (Lei Complementar nº 64/1990, art. 1º, I, “e”); a simples propositura da ação penal não basta."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1106,8 +1106,8 @@
     "answer": 0,
     "explanation": "Construir uma sociedade livre, justa e solidária é objetivo fundamental da República (CF, art. 3º, I) e orienta a interpretação e aplicação das normas constitucionais.",
     "optionExplanations": [
-      "",
-      "O item está certo. Construir uma sociedade livre, justa e solidária é objetivo fundamental da República (CF, art. 3º, I) e orienta a interpretação e aplicação das normas constitucionais."
+      "Correta. Construir uma sociedade livre, justa e solidária é objetivo fundamental da República (Constituição, art. 3º, I) e orienta a interpretação e a aplicação das normas constitucionais.",
+      "Errada. Tratar a solidariedade como irrelevante na aplicação das normas esvaziaria um dos objetivos que a Constituição impõe ao Estado brasileiro."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1133,8 +1133,8 @@
     "answer": 1,
     "explanation": "Normas de eficácia contida têm aplicabilidade direta e imediata; a lei infraconstitucional pode apenas restringir seu alcance. Quem depende de regulamentação para produzir efeitos são as normas de eficácia limitada.",
     "optionExplanations": [
-      "O item está errado. Normas de eficácia contida têm aplicabilidade direta e imediata; a lei infraconstitucional pode apenas restringir seu alcance. Quem depende de regulamentação para produzir efeitos são as normas de eficácia limitada.",
-      ""
+      "Errada. Atribuir às contidas a espera por regulamentação troca as categorias de José Afonso da Silva e inverte o regime de aplicabilidade.",
+      "Correta. Normas de eficácia contida têm aplicabilidade direta e imediata; a lei infraconstitucional pode apenas restringir seu alcance. Dependência de regulamentação é marca das normas de eficácia limitada."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1160,8 +1160,8 @@
     "answer": 0,
     "explanation": "O art. 39, §3º, da CF estende aos servidores apenas alguns direitos do art. 7º (como salário mínimo, 13º, férias e licença-gestante), não todos, a exemplo do FGTS e do seguro-desemprego.",
     "optionExplanations": [
-      "",
-      "O item está certo. O art. 39, §3º, da CF estende aos servidores apenas alguns direitos do art. 7º (como salário mínimo, 13º, férias e licença-gestante), não todos, a exemplo do FGTS e do seguro-desemprego."
+      "Correta. O art. 39, § 3º, da Constituição estende aos servidores apenas parte dos direitos do art. 7º, como 13º salário, férias e licença-gestante, sem incluir, por exemplo, FGTS e seguro-desemprego.",
+      "Errada. Supor extensão integral dos direitos trabalhistas aos servidores ignora o rol seletivo que a própria Constituição estabelece."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1187,8 +1187,8 @@
     "answer": 0,
     "explanation": "Soberania é atributo do Estado federal como um todo; União, estados, DF e municípios são entes autônomos, com competências próprias definidas na CF.",
     "optionExplanations": [
-      "",
-      "O item está certo. Soberania é atributo do Estado federal como um todo; União, estados, DF e municípios são entes autônomos, com competências próprias definidas na CF."
+      "Correta. Soberania é atributo da República Federativa do Brasil como Estado federal; União, estados, Distrito Federal e municípios possuem autonomia, com competências repartidas pela Constituição.",
+      "Errada. Atribuir soberania a estados ou municípios romperia a unidade do Estado federal e confundiria autonomia com soberania."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1214,8 +1214,8 @@
     "answer": 0,
     "explanation": "O CPC, art. 203, §4º, permite que atos meramente ordinatórios sejam praticados de ofício pelo servidor e revistos pelo juiz, sem prejuízo do impulso oficial.",
     "optionExplanations": [
-      "",
-      "O item está certo. O CPC, art. 203, §4º, permite que atos meramente ordinatórios sejam praticados de ofício pelo servidor e revistos pelo juiz, sem prejuízo do impulso oficial."
+      "Correta. Atos meramente ordinatórios podem ser praticados de ofício pelo servidor, sob revisão do juiz (CPC, art. 203, § 4º), sem que todo impulso processual dependa de ato pessoal do magistrado.",
+      "Errada. Exigir que o juiz pratique pessoalmente cada ato de impulso desconsidera a delegação prevista para atos ordinatórios."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1241,8 +1241,8 @@
     "answer": 1,
     "explanation": "A Defensoria Pública atua também extrajudicialmente — orientação jurídica, mediação, conciliação e promoção de direitos humanos (CF, art. 134; LC 80/1994).",
     "optionExplanations": [
-      "O item está errado. A Defensoria Pública atua também extrajudicialmente — orientação jurídica, mediação, conciliação e promoção de direitos humanos (CF, art. 134; LC 80/1994).",
-      ""
+      "Errada. Restringir a Defensoria à esfera judicial apaga sua função extrajudicial de prevenção e solução consensual de conflitos.",
+      "Correta. A Defensoria Pública atua também fora do Judiciário, com orientação jurídica, mediação, conciliação e promoção de direitos humanos (Constituição, art. 134; Lei Complementar nº 80/1994)."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1268,8 +1268,8 @@
     "answer": 0,
     "explanation": "O art. 84, parágrafo único, da CF permite delegar aos ministros de Estado, ao procurador-geral da República e ao advogado-geral da União as atribuições dos incisos VI, XII e XXV, primeira parte.",
     "optionExplanations": [
-      "",
-      "O item está certo. O art. 84, parágrafo único, da CF permite delegar aos ministros de Estado, ao procurador-geral da República e ao advogado-geral da União as atribuições dos incisos VI, XII e XXV, primeira parte."
+      "Correta. O parágrafo único do art. 84 da Constituição faculta ao presidente delegar aos ministros de Estado, ao procurador-geral da República e ao advogado-geral da União as atribuições dos incisos VI, XII e XXV, primeira parte.",
+      "Errada. Negar a delegação desconsidera previsão constitucional expressa, ainda que limitada a competências determinadas."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1295,8 +1295,8 @@
     "answer": 1,
     "explanation": "A CPI apura fato determinado para fins de controle político e eventual encaminhamento ao Ministério Público (CF, art. 58, §3º); não se confunde com investigação criminal, voltada à persecução penal.",
     "optionExplanations": [
-      "O item está errado. A CPI apura fato determinado para fins de controle político e eventual encaminhamento ao Ministério Público (CF, art. 58, §3º); não se confunde com investigação criminal, voltada à persecução penal.",
-      ""
+      "Errada. Igualar CPI e investigação criminal atribui ao Legislativo função de polícia judiciária e de acusação que ele não exerce.",
+      "Correta. A CPI apura fato determinado para controle político e eventual encaminhamento ao Ministério Público (Constituição, art. 58, § 3º); sua finalidade não se confunde com a persecução penal das investigações criminais."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1322,8 +1322,8 @@
     "answer": 1,
     "explanation": "Nenhuma estrutura garante eficiência em qualquer contexto; a funcional tem vantagens de especialização, mas gera silos e dificuldades de coordenação, sendo inadequada para muitos contextos.",
     "optionExplanations": [
-      "O item está errado. Nenhuma estrutura garante eficiência em qualquer contexto; a funcional tem vantagens de especialização, mas gera silos e dificuldades de coordenação, sendo inadequada para muitos contextos.",
-      ""
+      "Errada. Recomendar a estrutura funcional como solução universal ignora contingências de ambiente, tarefa e integração entre áreas.",
+      "Correta. Nenhuma estrutura garante eficiência em qualquer contexto: a funcional especializa, mas gera silos e dificuldades de coordenação, podendo ser inadequada a muitas situações da administração federal."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1349,8 +1349,8 @@
     "answer": 0,
     "explanation": "É a definição clássica de organização formal (Etzioni): unidade social intencionalmente construída para atingir objetivos, passível de reestruturação.",
     "optionExplanations": [
-      "",
-      "O item está certo. É a definição clássica de organização formal (Etzioni): unidade social intencionalmente construída para atingir objetivos, passível de reestruturação."
+      "Correta. Na definição clássica de Etzioni, organizações formais são unidades sociais intencionalmente construídas para objetivos específicos, reestruturáveis conforme metas e meios mais eficientes.",
+      "Errada. Negar a possibilidade de reestruturação trataria a organização como estrutura rígida, incompatível com sua natureza planejada."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1376,8 +1376,8 @@
     "answer": 0,
     "explanation": "A estrutura matricial combina autoridade funcional e de projeto, favorecendo integração e compartilhamento de recursos em empreendimentos complexos e interorganizacionais.",
     "optionExplanations": [
-      "",
-      "O item está certo. A estrutura matricial combina autoridade funcional e de projeto, favorecendo integração e compartilhamento de recursos em empreendimentos complexos e interorganizacionais."
+      "Correta. A estrutura matricial cruza autoridade funcional e de projeto, integrando áreas e compartilhando recursos em empreendimentos complexos, como projetos interministeriais.",
+      "Errada. Rejeitar a matricial nesse cenário desperdiçaria justamente sua vocação para coordenar especialistas de diferentes áreas."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1403,8 +1403,8 @@
     "answer": 1,
     "explanation": "No processo administrativo (PODC), o planejamento é a primeira função; a segunda é a organização.",
     "optionExplanations": [
-      "O item está errado. No processo administrativo (PODC), o planejamento é a primeira função; a segunda é a organização.",
-      ""
+      "Errada. Colocar o planejamento em segundo lugar inverte a sequência clássica, pois definir objetivos e meios precede estruturar recursos.",
+      "Correta. No processo administrativo PODC, planejamento é a primeira função; a segunda é a organização, seguida de direção e controle."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1430,8 +1430,8 @@
     "answer": 0,
     "explanation": "Planejar é definir objetivos e meios, alinhando políticas, recursos e diretrizes estratégicas — função essencial também na administração pública.",
     "optionExplanations": [
-      "",
-      "O item está certo. Planejar é definir objetivos e meios, alinhando políticas, recursos e diretrizes estratégicas — função essencial também na administração pública."
+      "Correta. Planejar estabelece metas e meios, alinhando políticas públicas, recursos disponíveis e diretrizes estratégicas de longo prazo, função crucial também na administração pública federal.",
+      "Errada. Minimizar o planejamento desconsideraria seu papel de dar coerência entre objetivos de governo e meios de execução."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1457,8 +1457,8 @@
     "answer": 1,
     "explanation": "Pelo quadro, os papéis diferem em foco: o analista de processos alinha processos às metas estratégicas e usa ferramentas modernas de modelagem, com atuação mais estratégica; a diferença não se resume à adaptação tecnológica.",
     "optionExplanations": [
-      "O item está errado. Pelo quadro, os papéis diferem em foco: o analista de processos alinha processos às metas estratégicas e usa ferramentas modernas de modelagem, com atuação mais estratégica; a diferença não se resume à adaptação tecnológica.",
-      ""
+      "Errada. Igualar os dois papéis apaga a diferença de foco: processos voltados a metas e valor, não só a métodos e rotinas internas.",
+      "Correta. Pelo quadro apresentado, o analista de processos atua com alinhamento estratégico e modelagem moderna de processos, papel distinto do analista de organização e métodos além da mera adaptação tecnológica."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1484,8 +1484,8 @@
     "answer": 1,
     "explanation": "Medir, monitorar e controlar é papel dos processos de gerenciamento; processos de suporte apoiam os processos primários, fornecendo recursos e infraestrutura.",
     "optionExplanations": [
-      "O item está errado. Medir, monitorar e controlar é papel dos processos de gerenciamento; processos de suporte apoiam os processos primários, fornecendo recursos e infraestrutura.",
-      ""
+      "Errada. Atribuir controle ao processo de suporte confunde as categorias de processos primários, de suporte e de gerenciamento.",
+      "Correta. Medir, monitorar e controlar atividades é função dos processos de gerenciamento; processos de suporte apoiam os primários com recursos e infraestrutura."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1511,8 +1511,8 @@
     "answer": 0,
     "explanation": "É o conceito de processo de negócio: conjunto de atividades que transforma insumos (entradas) em saídas de valor para o cliente.",
     "optionExplanations": [
-      "",
-      "O item está certo. É o conceito de processo de negócio: conjunto de atividades que transforma insumos (entradas) em saídas de valor para o cliente."
+      "Correta. Processo de negócio é a sequência de atividades que transforma entradas em bens ou serviços, agregando valor para atender às necessidades dos clientes.",
+      "Errada. Negar a transformação de entradas em saídas de valor esvaziaria o próprio conceito de processo de negócio."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1538,8 +1538,8 @@
     "answer": 0,
     "explanation": "Processos primários/finalísticos entregam diretamente o valor percebido pelo cliente e realizam a missão da organização.",
     "optionExplanations": [
-      "",
-      "O item está certo. Processos primários/finalísticos entregam diretamente o valor percebido pelo cliente e realizam a missão da organização."
+      "Correta. Processos primários ou finalísticos realizam a missão da organização e entregam diretamente o valor percebido pelo cliente.",
+      "Errada. Tratar o processo primário como acessório inverte sua posição: é ele que constitui a razão de existir da organização."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1565,8 +1565,8 @@
     "answer": 0,
     "explanation": "É a definição do PMBOK: projeto é esforço temporário para criar produto, serviço ou resultado único, com início e fim definidos.",
     "optionExplanations": [
-      "",
-      "O item está certo. É a definição do PMBOK: projeto é esforço temporário para criar produto, serviço ou resultado único, com início e fim definidos."
+      "Correta. No PMBOK, projeto é esforço temporário empreendido para criar produto, serviço ou resultado único, com início e fim definidos para o trabalho ou sua fase.",
+      "Errada. Negar a temporariedade ou a unicidade confundiria projeto com operação rotineira e contínua."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1592,8 +1592,8 @@
     "answer": 1,
     "explanation": "Projetos podem ser conduzidos de forma independente (stand-alone), sem integrar programa ou portfólio, sobretudo quando atendem a metas específicas.",
     "optionExplanations": [
-      "O item está errado. Projetos podem ser conduzidos de forma independente (stand-alone), sem integrar programa ou portfólio, sobretudo quando atendem a metas específicas.",
-      ""
+      "Errada. Impor vinculação obrigatória a programa ou portfólio criaria exigência que a gestão de projetos não estabelece.",
+      "Correta. Projetos podem ser conduzidos de forma independente, sem integrar programa ou portfólio, sobretudo quando atendem a metas específicas e isoladas."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1619,8 +1619,8 @@
     "answer": 1,
     "explanation": "A governança de projeto justamente define autoridade, papéis e decisões (inclusive aprovação de mudanças) e se articula com a governança organizacional; tarefas diárias são gestão, não governança.",
     "optionExplanations": [
-      "O item está errado. A governança de projeto justamente define autoridade, papéis e decisões (inclusive aprovação de mudanças) e se articula com a governança organizacional; tarefas diárias são gestão, não governança.",
-      ""
+      "Errada. Excluir a definição de autoridade decisória retiraria da governança justamente sua função de direção e controle do projeto.",
+      "Correta. A governança de projeto define autoridade, papéis e decisões, inclusive aprovação de mudanças, articulando-se com a governança organizacional; tarefas diárias são objeto da gestão, não da governança."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1646,8 +1646,8 @@
     "answer": 0,
     "explanation": "O SGQ (como o da ISO 9001) reúne processos documentados, objetivos, controles, foco no cliente e melhoria contínua.",
     "optionExplanations": [
-      "",
-      "O item está certo. O SGQ (como o da ISO 9001) reúne processos documentados, objetivos, controles, foco no cliente e melhoria contínua."
+      "Correta. Um sistema de gestão da qualidade, como o da ISO 9001, reúne processos documentados, objetivos, controles, foco na satisfação do cliente e melhoria contínua das operações.",
+      "Errada. Negar qualquer desses elementos descaracterizaria o SGQ, que integra documentação, controle e aperfeiçoamento permanente."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1673,8 +1673,8 @@
     "answer": 0,
     "explanation": "O nível estratégico é o mais abrangente e de longo prazo, voltado à interação da organização com o ambiente externo.",
     "optionExplanations": [
-      "",
-      "O item está certo. O nível estratégico é o mais abrangente e de longo prazo, voltado à interação da organização com o ambiente externo."
+      "Correta. O planejamento estratégico, nível mais abrangente e de longo prazo, volta-se às relações entre a organização e seu ambiente externo.",
+      "Errada. Restringir o estratégico ao ambiente interno o confundiria com planejamento tático ou operacional."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1700,8 +1700,8 @@
     "answer": 1,
     "explanation": "Isso descreve o planejamento operacional, voltado a tarefas e eficiência; o estratégico define rumos de longo prazo e eficácia organizacional.",
     "optionExplanations": [
-      "O item está errado. Isso descreve o planejamento operacional, voltado a tarefas e eficiência; o estratégico define rumos de longo prazo e eficácia organizacional.",
-      ""
+      "Errada. Atribuir ao estratégico o foco operacional troca os níveis de planejamento e seus horizontes temporais.",
+      "Correta. Definir “o que fazer” e “como fazer” no nível das tarefas, com foco em eficiência, descreve o planejamento operacional; o estratégico trata de rumos de longo prazo e eficácia."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1727,8 +1727,8 @@
     "answer": 1,
     "explanation": "Isso é a visão de futuro; missão é a razão de ser da organização, seu propósito atual.",
     "optionExplanations": [
-      "O item está errado. Isso é a visão de futuro; missão é a razão de ser da organização, seu propósito atual.",
-      ""
+      "Errada. Chamar de missão a posição futura desejada confunde propósito atual com imagem de futuro da organização.",
+      "Correta. Apontar onde a organização pretende chegar no futuro é a visão; missão é sua razão de ser, o propósito que a define no presente."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1754,8 +1754,8 @@
     "answer": 0,
     "explanation": "O MEGP inclui a cultura da inovação entre os fundamentos da gestão pública contemporânea, ao lado de pensamento sistêmico, liderança transformadora e outros.",
     "optionExplanations": [
-      "",
-      "O item está certo. O MEGP inclui a cultura da inovação entre os fundamentos da gestão pública contemporânea, ao lado de pensamento sistêmico, liderança transformadora e outros."
+      "Correta. O Modelo de Excelência em Gestão Pública inclui a cultura da inovação entre os fundamentos da gestão pública contemporânea, ao lado de pensamento sistêmico e liderança transformadora.",
+      "Errada. Excluir a inovação dos fundamentos do MEGP desconsidera sua orientação para melhorar continuamente serviços e resultados."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1781,8 +1781,8 @@
     "answer": 0,
     "explanation": "São dimensões do MEGP, que também abrange, entre outras, pessoas, processos, resultados e estratégia.",
     "optionExplanations": [
-      "",
-      "O item está certo. São dimensões do MEGP, que também abrange, entre outras, pessoas, processos, resultados e estratégia."
+      "Correta. Interesse público e cidadania, informação e conhecimento e governança são dimensões do MEGP, que abrange ainda estratégia, pessoas, processos e resultados.",
+      "Errada. Negar essas dimensões desconheceria a arquitetura do modelo de excelência adotado para a gestão pública."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1808,8 +1808,8 @@
     "answer": 0,
     "explanation": "É o paradigma do cliente-cidadão da Nova Gestão Pública/reinvenção do governo (Osborne e Gaebler): foco no cidadão, não na burocracia.",
     "optionExplanations": [
-      "",
-      "O item está certo. É o paradigma do cliente-cidadão da Nova Gestão Pública/reinvenção do governo (Osborne e Gaebler): foco no cidadão, não na burocracia."
+      "Correta. No governo empreendedor, o foco é o cliente-cidadão: identificar e ouvir suas necessidades e direcionar os serviços a atendê-las, em vez de servir à burocracia.",
+      "Errada. Priorizar a burocracia sobre o cidadão inverteria o paradigma da reinvenção do governo de Osborne e Gaebler."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1835,8 +1835,8 @@
     "answer": 1,
     "explanation": "Impessoalidade e publicidade são princípios constitucionais da administração pública (CF, art. 37); a gestão privada não está necessariamente submetida a eles.",
     "optionExplanations": [
-      "O item está errado. Impessoalidade e publicidade são princípios constitucionais da administração pública (CF, art. 37); a gestão privada não está necessariamente submetida a eles.",
-      ""
+      "Errada. Estender esses princípios como dever idêntico ao setor privado apaga a diferença de regime jurídico entre as duas gestões.",
+      "Correta. Impessoalidade e publicidade são princípios constitucionais da administração pública (art. 37); a gestão privada não está necessariamente submetida a eles, logo não são convergência obrigatória."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1862,8 +1862,8 @@
     "answer": 0,
     "explanation": "Programa é instrumento de organização da ação governamental voltado a objetivo mensurável por indicadores, como no PPA.",
     "optionExplanations": [
-      "",
-      "O item está certo. Programa é instrumento de organização da ação governamental voltado a objetivo mensurável por indicadores, como no PPA."
+      "Correta. Na gestão por resultados, o programa articula ações para um objetivo concretizado em resultados mensurados pela evolução de indicadores no período, como ocorre no PPA.",
+      "Errada. Negar o vínculo entre programa, objetivo e indicadores retiraria o instrumento de mensuração próprio dessa gestão."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1889,8 +1889,8 @@
     "answer": 1,
     "explanation": "A gestão por resultados desloca o foco do controle prévio de meios/processos para o controle de resultados e desempenho.",
     "optionExplanations": [
-      "O item está errado. A gestão por resultados desloca o foco do controle prévio de meios/processos para o controle de resultados e desempenho.",
-      ""
+      "Errada. Fundá-la no controle a priori de processos manteria a lógica burocrática que a gestão por resultados busca superar.",
+      "Correta. A gestão de resultados desloca o foco do controle prévio de meios e processos para o acompanhamento de resultados e desempenho na produção de serviços públicos."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1916,8 +1916,8 @@
     "answer": 0,
     "explanation": "Indicadores devem ser sensíveis às mudanças da realidade que se quer medir, além de válidos, confiáveis, mensuráveis e comunicáveis.",
     "optionExplanations": [
-      "",
-      "O item está certo. Indicadores devem ser sensíveis às mudanças da realidade que se quer medir, além de válidos, confiáveis, mensuráveis e comunicáveis."
+      "Correta. Indicador de resultados deve ser sensível às mudanças da dimensão social de interesse, além de válido, confiável, mensurável e comunicável.",
+      "Errada. Escolher indicador insensível às variações da realidade medida impediria perceber avanços ou retrocessos do programa."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1943,8 +1943,8 @@
     "answer": 0,
     "explanation": "É a lógica da gestão por resultados: menos foco em procedimentos internos e mais em impacto social e valor público.",
     "optionExplanations": [
-      "",
-      "O item está certo. É a lógica da gestão por resultados: menos foco em procedimentos internos e mais em impacto social e valor público."
+      "Correta. Modernizar a gestão de resultados é deslocar a ênfase do processamento interno e da racionalidade administrativa para resultados socialmente relevantes e valor público.",
+      "Errada. Manter o foco em procedimentos internos preservaria a orientação para meios, contrária à lógica de resultados."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1970,8 +1970,8 @@
     "answer": 1,
     "explanation": "A gestão matricial por resultados envolve também pactuação de metas, monitoramento, avaliação e responsabilização; não se restringe a conscientização e difusão de conhecimento.",
     "optionExplanations": [
-      "O item está errado. A gestão matricial por resultados envolve também pactuação de metas, monitoramento, avaliação e responsabilização; não se restringe a conscientização e difusão de conhecimento.",
-      ""
+      "Errada. Limitar suas ações à sensibilização esvaziaria os mecanismos de cobrança e acompanhamento de metas que a caracterizam.",
+      "Correta. A gestão matricial por resultados envolve também pactuação de metas, monitoramento, avaliação e responsabilização, não se restringindo a conscientização, capacidades e difusão de conhecimento."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -1997,8 +1997,8 @@
     "answer": 0,
     "explanation": "Na tipologia de Chiavenato, direção (institucional), gerência (intermediário) e supervisão (operacional) são os papéis típicos de gestão de pessoas em cada nível.",
     "optionExplanations": [
-      "",
-      "O item está certo. Na tipologia de Chiavenato, direção (institucional), gerência (intermediário) e supervisão (operacional) são os papéis típicos de gestão de pessoas em cada nível."
+      "Correta. Na tipologia de Chiavenato, a gestão de pessoas atua nos três níveis: direção no institucional, gerência no intermediário e supervisão no operacional.",
+      "Errada. Negar essa correspondência desconsideraria a distribuição típica de papéis de gestão conforme o nível organizacional."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2024,8 +2024,8 @@
     "answer": 0,
     "explanation": "A gestão de pessoas evoluiu de função operacional/departamento pessoal para parceira estratégica do negócio central da organização.",
     "optionExplanations": [
-      "",
-      "O item está certo. A gestão de pessoas evoluiu de função operacional/departamento pessoal para parceira estratégica do negócio central da organização."
+      "Correta. A gestão de pessoas evoluiu de função restrita a recursos humanos e departamento pessoal para parceira estratégica de apoio ao core business da organização.",
+      "Errada. Manter seu foco apenas operacional ignoraria a transição para atuação estratégica junto ao negócio central."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2051,8 +2051,8 @@
     "answer": 1,
     "explanation": "Desenvolver competências de quem já está dentro atende à retenção/desenvolvimento; atrair novos talentos pede recrutamento, employer branding e seleção.",
     "optionExplanations": [
-      "O item está errado. Desenvolver competências de quem já está dentro atende à retenção/desenvolvimento; atrair novos talentos pede recrutamento, employer branding e seleção.",
-      ""
+      "Errada. Tratar capacitação interna como estratégia de atração confunde o público-alvo: quem se quer atrair ainda está fora da organização.",
+      "Correta. Desenvolver competências e aprendizagem de quem já está na organização atende a desenvolvimento e retenção; atrair novos talentos pede recrutamento, seleção e marca empregadora."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2078,8 +2078,8 @@
     "answer": 0,
     "explanation": "Elevar desempenho e produtividade por meio de capacitação, motivação, avaliação e qualidade de vida é atribuição típica da gestão de pessoas.",
     "optionExplanations": [
-      "",
-      "O item está certo. Elevar desempenho e produtividade por meio de capacitação, motivação, avaliação e qualidade de vida é atribuição típica da gestão de pessoas."
+      "Correta. Promover produtividade por capacitação, motivação, avaliação e qualidade de vida é atribuição típica da área de gestão de pessoas.",
+      "Errada. Excluir a produtividade de suas atribuições reduziria a área a rotinas administrativas sem impacto no desempenho."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2105,8 +2105,8 @@
     "answer": 0,
     "explanation": "Organizações orgânicas (Burns e Stalker) têm estrutura flexível, equipes, autonomia e maior amplitude de controle, em oposição às mecanicistas.",
     "optionExplanations": [
-      "",
-      "O item está certo. Organizações orgânicas (Burns e Stalker) têm estrutura flexível, equipes, autonomia e maior amplitude de controle, em oposição às mecanicistas."
+      "Correta. Organizações orgânicas, na teoria da contingência de Burns e Stalker, são flexíveis, com equipes, autonomia das pessoas e maior amplitude de controle.",
+      "Errada. Associá-las a hierarquia rígida e controle estreito descreveria a organização mecanicista, seu oposto."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2132,8 +2132,8 @@
     "answer": 0,
     "explanation": "A Escola das Relações Humanas deslocou o foco da estrutura/hierarquia para as pessoas, grupos informais e liderança, favorecendo participação e descentralização.",
     "optionExplanations": [
-      "",
-      "O item está certo. A Escola das Relações Humanas deslocou o foco da estrutura/hierarquia para as pessoas, grupos informais e liderança, favorecendo participação e descentralização."
+      "Correta. A Escola das Relações Humanas deslocou o foco da estrutura e da hierarquia rigorosa para pessoas, grupos informais e liderança, favorecendo participação e descentralização.",
+      "Errada. Negar essa transição manteria a primazia clássica da autoridade formal que as Relações Humanas contestaram."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2159,8 +2159,8 @@
     "answer": 1,
     "explanation": "Taylor focou tarefas, tempos, movimentos e eficiência produtiva; o foco nas pessoas é marca das Relações Humanas, não da Administração Científica.",
     "optionExplanations": [
-      "O item está errado. Taylor focou tarefas, tempos, movimentos e eficiência produtiva; o foco nas pessoas é marca das Relações Humanas, não da Administração Científica.",
-      ""
+      "Errada. Colocar pessoas no centro do taylorismo e tarefas em segundo plano inverte a ênfase histórica dessa escola.",
+      "Correta. A Administração Científica de Taylor focou tarefas, tempos, movimentos e eficiência produtiva; o foco principal nas pessoas é marca das Relações Humanas."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2186,8 +2186,8 @@
     "answer": 0,
     "explanation": "Entre as disfunções da burocracia (Merton) está a despersonalização: regras e cargos acima das pessoas, com atendimento impessoal.",
     "optionExplanations": [
-      "",
-      "O item está certo. Entre as disfunções da burocracia (Merton) está a despersonalização: regras e cargos acima das pessoas, com atendimento impessoal."
+      "Correta. Entre as disfunções da burocracia descritas por Merton está a despersonalização: regras, cargos e procedimentos acima das pessoas, com relacionamento impessoal entre colaboradores.",
+      "Errada. Negar esse efeito desconsideraria a crítica clássica ao formalismo burocrático e seu custo humano."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2213,8 +2213,8 @@
     "answer": 1,
     "explanation": "No trabalho em equipe, objetivos e recompensas devem ser compartilhados/coletivos; metas puramente individuais corroem a cooperação.",
     "optionExplanations": [
-      "O item está errado. No trabalho em equipe, objetivos e recompensas devem ser compartilhados/coletivos; metas puramente individuais corroem a cooperação.",
-      ""
+      "Errada. Individualizar objetivos para evitar “caronas” transformaria a equipe em soma de competidores e enfraqueceria a colaboração.",
+      "Correta. No trabalho em equipe, objetivos e recompensas devem ser compartilhados para sustentar cooperação; metas puramente individuais corroem o esforço coletivo."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2240,8 +2240,8 @@
     "answer": 1,
     "explanation": "A concepção atual é estratégica e voltada ao desenvolvimento de pessoas e competências, não primordialmente ao cumprimento de regras (visão antiga de departamento pessoal).",
     "optionExplanations": [
-      "O item está errado. A concepção atual é estratégica e voltada ao desenvolvimento de pessoas e competências, não primordialmente ao cumprimento de regras (visão antiga de departamento pessoal).",
-      ""
+      "Errada. Colocar regras e procedimentos no centro manteria a gestão de pessoas em papel meramente controlador e burocrático.",
+      "Correta. A concepção atual da gestão de talentos é estratégica, voltada a desenvolver pessoas e competências; cumprimento de regras como objetivo primordial é visão antiga de departamento pessoal."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2267,8 +2267,8 @@
     "answer": 1,
     "explanation": "Recrutamento e seleção integram o processo de agregar pessoas (suprimento), não o de monitorar/controlar.",
     "optionExplanations": [
-      "O item está errado. Recrutamento e seleção integram o processo de agregar pessoas (suprimento), não o de monitorar/controlar.",
-      ""
+      "Errada. Alocar recrutamento e seleção no monitoramento troca os processos básicos da gestão de pessoas de Chiavenato.",
+      "Correta. Recrutamento e seleção integram o processo de agregar pessoas, de suprimento de pessoal, e não os sistemas de controle e monitoramento."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2294,8 +2294,8 @@
     "answer": 0,
     "explanation": "Recompensar pessoas e equipes (remuneração, incentivos, reconhecimento) é um dos processos básicos da gestão de pessoas.",
     "optionExplanations": [
-      "",
-      "O item está certo. Recompensar pessoas e equipes (remuneração, incentivos, reconhecimento) é um dos processos básicos da gestão de pessoas."
+      "Correta. Recompensar indivíduos e equipes de alto desempenho, com remuneração, incentivos e reconhecimento, é um dos processos básicos da gestão de talentos humanos.",
+      "Errada. Excluir recompensas de suas atribuições ignoraria o processo de recompensar pessoas previsto no modelo clássico."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2321,8 +2321,8 @@
     "answer": 1,
     "explanation": "Treinamento e desenvolvimento pertencem ao processo de desenvolver pessoas, não ao de agregar (recrutamento e seleção).",
     "optionExplanations": [
-      "O item está errado. Treinamento e desenvolvimento pertencem ao processo de desenvolver pessoas, não ao de agregar (recrutamento e seleção).",
-      ""
+      "Errada. Classificar capacitação como suprimento confunde trazer pessoas para a organização com desenvolvê-las já dentro dela.",
+      "Correta. Treinamento e desenvolvimento pertencem ao processo de desenvolver pessoas, não ao de agregar, que cuida de recrutamento e seleção."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2348,8 +2348,8 @@
     "answer": 0,
     "explanation": "A visão contemporânea trata pessoas como parceiras, buscando satisfação, desenvolvimento e autorrealização, não apenas controle.",
     "optionExplanations": [
-      "",
-      "O item está certo. A visão contemporânea trata pessoas como parceiras, buscando satisfação, desenvolvimento e autorrealização, não apenas controle."
+      "Correta. Na visão contemporânea, pessoas são parceiras da organização, e cabe à gestão de talentos promover satisfação e incentivar a autoatualização de cada trabalhador.",
+      "Errada. Reduzir a gestão a controle e obediência contrariaria a concepção atual centrada em desenvolvimento humano."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2375,8 +2375,8 @@
     "answer": 1,
     "explanation": "Gabarito definitivo: ERRADO (alterado após recursos; a justificativa oficial apontou que a teoria dos traços diferenciava líderes de não líderes, e a redação do item não pode ser considerada correta).",
     "optionExplanations": [
-      "O item está errado. Gabarito definitivo: ERRADO (alterado após recursos; a justificativa oficial apontou que a teoria dos traços diferenciava líderes de não líderes, e a redação do item não pode ser considerada correta).",
-      ""
+      "Errada. Aceitar o item desconsideraria a alteração de gabarito da banca, que julgou incorreta a formulação sobre a utilidade atual dos traços.",
+      "Correta. Pelo gabarito definitivo, alterado após recursos, o item não pode ser considerado correto: a teoria dos traços buscava diferenciar líderes de não líderes, e a redação não sustenta a conclusão apresentada."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2402,8 +2402,8 @@
     "answer": 1,
     "explanation": "Laissez-faire é o oposto: mínima intervenção do líder e ampla liberdade dos subordinados; supervisão intensa e controle rígido caracterizam o estilo autocrático.",
     "optionExplanations": [
-      "O item está errado. Laissez-faire é o oposto: mínima intervenção do líder e ampla liberdade dos subordinados; supervisão intensa e controle rígido caracterizam o estilo autocrático.",
-      ""
+      "Errada. Atribuir controle rígido ao laissez-faire inverte seu significado, que é justamente o de deixar fazer.",
+      "Correta. Laissez-faire é mínima intervenção do líder e ampla liberdade dos subordinados; supervisão intensa e controle rígido caracterizam o estilo autocrático."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2429,8 +2429,8 @@
     "answer": 1,
     "explanation": "Isso é a Teoria Y; na Teoria X, presume-se que as pessoas evitam trabalho e precisam de controle e supervisão.",
     "optionExplanations": [
-      "O item está errado. Isso é a Teoria Y; na Teoria X, presume-se que as pessoas evitam trabalho e precisam de controle e supervisão.",
-      ""
+      "Errada. Trocar X por Y inverte as premissas de McGregor sobre a natureza humana no trabalho.",
+      "Correta. A crença em empregados naturalmente motivados e responsáveis, com pouca supervisão, é da Teoria Y; na Teoria X, presume-se aversão ao trabalho e necessidade de controle."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2456,8 +2456,8 @@
     "answer": 0,
     "explanation": "Estudos clássicos (Lewin) e a literatura posterior associam liderança democrática/participativa a maior satisfação, comprometimento e engajamento.",
     "optionExplanations": [
-      "",
-      "O item está certo. Estudos clássicos (Lewin) e a literatura posterior associam liderança democrática/participativa a maior satisfação, comprometimento e engajamento."
+      "Correta. Estudos clássicos de Lewin e a literatura posterior associam liderança democrática e participativa a maior interesse, comprometimento e engajamento que a autocrática.",
+      "Errada. Negar essa vantagem desconsideraria o efeito da participação sobre o sentido e a adesão ao trabalho."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2483,8 +2483,8 @@
     "answer": 1,
     "explanation": "Na pirâmide de Maslow, as necessidades primárias são fisiológicas e de segurança; autorrealização é necessidade de nível mais alto, buscada após as básicas.",
     "optionExplanations": [
-      "O item está errado. Na pirâmide de Maslow, as necessidades primárias são fisiológicas e de segurança; autorrealização é necessidade de nível mais alto, buscada após as básicas.",
-      ""
+      "Errada. Eleger a autorrealização como necessidade primária inverte a hierarquia da pirâmide de necessidades.",
+      "Correta. Em Maslow, necessidades primárias são fisiológicas e de segurança; autorrealização é necessidade de nível mais alto, buscada após atendidas as básicas."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2510,8 +2510,8 @@
     "answer": 0,
     "explanation": "É a distinção clássica de Burns/Bass: transformacional inspira e eleva aspirações; transacional opera por troca de recompensas e sanções.",
     "optionExplanations": [
-      "",
-      "O item está certo. É a distinção clássica de Burns/Bass: transformacional inspira e eleva aspirações; transacional opera por troca de recompensas e sanções."
+      "Correta. Na distinção de Burns e Bass, a liderança transformacional inspira e eleva aspirações rumo a mudanças, enquanto a transacional opera por recompensas e punições.",
+      "Errada. Confundir os dois estilos apaga a diferença entre inspirar transformação e trocar desempenho por recompensas."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2537,8 +2537,8 @@
     "answer": 1,
     "explanation": "Embora a motivação seja interna, a liderança influencia clima, reconhecimento, autonomia e sentido do trabalho, relacionando-se diretamente ao estado motivacional da equipe.",
     "optionExplanations": [
-      "O item está errado. Embora a motivação seja interna, a liderança influencia clima, reconhecimento, autonomia e sentido do trabalho, relacionando-se diretamente ao estado motivacional da equipe.",
-      ""
+      "Errada. Negar qualquer relação entre liderança e motivação ignoraria como o comportamento do líder afeta o ambiente de trabalho.",
+      "Correta. Embora a motivação seja processo interno, liderança influencia clima, reconhecimento, autonomia e sentido do trabalho, relacionando-se diretamente ao estado motivacional da equipe."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2564,8 +2564,8 @@
     "answer": 0,
     "explanation": "Implantar gestão por competências repercute em recrutamento, avaliação, capacitação e remuneração, e demanda mudança cultural.",
     "optionExplanations": [
-      "",
-      "O item está certo. Implantar gestão por competências repercute em recrutamento, avaliação, capacitação e remuneração, e demanda mudança cultural."
+      "Correta. Implantar gestão por competências repercute em recrutamento, avaliação, capacitação e remuneração, podendo exigir ajustes nos subprocessos e mudança da cultura organizacional.",
+      "Errada. Supor implantação sem ajustes trataria competências como técnica isolada, sem impacto nos demais sistemas de pessoas."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2591,8 +2591,8 @@
     "answer": 1,
     "explanation": "Competência envolve conhecimentos, habilidades e atitudes voltados também a desafios futuros e à estratégia, não apenas técnicas do trabalho atual.",
     "optionExplanations": [
-      "O item está errado. Competência envolve conhecimentos, habilidades e atitudes voltados também a desafios futuros e à estratégia, não apenas técnicas do trabalho atual.",
-      ""
+      "Errada. Restringir o foco ao cargo presente e a habilidades técnicas empobreceria o conceito de competência.",
+      "Correta. Competência reúne conhecimentos, habilidades e atitudes voltados também à estratégia e a desafios futuros, não apenas técnicas ligadas ao trabalho atual do servidor."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2618,8 +2618,8 @@
     "answer": 1,
     "explanation": "Zelar pela economia do material e pela conservação do patrimônio público também é dever legal expresso do servidor (Lei 8.112/1990, art. 116, VII).",
     "optionExplanations": [
-      "O item está errado. Zelar pela economia do material e pela conservação do patrimônio público também é dever legal expresso do servidor (Lei 8.112/1990, art. 116, VII).",
-      ""
+      "Errada. Tratar a economia de material como mera boa prática desconsideraria sua previsão expressa no rol de deveres do art. 116.",
+      "Correta. Zelar pela economia do material e pela conservação do patrimônio público é dever legal expresso do servidor (Lei nº 8.112/1990, art. 116, VII), como atender com presteza e guardar sigilo."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2645,8 +2645,8 @@
     "answer": 1,
     "explanation": "Ausentar-se do serviço durante o expediente sem prévia autorização da chefia imediata é proibição expressa (Lei 8.112/1990, art. 117, I).",
     "optionExplanations": [
-      "O item está errado. Ausentar-se do serviço durante o expediente sem prévia autorização da chefia imediata é proibição expressa (Lei 8.112/1990, art. 117, I).",
-      ""
+      "Errada. Admitir ausência com justificativa depois inverteria a exigência legal de autorização prévia da chefia.",
+      "Correta. Ausentar-se do serviço durante o expediente sem prévia autorização da chefia imediata é proibição expressa ao servidor (Lei nº 8.112/1990, art. 117, I), não direito condicionado a justificativa posterior."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2672,8 +2672,8 @@
     "answer": 0,
     "explanation": "Diversidade, equidade e inclusão, com ações afirmativas e canais de denúncia, são tendências consolidadas da gestão de pessoas no setor público.",
     "optionExplanations": [
-      "",
-      "O item está certo. Diversidade, equidade e inclusão, com ações afirmativas e canais de denúncia, são tendências consolidadas da gestão de pessoas no setor público."
+      "Correta. Inclusão e diversidade, com cotas, equidade de gênero e raça em chefias e canais de denúncia à violência contra grupos sub-representados, são tendências da gestão de pessoas no setor público.",
+      "Errada. Negar essa tendência ignoraria ações afirmativas e políticas de equidade já incorporadas à administração pública."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2699,8 +2699,8 @@
     "answer": 0,
     "explanation": "Teletrabalho e trabalho híbrido (como no PGD federal) associam-se à gestão por resultados e entregas, em vez do controle de presença.",
     "optionExplanations": [
-      "",
-      "O item está certo. Teletrabalho e trabalho híbrido (como no PGD federal) associam-se à gestão por resultados e entregas, em vez do controle de presença."
+      "Correta. Teletrabalho e trabalho híbrido, como no Programa de Gestão e Desempenho federal, associam-se a cultura orientada a resultados e entregas, em vez de controle de presença.",
+      "Errada. Associar as novas modalidades a mais controle inverteria sua lógica de gestão por entregas pactuadas."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2726,8 +2726,8 @@
     "answer": 1,
     "explanation": "Obra de grande vulto é aquela cujo valor estimado supera R$ 200 milhões (Lei 14.133/2021, art. 6º, XXII); R$ 180 milhões fica abaixo do limiar.",
     "optionExplanations": [
-      "O item está errado. Obra de grande vulto é aquela cujo valor estimado supera R$ 200 milhões (Lei 14.133/2021, art. 6º, XXII); R$ 180 milhões fica abaixo do limiar.",
-      ""
+      "Errada. Classificar R$ 180 milhões como grande vulto desrespeita o patamar expresso que a lei fixa para essa categoria.",
+      "Correta. Obra de grande vulto é a de valor estimado superior a R$ 200 milhões (Lei nº 14.133/2021, art. 6º, XXII); uma sede orçada em R$ 180 milhões fica abaixo do limiar legal."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2753,8 +2753,8 @@
     "answer": 1,
     "explanation": "O modelo de execução define como o objeto será executado; como será acompanhado e fiscalizado é o modelo de gestão do contrato (Lei 14.133/2021, art. 6º, XXIII e XXIV).",
     "optionExplanations": [
-      "O item está errado. O modelo de execução define como o objeto será executado; como será acompanhado e fiscalizado é o modelo de gestão do contrato (Lei 14.133/2021, art. 6º, XXIII e XXIV).",
-      ""
+      "Errada. Atribuir fiscalização ao modelo de execução troca os dois modelos que a lei conceitua separadamente.",
+      "Correta. O modelo de execução define como o objeto será executado; como ele será acompanhado e fiscalizado pelo contratante é o modelo de gestão do contrato (Lei nº 14.133/2021, art. 6º, XXIII e XXIV)."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2780,8 +2780,8 @@
     "answer": 0,
     "explanation": "É a regra do art. 1º, §3º, da Lei 14.133/2021 para recursos de organismo financeiro internacional de que o Brasil seja parte.",
     "optionExplanations": [
-      "",
-      "O item está certo. É a regra do art. 1º, §3º, da Lei 14.133/2021 para recursos de organismo financeiro internacional de que o Brasil seja parte."
+      "Correta. O art. 1º, § 3º, da Lei nº 14.133/2021 admite, em contratações com recursos de organismo financeiro internacional de que o Brasil seja parte, condições peculiares de suas normas, respeitados os requisitos legais.",
+      "Errada. Recusar as condições do organismo financiador ignoraria a exceção legal prevista para empréstimos internacionais."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2807,8 +2807,8 @@
     "answer": 0,
     "explanation": "No regime de dedicação exclusiva de mão de obra, é vedado o compartilhamento de recursos humanos e materiais com outros contratos (Lei 14.133/2021, art. 48, I).",
     "optionExplanations": [
-      "",
-      "O item está certo. No regime de dedicação exclusiva de mão de obra, é vedado o compartilhamento de recursos humanos e materiais com outros contratos (Lei 14.133/2021, art. 48, I)."
+      "Correta. No regime de dedicação exclusiva de mão de obra, é vedado compartilhar recursos humanos e materiais da contratação com outros contratos (Lei nº 14.133/2021, art. 48, I).",
+      "Errada. Permitir o compartilhamento descaracterizaria a dedicação exclusiva, que pressupõe alocação integral à contratante."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2834,8 +2834,8 @@
     "answer": 0,
     "explanation": "É característica da dedicação exclusiva: empregados à disposição nas dependências da contratante, sem compartilhamento (Lei 14.133/2021, art. 48).",
     "optionExplanations": [
-      "",
-      "O item está certo. É característica da dedicação exclusiva: empregados à disposição nas dependências da contratante, sem compartilhamento (Lei 14.133/2021, art. 48)."
+      "Correta. É característica da dedicação exclusiva que os empregados fiquem, em regra, à disposição nas dependências da contratante para prestar os serviços (Lei nº 14.133/2021, art. 48).",
+      "Errada. Negar essa disponibilidade desconsideraria o traço que distingue o regime de outros contratos de serviços."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2861,8 +2861,8 @@
     "answer": 1,
     "explanation": "Ao contrário: a conta-depósito vinculada é instrumento típico e previsto para assegurar obrigações trabalhistas em contratos com dedicação exclusiva (Lei 14.133/2021, art. 121, §3º).",
     "optionExplanations": [
-      "O item está errado. Ao contrário: a conta-depósito vinculada é instrumento típico e previsto para assegurar obrigações trabalhistas em contratos com dedicação exclusiva (Lei 14.133/2021, art. 121, §3º).",
-      ""
+      "Errada. Declarar imprópria a conta vinculada rejeitaria mecanismo criado justamente para garantir verbas trabalhistas dos terceirizados.",
+      "Correta. A conta-depósito vinculada é instrumento típico e previsto para assegurar obrigações trabalhistas em contratos com dedicação exclusiva (Lei nº 14.133/2021, art. 121, § 3º)."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2888,8 +2888,8 @@
     "answer": 0,
     "explanation": "A Lei 14.133/2021, art. 102, prevê a notificação da seguradora sobre a expectativa de sinistro e o início de processo de apuração de descumprimento contratual.",
     "optionExplanations": [
-      "",
-      "O item está certo. A Lei 14.133/2021, art. 102, prevê a notificação da seguradora sobre a expectativa de sinistro e o início de processo de apuração de descumprimento contratual."
+      "Correta. A Lei nº 14.133/2021, art. 102, prevê notificar a seguradora emitente do seguro-garantia sobre expectativa de sinistro e início de processo de apuração de descumprimento contratual.",
+      "Errada. Excluir a notificação da seguradora contrariaria o procedimento legal que a envolve desde a apuração do inadimplemento."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2915,8 +2915,8 @@
     "answer": 0,
     "explanation": "É o disposto no art. 140, I, ‘a’, da Lei 14.133/2021 para o recebimento provisório de obras e serviços.",
     "optionExplanations": [
-      "",
-      "O item está certo. É o disposto no art. 140, I, ‘a’, da Lei 14.133/2021 para o recebimento provisório de obras e serviços."
+      "Correta. O recebimento provisório de obras e serviços cabe ao responsável por acompanhamento e fiscalização, mediante termo detalhado após verificar exigências técnicas (Lei nº 14.133/2021, art. 140, I, “a”).",
+      "Errada. Atribuir o recebimento provisório a outro agente ou dispensar o termo detalhado descumpriria o rito do art. 140."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2942,8 +2942,8 @@
     "answer": 0,
     "explanation": "A Lei 14.133/2021, art. 136, I, admite apostila para registro de empenho de dotações orçamentárias, por não caracterizar alteração contratual.",
     "optionExplanations": [
-      "",
-      "O item está certo. A Lei 14.133/2021, art. 136, I, admite apostila para registro de empenho de dotações orçamentárias, por não caracterizar alteração contratual."
+      "Correta. O registro de empenho de dotações orçamentárias pode ser feito por simples apostila, por não caracterizar alteração do contrato (Lei nº 14.133/2021, art. 136, I).",
+      "Errada. Exigir termo aditivo para mero registro de empenho criaria formalidade que a lei dispensa nesses casos."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2969,8 +2969,8 @@
     "answer": 0,
     "explanation": "A Lei 14.133/2021, art. 118, exige preposto aceito pela administração para representá-la no local da obra ou serviço.",
     "optionExplanations": [
-      "",
-      "O item está certo. A Lei 14.133/2021, art. 118, exige preposto aceito pela administração para representá-la no local da obra ou serviço."
+      "Correta. Nas obras, a contratada deve manter no local preposto aceito pela administração para representá-la na execução contratual (Lei nº 14.133/2021, art. 118).",
+      "Errada. Dispensar preposto no local da obra deixaria a contratante sem interlocutor responsável pela execução."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -2996,8 +2996,8 @@
     "answer": 1,
     "explanation": "O art. 117, §3º, da Lei 14.133/2021 prevê que órgãos de assessoramento jurídico e controle interno auxiliem o fiscal do contrato; a premissa de que o controle interno não pode auxiliar é falsa.",
     "optionExplanations": [
-      "O item está errado. O art. 117, §3º, da Lei 14.133/2021 prevê que órgãos de assessoramento jurídico e controle interno auxiliem o fiscal do contrato; a premissa de que o controle interno não pode auxiliar é falsa.",
-      ""
+      "Errada. Aceitar o item validaria premissa contrária à lei, que expressamente inclui o controle interno no apoio ao fiscal.",
+      "Correta. O art. 117, § 3º, da Lei nº 14.133/2021 prevê que assessoramento jurídico e controle interno auxiliem o fiscal do contrato; a premissa de que o controle interno não pode auxiliar é falsa."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -3023,8 +3023,8 @@
     "answer": 1,
     "explanation": "A vedação do art. 7º, §1º, da Lei 14.133/2021 alcança cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade até o terceiro grau; quarto grau não está abrangido.",
     "optionExplanations": [
-      "O item está errado. A vedação do art. 7º, §1º, da Lei 14.133/2021 alcança cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade até o terceiro grau; quarto grau não está abrangido.",
-      ""
+      "Errada. Estender a vedação ao quarto grau ampliaria impedimento que a lei delimitou expressamente até o terceiro grau.",
+      "Correta. A vedação do art. 7º, § 1º, da Lei nº 14.133/2021 alcança cônjuge, companheiro ou parente até o terceiro grau; parentesco colateral de quarto grau não impede a indicação como fiscal."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -3050,8 +3050,8 @@
     "answer": 1,
     "explanation": "A reabilitação exige também, conforme o caso, transcurso do prazo mínimo da sanção e cumprimento de condições do ato punitivo, como implantação de programa de integridade (Lei 14.133/2021, art. 163); não bastam as duas obrigações citadas.",
     "optionExplanations": [
-      "O item está errado. A reabilitação exige também, conforme o caso, transcurso do prazo mínimo da sanção e cumprimento de condições do ato punitivo, como implantação de programa de integridade (Lei 14.133/2021, art. 163); não bastam as duas obrigações citadas.",
-      ""
+      "Errada. Reduzir a reabilitação a duas obrigações omitiria requisitos temporais e de integridade previstos em lei.",
+      "Correta. A reabilitação exige, além de reparação integral do dano e pagamento da multa, o transcurso do prazo mínimo da sanção e, conforme o caso, programa de integridade (Lei nº 14.133/2021, art. 163)."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
@@ -3077,8 +3077,8 @@
     "answer": 0,
     "explanation": "São critérios expressos do art. 156, §1º, da Lei 14.133/2021 para dosimetria das sanções.",
     "optionExplanations": [
-      "",
-      "O item está certo. São critérios expressos do art. 156, §1º, da Lei 14.133/2021 para dosimetria das sanções."
+      "Correta. Natureza e gravidade da infração, circunstâncias agravantes ou atenuantes e implantação ou aperfeiçoamento de programa de integridade são critérios de dosimetria do art. 156, § 1º, da Lei nº 14.133/2021.",
+      "Errada. Desconsiderar esses critérios na aplicação de sanções afrontaria os parâmetros legais de proporcionalidade da penalidade."
     ],
     "ano": 2024,
     "orgao": "TRE-PE",
