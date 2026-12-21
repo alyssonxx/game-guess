@@ -1,0 +1,73 @@
+/* Academia V20 — 📈 Evolução & Projeção. Mobile-first, camada aditiva:
+   só classes .gga20-*, mesma linguagem visual da V17/V18 (superfícies
+   translúcidas sobre o fundo escuro da Academia). Alvos de toque >= 44px. */
+.gga20 { max-width: 760px; margin: 0 auto; padding: 4px 2px 28px; }
+.gga20-head h3 { margin: 8px 0 10px; font-size: 1.35rem; }
+.gga20-head p { line-height: 1.55; margin: 0 0 14px; }
+.gga20-h { margin: 22px 0 10px; font-size: 1.08rem; }
+.gga20-h small { opacity: .75; font-weight: 600; }
+.gga20-hint { font-size: .88rem; line-height: 1.45; opacity: .85; margin: 8px 0; }
+.gga20-empty { font-size: .92rem; line-height: 1.5; opacity: .85; margin: 6px 0; }
+
+/* KPIs: 1 coluna no celular estreito, 3 a partir de 560px */
+.gga20-kpis { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 6px 0 4px; }
+@media (min-width: 560px) { .gga20-kpis { grid-template-columns: repeat(3, 1fr); } }
+.gga20-kpi { padding: 14px; border-radius: 16px; display: flex; flex-direction: column; gap: 3px;
+  border: 1px solid rgba(255,255,255,.22);
+  background: linear-gradient(160deg, rgba(255,255,255,.09), rgba(255,255,255,.03)); }
+.gga20-kpi.main { border-color: rgba(104,242,219,.65);
+  background: linear-gradient(160deg, rgba(104,242,219,.22), rgba(255,212,90,.1)); }
+.gga20-kpi small { font-size: .72rem; font-weight: 800; letter-spacing: .04em; opacity: .8; }
+.gga20-kpi b { font-size: 1.7rem; line-height: 1.1; }
+.gga20-kpi b span { font-size: 1rem; opacity: .75; }
+.gga20-kpi > span { font-size: .86rem; line-height: 1.4; opacity: .9; }
+
+/* gráfico */
+.gga20-chart { width: 100%; height: auto; display: block; border-radius: 16px;
+  border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.04); }
+.gga20-line { fill: none; stroke: #68f2db; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.gga20-dot { fill: #ffd45a; stroke: rgba(0,0,0,.35); stroke-width: 1; }
+.gga20-dot.proj { fill: #68f2db; }
+.gga20-grid { stroke: rgba(255,255,255,.1); stroke-width: 1; }
+.gga20-goal { stroke: #ffd45a; stroke-width: 1.6; stroke-dasharray: 6 5; opacity: .85; }
+.gga20-proj { stroke: #68f2db; stroke-width: 2.4; stroke-dasharray: 2 6; stroke-linecap: round; }
+.gga20-band { fill: rgba(104,242,219,.14); stroke: none; }
+.gga20-axis { fill: currentColor; opacity: .7; font-size: 12px; font-weight: 600; }
+
+/* meta / chips */
+.gga20-goals { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; font-weight: 700; }
+.gga20-chip { min-height: 44px; min-width: 56px; padding: 9px 14px; border-radius: 999px; cursor: pointer;
+  font: inherit; font-weight: 800; color: inherit;
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.24); }
+.gga20-chip.on { background: linear-gradient(135deg,#68f2db,#ffd45a); color: #12302a; border: 0; }
+.gga20-week { padding: 14px; border-radius: 16px; border: 1px solid rgba(255,255,255,.2);
+  background: linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.03)); }
+.gga20-week-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; margin-bottom: 10px; }
+.gga20-week small { display: block; margin-top: 8px; opacity: .85; line-height: 1.45; }
+.gga20-bar { display: block; height: 12px; border-radius: 999px; overflow: hidden; background: rgba(255,255,255,.12); }
+.gga20-bar > i { display: block; height: 100%; border-radius: inherit;
+  background: linear-gradient(90deg,#ff8a5a,#ffd45a,#68f2db); transition: width .3s ease; }
+.gga20-bar.sm { flex: 0 1 110px; height: 9px; }
+
+/* plano de ataque + linhas */
+.gga20-attack { display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.09); }
+.gga20-rank { flex: 0 0 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
+  font-weight: 900; color: #12302a; background: linear-gradient(135deg,#68f2db,#ffd45a); }
+.gga20-attack-name { flex: 1 1 190px; min-width: 0; line-height: 1.35; }
+.gga20-attack-name small { display: block; opacity: .8; }
+.gga20-sugg { font-size: 1.05rem; white-space: nowrap; }
+.gga20-attack-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.gga20-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.09); }
+.gga20-row-name { flex: 1 1 180px; min-width: 0; line-height: 1.35; }
+.gga20-row-name small { display: block; opacity: .75; }
+.gga20-mini { min-height: 44px; padding: 9px 14px; border-radius: 11px; cursor: pointer;
+  font: inherit; font-weight: 800; border: 0;
+  background: linear-gradient(135deg,#68f2db,#ffd45a); color: #12302a; }
+.gga20-mini.ghost { background: rgba(255,255,255,.08); color: inherit;
+  border: 1px solid rgba(255,255,255,.24); }
+.gga20-mini:active, .gga20-chip:active, .gga20-cta:active { transform: scale(.98); }
+.gga20-cta { display: block; width: 100%; min-height: 54px; padding: 14px 18px; border: 0;
+  border-radius: 14px; font: inherit; font-weight: 900; font-size: 1.02rem; cursor: pointer;
+  margin: 14px 0 4px; background: linear-gradient(135deg,#68f2db,#ffd45a); color: #12302a; }
