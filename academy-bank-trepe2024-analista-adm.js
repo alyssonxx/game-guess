@@ -32,8 +32,8 @@
       "answer": 0,
       "explanation": "O texto lista hipóteses concretas de troca ou devolução: promessa do vendedor (art. 30 do CDC), vício do produto (art. 18) e compra fora do estabelecimento físico (art. 49).",
       "optionExplanations": [
-        "",
-        "O item está certo. O texto lista hipóteses concretas de troca ou devolução: promessa do vendedor (art. 30 do CDC), vício do produto (art. 18) e compra fora do estabelecimento físico (art. 49)."
+        "Correta. O autor nega um direito geral de arrependimento: troca ou devolução só surgem em hipóteses delimitadas, como oferta vinculante do vendedor, defeito do bem ou contratação fora da loja (arts. 30, 18 e 49 do CDC).",
+        "Errada. Marcar errado suporia que o texto concede a troca por simples preferência do comprador; ele faz o contrário, ao condicionar a medida a situações previstas em lei ou prometidas pelo fornecedor."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -59,8 +59,8 @@
       "answer": 0,
       "explanation": "O autor afirma que, sob a ótica jurídica, o cliente só tem razão quando a lei lhe dá amparo; o aforismo serve à fidelização comercial, não à realidade legal.",
       "optionExplanations": [
-        "",
-        "O item está certo. O autor afirma que, sob a ótica jurídica, o cliente só tem razão quando a lei lhe dá amparo; o aforismo serve à fidelização comercial, não à realidade legal."
+        "Correta. O ditado é explicado como estratégia para preservar a clientela e evitar propaganda negativa, mas, juridicamente, a pretensão do consumidor só prevalece quando uma norma a ampara.",
+        "Errada. Esta opção nega a distinção central do artigo entre lógica comercial e lógica jurídica; para o autor, fidelizar o cliente não transforma toda exigência dele em direito."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -86,8 +86,8 @@
       "answer": 1,
       "explanation": "O texto atribui a exigência a um critério pessoal do que seria justo, sem afirmar que ele derive da falta de conhecimento das leis; a relação de causa posta no item não consta do texto.",
       "optionExplanations": [
-        "O item está errado. O texto atribui a exigência a um critério pessoal do que seria justo, sem afirmar que ele derive da falta de conhecimento das leis; a relação de causa posta no item não consta do texto.",
-        ""
+        "Errada. O texto menciona o critério pessoal de justiça, mas não afirma que ele nasça da ignorância das leis; acrescentar essa relação de causa é extrapolar o que foi dito.",
+        "Correta. Em interpretação, causa não expressa não pode ser presumida: o autor constata a crença subjetiva do consumidor e defende uma consciência mínima de direitos, sem ligar uma coisa à outra como origem necessária."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -113,8 +113,8 @@
       "answer": 1,
       "explanation": "Em “que acabou de adquirir”, “acabou” integra locução verbal e não é, sozinho, o núcleo da oração; por isso o item foi alterado para errado no gabarito definitivo.",
       "optionExplanations": [
-        "O item está errado. Em “que acabou de adquirir”, “acabou” integra locução verbal e não é, sozinho, o núcleo da oração; por isso o item foi alterado para errado no gabarito definitivo.",
-        ""
+        "Errada. Embora os sujeitos implícitos remetam a “uma pessoa”, “acabou de adquirir” forma locução verbal; “acabou”, isolado, não é o núcleo da oração, e isso invalida a afirmação feita em conjunto.",
+        "Correta. O ponto decisivo é a locução “acabou de adquirir”: o verbo principal carrega o sentido de comprar e o auxiliar marca o aspecto, por isso a análise do item falha nesse termo, ao contrário de “queria” e “preferia”."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -140,8 +140,8 @@
       "answer": 0,
       "explanation": "Ambas exercem função de sujeito: o aforismo é sujeito de “é bastante conhecido” e “direito do consumidor” é sujeito de “tem sentido”.",
       "optionExplanations": [
-        "",
-        "O item está certo. Ambas exercem função de sujeito: o aforismo é sujeito de “é bastante conhecido” e “direito do consumidor” é sujeito de “tem sentido”."
+        "Correta. Pergunte “o que é bastante conhecido?” e “o que tem sentido de conjunto de normas?”: nas duas orações a expressão citada ocupa a posição de sujeito, ainda que uma seja uma frase citada e a outra um sintagma nominal.",
+        "Errada. Não confunda forma com função: mesmo sendo um aforismo entre aspas, ele funciona sintaticamente como sujeito, tal como “direito do consumidor” na outra oração."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -167,8 +167,8 @@
       "answer": 0,
       "explanation": "Não há artigo definido antes de “marcas” e “lojas” (substantivos no plural usados genericamente), logo não cabe crase; “à marcas” e “à lojas” são incorretos.",
       "optionExplanations": [
-        "",
-        "O item está certo. Não há artigo definido antes de “marcas” e “lojas” (substantivos no plural usados genericamente), logo não cabe crase; “à marcas” e “à lojas” são incorretos."
+        "Correta. Crase exige preposição “a” somada a artigo definido feminino; em “a marcas e a lojas” há só preposição diante de plurais genéricos, sem artigo, logo “à marcas” e “à lojas” violam a norma.",
+        "Errada. A troca só pareceria inofensiva se houvesse artigo oculto, mas “fidelidade a marcas” usa os substantivos de modo indeterminado; sem artigo definido, não há fusão que justifique o acento grave."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -194,8 +194,8 @@
       "answer": 1,
       "explanation": "“Para ilustrar” é oração reduzida de infinitivo deslocada no início do período, devendo ser separada por vírgula; a supressão prejudica a pontuação.",
       "optionExplanations": [
-        "O item está errado. “Para ilustrar” é oração reduzida de infinitivo deslocada no início do período, devendo ser separada por vírgula; a supressão prejudica a pontuação.",
-        ""
+        "Errada. “Para ilustrar” abre o período como oração reduzida deslocada, com valor de finalidade; a vírgula marca essa fronteira e não é mera pausa facultativa nesse contexto.",
+        "Correta. Quando a oração de finalidade vem anteposta e deslocada da ordem direta, a pontuação a separa da oração principal; retirar a vírgula compromete essa marcação estrutural."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -221,8 +221,8 @@
       "answer": 1,
       "explanation": "Em “possui o direito que alega”, o pronome relativo “que” retoma “o direito”, e não “o consumidor”, que é o sujeito de “alega”.",
       "optionExplanations": [
-        "O item está errado. Em “possui o direito que alega”, o pronome relativo “que” retoma “o direito”, e não “o consumidor”, que é o sujeito de “alega”.",
-        ""
+        "Errada. Teste pela substituição: “possui o direito o qual alega”; o relativo retoma “o direito”, objeto de “alega”, enquanto “o consumidor” é quem pratica a ação de alegar.",
+        "Correta. O referente do pronome relativo é o antecedente que ele substitui na oração subordinada; aqui esse antecedente é “o direito”, e não o sujeito “o consumidor”."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -248,8 +248,8 @@
       "answer": 0,
       "explanation": "O parágrafo final conclui que retomar fatos passados por meio de uma história é representação/construção da mente, logo, ficção.",
       "optionExplanations": [
-        "",
-        "O item está certo. O parágrafo final conclui que retomar fatos passados por meio de uma história é representação/construção da mente, logo, ficção."
+        "Correta. A conclusão amplia o conceito de ficção: narrar hoje um fato passado não reproduz o fato, mas constrói uma representação dele em palavras, e é nesse sentido teórico que o relato é ficcional.",
+        "Errada. Negar o item seria restringir a ficção à fantasia inventada, justamente a noção inicial que o texto supera ao tratar todo relato como representação construída da realidade."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -275,8 +275,8 @@
       "answer": 1,
       "explanation": "O texto amplia o conceito de ficção a todo relato que representa a realidade, sem delimitá-lo nem reduzir seu alcance.",
       "optionExplanations": [
-        "O item está errado. O texto amplia o conceito de ficção a todo relato que representa a realidade, sem delimitá-lo nem reduzir seu alcance.",
-        ""
+        "Errada. O texto alarga, e não estreita, o campo da ficção: se todo relato representa o real, as obras ficcionais não ficam confinadas a um gênero bem delimitado e de alcance pequeno.",
+        "Correta. A tese final tem alcance amplo, pois alcança qualquer narrativa que retome acontecimentos passados; por isso descrever a ficção como conjunto fechado e reduzido contraria o argumento."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -302,8 +302,8 @@
       "answer": 1,
       "explanation": "O texto diz que, para os autores, a ficção não é mentira, mas não a opõe a uma “visão comum nos meios acadêmicos”; esse acréscimo não está no texto.",
       "optionExplanations": [
-        "O item está errado. O texto diz que, para os autores, a ficção não é mentira, mas não a opõe a uma “visão comum nos meios acadêmicos”; esse acréscimo não está no texto.",
-        ""
+        "Errada. Aumont e Marie realmente chamam a ficção de simulacro e negam que ela seja mentira, mas o texto não atribui a ideia de mentira a uma visão comum dos meios acadêmicos.",
+        "Correta. Em interpretação, um acréscimo não dito invalida o item mesmo com o restante verdadeiro: falta no texto a oposição explícita a um suposto consenso acadêmico."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -329,8 +329,8 @@
       "answer": 1,
       "explanation": "“Construção da mente de uma pessoa” traz “da mente” como complemento ligado a “construção”; trocar por “mental” altera a estrutura e o sentido original do trecho.",
       "optionExplanations": [
-        "O item está errado. “Construção da mente de uma pessoa” traz “da mente” como complemento ligado a “construção”; trocar por “mental” altera a estrutura e o sentido original do trecho.",
-        ""
+        "Errada. “Da mente” liga-se a “construção” e vem encadeado a “de uma pessoa”; trocar só esse trecho por “mental” reorganiza a relação e não preserva integralmente o sentido e a estrutura originais.",
+        "Correta. Nem toda locução troca livremente pelo adjetivo correspondente: aqui a substituição altera o encadeamento “construção da mente de uma pessoa”, razão pela qual a equivalência afirmada no item não se sustenta."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -356,8 +356,8 @@
       "answer": 1,
       "explanation": "“Todo o relato trata-se de” é incorreto: o verbo tratar-se, nessa acepção, é impessoal (“trata-se de uma tentativa”), sem sujeito expresso como “todo o relato”.",
       "optionExplanations": [
-        "O item está errado. “Todo o relato trata-se de” é incorreto: o verbo tratar-se, nessa acepção, é impessoal (“trata-se de uma tentativa”), sem sujeito expresso como “todo o relato”.",
-        ""
+        "Errada. Na acepção de “ser o caso de”, “tratar-se de” é impessoal e permanece na terceira pessoa do singular, sem sujeito; “todo o relato trata-se de” atribui um sujeito indevido à construção.",
+        "Correta. A reescrita adequada manteria a impessoalidade, como em “trata-se de uma tentativa...”; ao colocar “todo o relato” como sujeito de “trata-se”, a proposta quebra o regime dessa locução."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -383,8 +383,8 @@
       "answer": 0,
       "explanation": "Nas três ocorrências (“pode ser uma fantasia/ficção científica/romance”), “pode” indica possibilidade, e não permissão ou capacidade.",
       "optionExplanations": [
-        "",
-        "O item está certo. Nas três ocorrências (“pode ser uma fantasia/ficção científica/romance”), “pode” indica possibilidade, e não permissão ou capacidade."
+        "Correta. “Pode ser fantasia”, “pode ser ficção científica” e “pode ser romance” enumeram possibilidades de realização da ficção, sem ideia de permissão concedida a alguém.",
+        "Errada. “Poder” também expressa capacidade ou autorização, mas o contexto aqui é classificatório: ele apresenta formas possíveis, não algo que a ficção esteja autorizada ou seja capaz de fazer."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -410,8 +410,8 @@
       "answer": 1,
       "explanation": "O “mas” opõe o caráter realista do romance comum ao fato de seu enredo/personagens serem inventados; não se opõe à enumeração anterior das formas de ficção.",
       "optionExplanations": [
-        "O item está errado. O “mas” opõe o caráter realista do romance comum ao fato de seu enredo/personagens serem inventados; não se opõe à enumeração anterior das formas de ficção.",
-        ""
+        "Errada. O “mas” contrasta “romance comum, totalmente realista” com “enredo, personagens ou ambientes inventados”; a oposição é interna a esse exemplo, e não contra a lista de formas de ficção.",
+        "Correta. Para achar o alvo de uma conjunção adversativa, olhe o segmento imediatamente anterior: é o realismo do romance que é contraposto ao caráter inventado de seus elementos."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -437,8 +437,8 @@
       "answer": 0,
       "explanation": "Com “francês”, o adjetivo passaria a concordar com “cinema” (“teóricos de cinema francês”), construção gramatical, mas com sentido e relações sintáticas diferentes dos originais.",
       "optionExplanations": [
-        "",
-        "O item está certo. Com “francês”, o adjetivo passaria a concordar com “cinema” (“teóricos de cinema francês”), construção gramatical, mas com sentido e relações sintáticas diferentes dos originais."
+        "Correta. Com “francês” no singular, o adjetivo passa a qualificar “cinema” (“cinema francês”), frase gramatical, mas já não diz que os teóricos são franceses; mudam o sentido e a ligação sintática.",
+        "Errada. A substituição não gera erro de concordância, pois “francês” encontra um novo substantivo singular para modificar; o efeito é semântico-sintático, e não de incorreção formal."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -464,8 +464,8 @@
       "answer": 1,
       "explanation": "Na construção “esquecer-se de”, o verbo é pronominal; suprimir o pronome em “não podemos esquecer de que” prejudica a correção gramatical exigida pela regência.",
       "optionExplanations": [
-        "O item está errado. Na construção “esquecer-se de”, o verbo é pronominal; suprimir o pronome em “não podemos esquecer de que” prejudica a correção gramatical exigida pela regência.",
-        ""
+        "Errada. Com complemento iniciado por “de”, usa-se a forma pronominal “esquecer-se de que”; retirar o “nos” deixa “esquecer de que”, construção que a norma culta não admite nesse emprego.",
+        "Correta. Compare os regimes: “esquecer algo” é transitivo direto, mas “esquecer-se de algo” exige o pronome; como o texto traz “de que”, o pronome não pode simplesmente sumir."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -491,8 +491,8 @@
       "answer": 0,
       "explanation": "A autora afirma que comunicar não se limita a transmitir informações: envolve interagir e agir sobre o outro.",
       "optionExplanations": [
-        "",
-        "O item está certo. A autora afirma que comunicar não se limita a transmitir informações: envolve interagir e agir sobre o outro."
+        "Correta. A autora desloca o centro da comunicação da mera transferência de dados para a interação: comunicar é também agir sobre o outro dentro dos grupos sociais.",
+        "Errada. Dizer que o texto aceita a visão puramente informacional ignora a ressalva “mais do que simplesmente informação”, que é justamente a tese defendida."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -518,8 +518,8 @@
       "answer": 1,
       "explanation": "Em “é para interagir que nos comunicamos”, suprimir “é” e “que” quebra a estrutura enfática e a correção do período; o gabarito definitivo alterou o item para errado.",
       "optionExplanations": [
-        "O item está errado. Em “é para interagir que nos comunicamos”, suprimir “é” e “que” quebra a estrutura enfática e a correção do período; o gabarito definitivo alterou o item para errado.",
-        ""
+        "Errada. “É para interagir que...” é construção de realce; suprimir “é” e “que” desmonta esse molde enfático e não é uma alteração gramaticalmente neutra do período, como reconheceu o gabarito definitivo ao mudar o item para errado.",
+        "Correta. O par “é... que” funciona como estrutura de focalização sobre “para interagir”; mexer nos dois elementos ao mesmo tempo altera a arquitetura da frase, e não apenas retira palavras supérfluas."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -545,8 +545,8 @@
       "answer": 1,
       "explanation": "O texto é expositivo-argumentativo, sem sequência narrativa de fatos; não há combinação com tipologia narrativa.",
       "optionExplanations": [
-        "O item está errado. O texto é expositivo-argumentativo, sem sequência narrativa de fatos; não há combinação com tipologia narrativa.",
-        ""
+        "Errada. O texto expõe e defende uma concepção de comunicação, sem narrar uma sequência de fatos com personagens e enredo; não há, portanto, tipologia narrativa combinada à expositiva.",
+        "Correta. Tipologia se identifica pela estrutura predominante: aqui há exposição argumentativa de ideias sobre interação, e não relato de acontecimentos, o que afasta a combinação afirmada no item."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -572,8 +572,8 @@
       "answer": 1,
       "explanation": "O registro do estatuto não basta: o acesso ao fundo partidário e à propaganda gratuita depende do desempenho eleitoral previsto no art. 17, § 3.º, da CF (cláusula de desempenho).",
       "optionExplanations": [
-        "O item está errado. O registro do estatuto não basta: o acesso ao fundo partidário e à propaganda gratuita depende do desempenho eleitoral previsto no art. 17, § 3.º, da CF (cláusula de desempenho).",
-        ""
+        "Errada. Registrar o estatuto no TSE habilita o partido a funcionar, mas fundo partidário e tempo gratuito de rádio e TV dependem de atingir a cláusula de desempenho do art. 17, § 3.º, da CF; registro, sozinho, não é condição suficiente.",
+        "Correta. A pegadinha está no “suficiente”: a Constituição condiciona o acesso a recursos do fundo e à propaganda gratuita ao desempenho eleitoral mínimo, de modo que um partido registrado pode ficar sem ambos."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -599,8 +599,8 @@
       "answer": 1,
       "explanation": "A regra é a verificação na posse, mas há exceção: para o cargo de vereador, os 18 anos devem estar completos na data do registro da candidatura (art. 14, § 3.º, VI, da CF).",
       "optionExplanations": [
-        "O item está errado. A regra é a verificação na posse, mas há exceção: para o cargo de vereador, os 18 anos devem estar completos na data do registro da candidatura (art. 14, § 3.º, VI, da CF).",
-        ""
+        "Errada. A regra geral é aferir a idade mínima na posse, mas o vereador é a exceção expressa: os 18 anos devem estar completos já na data do registro da candidatura (art. 14, § 3.º, VI, “d”, da CF).",
+        "Correta. Expressões como “em todos os casos” pedem busca de exceção; aqui ela existe e está na própria Constituição, que antecipa para o registro a verificação da idade do candidato a vereador."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -626,8 +626,8 @@
       "answer": 0,
       "explanation": "A Lei n.º 9.504/1997 (art. 10, § 5.º) permite aos órgãos de direção partidária preencher as vagas remanescentes após as convenções, até o prazo legal.",
       "optionExplanations": [
-        "",
-        "O item está certo. A Lei n.º 9.504/1997 (art. 10, § 5.º) permite aos órgãos de direção partidária preencher as vagas remanescentes após as convenções, até o prazo legal."
+        "Correta. A convenção não precisa esgotar o número de candidaturas a que o partido tem direito: a Lei n.º 9.504/1997, art. 10, § 5.º, autoriza os órgãos de direção a preencher depois as vagas remanescentes, dentro do prazo legal.",
+        "Errada. Negar o item suporia que vaga não preenchida na convenção se perde; a lei eleitoral prevê justamente o preenchimento posterior das vagas que sobrarem, para não desperdiçar o limite de candidaturas."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -653,8 +653,8 @@
       "answer": 1,
       "explanation": "A cota de 30% a 70% por sexo (art. 10, § 3.º, da Lei n.º 9.504/1997) deve ser efetivamente preenchida no registro, conforme entendimento do TSE; não basta reservar.",
       "optionExplanations": [
-        "O item está errado. A cota de 30% a 70% por sexo (art. 10, § 3.º, da Lei n.º 9.504/1997) deve ser efetivamente preenchida no registro, conforme entendimento do TSE; não basta reservar.",
-        ""
+        "Errada. A cota de gênero do art. 10, § 3.º, da Lei n.º 9.504/1997 não é mera reserva formal: segundo o TSE, os percentuais de 30% a 70% por sexo devem estar efetivamente preenchidos no registro das candidaturas.",
+        "Correta. O erro está em separar reservar de preencher: se o partido pudesse registrar abaixo do mínimo, a cota viraria promessa vazia; por isso a jurisprudência exige o preenchimento real das vagas."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -680,8 +680,8 @@
       "answer": 0,
       "explanation": "Cabe ao partido inserir os dados do novo filiado no sistema eletrônico da Justiça Eleitoral; na mudança de partido de filiado eleito, a Justiça Eleitoral intima pessoalmente a agremiação anterior para ciência da saída (Lei n.º 9.096/1995 e regulamentação do TSE sobre filiação partidária).",
       "optionExplanations": [
-        "",
-        "O item está certo. Cabe ao partido inserir os dados do novo filiado no sistema eletrônico da Justiça Eleitoral; na mudança de partido de filiado eleito, a Justiça Eleitoral intima pessoalmente a agremiação anterior para ciência da saída (Lei n.º 9.096/1995 e regulamentação do TSE sobre filiação partidária)."
+        "Correta. São duas tarefas distintas e o item as atribui corretamente: o partido alimenta o sistema eletrônico com os dados do novo filiado, e, na troca de partido de quem já é eleito, a Justiça Eleitoral intima pessoalmente a agremiação de origem para ciência da saída.",
+        "Errada. Rejeitar o item confundiria os papéis: inserir dados de filiação é dever partidário, enquanto dar ciência formal ao partido abandonado por mandatário eleito é ato da Justiça Eleitoral, com intimação pessoal."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -707,8 +707,8 @@
       "answer": 1,
       "explanation": "Há outras hipóteses de justa causa para a desfiliação sem perda do mandato, como a anuência do partido e a janela partidária (art. 22-A da Lei n.º 9.096/1995); não são apenas duas exceções.",
       "optionExplanations": [
-        "O item está errado. Há outras hipóteses de justa causa para a desfiliação sem perda do mandato, como a anuência do partido e a janela partidária (art. 22-A da Lei n.º 9.096/1995); não são apenas duas exceções.",
-        ""
+        "Errada. O art. 22-A da Lei n.º 9.096/1995 lista mais hipóteses de justa causa além de mudança de programa e discriminação política, como a anuência do partido e a janela partidária; limitar as exceções a duas torna o item falso.",
+        "Correta. Embora o mandato pertença em regra ao partido, a lei reconhece várias saídas sem perda do cargo; basta lembrar a janela partidária, aberta periodicamente para troca de legenda, para ver que a lista do item está incompleta."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -734,8 +734,8 @@
       "answer": 1,
       "explanation": "A Lei n.º 14.133/2021 admite sigilo também do orçamento estimado da contratação (art. 24), além do diferimento da publicidade das propostas (art. 13).",
       "optionExplanations": [
-        "O item está errado. A Lei n.º 14.133/2021 admite sigilo também do orçamento estimado da contratação (art. 24), além do diferimento da publicidade das propostas (art. 13).",
-        ""
+        "Errada. A Lei n.º 14.133/2021 admite sigilo em mais de um ponto: além de diferir a publicidade das propostas até a abertura (art. 13), permite manter sigiloso o orçamento estimado da contratação (art. 24).",
+        "Correta. O item acerta ao falar do sigilo das propostas, mas erra ao fechar a porta para qualquer outro: o orçamento sigiloso é instrumento expresso da nova lei para não ancorar os preços ofertados."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -761,8 +761,8 @@
       "answer": 1,
       "explanation": "Fornecedor exclusivo, com inviabilidade de competição, é hipótese de inexigibilidade de licitação (art. 74, I, da Lei n.º 14.133/2021), e não de dispensa.",
       "optionExplanations": [
-        "O item está errado. Fornecedor exclusivo, com inviabilidade de competição, é hipótese de inexigibilidade de licitação (art. 74, I, da Lei n.º 14.133/2021), e não de dispensa.",
-        ""
+        "Errada. Quando só um fornecedor pode atender e a competição é inviável, o caso é de inexigibilidade (art. 74, I, da Lei n.º 14.133/2021); dispensa é hipótese diversa, em que licitar seria possível, mas a lei autoriza não licitar.",
+        "Correta. Guarde o critério: inviabilidade de competição gera inexigibilidade, porque não há disputa possível; a dispensa pressupõe competição viável que o legislador, por conveniência, tornou facultativa."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -788,8 +788,8 @@
       "answer": 0,
       "explanation": "É o que dispõe o art. 6.º, XLI, da Lei n.º 14.133/2021: pregão obrigatório para bens e serviços comuns, com julgamento por menor preço ou maior desconto.",
       "optionExplanations": [
-        "",
-        "O item está certo. É o que dispõe o art. 6.º, XLI, da Lei n.º 14.133/2021: pregão obrigatório para bens e serviços comuns, com julgamento por menor preço ou maior desconto."
+        "Correta. Para bens e serviços comuns, aqueles cujos padrões de desempenho e qualidade são objetivamente definíveis, o pregão é obrigatório e julga por menor preço ou maior desconto (art. 6.º, XLI, da Lei n.º 14.133/2021).",
+        "Errada. Negar o item seria tratar o pregão como faculdade; na Lei n.º 14.133/2021 ele é a modalidade imposta para o objeto comum, justamente para padronizar a disputa pelo preço."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -815,8 +815,8 @@
       "answer": 0,
       "explanation": "O STF (Tema 532) admite a delegação do poder de polícia, inclusive para aplicação de multas de trânsito, a sociedade de economia mista de capital majoritariamente público que preste serviço público próprio do Estado.",
       "optionExplanations": [
-        "",
-        "O item está certo. O STF (Tema 532) admite a delegação do poder de polícia, inclusive para aplicação de multas de trânsito, a sociedade de economia mista de capital majoritariamente público que preste serviço público próprio do Estado."
+        "Correta. No Tema 532, o STF admitiu delegar poder de polícia, inclusive a aplicação de multas de trânsito, a sociedade de economia mista de capital majoritariamente público que preste serviço público próprio do Estado.",
+        "Errada. A delegação não é proibida em bloco: o que o STF veda é entregar poder de polícia a particular em sentido estrito; entidade estatal de capital majoritariamente público, prestando serviço típico, pode recebê-lo."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -842,8 +842,8 @@
       "answer": 0,
       "explanation": "Funções de confiança são de livre nomeação e exoneração (art. 37, V, da CF), destinadas a servidores ocupantes de cargo efetivo, sem novo concurso para a função.",
       "optionExplanations": [
-        "",
-        "O item está certo. Funções de confiança são de livre nomeação e exoneração (art. 37, V, da CF), destinadas a servidores ocupantes de cargo efetivo, sem novo concurso para a função."
+        "Correta. Função de confiança é de livre nomeação e exoneração (art. 37, V, da CF) e é exercida por servidor de cargo efetivo, sem novo concurso para assumir a função; o concurso foi o do cargo de origem.",
+        "Errada. Não confunda função de confiança com cargo efetivo: para este, o concurso é indispensável; para aquela, a Constituição prevê provimento discricionário entre servidores efetivos."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -869,8 +869,8 @@
       "answer": 1,
       "explanation": "O decreto autônomo do art. 84, VI, “a”, da CF só pode dispor sobre organização e funcionamento da administração federal se não implicar aumento de despesa nem criação ou extinção de órgãos públicos.",
       "optionExplanations": [
-        "O item está errado. O decreto autônomo do art. 84, VI, “a”, da CF só pode dispor sobre organização e funcionamento da administração federal se não implicar aumento de despesa nem criação ou extinção de órgãos públicos.",
-        ""
+        "Errada. O decreto autônomo do art. 84, VI, “a”, da CF só organiza a administração federal se não houver aumento de despesa nem criação ou extinção de órgãos; com esses efeitos, exige-se lei.",
+        "Correta. Há dois decretos diferentes no item: o regulamentar, para fiel execução da lei, e o autônomo, de alcance estreito; o erro é estender o segundo além dos limites constitucionais expressos."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -896,8 +896,8 @@
       "answer": 1,
       "explanation": "Quem emite opinião técnica ou jurídica de órgão consultivo é o parecer; resolução é ato normativo/deliberativo de órgão colegiado.",
       "optionExplanations": [
-        "O item está errado. Quem emite opinião técnica ou jurídica de órgão consultivo é o parecer; resolução é ato normativo/deliberativo de órgão colegiado.",
-        ""
+        "Errada. Opinião técnica ou jurídica de órgão consultivo é parecer, ato opinativo; resolução é ato normativo ou deliberativo, típico de órgãos colegiados, e não simples manifestação de opinião.",
+        "Correta. A troca de nomes é o erro clássico: quem opina é o parecer, que em regra não vincula; a resolução decide ou normatiza, produzindo efeitos próprios."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -923,8 +923,8 @@
       "answer": 0,
       "explanation": "Para o STF, a concessão de aposentadoria é ato complexo, que só se aperfeiçoa com o registro/aprovação pelo Tribunal de Contas (art. 71, III, da CF).",
       "optionExplanations": [
-        "",
-        "O item está certo. Para o STF, a concessão de aposentadoria é ato complexo, que só se aperfeiçoa com o registro/aprovação pelo Tribunal de Contas (art. 71, III, da CF)."
+        "Correta. Para o STF, a aposentadoria se aperfeiçoa em duas vontades convergentes: a do ente que concede o benefício e a do Tribunal de Contas, que aprecia a legalidade e registra o ato (art. 71, III, da CF); daí ser ato complexo.",
+        "Errada. Não é ato simples nem composto: sem o registro pelo Tribunal de Contas, a concessão não se completa, e essa dependência de dois órgãos distintos é a marca do ato complexo."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -950,8 +950,8 @@
       "answer": 1,
       "explanation": "A ação regressiva exige dolo ou culpa do agente (art. 37, § 6.º, da CF): a responsabilidade do Estado é objetiva, mas a do agente, subjetiva.",
       "optionExplanations": [
-        "O item está errado. A ação regressiva exige dolo ou culpa do agente (art. 37, § 6.º, da CF): a responsabilidade do Estado é objetiva, mas a do agente, subjetiva.",
-        ""
+        "Errada. O regresso contra o agente exige dolo ou culpa (art. 37, § 6.º, da CF): a responsabilidade do Estado perante a vítima é objetiva, mas a do servidor perante o Estado é subjetiva.",
+        "Correta. São dois planos diferentes: o Estado indeniza sem discutir culpa, mas só cobra de volta do agente se provar que ele agiu com dolo ou culpa, além de conduta, dano e nexo."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -977,8 +977,8 @@
       "answer": 0,
       "explanation": "A responsabilidade por danos nucleares é objetiva (art. 21, XXIII, “d”, da CF), independentemente de culpa, por ação ou omissão.",
       "optionExplanations": [
-        "",
-        "O item está certo. A responsabilidade por danos nucleares é objetiva (art. 21, XXIII, “d”, da CF), independentemente de culpa, por ação ou omissão."
+        "Correta. A Constituição declara a responsabilidade civil por danos nucleares independente de culpa (art. 21, XXIII, “d”), alcançando tanto a ação quanto a omissão que os cause.",
+        "Errada. Negar o item exigiria provar culpa em acidente nuclear, o que a norma constitucional expressamente dispensa diante do risco excepcional dessa atividade."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1004,8 +1004,8 @@
       "answer": 0,
       "explanation": "Mesmo as normas de eficácia limitada produzem efeitos, ao menos negativos (revogam normas contrárias e vinculam o legislador); não há norma constitucional destituída de eficácia.",
       "optionExplanations": [
-        "",
-        "O item está certo. Mesmo as normas de eficácia limitada produzem efeitos, ao menos negativos (revogam normas contrárias e vinculam o legislador); não há norma constitucional destituída de eficácia."
+        "Correta. Nenhuma norma constitucional é letra morta: mesmo a de eficácia limitada produz efeitos ao menos negativos, como revogar normas anteriores contrárias e impedir leis futuras incompatíveis, além de vincular o legislador.",
+        "Errada. Eficácia limitada não significa eficácia zero; significa que a produção plena de efeitos depende de regulamentação, mas algum grau de eficácia a norma sempre possui desde a promulgação."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1031,8 +1031,8 @@
       "answer": 1,
       "explanation": "A República se caracteriza pelo conjunto de eletividade, temporariedade dos mandatos e responsabilidade dos governantes; a eletividade, isoladamente, não a define de forma essencial.",
       "optionExplanations": [
-        "O item está errado. A República se caracteriza pelo conjunto de eletividade, temporariedade dos mandatos e responsabilidade dos governantes; a eletividade, isoladamente, não a define de forma essencial.",
-        ""
+        "Errada. A República se define pelo conjunto de eletividade, temporariedade dos mandatos e responsabilidade dos governantes; eleger, sozinho, não basta, pois até monarquias podem ter cargos eletivos.",
+        "Correta. O erro está em isolar uma característica: sem mandato por prazo certo e sem responsabilização de quem governa, a simples eleição não configura o regime republicano."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1058,8 +1058,8 @@
       "answer": 1,
       "explanation": "A CF exige caráter nacional dos partidos políticos (art. 17, I), sem exceção para fases iniciais de criação.",
       "optionExplanations": [
-        "O item está errado. A CF exige caráter nacional dos partidos políticos (art. 17, I), sem exceção para fases iniciais de criação.",
-        ""
+        "Errada. O caráter nacional é preceito obrigatório dos partidos políticos (art. 17, I, da CF), sem período de graça para atuação regional nas fases iniciais de criação.",
+        "Correta. Partido regional é vedado desde a origem: a Constituição exige atuação nacional como condição de existência da agremiação, e não como meta a alcançar depois de criada."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1085,8 +1085,8 @@
       "answer": 0,
       "explanation": "A historicidade indica que os direitos fundamentais surgem e se expandem ao longo da história, concepção expressa nas gerações/dimensões de direitos.",
       "optionExplanations": [
-        "",
-        "O item está certo. A historicidade indica que os direitos fundamentais surgem e se expandem ao longo da história, concepção expressa nas gerações/dimensões de direitos."
+        "Correta. Dizer que os direitos fundamentais têm historicidade é reconhecer que eles nascem e se expandem ao longo do tempo, ideia organizada didaticamente nas gerações ou dimensões de direitos.",
+        "Errada. Historicidade não é atemporalidade: cada dimensão surge de lutas e contextos históricos próprios, como os direitos civis, depois os sociais e mais tarde os difusos."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1112,8 +1112,8 @@
       "answer": 0,
       "explanation": "O STF reconheceu o poder normativo do CNJ (ADC 12), que também fiscaliza o cumprimento de seus atos pelos tribunais (art. 103-B, § 4.º, da CF).",
       "optionExplanations": [
-        "",
-        "O item está certo. O STF reconheceu o poder normativo do CNJ (ADC 12), que também fiscaliza o cumprimento de seus atos pelos tribunais (art. 103-B, § 4.º, da CF)."
+        "Correta. O CNJ exerce controle administrativo do Judiciário com poder normativo reconhecido pelo STF na ADC 12 e fiscaliza se os tribunais cumprem seus atos (art. 103-B, § 4.º, da CF).",
+        "Errada. O CNJ não é órgão meramente consultivo: ele edita resoluções vinculantes e cobra seu cumprimento pelos tribunais, sem exercer função jurisdicional."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1139,8 +1139,8 @@
       "answer": 1,
       "explanation": "Cabe ao próprio MP elaborar sua proposta orçamentária dentro dos limites da LDO (art. 127, § 3.º, da CF), justamente em razão de sua autonomia financeira.",
       "optionExplanations": [
-        "O item está errado. Cabe ao próprio MP elaborar sua proposta orçamentária dentro dos limites da LDO (art. 127, § 3.º, da CF), justamente em razão de sua autonomia financeira.",
-        ""
+        "Errada. Em razão da autonomia financeira, é o próprio Ministério Público que elabora sua proposta orçamentária, dentro dos limites da LDO, e a encaminha ao Legislativo (art. 127, § 3.º, da CF).",
+        "Correta. Se o Executivo elaborasse a proposta do MP, a autonomia financeira seria fictícia; por isso a Constituição entrega ao próprio órgão a iniciativa do seu orçamento."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1166,8 +1166,8 @@
       "answer": 1,
       "explanation": "Os municípios, embora autônomos, não têm representação própria nos órgãos legislativos nacionais; a Câmara representa o povo e o Senado, os estados e o DF.",
       "optionExplanations": [
-        "O item está errado. Os municípios, embora autônomos, não têm representação própria nos órgãos legislativos nacionais; a Câmara representa o povo e o Senado, os estados e o DF.",
-        ""
+        "Errada. Municípios são autônomos, mas não têm representação própria nos órgãos legislativos nacionais: a Câmara dos Deputados representa o povo e o Senado representa os estados e o Distrito Federal.",
+        "Correta. O item mistura autonomia com representação: todos os entes federativos são autônomos, porém só estados e DF têm assento no Senado, e nenhum ente, enquanto ente, é representado na Câmara."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1193,8 +1193,8 @@
       "answer": 1,
       "explanation": "A publicidade atual exige também transparência ativa: divulgação espontânea de informações de interesse coletivo (art. 37, § 3.º, II, da CF e Lei de Acesso à Informação), não apenas acesso mediante pedido.",
       "optionExplanations": [
-        "O item está errado. A publicidade atual exige também transparência ativa: divulgação espontânea de informações de interesse coletivo (art. 37, § 3.º, II, da CF e Lei de Acesso à Informação), não apenas acesso mediante pedido.",
-        ""
+        "Errada. A concepção atual de publicidade vai além de não impor sigilo e atender pedidos: exige transparência ativa, com divulgação espontânea de informações de interesse coletivo, como impõe a Lei de Acesso à Informação.",
+        "Correta. Publicidade hoje é dever de mostrar, não apenas de deixar ver quando provocado; limitar o princípio ao acesso mediante requerimento ignora a divulgação de ofício exigida do poder público."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1220,8 +1220,8 @@
       "answer": 0,
       "explanation": "Crimes de responsabilidade são infrações político-administrativas, julgadas politicamente (Senado), sem natureza penal, apesar do nome.",
       "optionExplanations": [
-        "",
-        "O item está certo. Crimes de responsabilidade são infrações político-administrativas, julgadas politicamente (Senado), sem natureza penal, apesar do nome."
+        "Correta. Apesar do nome, crime de responsabilidade é infração político-administrativa: é julgado politicamente, pelo Senado, com sanções como perda do cargo e inabilitação, sem natureza penal.",
+        "Errada. Não se deixe enganar pela terminologia constitucional: não há pena criminal nesse julgamento, e sim responsabilização política do presidente por atentado à Constituição."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1247,8 +1247,8 @@
       "answer": 0,
       "explanation": "Além dos parlamentares, podem iniciar projetos de lei o Presidente da República, tribunais, Ministério Público e cidadãos (iniciativa popular), conforme o art. 61 da CF.",
       "optionExplanations": [
-        "",
-        "O item está certo. Além dos parlamentares, podem iniciar projetos de lei o Presidente da República, tribunais, Ministério Público e cidadãos (iniciativa popular), conforme o art. 61 da CF."
+        "Correta. A iniciativa legislativa não é monopólio parlamentar: o art. 61 da CF a atribui também ao Presidente da República, aos tribunais, ao Ministério Público e aos cidadãos, pela iniciativa popular.",
+        "Errada. Chamar de extraparlamentar a iniciativa de quem não integra o Legislativo está correto; vários projetos nascem legitimamente fora do Congresso e nele apenas tramitam."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1274,8 +1274,8 @@
       "answer": 1,
       "explanation": "A CF de 1988 não promoveu o empreendedorismo governamental; no Brasil, ele se associa à reforma gerencial da década de 1990, e o governo “catalisador/acelerador” é ideia de Osborne e Gaebler, não marco da CF/88.",
       "optionExplanations": [
-        "O item está errado. A CF de 1988 não promoveu o empreendedorismo governamental; no Brasil, ele se associa à reforma gerencial da década de 1990, e o governo “catalisador/acelerador” é ideia de Osborne e Gaebler, não marco da CF/88.",
-        ""
+        "Errada. O governo como catalisador ou acelerador é ideia do empreendedorismo governamental de Osborne e Gaebler, associada no Brasil à reforma gerencial dos anos 1990, e não um marco promovido pela Constituição de 1988.",
+        "Correta. O erro é de marco histórico: a CF de 1988 redesenhou o Estado em outra direção, e o vocabulário empreendedor só ganhou força na administração brasileira na década seguinte."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1301,8 +1301,8 @@
       "answer": 0,
       "explanation": "O estruturalismo, de base sociológica, surgiu criticando a rigidez e o fechamento da teoria da burocracia e das teorias clássica e das relações humanas.",
       "optionExplanations": [
-        "",
-        "O item está certo. O estruturalismo, de base sociológica, surgiu criticando a rigidez e o fechamento da teoria da burocracia e das teorias clássica e das relações humanas."
+        "Correta. O estruturalismo, de origem sociológica, reagiu à rigidez e ao fechamento da teoria da burocracia, enxergando a organização como estrutura social maior, com conflitos e múltiplas abordagens.",
+        "Errada. Negar o item seria apagar a crítica estruturalista ao modelo burocrático idealizado: foi justamente contra seu formalismo excessivo que essa abordagem se afirmou."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1328,8 +1328,8 @@
       "answer": 1,
       "explanation": "Hawthorne evidenciou o peso dos fatores sociais e psicológicos (grupo informal, atenção, moral) na produtividade, e não a prevalência da remuneração.",
       "optionExplanations": [
-        "O item está errado. Hawthorne evidenciou o peso dos fatores sociais e psicológicos (grupo informal, atenção, moral) na produtividade, e não a prevalência da remuneração.",
-        ""
+        "Errada. Hawthorne mostrou o contrário: produtividade respondeu a fatores sociais e psicológicos, como atenção recebida, moral do grupo e organização informal, e não à prevalência do salário.",
+        "Correta. A experiência é o marco da escola das relações humanas porque deslocou o foco do incentivo econômico para o comportamento social dos trabalhadores."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1355,8 +1355,8 @@
       "answer": 0,
       "explanation": "A direção compreende liderar, motivar e comunicar, orientando as pessoas para os objetivos organizacionais.",
       "optionExplanations": [
-        "",
-        "O item está certo. A direção compreende liderar, motivar e comunicar, orientando as pessoas para os objetivos organizacionais."
+        "Correta. Dirigir é a função de lidar com pessoas em ação: liderar, comunicar e motivar os trabalhadores para que executem o que foi planejado e organizado.",
+        "Errada. Motivação não pertence ao planejamento nem ao controle: ela integra a direção, função que põe a estrutura para funcionar por meio das pessoas."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1382,8 +1382,8 @@
       "answer": 0,
       "explanation": "A APO concentra-se nos resultados/finalidades (eficácia), mais do que nos meios e na eficiência dos processos.",
       "optionExplanations": [
-        "",
-        "O item está certo. A APO concentra-se nos resultados/finalidades (eficácia), mais do que nos meios e na eficiência dos processos."
+        "Correta. Na administração por objetivos, o centro são as finalidades e os resultados pactuados, ou seja, a eficácia; a eficiência dos meios fica em segundo plano diante do atingimento das metas.",
+        "Errada. Não confunda os dois critérios: eficiência é fazer bem com poucos recursos, eficácia é alcançar o objetivo; a APO privilegia esta última ao definir objetivos por área e por pessoa."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1409,8 +1409,8 @@
       "answer": 0,
       "explanation": "Indicadores de governança (como os do Banco Mundial) incluem estabilidade política e ausência de violência entre suas dimensões.",
       "optionExplanations": [
-        "",
-        "O item está certo. Indicadores de governança (como os do Banco Mundial) incluem estabilidade política e ausência de violência entre suas dimensões."
+        "Correta. Indicadores internacionais de governança, como os do Banco Mundial, medem dimensões como estabilidade política e ausência de violência, ao lado de eficácia do governo e controle da corrupção.",
+        "Errada. Governança não se resume a gestão interna eficiente: ela abrange o ambiente institucional do país, incluindo quão estável politicamente ele é."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1436,8 +1436,8 @@
       "answer": 1,
       "explanation": "Accountability é mais ampla que transparência: envolve prestação de contas, responsabilização e sanção dos agentes; não é mero critério objetivo de mensuração da publicidade.",
       "optionExplanations": [
-        "O item está errado. Accountability é mais ampla que transparência: envolve prestação de contas, responsabilização e sanção dos agentes; não é mero critério objetivo de mensuração da publicidade.",
-        ""
+        "Errada. Accountability é mais do que transparência mensurável: envolve prestar contas, justificar atos e responder por eles, inclusive com sanção; reduzi-la a critério objetivo de publicidade esvazia o conceito.",
+        "Correta. Publicidade é apenas uma peça: sem responsabilização de quem decide, há divulgação de informações, mas não accountability em sentido pleno."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1463,8 +1463,8 @@
       "answer": 1,
       "explanation": "Avaliação de desempenho é tarefa típica do controle; à organização cabe estruturar recursos e atividades, mas o item mistura funções distintas.",
       "optionExplanations": [
-        "O item está errado. Avaliação de desempenho é tarefa típica do controle; à organização cabe estruturar recursos e atividades, mas o item mistura funções distintas.",
-        ""
+        "Errada. Avaliação de desempenho é tarefa típica do controle, que compara resultado com padrão; à organização cabe estruturar cargos, recursos e atividades, e o item mistura as duas funções.",
+        "Correta. No processo administrativo, cada função tem seu núcleo: organizar monta a estrutura, controlar mede e corrige; atribuir a avaliação de desempenho à organização embaralha esse desenho."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1490,8 +1490,8 @@
       "answer": 1,
       "explanation": "Projetos são empreendimentos temporários e únicos; tarefas rotineiras, continuadas e de alto volume são processos/operações, não projetos.",
       "optionExplanations": [
-        "O item está errado. Projetos são empreendimentos temporários e únicos; tarefas rotineiras, continuadas e de alto volume são processos/operações, não projetos.",
-        ""
+        "Errada. Projeto é empreendimento temporário e único, com início e fim definidos; tarefas rotineiras, continuadas e de alto volume são processos ou operações, geridos por outra lógica.",
+        "Correta. O traço que separa projeto de rotina é a singularidade com prazo: aplicar técnicas de projeto ao trabalho repetitivo do dia a dia confunde operação com empreendimento."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1517,8 +1517,8 @@
       "answer": 0,
       "explanation": "É a trilogia de Juran: planejamento da qualidade (requisitos), controle da qualidade e melhoria da qualidade.",
       "optionExplanations": [
-        "",
-        "O item está certo. É a trilogia de Juran: planejamento da qualidade (requisitos), controle da qualidade e melhoria da qualidade."
+        "Correta. É a trilogia de Juran: planejar a qualidade definindo requisitos, controlar a qualidade comparando o executado ao padrão e melhorar a qualidade elevando o patamar de desempenho.",
+        "Errada. Gestão da qualidade não é só inspeção final: ela começa no planejamento dos requisitos e se completa com controle e melhoria contínua, como afirma o item."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1544,8 +1544,8 @@
       "answer": 0,
       "explanation": "A dinâmica de grupo observa interação, sociabilidade, liderança e reação a situações simuladas, inclusive sob pressão.",
       "optionExplanations": [
-        "",
-        "O item está certo. A dinâmica de grupo observa interação, sociabilidade, liderança e reação a situações simuladas, inclusive sob pressão."
+        "Correta. Na dinâmica de grupo, candidatos interagem em situação simulada, o que permite observar sociabilidade, comunicação, liderança e reação diante de tarefas e pressão do grupo.",
+        "Errada. A técnica não mede só conhecimento técnico: seu valor está justamente em revelar comportamento interpessoal em ação, algo que prova escrita e entrevista não mostram."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1571,8 +1571,8 @@
       "answer": 1,
       "explanation": "O recrutamento interno busca candidatos já pertencentes à organização, cujo desempenho é conhecido; candidatos de desempenho desconhecido são objeto do recrutamento externo.",
       "optionExplanations": [
-        "O item está errado. O recrutamento interno busca candidatos já pertencentes à organização, cujo desempenho é conhecido; candidatos de desempenho desconhecido são objeto do recrutamento externo.",
-        ""
+        "Errada. Recrutamento interno busca quem já pertence à organização e cujo desempenho é conhecido; candidatos de desempenho desconhecido são o alvo do recrutamento externo.",
+        "Correta. O item inverte os conceitos: conhecer o histórico do candidato é vantagem típica do recrutamento interno, enquanto a aposta em gente nova caracteriza o externo."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1598,8 +1598,8 @@
       "answer": 0,
       "explanation": "A qualidade total valoriza a participação e o empoderamento dos colaboradores, inclusive no planejamento das ações.",
       "optionExplanations": [
-        "",
-        "O item está certo. A qualidade total valoriza a participação e o empoderamento dos colaboradores, inclusive no planejamento das ações."
+        "Correta. A qualidade total depende de quem executa: por isso promove empoderamento, dando aos colaboradores voz e autonomia para participar também do planejamento das ações, e não só da execução.",
+        "Errada. Empoderamento não é enfeite motivacional na TQM; inserir o colaborador nas decisões é mecanismo para melhorar processos com quem conhece o trabalho de perto."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1625,8 +1625,8 @@
       "answer": 1,
       "explanation": "Planejamento estratégico é de longo prazo e voltado ao posicionamento da organização no ambiente; não se confunde com melhoria contínua operacional, típica do nível operacional.",
       "optionExplanations": [
-        "O item está errado. Planejamento estratégico é de longo prazo e voltado ao posicionamento da organização no ambiente; não se confunde com melhoria contínua operacional, típica do nível operacional.",
-        ""
+        "Errada. Planejamento estratégico é de longo prazo e posiciona a organização diante do ambiente, com cenários e escolha de alternativas; melhoria contínua operacional é lógica do nível operacional, voltada a ajustes de processo.",
+        "Correta. Construir cenários não transforma o plano estratégico em rotina de melhoria: um define rumos e prioridades da organização inteira, a outra aperfeiçoa operações do dia a dia."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1652,8 +1652,8 @@
       "answer": 0,
       "explanation": "O organograma representa graficamente a estrutura formal: órgãos/cargos, funções, áreas e níveis hierárquicos.",
       "optionExplanations": [
-        "",
-        "O item está certo. O organograma representa graficamente a estrutura formal: órgãos/cargos, funções, áreas e níveis hierárquicos."
+        "Correta. O organograma é o desenho da organização formal: mostra órgãos e cargos, áreas ou departamentos, funções e como se distribuem nos níveis hierárquicos.",
+        "Errada. Relações informais não aparecem no organograma, mas a estrutura formal, sim; negar o item confundiria o desenho oficial com a rede espontânea de relações."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1679,8 +1679,8 @@
       "answer": 1,
       "explanation": "No processo administrativo (planejar, organizar, dirigir e controlar), o controle é a quarta função, embora medir e avaliar o desempenho seja, de fato, seu papel.",
       "optionExplanations": [
-        "O item está errado. No processo administrativo (planejar, organizar, dirigir e controlar), o controle é a quarta função, embora medir e avaliar o desempenho seja, de fato, seu papel.",
-        ""
+        "Errada. Medir e avaliar desempenho é mesmo papel do controle, mas ele é a quarta função do processo administrativo, depois de planejar, organizar e dirigir, e não a segunda.",
+        "Correta. O item erra só na posição: na sequência clássica PODC, o controle fecha o ciclo comparando o realizado com o planejado para corrigir desvios."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1706,8 +1706,8 @@
       "answer": 0,
       "explanation": "Processos finalísticos entregam produtos/serviços ao cliente/cidadão e atravessam áreas da organização, sendo tipicamente transversais (ponta a ponta).",
       "optionExplanations": [
-        "",
-        "O item está certo. Processos finalísticos entregam produtos/serviços ao cliente/cidadão e atravessam áreas da organização, sendo tipicamente transversais (ponta a ponta)."
+        "Correta. Processos finalísticos são os que produzem e entregam o produto ou serviço final ao cliente ou cidadão, atravessando várias áreas, por isso são tipicamente transversais, de ponta a ponta.",
+        "Errada. Não confunda com processos de apoio, que sustentam internamente a operação; o finalístico é o que o destinatário externo efetivamente recebe."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1733,8 +1733,8 @@
       "answer": 1,
       "explanation": "Na gestão da qualidade, as decisões devem basear-se em evidências e fatos mensurados por indicadores, e não em crenças.",
       "optionExplanations": [
-        "O item está errado. Na gestão da qualidade, as decisões devem basear-se em evidências e fatos mensurados por indicadores, e não em crenças.",
-        ""
+        "Errada. Na gestão da qualidade, decisão se baseia em evidências: fatos e dados medidos por indicadores; crenças e impressões são justamente o que o método procura afastar.",
+        "Correta. O item mistura um elemento certo, indicadores, com um estranho ao sistema, crenças; qualidade se gerencia com medição, e não com convicção sem prova."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1760,8 +1760,8 @@
       "answer": 0,
       "explanation": "A gestão para resultados alinha dimensões de esforço (processos, recursos, estruturas, sistemas e pessoas) aos resultados pretendidos.",
       "optionExplanations": [
-        "",
-        "O item está certo. A gestão para resultados alinha dimensões de esforço (processos, recursos, estruturas, sistemas e pessoas) aos resultados pretendidos."
+        "Correta. Gestão para resultados alinha as dimensões de esforço, como processos, recursos, estruturas, sistemas informacionais e pessoas, aos resultados que se quer entregar; esforço desalinhado não gera resultado.",
+        "Errada. Resultado não depende de uma dimensão só: sem alinhar pessoas, processos, recursos e informação ao mesmo objetivo, a gestão perde coerência, como o item corretamente pressupõe."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1787,8 +1787,8 @@
       "answer": 1,
       "explanation": "O foco da gestão para resultados são os resultados para o cidadão/sociedade, e não apenas processos e metas internas; resultados não são consequência automática da boa gestão.",
       "optionExplanations": [
-        "O item está errado. O foco da gestão para resultados são os resultados para o cidadão/sociedade, e não apenas processos e metas internas; resultados não são consequência automática da boa gestão.",
-        ""
+        "Errada. O foco da gestão para resultados são os resultados para o cidadão e a sociedade, e não apenas processos e metas internas como as orçamentárias; resultado público não é consequência automática de boa gestão interna.",
+        "Correta. Cumprir meta de processo sem melhorar a vida do cidadão é gerir meios, não resultados; o modelo exige mirar o efeito final e verificar se ele de fato ocorreu."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1814,8 +1814,8 @@
       "answer": 0,
       "explanation": "Nos modelos de excelência pública, o cidadão e a sociedade são o foco prioritário, como usuários e destinatários da ação estatal.",
       "optionExplanations": [
-        "",
-        "O item está certo. Nos modelos de excelência pública, o cidadão e a sociedade são o foco prioritário, como usuários e destinatários da ação estatal."
+        "Correta. Nos modelos de excelência pública, cidadão e sociedade ocupam o centro, como usuários dos serviços e destinatários da ação estatal; atender bem a eles é o critério maior de qualidade.",
+        "Errada. Excelência no setor público não se mede só por eficiência interna: sem atenção prioritária a quem recebe o serviço e exerce direitos perante o Estado, falta o fundamento do modelo."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1841,8 +1841,8 @@
       "answer": 0,
       "explanation": "Orçamento participativo e laboratórios de inovação são práticas inovadoras de gestão pública associadas ao empreendedorismo governamental.",
       "optionExplanations": [
-        "",
-        "O item está certo. Orçamento participativo e laboratórios de inovação são práticas inovadoras de gestão pública associadas ao empreendedorismo governamental."
+        "Correta. Orçamento participativo, que abre a decisão orçamentária à população, e laboratórios de inovação, que experimentam soluções novas de gestão, são exemplos clássicos de empreendedorismo governamental.",
+        "Errada. Empreendedorismo governamental não é só criar empresa pública ou cobrar por serviço: inovar na forma de decidir e de resolver problemas públicos também o caracteriza."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1868,8 +1868,8 @@
       "answer": 0,
       "explanation": "Há convergência de técnicas administrativas (PODC) entre setores público e privado, apesar das diferenças de finalidade e de regime jurídico.",
       "optionExplanations": [
-        "",
-        "O item está certo. Há convergência de técnicas administrativas (PODC) entre setores público e privado, apesar das diferenças de finalidade e de regime jurídico."
+        "Correta. Há convergência de técnicas: planejamento, organização, direção e controle são usados tanto por empresas quanto por entidades públicas para alcançar seus objetivos, apesar das diferenças de finalidade e regime jurídico.",
+        "Errada. As diferenças entre gestão pública e privada estão nos fins, na legalidade estrita e na ausência de lucro, e não na caixa de ferramentas administrativas, que é em grande parte comum."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1895,8 +1895,8 @@
       "answer": 0,
       "explanation": "Eficiência energética, uso racional de recursos e destinação adequada de resíduos são manifestações típicas da sustentabilidade pública.",
       "optionExplanations": [
-        "",
-        "O item está certo. Eficiência energética, uso racional de recursos e destinação adequada de resíduos são manifestações típicas da sustentabilidade pública."
+        "Correta. Sustentabilidade na administração pública aparece em práticas concretas como eficiência energética, uso racional de recursos e destinação correta de resíduos, reduzindo impacto e desperdício.",
+        "Errada. Sustentabilidade pública não é discurso abstrato: ela se traduz em como o órgão consome energia, usa materiais e trata o lixo que produz."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1922,8 +1922,8 @@
       "answer": 1,
       "explanation": "No setor público, o indivíduo é cidadão-usuário, titular de direitos, e não mero cliente em busca de interesses particulares; o impacto do paradigma é diferente do setor privado.",
       "optionExplanations": [
-        "O item está errado. No setor público, o indivíduo é cidadão-usuário, titular de direitos, e não mero cliente em busca de interesses particulares; o impacto do paradigma é diferente do setor privado.",
-        ""
+        "Errada. No setor público, o indivíduo é cidadão-usuário, titular de direitos e destinatário de políticas universais, e não mero cliente em busca de interesse particular; o paradigma do cliente impacta os dois setores de forma diferente.",
+        "Correta. Tratar cidadão como cliente comum ignora equidade e direitos: quem procura o Estado não escolhe fornecedor nem compra o serviço, e por isso a lógica privada não se transfere sem adaptação."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1949,8 +1949,8 @@
       "answer": 0,
       "explanation": "A Lei n.º 14.133/2021 (art. 122) permite a subcontratação parcial do objeto, nos limites admitidos pela administração, vedada a subcontratação total.",
       "optionExplanations": [
-        "",
-        "O item está certo. A Lei n.º 14.133/2021 (art. 122) permite a subcontratação parcial do objeto, nos limites admitidos pela administração, vedada a subcontratação total."
+        "Correta. A Lei n.º 14.133/2021, art. 122, permite subcontratar parte do objeto, dentro dos limites admitidos pela administração e previstos no edital e no contrato; o que se veda é a subcontratação total.",
+        "Errada. Subcontratação parcial não é fraude automática: ela é admitida expressamente, desde que não transfira a execução inteira nem esvazie a responsabilidade do contratado principal."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -1976,8 +1976,8 @@
       "answer": 1,
       "explanation": "O art. 123 da Lei n.º 14.133/2021 ressalva do dever de decidir os requerimentos manifestamente impertinentes, meramente protelatórios ou sem interesse para a boa execução do contrato; logo, a recusa, nessa hipótese, está conforme a lei.",
       "optionExplanations": [
-        "O item está errado. O art. 123 da Lei n.º 14.133/2021 ressalva do dever de decidir os requerimentos manifestamente impertinentes, meramente protelatórios ou sem interesse para a boa execução do contrato; logo, a recusa, nessa hipótese, está conforme a lei.",
-        ""
+        "Errada. O art. 123 da Lei n.º 14.133/2021 impõe dever de decidir reclamações da execução, mas ressalva os requerimentos manifestamente impertinentes, meramente protelatórios ou sem interesse para a boa execução; recusar decisão nesse caso está conforme a lei.",
+        "Correta. A exceção é o ponto do item: a administração não é obrigada a se pronunciar sobre pedido feito só para protelar, e agir assim não é desconformidade, mas aplicação da ressalva legal."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2003,8 +2003,8 @@
       "answer": 0,
       "explanation": "É a regra do art. 115, § 5.º, da Lei n.º 14.133/2021: a suspensão prorroga automaticamente o cronograma, com registro por simples apostila.",
       "optionExplanations": [
-        "",
-        "O item está certo. É a regra do art. 115, § 5.º, da Lei n.º 14.133/2021: a suspensão prorroga automaticamente o cronograma, com registro por simples apostila."
+        "Correta. Suspenso o contrato, o cronograma de execução se prorroga automaticamente pelo tempo da suspensão, e o registro se faz por simples apostila, sem necessidade de termo aditivo (art. 115, § 5.º, da Lei n.º 14.133/2021).",
+        "Errada. Não é preciso renegociar prazo a cada suspensão: a lei já prevê a prorrogação automática do cronograma, cabendo apenas anotar a circunstância por apostila."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2030,8 +2030,8 @@
       "answer": 1,
       "explanation": "A assistência de terceiro à fiscalização não exime o fiscal de sua responsabilidade (art. 117, § 4.º, da Lei n.º 14.133/2021).",
       "optionExplanations": [
-        "O item está errado. A assistência de terceiro à fiscalização não exime o fiscal de sua responsabilidade (art. 117, § 4.º, da Lei n.º 14.133/2021).",
-        ""
+        "Errada. Contratar terceiro para assistir e subsidiar a fiscalização não transfere nem extingue a responsabilidade do fiscal do contrato, que continua respondendo por sua atuação (art. 117, § 4.º, da Lei n.º 14.133/2021).",
+        "Correta. Apoio técnico é auxílio, não substituição: o fiscal pode ser assistido por empresa ou profissional contratado, mas a responsabilidade pela fiscalização permanece dele."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2057,8 +2057,8 @@
       "answer": 1,
       "explanation": "O recebimento definitivo cabe a servidor ou comissão designada, com termo detalhado; ao fiscal cabe, em regra, o recebimento provisório (art. 140 da Lei n.º 14.133/2021).",
       "optionExplanations": [
-        "O item está errado. O recebimento definitivo cabe a servidor ou comissão designada, com termo detalhado; ao fiscal cabe, em regra, o recebimento provisório (art. 140 da Lei n.º 14.133/2021).",
-        ""
+        "Errada. O recebimento definitivo cabe a servidor ou comissão designada pela autoridade competente, mediante termo detalhado; ao fiscal cabe, em regra, o recebimento provisório do objeto (art. 140 da Lei n.º 14.133/2021).",
+        "Correta. São dois momentos distintos: o provisório, pelo fiscal, para conferência posterior, e o definitivo, por servidor ou comissão designada, que atesta o atendimento integral das exigências."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2084,8 +2084,8 @@
       "answer": 0,
       "explanation": "O contratado deve manter preposto aceito pela administração no local da execução do objeto (art. 118 da Lei n.º 14.133/2021).",
       "optionExplanations": [
-        "",
-        "O item está certo. O contratado deve manter preposto aceito pela administração no local da execução do objeto (art. 118 da Lei n.º 14.133/2021)."
+        "Correta. O contratado deve manter preposto aceito pela administração no local da execução do objeto, para representá-lo e responder prontamente às demandas da fiscalização (art. 118 da Lei n.º 14.133/2021).",
+        "Errada. Preposto não é figura facultativa nem pode ser imposto sem aceite: ele é o canal permanente da contratada no local do serviço e precisa ser aceito pela administração."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2111,8 +2111,8 @@
       "answer": 1,
       "explanation": "Quem fiscaliza a distribuição, o controle e a supervisão dos recursos humanos alocados é a administração, e não o contratado (art. 121 da Lei n.º 14.133/2021).",
       "optionExplanations": [
-        "O item está errado. Quem fiscaliza a distribuição, o controle e a supervisão dos recursos humanos alocados é a administração, e não o contratado (art. 121 da Lei n.º 14.133/2021).",
-        ""
+        "Errada. No regime de dedicação exclusiva, é a contratante quem fiscaliza a distribuição, o controle e a supervisão dos recursos humanos alocados, cabendo ao contratado possibilitar essa fiscalização (art. 6.º, XVI, “c”, da Lei n.º 14.133/2021); o item atribui o papel ao contratado e ainda o restringe.",
+        "Correta. A definição legal do regime inclui justamente a fiscalização pela administração sobre como o pessoal alocado é distribuído, controlado e supervisionado; inverter o sujeito dessa fiscalização torna o item falso."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2138,8 +2138,8 @@
       "answer": 1,
       "explanation": "Anotar as ocorrências em registro próprio e determinar a regularização das faltas é atribuição do fiscal do contrato (art. 117, § 1.º, da Lei n.º 14.133/2021), não do preposto.",
       "optionExplanations": [
-        "O item está errado. Anotar as ocorrências em registro próprio e determinar a regularização das faltas é atribuição do fiscal do contrato (art. 117, § 1.º, da Lei n.º 14.133/2021), não do preposto.",
-        ""
+        "Errada. Anotar em registro próprio as ocorrências da execução e determinar a regularização das faltas é atribuição do fiscal do contrato (art. 117, § 1.º, da Lei n.º 14.133/2021), e não do preposto da contratada.",
+        "Correta. O preposto representa a empresa e cumpre determinações; quem registra ocorrências e manda corrigir falhas, em nome da administração, é o fiscal designado."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2165,8 +2165,8 @@
       "answer": 1,
       "explanation": "O fiscal deve informar aos superiores as medidas que ultrapassam sua competência, e não apenas nos casos de dúvida jurídica (art. 117, § 2.º, da Lei n.º 14.133/2021).",
       "optionExplanations": [
-        "O item está errado. O fiscal deve informar aos superiores as medidas que ultrapassam sua competência, e não apenas nos casos de dúvida jurídica (art. 117, § 2.º, da Lei n.º 14.133/2021).",
-        ""
+        "Errada. O fiscal deve informar aos superiores as situações que ultrapassam sua competência e as medidas convenientes à execução, e não apenas quando houver dúvida jurídica (art. 117, § 2.º, da Lei n.º 14.133/2021).",
+        "Correta. O limite é a competência do fiscal, não a natureza da dúvida: problema técnico, financeiro ou operacional que ele não pode resolver também sobe à chefia em tempo hábil."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2192,8 +2192,8 @@
       "answer": 1,
       "explanation": "Deixar de entregar a documentação exigida para o certame é infração expressa do art. 155, IV, da Lei n.º 14.133/2021, passível de penalidade.",
       "optionExplanations": [
-        "O item está errado. Deixar de entregar a documentação exigida para o certame é infração expressa do art. 155, IV, da Lei n.º 14.133/2021, passível de penalidade.",
-        ""
+        "Errada. Deixar de entregar a documentação exigida para o certame é infração expressa do art. 155, IV, da Lei n.º 14.133/2021, passível de penalidade, ainda que o fato seja anterior à assinatura do contrato.",
+        "Correta. A lei pune condutas da fase de licitação, como não entregar documentos do certame ou não manter a proposta; o momento do fato não afasta a sanção prevista."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2219,8 +2219,8 @@
       "answer": 0,
       "explanation": "A multa pode ser aplicada cumulativamente com as demais sanções, inclusive a declaração de inidoneidade (art. 156, § 7.º, da Lei n.º 14.133/2021).",
       "optionExplanations": [
-        "",
-        "O item está certo. A multa pode ser aplicada cumulativamente com as demais sanções, inclusive a declaração de inidoneidade (art. 156, § 7.º, da Lei n.º 14.133/2021)."
+        "Correta. A multa pode ser aplicada cumulativamente com as outras sanções, inclusive com a declaração de inidoneidade para licitar ou contratar (art. 156, § 7.º, da Lei n.º 14.133/2021).",
+        "Errada. Não há regra de sanção única aqui: a multa tem função distinta e a lei autoriza expressamente acumulá-la com advertência, impedimento ou inidoneidade."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2246,8 +2246,8 @@
       "answer": 0,
       "explanation": "Os órgãos de assessoramento jurídico e de controle interno devem dirimir dúvidas e subsidiá-lo com informações (art. 117, § 3.º, da Lei n.º 14.133/2021).",
       "optionExplanations": [
-        "",
-        "O item está certo. Os órgãos de assessoramento jurídico e de controle interno devem dirimir dúvidas e subsidiá-lo com informações (art. 117, § 3.º, da Lei n.º 14.133/2021)."
+        "Correta. Durante a execução, o fiscal deve ser auxiliado pelos órgãos de assessoramento jurídico e de controle interno, que dirimem dúvidas e o subsidiam com informações para prevenir riscos (art. 117, § 3.º, da Lei n.º 14.133/2021).",
+        "Errada. Fiscal não trabalha isolado: a lei estrutura uma rede de apoio jurídico e de controle interno justamente para qualificar suas decisões e evitar responsabilização por falta de suporte."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2273,8 +2273,8 @@
       "answer": 1,
       "explanation": "O cumprimento da reserva de cargos deve ser mantido durante toda a execução do contrato; a obrigação não se esgota a cada prorrogação (art. 92, XVII, da Lei n.º 14.133/2021).",
       "optionExplanations": [
-        "O item está errado. O cumprimento da reserva de cargos deve ser mantido durante toda a execução do contrato; a obrigação não se esgota a cada prorrogação (art. 92, XVII, da Lei n.º 14.133/2021).",
-        ""
+        "Errada. A reserva de cargos para pessoa com deficiência deve ser cumprida durante todo o período de execução do contrato e comprovada no prazo fixado pelo fiscal (art. 116 da Lei n.º 14.133/2021); ela não se esgota a cada prorrogação da vigência.",
+        "Correta. Prorrogar o contrato não encerra nem reinicia a obrigação como se ela tivesse acabado: o dever de manter e comprovar a reserva acompanha a execução inteira, inclusive nos períodos prorrogados."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2300,8 +2300,8 @@
       "answer": 0,
       "explanation": "A abordagem contingencial nega a existência de uma única melhor forma de administrar: as práticas devem ajustar-se ao contexto de cada organização.",
       "optionExplanations": [
-        "",
-        "O item está certo. A abordagem contingencial nega a existência de uma única melhor forma de administrar: as práticas devem ajustar-se ao contexto de cada organização."
+        "Correta. A abordagem contingencial nega receita única de gestão: a melhor forma de gerir pessoas depende de variáveis do contexto, como tecnologia, ambiente, tamanho e cultura de cada organização.",
+        "Errada. Procurar o modelo ideal universal é premissa das teorias clássicas; a contingência parte do “depende”, adaptando práticas de pessoas à situação concreta."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2327,8 +2327,8 @@
       "answer": 1,
       "explanation": "Políticas de diversidade, acessibilidade e aculturamento também são atribuições do órgão de gestão de pessoas, ainda que com apoio da alta gestão; não são exclusivas desta.",
       "optionExplanations": [
-        "O item está errado. Políticas de diversidade, acessibilidade e aculturamento também são atribuições do órgão de gestão de pessoas, ainda que com apoio da alta gestão; não são exclusivas desta.",
-        ""
+        "Errada. Atração, retenção, desenvolvimento e monitoramento são mesmo subprocessos de gestão de pessoas, mas políticas de diversidade, acessibilidade e aculturamento também são atribuições desse órgão, ainda que com apoio da alta gestão.",
+        "Correta. O erro está em empurrar diversidade e acessibilidade só para a alta gestão: quem desenha e implementa essas políticas no cotidiano é a área de pessoas, com patrocínio da cúpula."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2354,8 +2354,8 @@
       "answer": 1,
       "explanation": "Motivar por recompensas financeiras e promoções é marca da liderança transacional; a transformacional atua por visão, inspiração e estímulo intelectual.",
       "optionExplanations": [
-        "O item está errado. Motivar por recompensas financeiras e promoções é marca da liderança transacional; a transformacional atua por visão, inspiração e estímulo intelectual.",
-        ""
+        "Errada. Motivar por recompensas financeiras e promoções é a lógica da liderança transacional, de troca; a transformacional inspira por visão, exemplo, estímulo intelectual e consideração individual.",
+        "Correta. Troque os rótulos e o item se corrige: transação é recompensa por desempenho, transformação é elevar valores e motivação dos seguidores além do interesse imediato."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2381,8 +2381,8 @@
       "answer": 1,
       "explanation": "A qualidade de vida no trabalho abrange dimensões físicas, psicológicas e sociais do trabalho, e não apenas as condições físicas do ambiente.",
       "optionExplanations": [
-        "O item está errado. A qualidade de vida no trabalho abrange dimensões físicas, psicológicas e sociais do trabalho, e não apenas as condições físicas do ambiente.",
-        ""
+        "Errada. Qualidade de vida no trabalho abrange dimensões físicas, psicológicas e sociais, como saúde, autonomia, relações e sentido do trabalho; não se limita às condições físicas do ambiente.",
+        "Correta. Clima e cultura ajudam a diagnosticar aspectos psicossociais, mas isso não os retira do conceito de QVT, que é multidimensional por definição."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2408,8 +2408,8 @@
       "answer": 0,
       "explanation": "A confiança mútua favorece cooperação, comunicação e engajamento, tendendo a elevar a produtividade do ambiente de trabalho.",
       "optionExplanations": [
-        "",
-        "O item está certo. A confiança mútua favorece cooperação, comunicação e engajamento, tendendo a elevar a produtividade do ambiente de trabalho."
+        "Correta. Confiança mútua entre colaboradores e gestores favorece cooperação, comunicação aberta e engajamento, reduzindo custos de controle e tendendo a um ambiente mais produtivo.",
+        "Errada. Desconfiança gera vigilância excessiva, retenção de informação e conflito; a literatura de comportamento organizacional associa confiança a melhor desempenho coletivo."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2435,8 +2435,8 @@
       "answer": 1,
       "explanation": "Conflitos também são gerenciados por abordagens informais e diretas entre as partes, que frequentemente produzem efeitos; mediação e arbitragem são apenas parte das estratégias.",
       "optionExplanations": [
-        "O item está errado. Conflitos também são gerenciados por abordagens informais e diretas entre as partes, que frequentemente produzem efeitos; mediação e arbitragem são apenas parte das estratégias.",
-        ""
+        "Errada. Conflitos também se gerenciam por abordagens informais e diretas entre as partes, como negociação e diálogo, frequentemente eficazes; mediação e arbitragem formais são apenas parte do repertório.",
+        "Correta. Formalizar tudo engessa a gestão de conflitos: muitas divergências se resolvem melhor na conversa direta, reservando-se mediação e arbitragem aos casos que exigem terceiro."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2462,8 +2462,8 @@
       "answer": 1,
       "explanation": "A gestão da mudança foca justamente as pessoas e o impacto da mudança sobre o comportamento humano, e não apenas a implementação de tecnologias.",
       "optionExplanations": [
-        "O item está errado. A gestão da mudança foca justamente as pessoas e o impacto da mudança sobre o comportamento humano, e não apenas a implementação de tecnologias.",
-        ""
+        "Errada. Gestão da mudança tem como foco as pessoas: preparar, engajar e acompanhar o impacto da mudança sobre o comportamento humano, e não apenas implantar novas tecnologias.",
+        "Correta. Tecnologia nova sem adesão das pessoas fracassa; por isso a gestão da mudança trabalha resistências, comunicação e novas rotinas de comportamento."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2489,8 +2489,8 @@
       "answer": 0,
       "explanation": "É a regra do art. 41 da CF e do art. 20 da Lei n.º 8.112/1990: estágio probatório com avaliação de aptidão e capacidade para o cargo.",
       "optionExplanations": [
-        "",
-        "O item está certo. É a regra do art. 41 da CF e do art. 20 da Lei n.º 8.112/1990: estágio probatório com avaliação de aptidão e capacidade para o cargo."
+        "Correta. Nomeado para cargo efetivo e entrado em exercício, o servidor cumpre estágio probatório, período em que aptidão e capacidade para o cargo são avaliadas (art. 41 da CF e art. 20 da Lei n.º 8.112/1990).",
+        "Errada. Aprovação em concurso não encerra a avaliação: a estabilidade só vem após o estágio probatório aprovado, com verificação de fatores como assiduidade, disciplina e produtividade."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2516,8 +2516,8 @@
       "answer": 1,
       "explanation": "As tendências atuais apontam para flexibilidade, trabalho híbrido/remoto, gestão por competências e foco em resultados, e não para maior rigidez e controle.",
       "optionExplanations": [
-        "O item está errado. As tendências atuais apontam para flexibilidade, trabalho híbrido/remoto, gestão por competências e foco em resultados, e não para maior rigidez e controle.",
-        ""
+        "Errada. As tendências atuais de gestão de pessoas no setor público apontam para flexibilidade, trabalho híbrido ou remoto, gestão por competências e foco em resultados, e não para modelos mais rígidos e controles mais rigorosos.",
+        "Correta. Rigidez e controle de tarefas descrevem o modelo burocrático tradicional; a direção contemporânea é oposta, com autonomia orientada a entregas e desenvolvimento de competências."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2543,8 +2543,8 @@
       "answer": 0,
       "explanation": "Trazer pessoas de fora renova competências e experiências da organização, efeito conhecido como oxigenação da força de trabalho.",
       "optionExplanations": [
-        "",
-        "O item está certo. Trazer pessoas de fora renova competências e experiências da organização, efeito conhecido como oxigenação da força de trabalho."
+        "Correta. Recrutamento externo traz gente de fora com novas competências e experiências, renovando quadros e ideias dos órgãos governamentais, efeito conhecido como oxigenação da força de trabalho.",
+        "Errada. A vantagem descrita é real e típica do recrutamento externo; o interno valoriza quem já está dentro, mas tende a reproduzir a cultura e os repertórios existentes."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2570,8 +2570,8 @@
       "answer": 0,
       "explanation": "Ao descrever requisitos e competências dos cargos, a análise permite identificar lacunas e subsidiar ações de capacitação e desenvolvimento.",
       "optionExplanations": [
-        "",
-        "O item está certo. Ao descrever requisitos e competências dos cargos, a análise permite identificar lacunas e subsidiar ações de capacitação e desenvolvimento."
+        "Correta. Ao descrever atribuições e requisitos dos cargos, a análise permite comparar o exigido com o que os servidores possuem, mapeando lacunas de competências para planejar capacitação e desenvolvimento.",
+        "Errada. Análise de cargos não serve só para desenhar organograma ou remuneração: ela subsidia diretamente o levantamento de necessidades de treinamento a partir das lacunas identificadas."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2597,8 +2597,8 @@
       "answer": 1,
       "explanation": "Na administração pública brasileira, a remuneração é predominantemente fixa e definida em lei; a remuneração variável não é prática comum, diferentemente do setor privado.",
       "optionExplanations": [
-        "O item está errado. Na administração pública brasileira, a remuneração é predominantemente fixa e definida em lei; a remuneração variável não é prática comum, diferentemente do setor privado.",
-        ""
+        "Errada. Na administração pública brasileira, a remuneração é predominantemente fixa e definida em lei, com parcelas vinculadas ao cargo e à carreira; remuneração variável por desempenho excepcional não é prática comum, ao contrário do setor privado.",
+        "Correta. Legalidade e isonomia limitam prêmios discricionários ao servidor: gratificações de desempenho existem em casos específicos, mas não configuram remuneração variável generalizada."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2624,8 +2624,8 @@
       "answer": 0,
       "explanation": "Falhas de mercado e de informação fundamentam a função alocativa do Estado, que intervém para corrigir desequilíbrios na provisão de bens e serviços.",
       "optionExplanations": [
-        "",
-        "O item está certo. Falhas de mercado e de informação fundamentam a função alocativa do Estado, que intervém para corrigir desequilíbrios na provisão de bens e serviços."
+        "Correta. Falhas de mercado e de informação mostram que a iniciativa privada nem sempre provê bens e serviços com eficiência e justiça, justificando a intervenção estatal corretiva, ligada à função alocativa do Estado.",
+        "Errada. Mercado imperfeito não se autorregula em todos os casos: monopólios, externalidades e assimetria de informação são razões clássicas para o Estado intervir e corrigir desequilíbrios."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2651,8 +2651,8 @@
       "answer": 1,
       "explanation": "Bens meritórios têm elevada utilidade social (educação, saúde), o que justifica sua provisão ou subsídio pelo Estado com recursos orçamentários.",
       "optionExplanations": [
-        "O item está errado. Bens meritórios têm elevada utilidade social (educação, saúde), o que justifica sua provisão ou subsídio pelo Estado com recursos orçamentários.",
-        ""
+        "Errada. Bens meritórios, como educação e saúde, têm elevada utilidade social, e é justamente isso que justifica provisão ou subsídio pelo Estado com recursos orçamentários, ainda que também sejam ofertados pelo mercado.",
+        "Correta. O item inverte o conceito: se a utilidade social fosse limitada, não haveria mérito a proteger; o Estado entra porque o consumo desses bens gera benefícios além do indivíduo."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2678,8 +2678,8 @@
       "answer": 0,
       "explanation": "Na função estabilizadora, o orçamento influencia emprego e renda pela escala dos gastos públicos (inclusive salários) e pela arrecadação tributária.",
       "optionExplanations": [
-        "",
-        "O item está certo. Na função estabilizadora, o orçamento influencia emprego e renda pela escala dos gastos públicos (inclusive salários) e pela arrecadação tributária."
+        "Correta. Na função estabilizadora, o orçamento influencia emprego e renda pela escala das despesas públicas, incluídos salários de servidores, e pela interação entre arrecadação tributária e renda nacional.",
+        "Errada. Gasto com pessoal não é neutro macroeconomicamente: ele injeta renda na economia, assim como tributos a retiram, e esse manejo é instrumento de estabilização."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2705,8 +2705,8 @@
       "answer": 0,
       "explanation": "A universalidade determina que a LOA contenha todas as receitas e despesas, inclusive as de operações de crédito autorizadas (art. 165, § 8.º, da CF e Lei n.º 4.320/1964).",
       "optionExplanations": [
-        "",
-        "O item está certo. A universalidade determina que a LOA contenha todas as receitas e despesas, inclusive as de operações de crédito autorizadas (art. 165, § 8.º, da CF e Lei n.º 4.320/1964)."
+        "Correta. Pelo princípio da universalidade, a lei orçamentária deve conter todas as receitas e despesas, inclusive as provenientes de operações de crédito autorizadas em lei, sem deixar valores fora do orçamento.",
+        "Errada. Excluir receita de operação de crédito do orçamento violaria a universalidade e esconderia parte das finanças públicas; por isso ela entra integralmente na LOA."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2732,8 +2732,8 @@
       "answer": 0,
       "explanation": "A vedação à vinculação alcança a receita de impostos (art. 167, IV, da CF); contribuições sociais têm destinação específica prevista constitucionalmente, prática legal e corrente.",
       "optionExplanations": [
-        "",
-        "O item está certo. A vedação à vinculação alcança a receita de impostos (art. 167, IV, da CF); contribuições sociais têm destinação específica prevista constitucionalmente, prática legal e corrente."
+        "Correta. A vedação de vincular receita alcança os impostos (art. 167, IV, da CF); contribuições sociais, ao contrário, têm destinação específica prevista na própria Constituição, prática corrente, legal e justificável.",
+        "Errada. Não confunda imposto com contribuição: esta nasce vinculada a uma finalidade, como seguridade social, de modo que sua destinação específica não é irregularidade, mas desenho constitucional."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2759,8 +2759,8 @@
       "answer": 0,
       "explanation": "O orçamento moderno é instrumento de planejamento e gestão, expressando o plano de realizações do governo para o exercício.",
       "optionExplanations": [
-        "",
-        "O item está certo. O orçamento moderno é instrumento de planejamento e gestão, expressando o plano de realizações do governo para o exercício."
+        "Correta. O orçamento moderno não é só peça contábil de receitas e despesas: ele expressa o plano de realizações do governo para o exercício, funcionando como instrumento de planejamento e gestão pública.",
+        "Errada. Reduzir o orçamento a autorização formal de gasto ignora sua evolução para orçamento-programa, que liga recursos a objetivos, metas e resultados da administração."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2786,8 +2786,8 @@
       "answer": 1,
       "explanation": "A evolução foi inversa: do princípio da unidade (orçamento único) para o da totalidade (vários orçamentos que, consolidados, permitem visão geral das finanças públicas).",
       "optionExplanations": [
-        "O item está errado. A evolução foi inversa: do princípio da unidade (orçamento único) para o da totalidade (vários orçamentos que, consolidados, permitem visão geral das finanças públicas).",
-        ""
+        "Errada. A evolução foi inversa: partiu-se do princípio da unidade, de orçamento único, para o da totalidade, em que coexistem vários orçamentos autônomos que, consolidados, permitem visão geral das finanças públicas.",
+        "Correta. Com a descentralização e as entidades da administração indireta, o orçamento único tornou-se inviável; a totalidade preserva a visão de conjunto sem exigir um só documento."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2813,8 +2813,8 @@
       "answer": 0,
       "explanation": "O art. 4.º da LRF ampliou o conteúdo da LDO, incluindo equilíbrio entre receitas e despesas, metas e riscos fiscais, limitação de empenho e controle de custos.",
       "optionExplanations": [
-        "",
-        "O item está certo. O art. 4.º da LRF ampliou o conteúdo da LDO, incluindo equilíbrio entre receitas e despesas, metas e riscos fiscais, limitação de empenho e controle de custos."
+        "Correta. A Lei de Responsabilidade Fiscal ampliou o conteúdo da LDO (art. 4.º), que passou a disciplinar equilíbrio entre receitas e despesas, metas e riscos fiscais, limitação de empenho e controle de custos.",
+        "Errada. A LDO não ficou restrita às metas e prioridades da Constituição: a LRF a transformou em peça central de disciplina fiscal, com anexo de metas e de riscos."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2840,8 +2840,8 @@
       "answer": 1,
       "explanation": "O anexo de metas fiscais integra a LDO, e não a LOA (art. 4.º, § 1.º, da LRF), embora descreva metas anuais de receitas e despesas em valores correntes e constantes.",
       "optionExplanations": [
-        "O item está errado. O anexo de metas fiscais integra a LDO, e não a LOA (art. 4.º, § 1.º, da LRF), embora descreva metas anuais de receitas e despesas em valores correntes e constantes.",
-        ""
+        "Errada. O anexo de metas fiscais integra a LDO, e não a LOA (art. 4.º, § 1.º, da LRF), embora seu conteúdo seja mesmo o de metas anuais de receitas e despesas em valores correntes e constantes.",
+        "Correta. O erro é só de endereço: metas fiscais são definidas na lei de diretrizes, que orienta a elaboração do orçamento anual, e não dentro da própria LOA."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2867,8 +2867,8 @@
       "answer": 1,
       "explanation": "Os planos e programas nacionais, regionais e setoriais devem ser elaborados em consonância com o PPA (art. 165, § 4.º, da CF), e não com a LOA.",
       "optionExplanations": [
-        "O item está errado. Os planos e programas nacionais, regionais e setoriais devem ser elaborados em consonância com o PPA (art. 165, § 4.º, da CF), e não com a LOA.",
-        ""
+        "Errada. Planos e programas nacionais, regionais e setoriais devem ser elaborados em consonância com o PPA (art. 165, § 4.º, da CF), que é o instrumento de planejamento de médio prazo, e não com a LOA anual.",
+        "Correta. A hierarquia do planejamento manda compatibilizar planos setoriais e regionais com o plano plurianual; a LOA, de um exercício, é que deve se alinhar a esse conjunto."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2894,8 +2894,8 @@
       "answer": 0,
       "explanation": "É o demonstrativo regionalizado do efeito das isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia (art. 165, § 6.º, da CF).",
       "optionExplanations": [
-        "",
-        "O item está certo. É o demonstrativo regionalizado do efeito das isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia (art. 165, § 6.º, da CF)."
+        "Correta. O projeto de lei orçamentária deve vir acompanhado do demonstrativo regionalizado do efeito das isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia (art. 165, § 6.º, da CF).",
+        "Errada. Renúncia de receita e benefício fiscal não ficam invisíveis: a Constituição exige demonstrar seu impacto por região junto ao projeto da LOA, para controle do Legislativo."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
@@ -2921,8 +2921,8 @@
       "answer": 1,
       "explanation": "Estabelecer metas de médio e longo prazo da política fiscal, em consonância com trajetória sustentável da dívida, é atribuição da LDO (art. 165, § 2.º, da CF, com redação da EC 109/2021), e não do PPA.",
       "optionExplanations": [
-        "O item está errado. Estabelecer metas de médio e longo prazo da política fiscal, em consonância com trajetória sustentável da dívida, é atribuição da LDO (art. 165, § 2.º, da CF, com redação da EC 109/2021), e não do PPA.",
-        ""
+        "Errada. Estabelecer metas de médio e longo prazo da política fiscal, em consonância com a trajetória sustentável da dívida pública, é atribuição da LDO (art. 165, § 2.º, da CF, com redação da EC n.º 109/2021), e não do PPA.",
+        "Correta. O PPA define diretrizes, objetivos e metas da administração para quatro anos; quem fixa a trajetória fiscal de médio e longo prazo e a sustentabilidade da dívida é a lei de diretrizes orçamentárias."
       ],
       "ano": 2024,
       "orgao": "TRE-PE",
