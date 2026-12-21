@@ -33,7 +33,7 @@
       "O sujeito é “o caráter idílico”, singular; o correto é “atrai”.",
       "Com “se” impessoal, o correto é “não se imagine”.",
       "“Caber” aqui é impessoal diante do infinitivo: “caiba avaliar” (ou “caiba a avaliação”); “caibam avaliar” não se sustenta.",
-      ""
+      "Correta: 'diferem' concorda com o sujeito plural posposto 'as épocas' — sujeito depois do verbo continua mandando na concordância."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -64,7 +64,7 @@
     "optionExplanations": [
       "Deveria ser “cuja memória não deve se perder”; “que sua” é construção incorreta.",
       "A regência pede “para as quais é difícil encontrar justificativa”, sem “com” nem “de” antes do infinitivo.",
-      "",
+      "Correta: 'cujo' expressa posse e concorda com o substantivo que vem depois ('uso'): instituição de cujo uso, isto é, do uso da qual a humanidade não se redimiu.",
       "Falta a preposição exigida: “a quem faltavam escrúpulos”.",
       "“Aonde” indica movimento; sem ideia de destino, o correto é “onde”."
     ],
@@ -98,7 +98,7 @@
       "O texto não propõe critérios do presente como condição de isenção; critica justamente o julgamento complacente consigo.",
       "É o inverso: justificamos melhor as violências do presente, não as do passado.",
       "A idealização mencionada é a da infância pessoal, não uma tendência permanente de idealizar feitos de outras épocas.",
-      "",
+      "Correta: cada época relativiza e justifica as próprias violências, mas não aplica essa mesma complacência ao julgar as violências do passado.",
       "Condenamos as violências passadas que os antepassados aceitavam, não as que eles já condenavam."
     ],
     "ano": 2025,
@@ -131,7 +131,7 @@
       "Não fingimos desconhecê-la; reconhecemos que uma sociedade justa deve erradicá-la.",
       "O texto não atribui a pobreza a instinto de competição.",
       "Condenamos a escravidão; o texto não fala em “justas razões” para ela.",
-      "",
+      "Correta: como os antigos não concebiam sociedade sem escravos, hoje aceitamos bolsões de pobreza por não conceber meios de erradicá-los — a justificativa se repete.",
       "Não há recursos obsessivamente aplicados; falta conceber os meios."
     ],
     "ano": 2025,
@@ -162,7 +162,7 @@
     "explanation": "“Avaliar com o maior rigor” equivale a julgar/ajuizar com máxima severidade.",
     "optionExplanations": [
       "Conceber os meios é imaginar os caminhos/instrumentos, não deduzir razões inclusivas.",
-      "",
+      "Correta: 'avaliar com o maior rigor' equivale a ajuizar, julgar, com máxima severidade, sem mudar o sentido do trecho.",
       "Naturalizar as violências é tratá-las como naturais, não “violentar uma naturalização”.",
       "“Não hesitando” é sem relutância, e aponta-se a barbárie, não se acusam “os bárbaros”.",
       "Erradicar é eliminar pela raiz, não tornar mais radical."
@@ -195,7 +195,7 @@
     "explanation": "O objeto direto “a Lua” vira sujeito paciente feminino singular, e o presente do subjuntivo se mantém: “É preciso que a Lua seja reconsiderada de maneira nova”.",
     "optionExplanations": [
       "Infinitivo pessoal na voz ativa, sem passiva.",
-      "",
+      "Correta: na passiva, o objeto 'a Lua' vira sujeito paciente feminino singular e o presente do subjuntivo se mantém: 'que a Lua seja reconsiderada'.",
       "Locução ativa, sem voz passiva.",
       "“Fosse” mudaria o tempo e “reconsiderado” não concorda com “a Lua”.",
       "Tempo composto ativo, sem passiva."
@@ -227,7 +227,7 @@
     "answer": 0,
     "explanation": "Nos dois casos, “mais” é advérbio de intensidade que reforça “ver” e “diga”.",
     "optionExplanations": [
-      "",
+      "Correta: nos dois trechos, 'mais' é advérbio de intensidade, reforçando as ações de ver e de dizer.",
       "“Ver” é transitivo (ver mais [coisa] na Lua) e “dizer” pede complemento (“diga mais” a alguém).",
       "Na primeira, “na Lua” é adjunto adverbial; só na segunda “a Lua” é sujeito de “diga”.",
       "Na segunda, “a Lua” é sujeito, não complemento.",
@@ -264,7 +264,7 @@
       "Não há culto místico nem busca obsessiva de autoconhecimento como polos do texto.",
       "Ele critica a contemplação como consolo cômodo, não se mostra entusiasta dela.",
       "Não trata da diversidade dos corpos celestes em geral.",
-      ""
+      "Correta: há duas 'luas' no texto — a do consolo íntimo de quem contempla e a do conhecimento de quem investiga o céu; daí o título 'Entre luas'."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -295,7 +295,7 @@
     "optionExplanations": [
       "A amiga não busca visão objetiva; busca consolo.",
       "Não se fala em desânimo de quem renuncia ao conhecimento.",
-      "",
+      "Correta: 'instrumentalizar ilicitamente' é usar o céu estrelado como instrumento de consolo, manipulando indevidamente essa realidade em vez de conhecê-la.",
       "O olhar dela é interessado (consolo), não desinteressado vantajoso.",
       "Ela não se julga perita em astronomia."
     ],
@@ -326,7 +326,7 @@
     "answer": 0,
     "explanation": "“Não se contenta em contemplá-la como imagem convencional” equivale a “não satisfaz a quem efetivamente a ama [contemplá-la de forma convencional]”, mantendo correção e sentido.",
     "optionExplanations": [
-      "",
+      "Correta: a reescrita mantém correção e sentido — contemplar a Lua de forma convencional não satisfaz quem realmente a ama.",
       "Generaliza e muda o sentido: o texto não nega que a imagem convencional possa ser contemplada.",
       "É o inverso: quem ama não se caracteriza pela contemplação convencional.",
       "“Quem não se ater” é incorreto (deveria ser “se atém”) e “sua própria imagem” desloca o referente.",
@@ -362,7 +362,7 @@
       "Corresponderia a desconto de 10% sobre o bruto, não de 5%.",
       "Não resulta de 125 caixas a R$ 254,40 com 5% de desconto.",
       "É o preço bruto, sem aplicar o desconto de 5%.",
-      "",
+      "Correta: cada caixa tem 12×4=48 sabonetes, logo são 125 caixas; 125 × R$ 254,40 = R$ 31.800,00 e, com 5% de desconto por passar de 100 caixas, R$ 30.210,00.",
       "Valor acima até do preço bruto."
     ],
     "ano": 2025,
@@ -393,7 +393,7 @@
     "explanation": "A soma é 500 kg e a média inicial é 500÷8=62,5 kg. Com ganho de 2% de cada uma, a média também sobe 2%: 62,5×1,02=63,75 kg.",
     "optionExplanations": [
       "Abaixo até da média inicial de 62,5 kg.",
-      "",
+      "Correta: a média inicial é 500÷8=62,5 kg; se cada uma ganha 2%, a média também sobe 2%: 62,5×1,02=63,75 kg.",
       "Abaixo da média inicial, apesar do ganho de peso.",
       "Somaria apenas 0,5 kg à média, menos que os 2% (1,25 kg).",
       "É a média inicial, sem o ganho de 2%."
@@ -425,7 +425,7 @@
     "answer": 0,
     "explanation": "Pela inclusão-exclusão: com animais = 30+18+13−3−8−0=50 (gato∩pássaro é vazio, logo também não há os três). Sem animais: 70−50=20.",
     "optionExplanations": [
-      "",
+      "Correta: pela inclusão-exclusão, 30+18+13−3−8=50 famílias têm algum animal (gato e pássaro nunca coexistem); sem animais: 70−50=20.",
       "Subtrairia as interseções em excesso.",
       "Contaria interseções a menos.",
       "Não corresponde a 70−50.",
@@ -460,7 +460,7 @@
     "optionExplanations": [
       "É a probabilidade de exatamente uma funcionar: 3×0,2×0,8²=0,384.",
       "É a de exatamente duas funcionarem: 3×0,2²×0,8=0,096.",
-      "",
+      "Correta: use o complementar — nenhuma funcionar é 0,8³=0,512, portanto pelo menos uma funcionar é 1−0,512=0,488.",
       "Não é o complementar de nenhuma funcionar.",
       "É 0,8³−0,384, sem significado aqui; nenhuma funcionar é 0,512."
     ],
@@ -495,7 +495,7 @@
       "20 manuais custariam R$ 640,00, acima do total.",
       "15 manuais custariam R$ 480,00, acima dos R$ 384,00 restantes.",
       "10 manuais custariam R$ 320,00, abaixo dos R$ 384,00 restantes.",
-      ""
+      "Correta: cada livro custou R$ 240,00÷15=R$ 16,00 e cada manual o dobro, R$ 32,00; sobram R$ 384,00, que divididos por 32 dão 12 manuais."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -527,7 +527,7 @@
       "Altera a disciplina do TAC e o período de impedimento em caso de reincidência previstos na resolução.",
       "Altera prazo e exclui indevidamente a apuração por sindicância ou processo administrativo disciplinar.",
       "Restringe a notícia à vítima, contrariando a amplitude prevista.",
-      "",
+      "Correta: a notícia de assédio ou discriminação pode partir de qualquer pessoa que tenha conhecimento dos fatos, não apenas de quem sofreu a conduta.",
       "O registro formal não é feito sempre e independentemente da autorização da pessoa noticiante."
     ],
     "ano": 2025,
@@ -557,7 +557,7 @@
     "answer": 0,
     "explanation": "O art. 5º, § 2º, da Lei nº 8.112/1990 reserva até 20% das vagas às pessoas com deficiência; e o servidor nomeado para exercício interino em outro cargo de confiança deve optar pela remuneração de um deles durante a interinidade (art. 9º, parágrafo único).",
     "optionExplanations": [
-      "",
+      "Correta: a Lei 8.112/1990 reserva até 20% das vagas a pessoas com deficiência (art. 5º, §2º) e quem exerce interinamente outro cargo de confiança opta pela remuneração de um deles (art. 9º, parágrafo único).",
       "O percentual é de até 20%, e há opção, não imposição do cargo interino.",
       "Percentual errado e não há cumulação das duas remunerações.",
       "Não há cumulação das duas remunerações; deve optar por uma.",
@@ -592,7 +592,7 @@
     "optionExplanations": [
       "São 20 dias por semestre, não 30 por ano, e a acumulação é proibida.",
       "São 20 dias por semestre, não 30 por ano.",
-      "",
+      "Correta: quem opera direta e permanentemente com Raios X tem 20 dias consecutivos de férias por semestre, sem poder acumulá-las (Lei 8.112/1990, art. 79).",
       "São 20 dias por semestre, não por ano.",
       "A acumulação é proibida em qualquer hipótese."
     ],
@@ -627,7 +627,7 @@
       "O relatório não se limita à evolução bienal dos indicadores.",
       "Altera o prazo de publicação/encaminhamento do relatório.",
       "A periodicidade mínima é de uma vez ao ano, não duas.",
-      ""
+      "Correta: os resultados dos indicadores e das ações do PLS são avaliados pela Comissão Gestora pelo menos uma vez ao ano, na redação da Resolução CNJ 550/2024."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -657,7 +657,7 @@
     "explanation": "O Regimento Interno do TRT-6 prevê a EJ-TRT6 estruturalmente subordinada ao Tribunal Pleno e harmonicamente vinculada à Presidência.",
     "optionExplanations": [
       "Altera a disciplina regimental da vacância da Presidência e da eleição correspondente.",
-      "",
+      "Correta: pelo Regimento Interno do TRT-6, a Escola Judicial é estruturalmente subordinada ao Tribunal Pleno e harmonicamente vinculada à Presidência.",
       "Supervisionar a distribuição pública dos feitos por sorteio é atribuição da Presidência.",
       "O Tribunal Pleno não se restringe a desembargadores com mais de 10 anos de exercício.",
       "Altera a composição regimental das Turmas."
@@ -689,7 +689,7 @@
     "answer": 0,
     "explanation": "Pela Resolução CSJT nº 368/2023, as reuniões ordinárias são trimestrais e os magistrados Gestores Nacionais podem ser reeleitos/reconduzidos por apenas um mandato consecutivo ou três alternados.",
     "optionExplanations": [
-      "",
+      "Correta: reuniões ordinárias trimestrais e recondução limitada a um mandato consecutivo ou três alternados, conforme a Resolução CSJT 368/2023.",
       "Amplia indevidamente os limites de reeleição/recondução.",
       "Reuniões ordinárias são trimestrais, e a reeleição não é proibida.",
       "Periodicidade e limites de recondução estão alterados.",
@@ -724,7 +724,7 @@
     "optionExplanations": [
       "Há exceção quando os fatos continuaram após a entrada em vigor (art. 2º, f).",
       "A comunicação é levada confidencialmente ao Estado, que responde em seis meses (art. 3º).",
-      "",
+      "Correta: o Comitê não recebe comunicação contra Estado que não seja signatário do Protocolo Facultativo (art. 1º) — sem adesão ao Protocolo, não há competência.",
       "Comunicação anônima é inadmissível (art. 2º, a).",
       "Há exceção quando a tramitação dos recursos internos se prolonga injustificadamente (art. 2º, d)."
     ],
@@ -756,7 +756,7 @@
     "explanation": "O art. 5º, § 3º, da CF/1988: tratados de direitos humanos aprovados em cada Casa, em dois turnos, por três quintos dos votos, equivalem a emendas constitucionais.",
     "optionExplanations": [
       "São dois turnos e três quintos, não três turnos e dois quintos.",
-      "",
+      "Correta: é o rito do art. 5º, §3º, da Constituição — dois turnos em cada Casa, por três quintos dos votos, e o tratado de direitos humanos equivale a emenda constitucional.",
       "Podem equivaler a emendas constitucionais pelo rito do art. 5º, § 3º.",
       "Exige-se aprovação congressual pelo rito qualificado; a assinatura presidencial não basta.",
       "Com o rito qualificado, equivalem a emendas constitucionais, não a leis infraconstitucionais."
@@ -792,7 +792,7 @@
       "III está incorreto.",
       "II está incorreto.",
       "II e III estão incorretos.",
-      ""
+      "Correta: só o item I está certo; o II altera a periodicidade mínima dos cursos e o III erra ao chamar o Comitê de internacional e temporário."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -821,7 +821,7 @@
     "answer": 0,
     "explanation": "O art. 13 do Protocolo de San Salvador prevê que o ensino de primeiro grau deve ser obrigatório e acessível a todos gratuitamente; o de segundo grau deve generalizar-se e tornar-se acessível, e o superior, acessível a todos conforme a capacidade.",
     "optionExplanations": [
-      "",
+      "Correta: pelo art. 13 do Protocolo de San Salvador, o ensino de primeiro grau é obrigatório e gratuito para todos; os demais níveis devem tornar-se acessíveis, sem essa obrigatoriedade.",
       "O ensino técnico/profissional deve generalizar-se e tornar-se acessível, não é o obrigatório gratuito do art. 13.",
       "O ensino superior deve ser acessível conforme a capacidade, não obrigatório.",
       "O ensino de primeiro grau é obrigatório, sim.",
@@ -858,7 +858,7 @@
       "Trojan depende de enganar o usuário para execução; rootkit oculta presença.",
       "Vírus depende de hospedeiro/arquivo infectado; a propagação automática é de worm.",
       "Não é a classificação consagrada do WannaCry.",
-      ""
+      "Correta: propagar-se sozinho, sem clique do usuário, é marca de worm; criptografar arquivos e cobrar resgate é marca de ransomware — o WannaCry é os dois."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -888,7 +888,7 @@
     "explanation": "No Google Documentos em português, o caminho é Arquivo > Histórico de versões > Ver histórico de versões.",
     "optionExplanations": [
       "Não há esse item no menu Ferramentas.",
-      "",
+      "Correta: no Google Documentos em português, o caminho é Arquivo > Histórico de versões, onde dá para ver e restaurar versões anteriores.",
       "Não há esse item no menu Editar.",
       "Não há item “Versionamento” em Ferramentas.",
       "O item chama-se “Histórico de versões”, não “Gerenciar versões”."
@@ -923,7 +923,7 @@
       "Cortana é assistente virtual, não organizador de janelas.",
       "Copilot é assistente de IA, não o recurso de layouts.",
       "Não é o nome do recurso de encaixe de janelas.",
-      "",
+      "Correta: o recurso do Windows 11 que encaixa janelas em layouts predefinidos de colunas e grades é o Snap Layouts.",
       "Não é o nome do recurso do Windows 11."
     ],
     "ano": 2025,
@@ -955,7 +955,7 @@
     "optionExplanations": [
       "Planilha se compartilha no Sheets, não no Docs.",
       "Download para colaborar offline gera versões divergentes, sem colaboração simultânea.",
-      "",
+      "Correta: compartilhar a planilha no Google Sheets permite colaboração simultânea, e convidar pelo Google Calendar e pelo Outlook alcança os dois grupos da equipe.",
       "PDF não permite colaborar na planilha.",
       "Pasta local não garante acesso nem colaboração da equipe."
     ],
@@ -986,7 +986,7 @@
     "answer": 0,
     "explanation": "A função é IMPORTRANGE, com dois argumentos — URL e intervalo no formato \"Aba!A1:B1\" — separados por ponto e vírgula no locale em português.",
     "optionExplanations": [
-      "",
+      "Correta: a função é IMPORTRANGE, com URL e intervalo 'Página1!A1:B1' como argumentos separados por ponto e vírgula no português — o nome da função não é traduzido.",
       "Não existe função IMPORTARFAIXA; além disso usa vírgula e $ no lugar de !.",
       "IMPORTRANGE não recebe parâmetros nomeados URL=/Worksheet=/Range=.",
       "Não existe função IMPORTARFAIXA.",
@@ -1022,7 +1022,7 @@
       "Juan também é nato e pode seguir a carreira.",
       "Katrina é naturalizada; a carreira diplomática é privativa de nato.",
       "Katrina, naturalizada, não pode.",
-      "",
+      "Correta: Juan (nascido no Brasil, pais em férias) e Carlos Eduardo (filho de brasileiros, mãe a serviço do Brasil) são natos; a carreira diplomática é privativa de nato, o que exclui Katrina, naturalizada.",
       "Carlos Eduardo também é nato e pode."
     ],
     "ano": 2025,
@@ -1053,7 +1053,7 @@
     "explanation": "Art. 14 da CF: voto obrigatório dos 18 aos 70 anos (Thais, 19, e Cacilda, 65) e facultativo para analfabetos (Arnaldo), que são inelegíveis (§ 4º). Idade mínima: Vereador, 18 anos (Thais pode); Presidente, 35 anos (Cacilda pode).",
     "optionExplanations": [
       "Aos 19 anos o voto é obrigatório, e para o analfabeto é facultativo, não proibido.",
-      "",
+      "Correta: voto obrigatório dos 18 aos 70 anos alcança Thais (19) e Cacilda (65); Arnaldo, analfabeto, vota se quiser, mas é inelegível; Vereador exige 18 anos e Presidente, 35.",
       "Thais pode ser Vereadora (18 anos); Arnaldo, analfabeto, é inelegível; Cacilda, aos 65, tem voto obrigatório.",
       "Thais tem voto obrigatório e pode ser Vereadora; Arnaldo é inelegível; Cacilda tem voto obrigatório até os 70.",
       "Para Arnaldo o voto é facultativo, e para Cacilda, aos 65, é obrigatório."
@@ -1085,7 +1085,7 @@
     "answer": 0,
     "explanation": "É a requisição administrativa do art. 5º, XXV, da CF: uso de propriedade particular em iminente perigo público, assegurada indenização ulterior, se houver dano.",
     "optionExplanations": [
-      "",
+      "Correta: é a requisição do art. 5º, XXV, da Constituição — uso da propriedade em iminente perigo público, com indenização ulterior apenas se houver dano.",
       "Indenização prévia em títulos é de outra hipótese (desapropriação para reforma agrária/urbana), não da requisição.",
       "Justa e prévia indenização em dinheiro é da desapropriação comum (art. 5º, XXIV).",
       "A indenização ulterior só é devida se houver dano.",
@@ -1120,7 +1120,7 @@
     "optionExplanations": [
       "O aposentado filiado pode votar e ser votado, e a estabilidade vai até um ano após o mandato.",
       "O aposentado filiado pode votar e ser votado, e o prazo é de um ano, não dois.",
-      "",
+      "Correta: aposentado filiado vota e pode ser votado no sindicato (CF, art. 8º, VII) e o dirigente sindical tem estabilidade até um ano após o fim do mandato, salvo falta grave (inciso VIII).",
       "O aposentado filiado também pode ser votado.",
       "O aposentado filiado pode votar e ser votado, e o prazo é de um ano."
     ],
@@ -1155,7 +1155,7 @@
       "A anuência do partido também evita a perda, e a migração não é computada.",
       "Fora das exceções, há perda do mandato.",
       "A migração não é computada para esses fins.",
-      ""
+      "Correta: desligar-se do partido da eleição faz perder o mandato, salvo anuência do partido ou justa causa legal, e a migração não conta para fundos partidários nem para rádio e TV (CF, art. 17, §6º)."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -1188,7 +1188,7 @@
       "Vinte e sete é a composição do TST, não o mínimo dos TRTs.",
       "Vinte e sete é o TST; idade dos TRTs é mais de 30 e menos de 70.",
       "Mínimo de sete, com mais de 30 anos.",
-      ""
+      "Correta: os TRTs têm no mínimo sete juízes, nomeados pelo Presidente da República entre brasileiros com mais de 30 e menos de 70 anos (CF, art. 115)."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -1219,7 +1219,7 @@
     "optionExplanations": [
       "A sanção disciplinar não depende de condenação criminal ou por improbidade; as esferas são independentes.",
       "Fornecer a senha pessoal é conduta comissiva que pode caracterizar infração disciplinar.",
-      "",
+      "Correta: vantagem econômica indevida recebida indiretamente, por interposta pessoa, em razão do cargo pode configurar improbidade do art. 9º da Lei 8.429/1992, desde que provado o dolo específico.",
       "A improbidade exige dolo específico; não há condenação automática nem responsabilidade objetiva.",
       "A conduta pode repercutir também nas esferas civil e criminal, além da improbidade."
     ],
@@ -1253,7 +1253,7 @@
       "Não é decreto autônomo: ele se subordina à lei que criou as infrações.",
       "Havendo lei, cabe ao decreto regulamentá-la nos limites legais.",
       "Poder disciplinar pune agentes vinculados à Administração, não administrados em geral.",
-      "",
+      "Correta: como as infrações já foram criadas por lei, o decreto que fixa os valores das multas apenas regulamenta a lei — exercício do poder regulamentar, não decreto autônomo.",
       "Poder de polícia é a atividade de fiscalizar/autuar; editar o decreto regulamentar é poder regulamentar."
     ],
     "ano": 2025,
@@ -1283,7 +1283,7 @@
     "answer": 0,
     "explanation": "O art. 165, § 4º, da Lei nº 14.133/2021 prevê que o provimento do recurso enseja a invalidação apenas dos atos insuscetíveis de aproveitamento.",
     "optionExplanations": [
-      "",
+      "Correta: provido o recurso na licitação, invalidam-se só os atos que não possam ser aproveitados (Lei 14.133/2021, art. 165, §4º).",
       "Cabe recurso contra revogação/anulação (art. 165, I, d), e o ato se submete a controle.",
       "Os recursos têm efeito suspensivo até decisão final da autoridade competente (art. 168).",
       "O pedido de reconsideração também pode ter efeito suspensivo na forma da lei.",
@@ -1320,7 +1320,7 @@
       "Atos eivados de vício de legalidade são anulados, não revogados; revogação é por conveniência/oportunidade.",
       "A supremacia não autoriza derrogar norma legal.",
       "Eficiência é princípio expresso no art. 37, caput, da CF.",
-      ""
+      "Correta: a indisponibilidade do interesse público é princípio implícito — a Administração não pode transigir sobre o interesse público salvo previsão legal."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -1350,7 +1350,7 @@
     "explanation": "O motivo do ato (existência do curso) é falso/inexistente: há vício de motivo, que gera nulidade e não admite convalidação; o ato deve ser anulado pela própria Administração (autotutela).",
     "optionExplanations": [
       "Vício de legalidade gera anulação, não revogação (que é por conveniência e oportunidade).",
-      "",
+      "Correta: o curso não existia, logo o motivo do ato é falso: vício de motivo gera nulidade, não admite convalidação e o ato deve ser anulado, não revogado.",
       "A Administração pode anular seus próprios atos ilegais, sem depender do Judiciário (Súmula 473 do STF).",
       "Ato com motivo falso não é ato jurídico perfeito a ser mantido.",
       "O vício é de motivo (fato inexistente), não apenas de motivação, e não se convalida."
@@ -1382,7 +1382,7 @@
     "answer": 0,
     "explanation": "O art. 18 da Lei nº 9.784/1999 impede de atuar quem participou ou venha a participar como perito, testemunha ou representante, ou se tais situações ocorrerem com cônjuge/companheiro ou parentes até o terceiro grau.",
     "optionExplanations": [
-      "",
+      "Correta: quem atuou ou vai atuar como perito no processo está impedido de nele atuar como autoridade ou servidor (Lei 9.784/1999, art. 18).",
       "O impedimento por parentesco alcança cônjuge, companheiro e parentes até o terceiro grau, não qualquer grau.",
       "Interesse direto e pessoal é hipótese de impedimento, mas há outras vedações (parentesco, litigância, atuação como perito etc.).",
       "O impedimento também alcança litigância com cônjuge/companheiro e parentes até o terceiro grau do interessado.",
@@ -1419,7 +1419,7 @@
       "É conduzido por especialista interno (RH) junto ao superior, não por avaliador externo.",
       "Não se define pelo uso de benchmarks setoriais.",
       "Condutas extremas são o foco do método dos incidentes críticos, não da Pesquisa de Campo.",
-      ""
+      "Correta: a Pesquisa de Campo se desenvolve em avaliação inicial, análise suplementar, planejamento e acompanhamento, com entrevistas do especialista de RH junto ao superior imediato."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -1449,7 +1449,7 @@
     "explanation": "Na estrutura divisional (Sloan/GM), as divisões funcionam como centros de resultados, com autonomia gerencial e apuração própria de lucros ou prejuízos.",
     "optionExplanations": [
       "As divisões têm autonomia gerencial/financeira, não são só operacionais.",
-      "",
+      "Correta: na estrutura divisional de Sloan, cada divisão é um centro de resultados, com autonomia para apurar seus próprios lucros ou prejuízos.",
       "Verticalização e comando central descrevem estrutura funcional/hierárquica clássica.",
       "Projeto como elemento central é a estrutura por projetos.",
       "Os resultados são apurados por divisão, não centralizados em órgão único."
@@ -1484,7 +1484,7 @@
       "Não é fluxograma por área nem mapa de histórico de atrasos.",
       "O caminho crítico sempre existe no cronograma; deve ser monitorado, não “evitado”.",
       "Identificar ameaças internas/externas é análise SWOT/risco, não caminho crítico.",
-      "",
+      "Correta: no CPM, o caminho crítico é a sequência de atividades dependentes sem folga — atrasar qualquer uma delas atrasa a conclusão do projeto.",
       "Análise probabilística com três estimativas é o PERT, não o CPM."
     ],
     "ano": 2025,
@@ -1514,7 +1514,7 @@
     "answer": 0,
     "explanation": "McGregor contrapõe a Teoria X (pessoas avessas ao trabalho, precisam de controle) à Teoria Y (trabalho natural, busca de responsabilidade e autodireção).",
     "optionExplanations": [
-      "",
+      "Correta: McGregor contrapõe a Teoria X (pessoas avessas ao trabalho, que precisam de controle) à Teoria Y (trabalho natural e busca de responsabilidade).",
       "São pressupostos opostos sobre a natureza humana, não abordagens complementares.",
       "Reforço positivo/negativo é do behaviorismo (Skinner), não de McGregor.",
       "Dois fatores (higiênicos e motivacionais) é Herzberg.",
@@ -1551,7 +1551,7 @@
       "Ele é contingencial e admite líderes orientados ao relacionamento.",
       "Classificação por traços/características não é o modelo de Fiedler.",
       "Quatro sistemas (coercitivo a participativo) são de Likert.",
-      ""
+      "Correta: Fiedler é contingencial — a eficácia do líder depende da relação líder-liderados, da estrutura da tarefa e do poder de posição."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -1584,7 +1584,7 @@
       "Adesão a metas por incentivo não define o ajuste espontâneo.",
       "Adequar metas por fatores supervenientes não é o mecanismo descrito.",
       "Não se restringe a níveis gerenciais nem a substituições por baixo desempenho.",
-      ""
+      "Correta: no ajuste espontâneo (mútuo), a coordenação nasce da comunicação direta entre quem executa a tarefa, sem relação de subordinação."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -1614,7 +1614,7 @@
     "explanation": "Para quem trabalha por tarefa ou peça, o repouso semanal remunerado equivale ao salário das tarefas/peças da semana em horário normal dividido pelos dias de serviço efetivamente prestados (Lei nº 605/1949, art. 7º).",
     "optionExplanations": [
       "Para o horista, corresponde à jornada normal de um dia, computadas as horas extras habitualmente prestadas.",
-      "",
+      "Correta: para quem ganha por tarefa ou peça, o repouso semanal vale o salário das tarefas da semana em horário normal dividido pelos dias efetivamente trabalhados (Lei 605/1949, art. 7º).",
       "Para o trabalhador em domicílio, divide-se por 6 (não por 7) a produção da semana.",
       "Horas extras habitualmente prestadas integram o cálculo.",
       "Falta injustificada faz perder a remuneração do repouso da semana, não a reduz à metade."
@@ -1646,7 +1646,7 @@
     "answer": 0,
     "explanation": "O art. 7º, XXVIII, da CF assegura seguro contra acidentes de trabalho a cargo do empregador, sem excluir a indenização por dolo ou culpa.",
     "optionExplanations": [
-      "",
+      "Correta: o art. 7º, XXVIII, da Constituição garante seguro contra acidentes de trabalho pago pelo empregador, sem excluir a indenização quando houver dolo ou culpa.",
       "A igualdade do art. 7º, XXXIV, é entre trabalhador com vínculo permanente e avulso, não temporário.",
       "O adicional do art. 7º, XXIII, abrange atividades penosas, insalubres ou perigosas.",
       "O salário-família é pago em razão do dependente do trabalhador de baixa renda (art. 7º, XII), não genericamente “para seus dependentes”.",
@@ -1683,7 +1683,7 @@
       "Para diretor não empregado, a inclusão no FGTS é facultativa da empresa.",
       "O salário-utilidade integra a base de cálculo do FGTS.",
       "Para o aprendiz, o percentual é de 2%, não 8%.",
-      ""
+      "Correta: mesmo afastado para serviço militar obrigatório ou em licença por acidente de trabalho, o empregado continua recebendo os depósitos do FGTS (Lei 8.036/1990, art. 15, §5º)."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -1715,7 +1715,7 @@
       "Doação voluntária de sangue: 1 dia a cada 12 meses (art. 473, IV).",
       "Reunião de organismo internacional: pelo tempo necessário, sem o teto de uma semana (art. 473, IX).",
       "Acompanhar filho de até 6 anos em consulta: 1 dia por ano (art. 473, XI).",
-      "",
+      "Correta: o art. 473, X, da CLT permite faltar sem desconto pelo tempo necessário para acompanhar esposa ou companheira em até 6 consultas ou exames na gravidez.",
       "Exames preventivos de câncer: até 3 dias a cada 12 meses (art. 473, XII)."
     ],
     "ano": 2025,
@@ -1747,7 +1747,7 @@
     "optionExplanations": [
       "A parte paga em utilidades integra o salário para o cálculo das férias (CLT, art. 142, § 4º).",
       "O abono pecuniário é de um terço do período de férias, mas deve ser requerido até 15 dias antes do término do período aquisitivo (CLT, art. 143).",
-      "",
+      "Correta: férias, inclusive proporcionais, são pagas com acréscimo de pelo menos um terço (CF, art. 7º, XVII; Súmula 328 do TST).",
       "O abono é pago até dois dias antes do início das férias (CLT, art. 145), não na data do aviso.",
       "As comissões são corrigidas monetariamente mês a mês para a média das férias (CLT, art. 142, § 3º)."
     ],
@@ -1782,7 +1782,7 @@
       "Os 40% incidem sobre o montante de todos os depósitos realizados na conta vinculada durante o contrato, atualizados, não sobre o saldo existente.",
       "A justa causa do art. 482, d, da CLT exige condenação criminal transitada em julgado, sem suspensão da pena.",
       "Na despedida indireta, o empregado pode afastar-se do serviço (CLT, art. 483, § 3º), ressalvadas hipóteses legais.",
-      ""
+      "Correta: reconhecida a culpa recíproca, o empregado recebe metade do aviso prévio indenizado, do 13º, das férias proporcionais e da indenização rescisória (Súmula 14 do TST)."
     ],
     "ano": 2025,
     "orgao": "TRT-6",
@@ -1811,7 +1811,7 @@
     "answer": 0,
     "explanation": "O art. 896-A, § 4º, da CLT: mantido o voto do relator pela não transcendência, lavra-se acórdão com fundamentação sucinta, decisão irrecorrível no âmbito do tribunal.",
     "optionExplanations": [
-      "",
+      "Correta: mantido o voto do relator pela não transcendência, lavra-se acórdão de fundamentação sucinta, irrecorrível no âmbito do tribunal (CLT, art. 896-A, §4º).",
       "A análise da transcendência não cabe à Presidência do TRT no juízo de admissibilidade (art. 896-A, § 6º).",
       "Da decisão monocrática do relator cabe agravo para o colegiado (art. 896-A, § 4º).",
       "Direito social constitucionalmente assegurado caracteriza transcendência social, não jurídica.",
@@ -1846,7 +1846,7 @@
     "optionExplanations": [
       "A revelia não é afastada só porque o mesmo advogado representa todos os reclamados.",
       "Presente o advogado com procuração e contestação, ainda que ausente o reclamado, não há revelia (CLT, art. 844, § 5º).",
-      "",
+      "Correta: por doença ou motivo poderoso comprovado, o empregado pode ser representado na audiência por outro empregado da mesma profissão ou pelo sindicato, evitando o arquivamento (CLT, art. 843, §2º).",
       "O preposto não precisa ser empregado da reclamada, salvo quanto ao empregador doméstico (CLT, art. 843, § 3º).",
       "A comissão é de, no máximo, 5 trabalhadores (CLT, art. 843, § 4º), não pelo menos 5."
     ],
@@ -1880,7 +1880,7 @@
       "Nas ações plúrimas, as custas incidem sobre o valor global do pedido ou da condenação, não individualizadas por reclamante.",
       "Extinto sem mérito, as custas são calculadas sobre o valor da causa; o limite de quatro vezes o teto do RGPS é o teto geral das custas.",
       "Em reversão, as custas são reembolsadas à parte vencedora, ressalvada a isenção dos entes públicos e do MPT.",
-      "",
+      "Correta: havendo acordo, as custas são divididas em partes iguais entre os litigantes, salvo se convencionarem de outro modo (CLT, art. 789, §3º).",
       "Na execução, as custas são pagas ao final pelo executado (CLT, art. 789-A), não em 15 dias da homologação."
     ],
     "ano": 2025,
@@ -1911,7 +1911,7 @@
     "explanation": "III reproduz o art. 897, § 1º, da CLT; IV, o art. 895, II; V, o art. 895, § 1º, II. I erra ao exigir julgamento unânime (embargos cabem de decisão não unânime, art. 894) e II erra porque o agravo de instrumento não suspende a execução (art. 897, § 2º).",
     "optionExplanations": [
       "II está incorreto.",
-      "",
+      "Correta: valem III, IV e V; o I erra ao exigir unanimidade para embargos e o II, ao dizer que o agravo de instrumento suspende a execução.",
       "I e II estão incorretos.",
       "III também está correto.",
       "I está incorreto e faltam III e IV."
@@ -1944,7 +1944,7 @@
     "explanation": "O art. 114, VII, da CF atribui à Justiça do Trabalho as ações relativas às penalidades administrativas impostas aos empregadores pelos órgãos de fiscalização das relações de trabalho; penalidade da Receita Federal sobre imposto de renda é matéria tributária, fora dessa competência.",
     "optionExplanations": [
       "A Justiça do Trabalho é competente para ações de trabalhadores contra a administração pública direta quando o regime é celetista; só o regime estatutário foge dela.",
-      "",
+      "Correta: penalidade da Receita Federal sobre imposto de renda é matéria tributária, fora da competência da Justiça do Trabalho, que alcança penalidades dos órgãos de fiscalização das relações de trabalho (CF, art. 114, VII).",
       "A cobrança de contribuições sindicais é da Justiça do Trabalho (CF, art. 114, III).",
       "Essas penalidades são justamente da Justiça do Trabalho (CF, art. 114, VII).",
       "Ações possessórias decorrentes de greve são da Justiça do Trabalho (Súmula Vinculante 23 do STF)."
@@ -1979,7 +1979,7 @@
       "A data da publicação é o primeiro dia útil seguinte ao da disponibilização no Diário da Justiça eletrônico (art. 4º, § 3º).",
       "O prazo para apresentar os originais é o fixado pelo juiz, não 10 dias da lei.",
       "A Fazenda Pública também é intimada por meio eletrônico em portal próprio.",
-      "",
+      "Correta: cartas precatórias, rogatórias, de ordem e demais comunicações oficiais entre órgãos do Judiciário e com os demais Poderes são feitas preferentemente por meio eletrônico (Lei 11.419/2006, art. 7º).",
       "São tempestivas as transmitidas até as 24 horas do último dia do prazo (art. 3º, parágrafo único), não 23h59."
     ],
     "ano": 2025,
