@@ -1,0 +1,94 @@
+/* Academia V21 — 🎯 Sessão do dia. Mobile-first, camada aditiva: só classes
+   .gga21-*, mesma linguagem visual da V17–V20 (superfícies translúcidas
+   sobre o fundo escuro da Academia). Alvos de toque >= 44px. */
+.gga21 { max-width: 760px; margin: 0 auto; padding: 4px 2px 32px; }
+.gga21-head h3 { margin: 8px 0 10px; font-size: 1.35rem; }
+.gga21-head p { line-height: 1.55; margin: 0 0 10px; }
+.gga21-meta { opacity: .82; font-size: .88rem; line-height: 1.5; }
+.gga21-warn { padding: 10px 12px; border-radius: 12px; font-size: .9rem; line-height: 1.5;
+  border: 1px solid rgba(255, 193, 7, .45); background: rgba(255, 193, 7, .10); }
+.gga21-ok { padding: 12px; border-radius: 12px; line-height: 1.5;
+  border: 1px solid rgba(104, 242, 219, .45); background: rgba(104, 242, 219, .10); }
+.gga21-empty { line-height: 1.55; opacity: .88; }
+
+/* passos: chips roláveis no celular, sem quebrar a linha */
+.gga21-chips, .gga21-modes { display: flex; gap: 8px; overflow-x: auto; padding: 6px 2px 10px;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.gga21-chips::-webkit-scrollbar, .gga21-modes::-webkit-scrollbar { display: none; }
+.gga21-chip { flex: 0 0 auto; min-height: 44px; padding: 10px 14px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.28); background: rgba(255,255,255,.06);
+  color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+.gga21-chip.on { border-color: rgba(104,242,219,.8); background: rgba(104,242,219,.16); }
+.gga21-chip.done { opacity: .75; }
+.gga21-chip:disabled { opacity: .45; cursor: not-allowed; }
+
+/* timer / pomodoro */
+.gga21-timer { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+  padding: 10px 12px; border-radius: 14px; margin-bottom: 14px;
+  border: 1px solid rgba(255,255,255,.20); background: rgba(255,255,255,.05); }
+.gga21-pomo b { font-variant-numeric: tabular-nums; }
+.gga21-mini { min-height: 44px; padding: 8px 14px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.28); background: rgba(255,255,255,.07);
+  color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+
+.gga21-box { padding: 16px 14px; border-radius: 18px;
+  border: 1px solid rgba(255,255,255,.22);
+  background: linear-gradient(160deg, rgba(255,255,255,.09), rgba(255,255,255,.03)); }
+.gga21-box h4 { margin: 0 0 12px; font-size: 1.12rem; }
+.gga21-lesson-title { font-size: 1.15rem; font-weight: 700; line-height: 1.4; }
+.gga21-row { display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.12); line-height: 1.45; }
+
+/* flashcard */
+.gga21-card { padding: 18px 14px; border-radius: 16px; margin: 10px 0; line-height: 1.6;
+  border: 1px solid rgba(255,255,255,.25); background: rgba(0,0,0,.25); }
+.gga21-card hr { border: 0; border-top: 1px dashed rgba(255,255,255,.35); margin: 14px 0; }
+.gga21-back { font-weight: 600; }
+.gga21-grades { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+@media (min-width: 560px) { .gga21-grades { grid-template-columns: repeat(4, 1fr); } }
+.gga21-grade { min-height: 56px; padding: 10px 6px; border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.28); background: rgba(255,255,255,.07);
+  color: inherit; font: inherit; font-weight: 700; cursor: pointer;
+  display: flex; flex-direction: column; gap: 2px; align-items: center; justify-content: center; }
+.gga21-grade small { font-weight: 500; opacity: .8; }
+
+/* questões */
+.gga21-bar { height: 8px; border-radius: 999px; background: rgba(255,255,255,.14);
+  overflow: hidden; margin: 8px 0 14px; }
+.gga21-bar i { display: block; height: 100%; border-radius: 999px;
+  background: rgba(104,242,219,.85); transition: width .25s ease; }
+.gga21-question { line-height: 1.65; font-size: 1.02rem; }
+.gga21-opts { display: grid; gap: 8px; margin: 12px 0; }
+.gga21-opt { min-height: 52px; text-align: left; padding: 12px 14px; border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.26); background: rgba(255,255,255,.06);
+  color: inherit; font: inherit; line-height: 1.5; cursor: pointer; }
+.gga21-opt.right { border-color: rgba(104,242,219,.9); background: rgba(104,242,219,.16); }
+.gga21-opt.wrong { border-color: rgba(255,107,107,.9); background: rgba(255,107,107,.16); }
+.gga21-opt:disabled { cursor: default; opacity: .92; }
+.gga21-feedback { padding: 12px 14px; border-radius: 14px; line-height: 1.6; margin-bottom: 12px; }
+.gga21-feedback.ok { border: 1px solid rgba(104,242,219,.5); background: rgba(104,242,219,.10); }
+.gga21-feedback.bad { border: 1px solid rgba(255,107,107,.5); background: rgba(255,107,107,.10); }
+
+/* erros */
+.gga21-error { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.14); line-height: 1.6; }
+.gga21-error:last-of-type { border-bottom: 0; }
+
+/* resumo */
+.gga21-kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 6px 0 14px; }
+@media (min-width: 560px) { .gga21-kpis { grid-template-columns: repeat(4, 1fr); } }
+.gga21-kpis > div { padding: 14px; border-radius: 16px; display: flex; flex-direction: column; gap: 3px;
+  border: 1px solid rgba(255,255,255,.22);
+  background: linear-gradient(160deg, rgba(255,255,255,.09), rgba(255,255,255,.03)); }
+.gga21-kpis b { font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+.gga21-kpis span { opacity: .82; font-size: .85rem; }
+
+/* botões / navegação entre passos */
+.gga21-btn { min-height: 48px; padding: 12px 18px; border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.30); background: rgba(255,255,255,.07);
+  color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
+.gga21-btn.primary { border-color: rgba(104,242,219,.85); background: rgba(104,242,219,.18); }
+.gga21-btn.ghost { background: transparent; }
+.gga21-btn.wide { width: 100%; margin: 10px 0; }
+.gga21-nav { display: flex; justify-content: space-between; gap: 10px; margin-top: 16px; }
+.gga21-nav .gga21-btn { flex: 1 1 auto; }
+@media (prefers-reduced-motion: reduce) { .gga21-bar i { transition: none; } }
