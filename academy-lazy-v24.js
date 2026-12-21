@@ -55,8 +55,11 @@
     return ready;
   }
   window.GameGuessBanksLazy = { ready, start, loaded: () => done >= BANKS.length, progress: () => done / BANKS.length };
-  // NUNCA carregar na home nem em tempo ocioso: o parse de ~48 MB travava
-  // o celular mesmo em segundo plano. Só começa quando ele abre a Academia.
-  const btn = document.getElementById('academyNavButton');
-  btn?.addEventListener('click', start, { once: true });
+  // NUNCA carregar na home, em tempo ocioso ou só por abrir a Academia:
+  // o menu de abas tem que abrir instantâneo. O banco (~48 MB) só começa
+  // quando ele abre uma aba que precisa de questões.
+  const NEEDS_BANK = '[data-gga9-tab],[data-gga10-tab],[data-gga11-tab],[data-pe27-tab],[data-gga14-tab],[data-gga16-tab],[data-gga17-tab],[data-gga18-tab],[data-gga20-tab],[data-gga21-tab],[data-gga22-tab],[data-gga23-tab]';
+  document.addEventListener('click', e => {
+    if (e.target.closest?.(NEEDS_BANK)) start();
+  }, true);
 })();
