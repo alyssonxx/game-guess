@@ -1,0 +1,62 @@
+/* Academia V25 — foco no estudo, contraste e leitura confortável.
+   Camada final aditiva: não altera dados/progresso nem o carregamento lazy. */
+#academyScreen{color-scheme:dark;--gga25-bg:#0b1328;--gga25-panel:#101a32;--gga25-text:#f4f7ff;--gga25-muted:#c3d0e8;--gga25-line:rgba(148,176,224,.42);--gga25-accent:#42e8ff;--gga25-green:#37d6a4}
+#academyScreen select,#academyScreen input:not([type=checkbox]):not([type=radio]):not([type=range]),#academyScreen textarea{
+  background-color:var(--gga25-bg)!important;color:var(--gga25-text)!important;
+  border:1px solid var(--gga25-line)!important;color-scheme:dark;
+}
+#academyScreen select option,#academyScreen select optgroup{
+  background-color:var(--gga25-bg)!important;color:var(--gga25-text)!important;
+}
+#academyScreen select option:checked{background-color:#164e63!important;color:#fff!important}
+#academyScreen select option:disabled{color:#9fb0cc!important;background-color:#111a30!important}
+#academyScreen input::placeholder,#academyScreen textarea::placeholder{color:#aebdd8!important;opacity:1}
+#academyScreen button{color:#eef4ff}
+#academyScreen button:disabled{color:#b8c6de!important;opacity:.78!important}
+#academyScreen :is(select,input,textarea,button,a,summary):focus-visible{
+  outline:3px solid var(--gga25-accent)!important;outline-offset:2px!important;
+}
+#academyScreen :is(.gga3-muted,.gga22-meta,.gga13-count,.gga13-row-main small){color:var(--gga25-muted)!important;opacity:1!important}
+
+/* Ação principal: o que estudar agora */
+#academyScreen .gga25-focus{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:0 0 14px;padding:18px 20px;border:1px solid rgba(55,214,164,.48);border-radius:20px;background:linear-gradient(125deg,rgba(20,83,68,.72),rgba(16,26,50,.96) 58%,rgba(38,28,82,.9));box-shadow:0 14px 34px rgba(0,0,0,.22)}
+#academyScreen .gga25-focus small{display:block;color:#8ff1bf;font-size:.72rem;font-weight:950;letter-spacing:.13em;text-transform:uppercase}
+#academyScreen .gga25-focus h2{margin:4px 0 5px;font-size:clamp(1.35rem,3vw,2rem);line-height:1.15;color:#fff}
+#academyScreen .gga25-focus p{margin:0;color:#d7e4f8;line-height:1.55;max-width:62ch}
+#academyScreen .gga25-focus-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:9px;flex:0 0 auto}
+#academyScreen .gga25-primary,#academyScreen .gga3-primary,#academyScreen .gga5-primary,#academyScreen .gga13-continue{
+  min-height:52px;padding:13px 20px;border:0!important;border-radius:14px!important;
+  background:linear-gradient(135deg,#37d6a4,#22b8cf)!important;color:#04151c!important;
+  font:inherit;font-weight:950;cursor:pointer;box-shadow:0 8px 22px rgba(55,214,164,.24)
+}
+#academyScreen .gga25-secondary{min-height:52px;padding:13px 17px;border:1px solid rgba(148,176,224,.5);border-radius:14px;background:rgba(255,255,255,.07);font:inherit;font-weight:900;cursor:pointer}
+#academyScreen :is(.gga25-primary,.gga25-secondary):hover{filter:brightness(1.08)}
+
+/* Navegação agrupada por intenção de estudo */
+#academyScreen #gga6Nav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:10px;padding:10px}
+#academyScreen .gga25-group{min-width:0;padding:10px;border:1px solid rgba(148,176,224,.2);border-radius:15px;background:rgba(255,255,255,.025)}
+#academyScreen .gga25-group>h3{margin:0 2px 9px;color:#9fdfff;font-size:.7rem;font-weight:950;letter-spacing:.12em;text-transform:uppercase}
+#academyScreen .gga25-group-buttons{display:grid;gap:7px}
+#academyScreen #gga6Nav .gga25-group button{justify-content:flex-start;width:100%;min-height:46px;padding:10px 11px;text-align:left;line-height:1.2}
+#academyScreen #gga6Nav button.active{background:rgba(66,232,255,.2)!important;border-color:rgba(66,232,255,.72)!important;color:#fff!important;box-shadow:inset 3px 0 0 var(--gga25-accent)}
+#academyScreen #gga6Nav [data-gga21-tab]{background:rgba(55,214,164,.16);border-color:rgba(55,214,164,.5);color:#d9fff1;font-weight:950}
+
+/* Leitura: aulas, enunciados, explicações e cartões */
+#academyScreen #gga3Content{font-size:1rem}
+#academyScreen :is(.gga12-box,.gga13-box,.gga5-lesson-body,.gga5-practice-card,.gga9-card,.gga14-card,.gga17-card,.gga18-card,.gga21-card){max-width:980px;margin-inline:auto}
+#academyScreen :is(.gga12-box,.gga13-box,.gga5-lesson-body) :is(p,li){font-size:1.06rem;line-height:1.78;max-width:78ch}
+#academyScreen :is(.gga5-practice-card,.gga9-card,.gga14,.gga17,.gga18,.gga21) :is(p,li){line-height:1.68}
+#academyScreen :is(.gga9-question,.gga13-q,.gga17-question,.gga18-question,.gga21-question){font-size:1.08rem;line-height:1.65}
+#academyScreen :is(.gga9-option,.gga13-option,.gga17-option,.gga18-option,.gga5-answer-list button){min-height:54px;line-height:1.5;color:#f4f7ff!important;background-color:rgba(10,16,30,.88)}
+#academyScreen :is(.gga9-option,.gga13-option,.gga17-option,.gga18-option):hover:not(:disabled){border-color:var(--gga25-accent)!important;background-color:rgba(22,48,78,.92)}
+@media(max-width:900px){#academyScreen #gga6Nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+  #academyScreen .gga25-focus{align-items:stretch;flex-direction:column;padding:16px}
+  #academyScreen .gga25-focus-actions{display:grid;grid-template-columns:1fr}
+  #academyScreen .gga25-focus-actions button{width:100%}
+  #academyScreen #gga6Nav{grid-template-columns:1fr;position:static!important}
+  #academyScreen .gga25-group-buttons{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #academyScreen #gga6Nav .gga25-group button{flex-direction:row!important;font-size:.82rem!important;padding:10px}
+  #academyScreen :is(.gga12-box,.gga13-box,.gga5-lesson-body) :is(p,li){font-size:1.03rem;line-height:1.72}
+}
+@media(max-width:390px){#academyScreen .gga25-group-buttons{grid-template-columns:1fr}}
