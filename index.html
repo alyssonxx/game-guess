@@ -154,6 +154,7 @@
   <link rel="stylesheet" href="/redesign-v35.css?v=35.0.0">
   <link rel="stylesheet" href="/experience-v36.css?v=36.0.0">
   <link rel="stylesheet" href="/cinema-v1.css?v=1.0.0">
+  <link rel="stylesheet" href="/geoguess-v1.css?v=1.0.0">
 </head>
 <body class="redesign">
   <div id="ggGlobalAnnouncer" class="gg-sr-only" aria-live="polite" aria-atomic="true"></div>
@@ -178,6 +179,7 @@
         <button class="mini-pill" id="rankingButton" title="Ranking global">🌍 <b>Ranking</b></button>
         <button class="mini-pill" id="academyNavButton" title="Preparação para concursos">📚 <b>Academia</b></button>
         <button class="mini-pill" id="cinemaNavButton" title="Sala de Cinema: assista junto ao vivo">🎬 <b>Cinema</b></button>
+        <button class="mini-pill" id="geoNavButton" title="GeoGuess: onde é esse lugar?">🌍 <b>GeoGuess</b></button>
         <button class="mini-pill account-pill" id="accountButton" title="Conta"><span>👤</span> <b id="accountLabel">Entrar</b></button>
         <button class="icon-btn" id="achievementsButton" title="Conquistas">🏅</button>
         <button class="icon-btn" id="soundButton" title="Som">🔊</button>
@@ -293,6 +295,16 @@
             </div>
             <div class="feature-actions">
               <button class="primary-btn" id="homeCinemaButton">🎬 ABRIR CINEMA</button>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🌍</div>
+            <div>
+              <h3>GeoGuess</h3>
+              <p>Veja a foto e marque no mapa onde você acha que é. Modos Mundo, Brasil e Pernambuco — grátis.</p>
+            </div>
+            <div class="feature-actions">
+              <button class="primary-btn" id="homeGeoButton">🌍 JOGAR GEOGUESS</button>
             </div>
           </article>
           <article class="feature-card">
@@ -1198,5 +1210,6 @@
     })();
   </script>
   <script src="/cinema-v1.js?v=1.0.0" defer></script>
+  <script src="/geoguess-v1.js?v=1.0.0" defer></script>
 </body>
 </html>

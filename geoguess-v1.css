@@ -1,0 +1,25 @@
+/* GeoGuess — Game Guess */
+.geo-wrap{max-width:980px;margin:0 auto;padding:18px 14px 48px}
+.geo-head h2{font-size:clamp(28px,6vw,44px);margin:4px 0 8px}
+.geo-sub{opacity:.85;line-height:1.55;max-width:70ch}
+.geo-modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:22px 0 12px}
+.geo-card{border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:20px;background:rgba(255,255,255,.04)}
+.geo-card h3{font-size:22px;margin:0 0 6px}
+.geo-best{opacity:.8}
+.geo-note{opacity:.75;line-height:1.5}
+.geo-bar{display:flex;justify-content:space-between;gap:10px;font-weight:700;margin:14px 0 10px;flex-wrap:wrap}
+.geo-photo-wrap{position:relative;border-radius:18px;overflow:hidden;background:#0b1328;min-height:220px}
+.geo-photo-wrap img{width:100%;max-height:52vh;object-fit:cover;display:block;transition:opacity .25s}
+.geo-photo-loading{position:absolute;inset:auto 12px 12px 12px;background:rgba(4,10,24,.82);color:#f4f7ff;padding:10px 14px;border-radius:12px;text-align:center}
+.geo-photo-loading.hidden,.geo-wrap .hidden{display:none!important}
+.geo-hint{margin:14px 0 8px;font-weight:600}
+.geo-map{height:340px;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.16);z-index:1}
+@media(min-width:760px){.geo-map{height:420px}}
+.geo-status{min-height:28px;line-height:1.5;margin:12px 0}
+.geo-actions{display:flex;gap:10px;flex-wrap:wrap}
+.geo-actions .primary-btn,.geo-actions .secondary-btn{min-height:52px}
+.geo-final{text-align:center;border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:34px 20px;margin-top:22px;background:rgba(255,255,255,.04)}
+.geo-final-icon{font-size:52px}
+.geo-final h3{font-size:36px;margin:8px 0}
+.geo-final .geo-actions{justify-content:center;margin-top:16px}
+.leaflet-container{font:inherit}
