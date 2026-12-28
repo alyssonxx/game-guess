@@ -123,3 +123,22 @@
  #bfogoBuy{top:46px}
 }
 @media (pointer:fine){#bfogoTouch{display:none}}
+
+/* ===== lobby + HUD enxuta (28/12) ===== */
+.bfogo-teams{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bfogo-team{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:rgba(255,255,255,.04);text-align:left}
+.bfogo-team>b{font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.bfogo-team.ally>b{color:var(--ally)}.bfogo-team.foe>b{color:var(--hot)}
+.bfogo-team ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:4px}
+.bfogo-team li{display:flex;align-items:center;gap:7px;font-size:13px}
+.bfogo-team li small{opacity:.7;margin-left:auto}
+.bfogo-play:disabled{opacity:.75;cursor:wait}
+/* centro livre: mira com contorno, botões menores e semitransparentes nas bordas */
+#bfogoCross{z-index:6;filter:drop-shadow(0 0 2px #000) drop-shadow(0 0 1px #000)}
+.bfogo-tbtn{width:44px;height:44px;font-size:15px;background:rgba(10,15,26,.40)}
+.bfogo-fire{width:70px;height:70px;font-size:26px;background:rgba(255,90,79,.50)}
+#bfogoSlots button{padding:3px 8px;font-size:10px;opacity:.9}
+#bfogoAbil{bottom:38px;gap:4px}
+.bfogo-ab{padding:2px 7px;font-size:12px;background:rgba(10,15,26,.42)}
+#bfogoStat b,#bfogoAmmo b{font-size:22px}
+#bfogoTopBtns button{width:30px;height:30px;font-size:13px}

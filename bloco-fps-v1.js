@@ -15,6 +15,23 @@ const CLASSES={
 const DIFFS={recruta:{label:'Recruta',bots:4,hp:85,dmg:6,acc:.17,react:1.55,speed:5.0},veterano:{label:'Veterano',bots:5,hp:100,dmg:8,acc:.30,react:1.0,speed:5.9},elite:{label:'Elite',bots:6,hp:115,dmg:10,acc:.43,react:.7,speed:6.7}};
 let overlay,canvas,hud={},threeReady=null,renderer,scene,camera,clock;
 let state='menu',selectedClass='rifle',difficulty='veterano';
+const AGENTS={
+ Brisa:{icon:'💨',color:'#39c6e8',role:'Duelista',abil:'Investida · Salto alto · Vendaval',cls:'smg'},
+ Muralha:{icon:'🧱',color:'#8b6cf0',role:'Controlador',abil:'Fumaça · Barreira · Fortaleza',cls:'shotgun'},
+ Farol:{icon:'📡',color:'#f0b33c',role:'Iniciador',abil:'Sonar · Clarão · Varredura',cls:'rifle'},
+ Brasa:{icon:'🔥',color:'#e8603c',role:'Sentinela',abil:'Torre · Armadilha · Chuva de brasas',cls:'sniper'}};
+const LOBBY_MAPS=['Porto Antigo','Oásis','Arena'];
+const LOBBY_MODES=['Tático','Curto','Treino','Arena'];
+let lobby={agent:'Brisa',map:'Porto Antigo',mode:'Tático',diff:'Veterano'},lobbyTeams=null,lobbyTimer=null;
+function makeTeams(){
+ const names=Object.keys(AGENTS),others=names.filter(n=>n!==lobby.agent);
+ const shuffle=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+ const allyAgents=[lobby.agent,...shuffle(others),others[Math.floor(Math.random()*3)]];
+ const foeAgents=[...shuffle(names),names[Math.floor(Math.random()*4)]];
+ lobbyTeams={ally:['Você','Lia','Caio','Nina','Téo'].map((name,i)=>({name,agent:allyAgents[i]})),
+             foe:['Rex','Vera','Iuri','Zara','Ode'].map((name,i)=>({name,agent:foeAgents[i]}))};
+ return lobbyTeams;
+}
 let obstacles=[],pickups=[],bots=[],tracers=[],particles=[];
 let keys={},yaw=0,pitch=0,mouseDown=false,ads=false;
 let player,matchTime=180,score=0,deaths=0,countdown=0,protectUntil=0,lastShot=0,reloading=0,slideUntil=0,slideCd=0;
@@ -60,53 +77,86 @@ function buildDom(){
    <button class="bfps-tbtn" id="bfpsBtnReload" type="button">R</button>
  </div>
  <div class="bfps-panel" id="bfpsMenu">
-  <div class="bfps-card">
-   <h2>🧱 BLOCO FPS</h2>
-   <div class="bfps-row" role="group" aria-label="Modo de jogo">
-     <button class="bfps-btn" id="bfpsModeArena" type="button">🏟️ Arena</button>
-     <button class="bfps-btn warn" id="bfpsModeTactical" type="button">🔥 BlocoFogo Tático 5x5</button>
+  <div class="bfps-lobby">
+   <div class="bfps-lobby-head"><h2>🧱 LOBBY</h2><span id="bfpsLobbyStatus">Escolha agente e mapa</span></div>
+   <div class="bfps-lobby-grid">
+    <section><h3>Agente</h3><div class="bfps-agents" id="bfpsAgents"></div></section>
+    <section><h3>Mapa</h3><div class="bfps-chips" id="bfpsMaps"></div>
+     <h3>Modo</h3><div class="bfps-chips" id="bfpsModes"></div>
+     <h3>Dificuldade</h3><div class="bfps-chips" id="bfpsDiffs"></div></section>
+    <section class="bfps-teams"><h3>Equipes 5×5</h3>
+     <div class="bfps-team ally"><b>Sua equipe</b><ul id="bfpsTeamAlly"></ul></div>
+     <div class="bfps-team foe"><b>Adversários</b><ul id="bfpsTeamFoe"></ul></div>
+    </section>
    </div>
-   <p>Arena voxel rápida: corra, pule, deslize e vença o mata-mata contra os bots. Primeiro a <b>15 eliminações</b> ou maior placar em 3 minutos.<br>Ou entre no <b>BlocoFogo Tático</b>: 5 contra 5, agentes com habilidades, loja por rodada e bomba para plantar/desarmar.</p>
-   <div class="bfps-classes" id="bfpsClasses"></div>
    <div class="bfps-row">
-     <label><b>Bots:</b> <select class="bfps-select" id="bfpsDiff">
-       <option value="recruta">Recruta · 4 bots</option><option value="veterano" selected>Veterano · 5 bots</option><option value="elite">Elite · 6 bots</option>
-     </select></label>
-     <button class="bfps-btn" id="bfpsStart" type="button">▶ JOGAR</button>
+     <button class="bfps-btn bfps-start" id="bfpsStart" type="button">▶ Iniciar partida</button>
      <button class="bfps-btn secondary" id="bfpsExitMenu" type="button">Voltar</button>
    </div>
-   <div class="bfps-controls-help">PC: WASD · mouse mira · clique atira · botão direito mira/zoom · Shift corre · Espaço pula · Ctrl/C slide · R recarrega · 1–4 troca de classe · Esc pausa<br>Celular: joystick + arrastar para mirar + botões na tela</div>
    <div class="bfps-controls-help" id="bfpsRecord"></div>
   </div>
  </div>
  <div class="bfps-panel" id="bfpsEnd" style="display:none"><div class="bfps-card">
    <h2 id="bfpsEndTitle">🏆 Vitória!</h2><p id="bfpsEndText"></p>
    <div class="bfps-row"><button class="bfps-btn" id="bfpsAgain" type="button">↻ Jogar de novo</button>
-   <button class="bfps-btn warn" id="bfpsChangeClass" type="button">Trocar classe</button>
+   <button class="bfps-btn warn" id="bfpsChangeClass" type="button">Voltar ao lobby</button>
    <button class="bfps-btn secondary" id="bfpsExitEnd" type="button">Sair</button></div>
  </div></div>`;
  document.body.appendChild(overlay);
  canvas=$('bfpsCanvas');
  ['bfpsHud','bfpsScore','bfpsTimer','bfpsFeed','bfpsShield','bfpsCenterMsg','bfpsHpText','bfpsHpBar','bfpsAmmo','bfpsClassName','bfpsHit','bfpsScope','bfpsDamageVin','bfpsMinimap'].forEach(id=>hud[id]=$(id));
- const cc=$('bfpsClasses');
- Object.entries(CLASSES).forEach(([key,c])=>{
-   const b=document.createElement('button');b.type='button';b.className='bfps-class'+(key===selectedClass?' sel':'');b.dataset.key=key;
-   b.innerHTML=`<span class="ico">${c.icon}</span><b>${c.name}</b><small>${c.desc}<br>Dano ${c.damage}${c.pellets>1?'×'+c.pellets:''} · ${c.mag} balas</small>`;
-   b.onclick=()=>{selectedClass=key;cc.querySelectorAll('.bfps-class').forEach(x=>x.classList.toggle('sel',x.dataset.key===key));initAudio();sfx('click');};
-   cc.appendChild(b);
+ const chipRow=(id,items,get,set)=>{
+   const el=$(id);el.innerHTML='';
+   items.forEach(name=>{const b=document.createElement('button');b.type='button';b.className='bfps-chip';b.textContent=name;
+     b.onclick=()=>{set(name);initAudio();sfx('click');renderLobby();};el.appendChild(b);});
+   el._sync=()=>[...el.children].forEach(b=>b.classList.toggle('sel',b.textContent===get()));
+ };
+ const ag=$('bfpsAgents');
+ Object.entries(AGENTS).forEach(([name,a])=>{
+   const b=document.createElement('button');b.type='button';b.className='bfps-agent';b.dataset.agent=name;
+   b.style.setProperty('--agent',a.color);
+   b.innerHTML=`<span class="ico">${a.icon}</span><span class="who"><b>${name}</b><small>${a.role}</small><small>${a.abil}</small></span>`;
+   b.onclick=()=>{lobby.agent=name;initAudio();sfx('click');renderLobby();};
+   ag.appendChild(b);
  });
- $('bfpsDiff').onchange=e=>difficulty=e.target.value;
- $('bfpsStart').onclick=()=>startMatch();
- $('bfpsModeArena').onclick=()=>{initAudio();sfx('click')};
- $('bfpsModeTactical').onclick=()=>openTactical();
- $('bfpsAgain').onclick=()=>startMatch();
+ chipRow('bfpsMaps',LOBBY_MAPS,()=>lobby.map,v=>{lobby.map=v;if(v==='Arena')lobby.mode='Arena';else if(lobby.mode==='Arena')lobby.mode='Tático';});
+ chipRow('bfpsModes',LOBBY_MODES,()=>lobby.mode,v=>{lobby.mode=v;if(v==='Arena')lobby.map='Arena';else if(lobby.map==='Arena')lobby.map='Porto Antigo';});
+ chipRow('bfpsDiffs',['Recruta','Veterano','Elite'],()=>lobby.diff,v=>lobby.diff=v);
+ makeTeams();renderLobby();
+ $('bfpsStart').onclick=()=>startFromLobby();
+ $('bfpsAgain').onclick=()=>startFromLobby(true);
  $('bfpsChangeClass').onclick=()=>showMenu();
  $('bfpsExitMenu').onclick=closeGame;$('bfpsExitEnd').onclick=closeGame;$('bfpsClose').onclick=closeGame;
  $('bfpsPause').onclick=()=>pauseGame();
  $('bfpsMute').onclick=()=>{muted=!muted;$('bfpsMute').textContent=muted?'🔇':'🔊';applyVolume();};
- $('bfpsVol').oninput=e=>{volume=e.target.value/100;applyVolume();};
+ const vol=$('bfpsVol');if(vol)vol.oninput=e=>{volume=e.target.value/100;applyVolume();};
  bindInput();
  updateRecord();
+}
+function renderLobby(){
+ if(!$('bfpsAgents'))return;
+ [...$('bfpsAgents').children].forEach(b=>b.classList.toggle('sel',b.dataset.agent===lobby.agent));
+ ['bfpsMaps','bfpsModes','bfpsDiffs'].forEach(id=>{const el=$(id);if(el&&el._sync)el._sync();});
+ if(!lobbyTeams||lobbyTeams.ally[0].agent!==lobby.agent)makeTeams();
+ const fill=(id,team)=>{$(id).innerHTML=team.map(u=>{const a=AGENTS[u.agent];
+   return `<li><span class="dot" style="background:${a.color}">${a.icon}</span><b>${u.name}</b><small>${u.agent} · ${a.role}</small></li>`;}).join('');};
+ fill('bfpsTeamAlly',lobbyTeams.ally);fill('bfpsTeamFoe',lobbyTeams.foe);
+ $('bfpsLobbyStatus').textContent=`${lobby.agent} · ${lobby.map} · ${lobby.mode} · ${lobby.diff}`;
+}
+function startFromLobby(again=false){
+ if(lobbyTimer)return;
+ initAudio();sfx('click');
+ selectedClass=AGENTS[lobby.agent].cls;
+ difficulty=lobby.diff.toLowerCase();
+ let n=3;const btn=$('bfpsStart'),status=$('bfpsLobbyStatus');
+ const launch=()=>{lobbyTimer=null;btn.disabled=false;btn.textContent='▶ Iniciar partida';
+   if(lobby.mode==='Arena')startMatch();
+   else openTactical({agent:lobby.agent,map:lobby.map,mode:lobby.mode,diff:lobby.diff,teams:lobbyTeams});};
+ if(again){launch();return;}
+ btn.disabled=true;
+ const tick=()=>{btn.textContent=`Partida iniciando em ${n}…`;status.textContent='Equipes prontas — boa partida!';
+   if(n--<=0){launch();return;}lobbyTimer=setTimeout(tick,700);};
+ tick();
 }
 function updateRecord(){
  try{const r=JSON.parse(localStorage.getItem('blocoFpsRecord')||'{}');
@@ -171,8 +221,22 @@ function sfx(type,dist=0){
 }
 /* ---------- Cena e mapa voxel original ---------- */
 function mat(color){return new THREE.MeshLambertMaterial({color});}
+function aTex(fn,rx=1,ry=1){const c=document.createElement('canvas');c.width=c.height=256;fn(c.getContext('2d'));
+ const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(rx,ry);
+ if('colorSpace' in t&&THREE.SRGBColorSpace)t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;return t;}
+function aGrain(g,n,a){for(let i=0;i<n;i++){g.fillStyle=Math.random()<.5?`rgba(0,0,0,${a})`:`rgba(255,255,255,${a})`;g.fillRect(rand(0,256),rand(0,256),rand(1,5),rand(1,3));}}
+const ATEX={
+ planks:(base,dark)=>aTex(g=>{g.fillStyle=base;g.fillRect(0,0,256,256);for(let x=0;x<256;x+=36){g.fillStyle='rgba(255,255,255,.07)';g.fillRect(x,0,16,256);g.fillStyle=dark;g.fillRect(x+33,0,3,256);for(let i=0;i<7;i++){g.strokeStyle='rgba(0,0,0,.16)';g.beginPath();g.moveTo(x+rand(3,30),0);g.lineTo(x+rand(3,30),256);g.stroke();}}aGrain(g,900,.08);},3,1),
+ brick:base=>aTex(g=>{g.fillStyle='#cbb9a4';g.fillRect(0,0,256,256);for(let y=0;y<256;y+=28)for(let x=-32;x<256;x+=64){const ox=x+(y/28%2)*32;g.fillStyle=base;g.fillRect(ox+3,y+3,58,22);g.fillStyle='rgba(255,255,255,.12)';g.fillRect(ox+3,y+3,58,5);g.fillStyle='rgba(0,0,0,.18)';g.fillRect(ox+3,y+19,58,6);}aGrain(g,1200,.07);},3,1),
+ roof:()=>aTex(g=>{g.fillStyle='#5a4638';g.fillRect(0,0,256,256);for(let y=0;y<256;y+=30)for(let x=-20;x<256;x+=42){const ox=x+(y/30%2)*21;g.fillStyle=['#6e5540','#7d6248','#634c39'][Math.abs(x+y)%3];g.fillRect(ox+2,y+2,38,26);g.fillStyle='rgba(0,0,0,.28)';g.fillRect(ox+2,y+22,38,6);}aGrain(g,700,.08);},4,1),
+ dirt:()=>aTex(g=>{g.fillStyle='#8a6a4a';g.fillRect(0,0,256,256);for(let i=0;i<46;i++){g.fillStyle=Math.random()<.5?'rgba(60,40,22,.20)':'rgba(255,235,200,.13)';g.beginPath();g.ellipse(rand(0,256),rand(0,256),rand(12,52),rand(6,24),rand(0,3),0,7);g.fill();}for(let i=0;i<260;i++){g.fillStyle='rgba(70,90,45,.35)';g.fillRect(rand(0,256),rand(0,256),2,rand(3,8));}aGrain(g,5200,.11);},14,14),
+ wood:()=>aTex(g=>{g.fillStyle='#a8733f';g.fillRect(0,0,256,256);aGrain(g,2000,.1);g.strokeStyle='#5e3a1c';g.lineWidth=22;g.strokeRect(11,11,234,234);g.lineWidth=14;g.beginPath();g.moveTo(20,20);g.lineTo(236,236);g.stroke();}),
+ concrete:()=>aTex(g=>{g.fillStyle='#9a958c';g.fillRect(0,0,256,256);aGrain(g,4200,.09);g.strokeStyle='rgba(0,0,0,.25)';g.lineWidth=3;g.strokeRect(2,2,252,252);},2,2),
+ window:()=>aTex(g=>{g.fillStyle='#3a2c20';g.fillRect(0,0,256,256);g.fillStyle='#b9d4de';g.fillRect(28,28,200,200);g.fillStyle='rgba(255,255,255,.45)';g.beginPath();g.moveTo(40,228);g.lineTo(140,28);g.lineTo(190,28);g.lineTo(90,228);g.fill();g.fillStyle='#f2ead8';g.fillRect(118,20,20,216);g.fillRect(20,118,216,20);g.strokeStyle='#241a12';g.lineWidth=10;g.strokeRect(24,24,208,208);})
+};
+const aMat=map=>new THREE.MeshStandardMaterial({map,roughness:.92});
 function addBox(x,y,z,w,h,d,color,solid=true){
- const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat(color));
+ const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),color&&color.isMaterial?color:mat(color));
  m.position.set(x,y+h/2,z);m.castShadow=true;m.receiveShadow=true;scene.add(m);
  if(solid)obstacles.push({min:new THREE.Vector3(x-w/2,y,z-d/2),max:new THREE.Vector3(x+w/2,y+h,z+d/2),mesh:m});
  return m;
@@ -195,21 +259,32 @@ function buildScene(){
  const sun=new THREE.DirectionalLight(0xffe3c0,1.9);sun.shadow.bias=-.0008;sun.position.set(28,42,18);sun.castShadow=true;
  sun.shadow.mapSize.set(1024,1024);sun.shadow.camera.left=-32;sun.shadow.camera.right=32;sun.shadow.camera.top=32;sun.shadow.camera.bottom=-32;
  scene.add(sun);
- // chão quadriculado em blocos
- const groundColors=[0x7ec850,0x74bd49];
- for(let x=-22;x<22;x+=2)for(let z=-22;z<22;z+=2){
-   const m=new THREE.Mesh(new THREE.BoxGeometry(2,.4,2),mat(groundColors[((x+z)/2)%2===0?0:1]));
-   m.position.set(x+1,-.2,z+1);m.receiveShadow=true;scene.add(m);
- }
+ // chão de terra texturizado (mesmo visual aprovado do tático)
+ const ground=new THREE.Mesh(new THREE.PlaneGeometry(46,46),aMat(ATEX.dirt()));
+ ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;scene.add(ground);
  // muros do perímetro
- const wall=0x3b82f6;
- addBox(0,0,-22.6,46.4,5,1.2,wall);addBox(0,0,22.6,46.4,5,1.2,wall);
- addBox(-22.6,0,0,1.2,5,46.4,wall);addBox(22.6,0,0,1.2,5,46.4,wall);
+ const wallPlanks=aMat(ATEX.planks('#9e3d2e','rgba(40,14,8,.55)')),wallBrick=aMat(ATEX.brick('#9e3d2e'));
+ addBox(0,0,-22.6,46.4,5,1.2,wallPlanks);addBox(0,0,22.6,46.4,5,1.2,wallBrick);
+ addBox(-22.6,0,0,1.2,5,46.4,wallBrick);addBox(22.6,0,0,1.2,5,46.4,wallPlanks);
+ const roofMat=aMat(ATEX.roof());
+ [[0,-22.6,47.4,2.2,0],[0,22.6,47.4,2.2,0],[-22.6,0,2.2,47.4,1],[22.6,0,2.2,47.4,1]].forEach(([x,z,w,d,side])=>{
+   const r=new THREE.Mesh(new THREE.BoxGeometry(w,.18,d),roofMat);
+   r.position.set(x,5.45,z);r.rotation[side?'z':'x']=.4;r.castShadow=r.receiveShadow=true;scene.add(r);});
+ const winMat=new THREE.MeshStandardMaterial({map:ATEX.window(),roughness:.4,metalness:.08});
+ for(let i=-18;i<=18;i+=6){
+   [[i,-21.95,0],[i,21.95,Math.PI],[-21.95,i,Math.PI/2],[21.95,i,-Math.PI/2]].forEach(([x,z,ry])=>{
+     const win=new THREE.Mesh(new THREE.PlaneGeometry(1.3,1.5),winMat);
+     win.position.set(x,3.1,z);win.rotation.y=ry;scene.add(win);});}
+ // barris decorativos encostados nos muros (sem colisão nova)
+ const barrelMat=aMat(ATEX.planks('#7a4a32','rgba(30,16,8,.5)'));
+ [[-20,-20],[20,-20],[-20,20],[20,20],[0,-20.8],[0,20.8]].forEach(([x,z])=>{
+   const b=new THREE.Mesh(new THREE.CylinderGeometry(.36,.36,.98,14),barrelMat);
+   b.position.set(x,.49,z);b.castShadow=b.receiveShadow=true;scene.add(b);});
  // bloco central com plataforma e rampas
- addBox(0,0,0,8,3.3,8,0xf59e0b);
- addBox(0,3.3,0,5,1.1,5,0xef4444);
- addRamp(-10.2,0,'E',6,0x38bdf8);addRamp(10.2,0,'W',6,0x38bdf8);
- addRamp(0,-10.2,'S',6,0xa78bfa);addRamp(0,10.2,'N',6,0xa78bfa);
+ addBox(0,0,0,8,3.3,8,aMat(ATEX.brick('#a34a34')));
+ addBox(0,3.3,0,5,1.1,5,aMat(ATEX.planks('#8a3b2c','rgba(40,14,8,.55)')));
+ addRamp(-10.2,0,'E',6,aMat(ATEX.concrete()));addRamp(10.2,0,'W',6,aMat(ATEX.concrete()));
+ addRamp(0,-10.2,'S',6,aMat(ATEX.concrete()));addRamp(0,10.2,'N',6,aMat(ATEX.concrete()));
  // plataformas laterais e pontes
  addBox(-15,1.65,-13,8,.7,6,0x22c55e);addRamp(-15,-6.6,'N',4,0x4ade80);
  addBox(15,1.65,13,8,.7,6,0xec4899);addRamp(15,6.6,'S',4,0xf472b6);
@@ -219,9 +294,9 @@ function buildScene(){
  [-15,0,2.8,0x8b5cf6],[15,0,2.8,0x14b8a6],[0,-15,2,0xf43f5e],[0,15,2,0x6366f1],
  [-11,-16,1.4,0xf97316],[11,16,1.4,0x06b6d4],[-19,-6,1.8,0xeab308],[19,6,1.8,0xef4444],
  [-5,-18,1.2,0x22c55e],[5,18,1.2,0x3b82f6],[-19,15,2.4,0x64748b],[19,-15,2.4,0x64748b]];
- cover.forEach(([x,z,h,c])=>{addBox(x,0,z,2.4,h,2.4,c);if(h>2)addBox(x,h,z,1.5,.9,1.5,0xffffff);});
+ const crateMat=aMat(ATEX.wood());cover.forEach(([x,z,h,c])=>{addBox(x,0,z,2.4,h,2.4,crateMat);if(h>2)addBox(x,h,z,1.5,.9,1.5,crateMat);});
  // pilares
- [[-12,-12],[12,12],[-12,12],[12,-12]].forEach(([x,z])=>addBox(x,0,z,1.6,6,1.6,0x334155));
+ [[-12,-12],[12,12],[-12,12],[12,-12]].forEach(([x,z])=>addBox(x,0,z,1.6,6,1.6,aMat(ATEX.concrete())));
  // pinheiros low-poly fora dos muros
  for(let i=0;i<22;i++){const a=i/22*Math.PI*2,px=Math.cos(a)*rand(30,40),pz=Math.sin(a)*rand(30,40),h=rand(5,8.5);
    const tr=new THREE.Mesh(new THREE.CylinderGeometry(.22,.34,h*.3,7),mat(0x5e4230));tr.position.set(px,h*.15,pz);scene.add(tr);
@@ -333,6 +408,14 @@ function makeViewWeapon(cls){
  const sight=new THREE.Mesh(new THREE.BoxGeometry(.07,.13,.16),mat(0x111827));sight.position.set(0,.17,-.05);
  g.add(body,barrel,grip,mag,sight);
  if(cls==='shotgun'){const pump=new THREE.Mesh(new THREE.BoxGeometry(.15,.14,.24),mat(0x92400e));pump.position.set(0,-.06,-.34);g.add(pump);}
+ const woodMat=aMat(ATEX.planks('#8a5a34','rgba(50,28,12,.5)'));
+ const stock=new THREE.Mesh(new THREE.BoxGeometry(.11,.17,.3),woodMat);stock.position.set(0,-.05,.34);stock.rotation.x=.18;g.add(stock);
+ const rail=new THREE.Mesh(new THREE.BoxGeometry(.06,.045,.5),mat(0x1f2937));rail.position.set(0,.13,-.12);g.add(rail);
+ const gloveMat=mat(0x2a2f3c),skinMat=mat(0xd9a27e),sleeveMat=mat(0x2c5c9a);
+ const handR=new THREE.Mesh(new THREE.BoxGeometry(.11,.13,.16),skinMat);handR.position.set(.01,-.24,.1);handR.rotation.x=.35;g.add(handR);
+ const cuffR=new THREE.Mesh(new THREE.BoxGeometry(.13,.12,.14),sleeveMat);cuffR.position.set(.02,-.34,.2);g.add(cuffR);
+ const handL=new THREE.Mesh(new THREE.BoxGeometry(.12,.11,.18),gloveMat);handL.position.set(-.01,-.13,-.34);g.add(handL);
+ const cuffL=new THREE.Mesh(new THREE.BoxGeometry(.13,.11,.16),sleeveMat);cuffL.position.set(-.05,-.2,-.2);cuffL.rotation.z=.4;g.add(cuffL);
  g.scale.setScalar(cls==='sniper'?.58:.66);g.position.set(.27,-.27,-.88);g.rotation.y=.03;
  camera.add(g);scene.add(camera);
  player.weaponMesh=g;player.recoil=0;
@@ -418,7 +501,7 @@ function showMenu(){
  state='menu';awaitingLock=false;document.exitPointerLock&&document.exitPointerLock();
  const lp=$('bfpsLockPrompt');if(lp)lp.style.display='none';
  hud.bfpsHud.style.display='none';$('bfpsTouch').style.display='none';$('bfpsTopBtns').style.display='none';
- $('bfpsEnd').style.display='none';$('bfpsMenu').style.display='flex';updateRecord();
+ $('bfpsEnd').style.display='none';$('bfpsMenu').style.display='flex';renderLobby();updateRecord();
 }
 function pauseGame(){
  if(state!=='playing')return;
@@ -446,22 +529,22 @@ function loadTactical(){
  if(tacticalReady)return tacticalReady;
  tacticalReady=new Promise((res,rej)=>{
   const css=document.createElement('link');
-  css.rel='stylesheet';css.href='/bloco-fogo-v1.css?v=1.2.0';
+  css.rel='stylesheet';css.href='/bloco-fogo-v1.css?v=1.3.0';
   document.head.appendChild(css);
   const s=document.createElement('script');
-  s.src='/bloco-fogo-v1.js?v=1.2.0';
+  s.src='/bloco-fogo-v1.js?v=1.3.0';
   s.onload=()=>window.BlocoFogo?res():rej(new Error('blocofogo'));
   s.onerror=()=>{tacticalReady=null;rej(new Error('blocofogo'))};
   document.head.appendChild(s);
  });
  return tacticalReady;
 }
-async function openTactical(){
+async function openTactical(cfg){
  initAudio();sfx('click');
  try{
   await loadTactical();
   closeGame(); // fecha o overlay da arena e restaura o overflow
-  window.BlocoFogo.open();
+  window.BlocoFogo.open(cfg);
  }catch(e){
   alert('Não foi possível carregar o BlocoFogo Tático. Verifique a conexão e tente de novo.');
  }
