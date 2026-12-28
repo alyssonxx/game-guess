@@ -62,7 +62,11 @@ function buildDom(){
  <div class="bfps-panel" id="bfpsMenu">
   <div class="bfps-card">
    <h2>🧱 BLOCO FPS</h2>
-   <p>Arena voxel rápida: corra, pule, deslize e vença o mata-mata contra os bots. Primeiro a <b>15 eliminações</b> ou maior placar em 3 minutos.</p>
+   <div class="bfps-row" role="group" aria-label="Modo de jogo">
+     <button class="bfps-btn" id="bfpsModeArena" type="button">🏟️ Arena</button>
+     <button class="bfps-btn warn" id="bfpsModeTactical" type="button">🔥 BlocoFogo Tático 5x5</button>
+   </div>
+   <p>Arena voxel rápida: corra, pule, deslize e vença o mata-mata contra os bots. Primeiro a <b>15 eliminações</b> ou maior placar em 3 minutos.<br>Ou entre no <b>BlocoFogo Tático</b>: 5 contra 5, agentes com habilidades, loja por rodada e bomba para plantar/desarmar.</p>
    <div class="bfps-classes" id="bfpsClasses"></div>
    <div class="bfps-row">
      <label><b>Bots:</b> <select class="bfps-select" id="bfpsDiff">
@@ -93,6 +97,8 @@ function buildDom(){
  });
  $('bfpsDiff').onchange=e=>difficulty=e.target.value;
  $('bfpsStart').onclick=()=>startMatch();
+ $('bfpsModeArena').onclick=()=>{initAudio();sfx('click')};
+ $('bfpsModeTactical').onclick=()=>openTactical();
  $('bfpsAgain').onclick=()=>startMatch();
  $('bfpsChangeClass').onclick=()=>showMenu();
  $('bfpsExitMenu').onclick=closeGame;$('bfpsExitEnd').onclick=closeGame;$('bfpsClose').onclick=closeGame;
@@ -427,6 +433,34 @@ function closeGame(){
  state='menu';document.exitPointerLock&&document.exitPointerLock();
  overlay.classList.remove('open');document.body.style.overflow='';
  const r=$('bfpsResume');if(r)r.remove();
+}
+
+/* BlocoFogo Tático: carregado só ao escolher o modo (nada eager no index) */
+let tacticalReady=null;
+function loadTactical(){
+ if(window.BlocoFogo)return Promise.resolve();
+ if(tacticalReady)return tacticalReady;
+ tacticalReady=new Promise((res,rej)=>{
+  const css=document.createElement('link');
+  css.rel='stylesheet';css.href='/bloco-fogo-v1.css?v=1.0.0';
+  document.head.appendChild(css);
+  const s=document.createElement('script');
+  s.src='/bloco-fogo-v1.js?v=1.0.0';
+  s.onload=()=>window.BlocoFogo?res():rej(new Error('blocofogo'));
+  s.onerror=()=>{tacticalReady=null;rej(new Error('blocofogo'))};
+  document.head.appendChild(s);
+ });
+ return tacticalReady;
+}
+async function openTactical(){
+ initAudio();sfx('click');
+ try{
+  await loadTactical();
+  closeGame(); // fecha o overlay da arena e restaura o overflow
+  window.BlocoFogo.open();
+ }catch(e){
+  alert('Não foi possível carregar o BlocoFogo Tático. Verifique a conexão e tente de novo.');
+ }
 }
 async function openGame(){
  buildDom();overlay.classList.add('open');document.body.style.overflow='hidden';
