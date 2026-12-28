@@ -1,0 +1,1 @@
+{"description":"Servidor autoritativo do BlocoFogo Competitivo 1x1 (fase 2). Node.js puro, sem dependências externas: HTTP + WebSocket RFC 6455 à mão.","engines":{"node":">=18"},"main":"server.js","name":"blocofogo-1x1-server","private":true,"scripts":{"start":"node server.js","test":"node test.js"},"version":"0.2.0"}
