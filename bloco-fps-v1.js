@@ -19,15 +19,21 @@ const AGENTS={
  Brisa:{icon:'💨',color:'#39c6e8',role:'Duelista',abil:'Investida · Salto alto · Vendaval',cls:'smg'},
  Muralha:{icon:'🧱',color:'#8b6cf0',role:'Controlador',abil:'Fumaça · Barreira · Fortaleza',cls:'shotgun'},
  Farol:{icon:'📡',color:'#f0b33c',role:'Iniciador',abil:'Sonar · Clarão · Varredura',cls:'rifle'},
- Brasa:{icon:'🔥',color:'#e8603c',role:'Sentinela',abil:'Torre · Armadilha · Chuva de brasas',cls:'sniper'}};
-const LOBBY_MAPS=['Porto Antigo','Oásis','Arena'];
+ Brasa:{icon:'🔥',color:'#e8603c',role:'Sentinela',abil:'Torre · Armadilha · Chuva de brasas',cls:'sniper'},
+ Lume:{icon:'✨',color:'#ffd23c',role:'Duelista',abil:'Clarão · Investida · Eclipse',cls:'smg'},
+ 'Névoa':{icon:'🌫️',color:'#7fd4c1',role:'Controladora',abil:'Névoa · Pântano · Maré baixa',cls:'shotgun'},
+ Eco:{icon:'🦇',color:'#5c8aff',role:'Iniciador',abil:'Pulso eco · Mina sônica · Onda total',cls:'rifle'},
+ Sopro:{icon:'🍃',color:'#6fe07a',role:'Suporte',abil:'Cura · Cortina · Primavera',cls:'rifle'},
+ 'Faísca':{icon:'🧨',color:'#ff8a3c',role:'Duelista',abil:'Granada · Salto · Bombardeio',cls:'smg'},
+ 'Vigia':{icon:'🛡️',color:'#b8c4d4',role:'Sentinela',abil:'Torre · Muro de aço · Bastião',cls:'sniper'}};
+const LOBBY_MAPS=['Porto Antigo','Oásis','Cidade Alta','Fundição','Arena'];
 const LOBBY_MODES=['Tático','Curto','Treino','Arena'];
 let lobby={agent:'Brisa',map:'Porto Antigo',mode:'Tático',diff:'Veterano'},lobbyTeams=null,lobbyTimer=null;
 function makeTeams(){
  const names=Object.keys(AGENTS),others=names.filter(n=>n!==lobby.agent);
  const shuffle=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
- const allyAgents=[lobby.agent,...shuffle(others),others[Math.floor(Math.random()*3)]];
- const foeAgents=[...shuffle(names),names[Math.floor(Math.random()*4)]];
+ const allyAgents=[lobby.agent,...shuffle(others).slice(0,4)];
+ const foeAgents=shuffle(names).slice(0,5);
  lobbyTeams={ally:['Você','Lia','Caio','Nina','Téo'].map((name,i)=>({name,agent:allyAgents[i]})),
              foe:['Rex','Vera','Iuri','Zara','Ode'].map((name,i)=>({name,agent:foeAgents[i]}))};
  return lobbyTeams;
@@ -529,10 +535,10 @@ function loadTactical(){
  if(tacticalReady)return tacticalReady;
  tacticalReady=new Promise((res,rej)=>{
   const css=document.createElement('link');
-  css.rel='stylesheet';css.href='/bloco-fogo-v1.css?v=1.3.0';
+  css.rel='stylesheet';css.href='/bloco-fogo-v1.css?v=1.4.0';
   document.head.appendChild(css);
   const s=document.createElement('script');
-  s.src='/bloco-fogo-v1.js?v=1.3.0';
+  s.src='/bloco-fogo-v1.js?v=1.4.0';
   s.onload=()=>window.BlocoFogo?res():rej(new Error('blocofogo'));
   s.onerror=()=>{tacticalReady=null;rej(new Error('blocofogo'))};
   document.head.appendChild(s);
