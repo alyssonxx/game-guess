@@ -40,10 +40,11 @@ function buildDom(){
   <div id="bfogoLock"><div>🖱️ Clique para mirar<small>O mouse fica capturado; Esc pausa a partida</small></div></div>
   <div id="bfogoScorePanel"><div id="bfogoScoreCard"></div></div>
   <div class="bfogo-panel" id="bfogoMenu"><div class="bfogo-wrap bfogo-home">
-   <h1>BlocoFogo</h1>
+   <h1>Lobby · BlocoFogo</h1>
    <div class="bfogo-sub">Tático 5×5 contra bots · plante ou desarme a bomba</div>
    <div id="bfogoErr" hidden></div>
-   <button class="bfogo-go bfogo-play" id="bfogoPlay" type="button">▶ Jogar</button>
+   <button class="bfogo-go bfogo-play" id="bfogoPlay" type="button">▶ Iniciar partida</button>
+   <div class="bfogo-pick"><span>Equipes 5×5</span><div class="bfogo-teams" id="bfogoTeams"></div></div>
    <div class="bfogo-pick"><span>Agente</span><div class="bfogo-grid bfogo-chips" id="bfogoAgents"></div></div>
    <div class="bfogo-pick"><span>Mapa</span><div class="bfogo-grid bfogo-chips" id="bfogoMaps"></div></div>
    <div class="bfogo-pick"><span>Modo</span><div class="bfogo-grid bfogo-chips" id="bfogoModes"></div></div>
@@ -116,7 +117,7 @@ function buildDom(){
  $('bfogoCrossGap').oninput=e=>{settings.crossGap=+e.target.value;saveSettings();syncSettings()};
  $('bfogoQuality').onchange=e=>{settings.quality=e.target.value;saveSettings();applyQuality();if(R&&scene)buildLevel()};
  $('bfogoPlay').onclick=startFromMenu;
- $('bfogoAgain').onclick=()=>{$('bfogoEnd').hidden=true;startFromMenu()};
+ $('bfogoAgain').onclick=()=>{$('bfogoEnd').hidden=true;startFromMenu(true)};
  $('bfogoEndMenu').onclick=()=>{$('bfogoEnd').hidden=true;showMenu()};
  $('bfogoEndExit').onclick=closeGame;$('bfogoExitMenu').onclick=closeGame;$('bfogoCloseBtn').onclick=closeGame;
  $('bfogoPauseBtn').onclick=()=>{if(state==='play'&&!paused)togglePause()};
@@ -137,16 +138,36 @@ function buildDom(){
 function showMenu(){
  state='menu';paused=false;shopOpen=false;firing=false;
  if(document.exitPointerLock)document.exitPointerLock();
+ renderLobbyTeams();
  $('bfogoMenu').hidden=false;$('bfogoShop').hidden=true;$('bfogoPause').hidden=true;$('bfogoEnd').hidden=true;
  $('bfogoLock').style.display='none';toggleScore(false);
  if(R&&scene){buildGrid();buildLevel();viewModel('Recruta')}
 }
-function startFromMenu(){
- initAudio();$('bfogoMenu').hidden=true;$('bfogoEnd').hidden=true;$('bfogoFeed').textContent='';
- paused=false;resize();newMatch();
+let lobbyCountdown=null;
+function startFromMenu(instant=false){
+ if(lobbyCountdown)return;
+ initAudio();
+ const begin=()=>{lobbyCountdown=null;const b=$('bfogoPlay');if(b){b.disabled=false;b.textContent='▶ Iniciar partida'}
+  $('bfogoMenu').hidden=true;$('bfogoEnd').hidden=true;$('bfogoFeed').textContent='';
+  paused=false;resize();newMatch();};
+ if(instant){begin();return;}
+ let n=3;const btn=$('bfogoPlay');btn.disabled=true;
+ const tick=()=>{btn.textContent='Partida iniciando em '+n+'…';if(n--<=0){begin();return}lobbyCountdown=setTimeout(tick,700)};
+ tick();
 }
-async function openGame(){
+async function openGame(cfg){
  buildDom();
+ if(cfg){
+  if(AG[cfg.agent])sel.agent=cfg.agent;
+  if(MAPS[cfg.map])sel.map=cfg.map;
+  if(['Tático','Curto','Treino'].includes(cfg.mode))sel.mode=cfg.mode;
+  if(cfg.diff)sel.diff=cfg.diff;
+  if(cfg.teams&&cfg.teams.ally&&cfg.teams.foe)lobbyTeams=cfg.teams;else makeLobbyTeams();
+  // sincroniza os chips do lobby interno com a seleção recebida
+  [['bfogoAgents',sel.agent],['bfogoMaps',sel.map],['bfogoModes',sel.mode],['bfogoDiffs',sel.diff]].forEach(([id,val])=>{
+   const el=$(id);if(el)[...el.children].forEach(c=>c.setAttribute('aria-pressed',c.querySelector('b')&&c.querySelector('b').textContent===val));});
+  renderLobbyTeams();
+ }
  if(isOpen)return;
  isOpen=true;prevOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
  overlay.classList.add('open');
@@ -157,7 +178,7 @@ async function openGame(){
  }
  if(!isOpen)return;
  if(!R)initEngine();
- showMenu();updateRank();resize();
+ if(cfg){updateRank();resize();startFromMenu(true)}else{showMenu();updateRank();resize()}
  if(!rafId){prev=performance.now();rafId=requestAnimationFrame(loop)}
 }
 function closeGame(){
@@ -217,6 +238,23 @@ MAPS['Oásis'].box.push([6,10,1.2],[18,22,1.2],[12,17,1.2],[28,10,1.2]);
 MAPS['Oásis'].mid=[15,19];MAPS['Oásis'].teleport=[[3,13],[28,14]];
 const GW=32,GH=36,CS=2;
 let sel={agent:'Brisa',map:'Porto Antigo',skin:'Padrão',diff:'Veterano',mode:'Tático'},M,H,doorCells=new Set(),doorMeshes=[];
+let lobbyTeams=null;
+function makeLobbyTeams(){
+ const names=Object.keys(AG),others=names.filter(n=>n!==sel.agent);
+ const sh=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+ const ally=[sel.agent,...sh(others),others[Math.floor(Math.random()*3)]];
+ const foe=[...sh(names),names[Math.floor(Math.random()*4)]];
+ lobbyTeams={ally:['Você','Lia','Caio','Nina','Téo'].map((name,i)=>({name,agent:ally[i]})),
+             foe:['Rex','Vera','Iuri','Zara','Ode'].map((name,i)=>({name,agent:foe[i]}))};
+ return lobbyTeams;
+}
+function renderLobbyTeams(){
+ const el=$('bfogoTeams');if(!el)return;
+ if(!lobbyTeams||lobbyTeams.ally[0].agent!==sel.agent)makeLobbyTeams();
+ const col=(title,team,cls)=>'<div class="bfogo-team '+cls+'"><b>'+title+'</b><ul>'+
+  team.map(u=>'<li><span>'+AG[u.agent].icon+'</span><b>'+u.name+'</b><small>'+u.agent+'</small></li>').join('')+'</ul></div>';
+ el.innerHTML=col('Sua equipe',lobbyTeams.ally,'ally')+col('Adversários',lobbyTeams.foe,'foe');
+}
 /* ---------- grade: colisão, visão, caminhos ---------- */
 function buildGrid(){M=MAPS[sel.map];H=[];for(let y=0;y<GH;y++)H.push(new Array(GW).fill(5));
  M.open.forEach(r=>{for(let y=r[1];y<=r[3];y++)for(let x=r[0];x<=r[2];x++)H[y][x]=0});
@@ -510,9 +548,10 @@ function feed(s){const d=document.createElement('div');d.textContent=s;$('bfogoF
 const ensureAmmo=(u,n)=>{if(!u.ammo[n])u.ammo[n]={mag:W[n].mag,res:W[n].reserve};return u.ammo[n]};
 function newMatch(){
  buildGrid();buildLevel();score=[0,0];round=0;atk=0;lossStreak=[0,0];units=[];
- const names=Object.keys(AG),nm=[['Você','Lia','Caio','Nina','Téo'],['Rex','Vera','Iuri','Zara','Ode']];
+ if(!lobbyTeams||lobbyTeams.ally[0].agent!==sel.agent)makeLobbyTeams();
+ const teamList=[lobbyTeams.ally,lobbyTeams.foe];
  for(let t=0;t<2;t++)for(let i=0;i<5;i++){
-  units.push({team:t,name:nm[t][i],agent:t===0&&i===0?sel.agent:names[(i+t)%4],
+  units.push({team:t,name:teamList[t][i].name,agent:teamList[t][i].agent,
    money:800,primary:null,side:'Recruta',armor:0,alive:false,kills:0,deaths:0,ammo:{},
    q:1,e:0,ultPts:0,kit:false,x:32,z:36,y:0,vy:0,ry:0,path:[],target:null});
  }
@@ -1759,16 +1798,16 @@ function buildTouch(){
   b.onpointerup=b.onpointercancel=()=>{last=null;if(up)up()};
   box.append(b);return b};
  const tb={};
- tb.fire=btn('◎',16,86,()=>{firing=true},()=>{firing=false});
+ tb.fire=btn('◎',14,78,()=>{firing=true},()=>{firing=false});
  tb.fire.classList.add('bfogo-fire');tb.fire.setAttribute('aria-label','Atirar');
- tb.jump=btn('⤒',106,74,()=>{if(onGround&&phase!=='buy')vy=7.4});tb.jump.setAttribute('aria-label','Pular');
- tb.crouch=btn('⤓',106,134,()=>{touchCrouch=!touchCrouch});tb.crouch.setAttribute('aria-label','Agachar');
- tb.reload=btn('↻',24,176,reload);tb.reload.setAttribute('aria-label','Recarregar');
- tb.aim=btn('⌖',88,192,()=>altFire());tb.aim.setAttribute('aria-label','Mira');
- tb.use=btn('F',164,92,()=>{useHeld=true},()=>{useHeld=false});tb.use.setAttribute('aria-label','Usar (plantar/desarmar)');
- tb.q=btn('Q',168,152,()=>ability(me,'q'));
- tb.e=btn('E',224,196,()=>ability(me,'e'));
- tb.x=btn('★',228,132,()=>ultimate(me));tb.x.classList.add('bfogo-ultbtn');tb.x.setAttribute('aria-label','Suprema');
+ tb.jump=btn('⤒',94,68,()=>{if(onGround&&phase!=='buy')vy=7.4});tb.jump.setAttribute('aria-label','Pular');
+ tb.crouch=btn('⤓',94,118,()=>{touchCrouch=!touchCrouch});tb.crouch.setAttribute('aria-label','Agachar');
+ tb.reload=btn('↻',20,152,reload);tb.reload.setAttribute('aria-label','Recarregar');
+ tb.aim=btn('⌖',82,164,()=>altFire());tb.aim.setAttribute('aria-label','Mira');
+ tb.use=btn('F',146,84,()=>{useHeld=true},()=>{useHeld=false});tb.use.setAttribute('aria-label','Usar (plantar/desarmar)');
+ tb.q=btn('Q',146,132,()=>ability(me,'q'));
+ tb.e=btn('E',146,180,()=>ability(me,'e'));
+ tb.x=btn('★',194,104,()=>ultimate(me));tb.x.classList.add('bfogo-ultbtn');tb.x.setAttribute('aria-label','Suprema');
  window.__bfogoTouchBtns=tb;
 }
 /* ---------- menu ---------- */
@@ -1778,7 +1817,7 @@ function choices(id,key,list){
   const b=document.createElement('button'),s=document.createElement('b'),m=document.createElement('small');
   b.type='button';s.textContent=name;m.textContent=info;b.append(s,m);
   b.setAttribute('aria-pressed',sel[key]===name);
-  b.onclick=()=>{sel[key]=name;[...el.children].forEach(c=>c.setAttribute('aria-pressed',c===b));
+  b.onclick=()=>{sel[key]=name;if(key==='agent')makeLobbyTeams();renderLobbyTeams();[...el.children].forEach(c=>c.setAttribute('aria-pressed',c===b));
    initAudio();
    if(key==='skin'&&skinA){skinA.color.setHex(SKINS[name][0]);skinB.color.setHex(name==='Padrão'?0xffffff:SKINS[name][1])}
    if(key==='map'&&R){buildGrid();buildLevel()}};
