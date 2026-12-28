@@ -1,0 +1,39 @@
+/* BlocoFogo Competitivo — Fase 1 (treino). HUD enxuta, centro livre. */
+#bfcompRoot{position:fixed;inset:0;z-index:9999;background:#0d1220;color:#eef2fb;font:14px/1.4 system-ui,sans-serif;overflow:hidden}
+#bfcompRoot canvas{display:block}
+.bfc-hud{position:absolute;inset:0;pointer-events:none}
+.bfc-pill{position:absolute;background:rgba(10,15,28,.72);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:5px 10px}
+.bfc-top{top:10px;left:50%;transform:translateX(-50%);font-weight:700;white-space:nowrap}
+.bfc-stats{top:10px;left:10px;font-size:13px}
+.bfc-ammo{right:12px;bottom:12px;text-align:right}
+.bfc-ammo b{font-size:26px}
+.bfc-hp{left:12px;bottom:12px}
+.bfc-hp b{font-size:22px}
+.bfc-cross{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}
+.bfc-hit{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);color:#ffd24d;font-weight:800;text-shadow:0 1px 3px #000;opacity:0;transition:opacity .15s}
+.bfc-aim{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(8,12,22,.45);pointer-events:auto;cursor:pointer;text-align:center}
+.bfc-aim div{background:rgba(13,18,32,.92);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:22px 28px;max-width:88vw}
+.bfc-aim h2{margin:0 0 6px;font-size:26px}
+.bfc-btn{pointer-events:auto;background:#1b2742;color:#eef2fb;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:9px 14px;font-weight:700;cursor:pointer}
+.bfc-btn:hover{background:#24335a}
+.bfc-close{position:absolute;top:10px;right:10px;pointer-events:auto}
+.bfc-panel{position:absolute;inset:0;overflow:auto;background:rgba(9,13,24,.94);padding:18px;pointer-events:auto}
+.bfc-wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.bfc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.bfc-card{background:#16203a;border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:10px;text-align:left;color:#eef2fb;cursor:pointer}
+.bfc-card[aria-pressed="true"]{border-color:#ffd24d;background:#2a2a18}
+.bfc-card b{display:block}
+.bfc-card small{opacity:.75}
+.bfc-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.bfc-row label{flex:0 0 150px}
+.bfc-row input[type=range]{flex:1;min-width:140px}
+.bfc-touch{position:absolute;inset:0;pointer-events:none;display:none}
+.bfc-touch.on{display:block}
+.bfc-joy{position:absolute;left:18px;bottom:76px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);pointer-events:auto;touch-action:none}
+.bfc-joy i{position:absolute;left:35px;top:35px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.35)}
+.bfc-tbtn{position:absolute;width:58px;height:58px;border-radius:50%;background:rgba(20,28,48,.55);border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:800;pointer-events:auto;touch-action:none}
+.bfc-fire{right:20px;bottom:86px;width:78px;height:78px;background:rgba(255,90,79,.5)}
+.bfc-jump{right:112px;bottom:70px}
+.bfc-crouch{right:104px;bottom:150px}
+.bfc-reload{right:28px;bottom:180px}
+@media (max-width:640px){.bfc-stats{display:none}.bfc-top{font-size:12px}}
