@@ -142,3 +142,45 @@
 .bfogo-ab{padding:2px 7px;font-size:12px;background:rgba(10,15,26,.42)}
 #bfogoStat b,#bfogoAmmo b{font-size:22px}
 #bfogoTopBtns button{width:30px;height:30px;font-size:13px}
+
+/* ===== evolução: loja, economia, skills e animações ===== */
+#bfogoUltFx{position:absolute;left:50%;top:18%;transform:translateX(-50%) scale(.9);z-index:7;pointer-events:none;
+ font:800 clamp(18px,4vw,34px) system-ui,sans-serif;letter-spacing:.04em;color:#fff;opacity:0;
+ text-shadow:0 0 18px var(--uc,#ffcc4d),0 2px 8px #000;white-space:nowrap}
+#bfogoUltFx.show{animation:bfogoUlt 2.2s ease-out forwards}
+@keyframes bfogoUlt{0%{opacity:0;transform:translateX(-50%) scale(.8)}12%{opacity:1;transform:translateX(-50%) scale(1.06)}
+ 25%{transform:translateX(-50%) scale(1)}75%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(-14px)}}
+#bfogoCast{position:absolute;left:50%;bottom:96px;transform:translateX(-50%);width:min(260px,60vw);z-index:6;
+ background:rgba(10,15,26,.62);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:4px 10px 7px;text-align:center;pointer-events:none}
+#bfogoCast span{display:block;font-size:11px;font-weight:800;letter-spacing:.06em}
+#bfogoCast i{display:block;height:5px;border-radius:3px;background:var(--gold);width:0;margin-top:3px;transition:width .05s linear}
+.bfogo-ab{position:relative;overflow:hidden}
+.bfogo-ab .bfogo-cd{position:absolute;left:0;top:0;bottom:0;background:rgba(67,217,192,.28);z-index:0}
+.bfogo-ab .bfogo-cd.ult{background:rgba(255,204,77,.35)}
+.bfogo-ab>*{position:relative;z-index:1}
+.bfogo-econ{display:flex;flex-wrap:wrap;gap:6px 14px;background:rgba(255,255,255,.05);
+ border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:12px}
+.bfogo-econ b{color:var(--gold)}
+.bfogo-econ .bfogo-sug{font-weight:800;color:var(--ally)}
+.bfogo-econ .bfogo-earn{flex-basis:100%;opacity:.85}
+#bfogoShopTabs button{border-radius:999px;padding:7px 14px}
+.bfogo-quick button{flex:1;padding:12px;font-size:15px;border-radius:12px}
+.bfogo-quick .bfogo-reco{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.bfogo-shopsec{font-size:17px;margin:6px 0 -2px;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+.bfogo-shopgrid{grid-template-columns:repeat(auto-fill,minmax(168px,1fr))}
+.bfogo-item{display:flex;flex-direction:column;gap:5px;padding:11px;border-radius:14px;text-align:left;
+ background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));transition:transform .08s,border-color .08s}
+.bfogo-item:active{transform:scale(.98)}
+.bfogo-itemtop{display:flex;align-items:center;gap:8px}
+.bfogo-itemtop b{font-size:16px;flex:1}
+.bfogo-itemtop strong{color:var(--gold);font-size:15px}
+.bfogo-icon{font-size:22px;line-height:1}
+.bfogo-item small{opacity:.85}
+.bfogo-item.bfogo-cant{opacity:.48}
+.bfogo-item[aria-pressed=true]{border-color:var(--ally);background:linear-gradient(160deg,rgba(67,217,192,.22),rgba(67,217,192,.06))}
+.bfogo-statline{display:flex;align-items:center;gap:7px;font-size:10px}
+.bfogo-statline small{width:52px;opacity:.75}
+.bfogo-statline i{flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.16);overflow:hidden}
+.bfogo-statline i b{display:block;height:100%;background:linear-gradient(90deg,var(--ally),var(--gold))}
+@media(max-width:720px){.bfogo-shopgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+ #bfogoCast{bottom:118px}}
