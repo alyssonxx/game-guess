@@ -1,0 +1,63 @@
+/* BlocoFogo tático — estilos próprios (prefixo bfogo-) */
+
+/* tela única: canvas 3D, HUD sobreposto, painéis de menu e loja */
+#bfogoOverlay{--ink:#eef2fb;--panel:rgba(13,18,32,.86);--line:rgba(255,255,255,.18);--hot:#ff5a4f;--ally:#43d9c0;--gold:#ffcc4d;--bg:#0d1220;color-scheme:dark}
+#bfogoOverlay{position:fixed;inset:0;z-index:99991;display:none;background:var(--bg);color:var(--ink);font:13px/1.35 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow:hidden;user-select:none;-webkit-user-select:none}
+#bfogoOverlay.open{display:block}
+#bfogoGame{position:relative;width:100%;height:100%;min-height:420px;overflow:hidden;touch-action:none}
+#bfogoGame>canvas{display:block}
+.bfogo-box{position:absolute;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:4px 10px;pointer-events:none}
+#bfogoOverlay button{font:600 13px system-ui,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer}
+#bfogoOverlay button:focus-visible{outline:2px solid var(--gold)}
+#bfogoOverlay button[aria-pressed=true]{border-color:var(--gold);background:#3a3218}
+#bfogoOverlay h1,#bfogoOverlay h2{font-family:system-ui,sans-serif;font-weight:600;margin:0;letter-spacing:.02em}
+#bfogoOverlay h1{font-size:54px;line-height:.9}#bfogoOverlay h2{font-size:28px}
+.bfogo-panel{position:absolute;inset:0;background:rgba(9,13,24,.9);overflow:auto;padding:16px max(16px,env(safe-area-inset-right,0px)) 24px max(16px,env(safe-area-inset-left,0px));z-index:5;touch-action:pan-y}
+.bfogo-wrap{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.bfogo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.bfogo-grid button{text-align:left;font-weight:500}.bfogo-grid b{display:block;font-size:15px}.bfogo-grid small{opacity:.75}
+.bfogo-go{background:var(--hot);border-color:var(--hot);font-size:18px;padding:12px}
+#bfogoCross{position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px;background:#fff;box-shadow:0 -9px 0 -1px #fff,0 9px 0 -1px #fff,9px 0 0 -1px #fff,-9px 0 0 -1px #fff;pointer-events:none}
+#bfogoScope{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at center,transparent 0 min(36vw,36vh),#000 min(36.5vw,36.5vh))}
+#bfogoFlash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#bfogoHurt{position:absolute;inset:0;box-shadow:inset 0 0 90px 30px #e0262f;opacity:0;pointer-events:none}
+#bfogoMap{position:absolute;left:8px;top:8px;width:118px;height:133px;border-radius:8px;border:1px solid var(--line)}
+#bfogoTop{left:50%;top:8px;transform:translateX(-50%);text-align:center;white-space:nowrap;font-size:12px}
+#bfogoTop b{font:600 24px sans-serif;margin:0 6px}
+#bfogoFeed{position:absolute;right:8px;top:62px;text-align:right;pointer-events:none;font-size:12px;text-shadow:0 1px 3px #000}
+#bfogoMsg{position:absolute;left:0;right:0;top:24%;text-align:center;font:600 26px sans-serif;text-shadow:0 2px 6px #000;pointer-events:none;padding:0 16px}
+#bfogoBar{position:absolute;left:25%;right:25%;top:60%;height:10px;border-radius:6px;background:var(--panel);overflow:hidden}
+#bfogoBar i{display:block;height:100%;background:var(--gold)}
+#bfogoStat{left:8px;bottom:58px;font-size:12px}#bfogoStat b{font:600 30px sans-serif}
+#bfogoAmmo{right:8px;bottom:58px;text-align:right;font-size:12px}#bfogoAmmo b{font:600 30px sans-serif}
+#bfogoSlots{position:absolute;bottom:8px;left:0;right:0;display:flex;gap:6px;justify-content:center}
+#bfogoSlots button{padding:8px 9px;font-size:12px}
+#bfogoShopbtn{position:absolute;right:8px;top:8px}
+.bfogo-tbtn{position:absolute;width:52px;height:52px;border-radius:50%;padding:0;font-size:11px;touch-action:none}
+#bfogoJoy{position:absolute;left:22px;bottom:130px;width:110px;height:110px;border-radius:50%;border:2px solid var(--line);background:rgba(13,18,32,.35);touch-action:none}
+#bfogoJoy i{position:absolute;left:33px;top:33px;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.45)}
+@media (orientation:landscape) and (max-height:520px){#bfogoJoy{bottom:100px}#bfogoStat,#bfogoAmmo{bottom:8px}#bfogoMap{width:80px;height:90px}}
+
+#bfogoOverlay [hidden]{display:none!important}
+#bfogoCross{--cc:#fff;--cg:9px;background:var(--cc);box-shadow:0 calc(-1*var(--cg)) 0 -1px var(--cc),0 var(--cg) 0 -1px var(--cc),var(--cg) 0 0 -1px var(--cc),calc(-1*var(--cg)) 0 0 -1px var(--cc)}
+#bfogoDmgDir{position:absolute;left:50%;top:50%;width:110px;height:110px;margin:-55px;pointer-events:none;opacity:0}
+#bfogoDmgDir i{position:absolute;left:50%;top:-6px;width:44px;height:14px;margin-left:-22px;background:radial-gradient(ellipse at center,rgba(255,60,50,.95),transparent 70%);border-radius:50%}
+#bfogoLock{position:absolute;inset:0;z-index:8;display:none;align-items:center;justify-content:center;background:rgba(9,13,24,.45);cursor:pointer;text-align:center}
+#bfogoLock div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 30px;font-size:clamp(22px,4vw,34px);font-weight:800}
+#bfogoLock small{display:block;font-size:14px;font-weight:600;opacity:.85;margin-top:8px}
+#bfogoTopBtns{position:absolute;right:8px;top:52px;z-index:7;display:flex;gap:6px;align-items:center}
+#bfogoTopBtns button{padding:7px 10px}
+#bfogoVol{width:76px;accent-color:var(--gold)}
+#bfogoScorePanel{position:absolute;inset:0;z-index:9;display:none;align-items:center;justify-content:center;background:rgba(9,13,24,.72);padding:14px}
+#bfogoScoreCard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;max-width:640px;width:100%;overflow:auto;max-height:92%}
+#bfogoScoreCard table{width:100%;border-collapse:collapse;font-size:13px}
+#bfogoScoreCard th,#bfogoScoreCard td{padding:5px 7px;text-align:left;border-bottom:1px solid var(--line)}
+#bfogoScoreCard .bfogo-me td{color:var(--gold);font-weight:700}
+.bfogo-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.bfogo-row label{display:flex;gap:6px;align-items:center}
+#bfogoOverlay select,#bfogoOverlay input[type=range]{accent-color:var(--gold)}
+#bfogoOverlay select{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:7px}
+.bfogo-help{opacity:.85;line-height:1.55}
+#bfogoErr{color:#ffb3ab;font-weight:700}
+#bfogoUlt{color:var(--gold);font-weight:800}
+@media(max-width:720px){#bfogoVol{display:none}#bfogoStat{bottom:52px}#bfogoAmmo{bottom:52px}}
