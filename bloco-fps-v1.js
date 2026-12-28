@@ -189,10 +189,10 @@ function buildScene(){
  renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));
  renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
  scene=new THREE.Scene();scene.background=new THREE.Color(0x87ceeb);
- scene.fog=new THREE.Fog(0x9fd8f5,55,120);
+ scene.fog=new THREE.Fog(0xd7e4ea,42,115);renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.08;if('outputColorSpace' in renderer&&THREE.SRGBColorSpace)renderer.outputColorSpace=THREE.SRGBColorSpace;
  camera=new THREE.PerspectiveCamera(82,1,.08,220);
- scene.add(new THREE.HemisphereLight(0xffffff,0x6aa84f,.95));
- const sun=new THREE.DirectionalLight(0xfff3d6,1.25);sun.position.set(28,42,18);sun.castShadow=true;
+ scene.add(new THREE.HemisphereLight(0xdcecf5,0x7a6248,1.0));scene.add(new THREE.AmbientLight(0xfff2e0,.16));
+ const sun=new THREE.DirectionalLight(0xffe3c0,1.9);sun.shadow.bias=-.0008;sun.position.set(28,42,18);sun.castShadow=true;
  sun.shadow.mapSize.set(1024,1024);sun.shadow.camera.left=-32;sun.shadow.camera.right=32;sun.shadow.camera.top=32;sun.shadow.camera.bottom=-32;
  scene.add(sun);
  // chão quadriculado em blocos
@@ -222,6 +222,10 @@ function buildScene(){
  cover.forEach(([x,z,h,c])=>{addBox(x,0,z,2.4,h,2.4,c);if(h>2)addBox(x,h,z,1.5,.9,1.5,0xffffff);});
  // pilares
  [[-12,-12],[12,12],[-12,12],[12,-12]].forEach(([x,z])=>addBox(x,0,z,1.6,6,1.6,0x334155));
+ // pinheiros low-poly fora dos muros
+ for(let i=0;i<22;i++){const a=i/22*Math.PI*2,px=Math.cos(a)*rand(30,40),pz=Math.sin(a)*rand(30,40),h=rand(5,8.5);
+   const tr=new THREE.Mesh(new THREE.CylinderGeometry(.22,.34,h*.3,7),mat(0x5e4230));tr.position.set(px,h*.15,pz);scene.add(tr);
+   [[.36,1.7],[.58,1.3],[.8,.85]].forEach(([yy,r],k)=>{const c=new THREE.Mesh(new THREE.ConeGeometry(r,h*.34,8),mat([0x2e5d3a,0x356b42,0x3f7a4a][k]));c.position.set(px,h*yy,pz);c.castShadow=true;scene.add(c)});}
  // nuvens em blocos
  for(let i=0;i<9;i++){
    const g=new THREE.Group(),cx=rand(-38,38),cy=rand(17,25),cz=rand(-38,38);
@@ -442,10 +446,10 @@ function loadTactical(){
  if(tacticalReady)return tacticalReady;
  tacticalReady=new Promise((res,rej)=>{
   const css=document.createElement('link');
-  css.rel='stylesheet';css.href='/bloco-fogo-v1.css?v=1.0.0';
+  css.rel='stylesheet';css.href='/bloco-fogo-v1.css?v=1.1.0';
   document.head.appendChild(css);
   const s=document.createElement('script');
-  s.src='/bloco-fogo-v1.js?v=1.0.0';
+  s.src='/bloco-fogo-v1.js?v=1.1.0';
   s.onload=()=>window.BlocoFogo?res():rej(new Error('blocofogo'));
   s.onerror=()=>{tacticalReady=null;rej(new Error('blocofogo'))};
   document.head.appendChild(s);
