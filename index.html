@@ -155,6 +155,7 @@
   <link rel="stylesheet" href="/experience-v36.css?v=36.0.0">
   <link rel="stylesheet" href="/cinema-v1.css?v=1.0.0">
   <link rel="stylesheet" href="/geoguess-v1.css?v=1.0.0">
+  <link rel="stylesheet" href="/fps-v1.css?v=1.0.0">
 </head>
 <body class="redesign">
   <div id="ggGlobalAnnouncer" class="gg-sr-only" aria-live="polite" aria-atomic="true"></div>
@@ -180,6 +181,7 @@
         <button class="mini-pill" id="academyNavButton" title="Preparação para concursos">📚 <b>Academia</b></button>
         <button class="mini-pill" id="cinemaNavButton" title="Sala de Cinema: assista junto ao vivo">🎬 <b>Cinema</b></button>
         <button class="mini-pill" id="geoNavButton" title="GeoGuess: onde é esse lugar?">🌍 <b>GeoGuess</b></button>
+        <button class="mini-pill" id="fpsNavButton" title="Arena FPS: mata-mata contra bots">🎯 <b>Arena FPS</b></button>
         <button class="mini-pill account-pill" id="accountButton" title="Conta"><span>👤</span> <b id="accountLabel">Entrar</b></button>
         <button class="icon-btn" id="achievementsButton" title="Conquistas">🏅</button>
         <button class="icon-btn" id="soundButton" title="Som">🔊</button>
@@ -305,6 +307,16 @@
             </div>
             <div class="feature-actions">
               <button class="primary-btn" id="homeGeoButton">🌍 JOGAR GEOGUESS</button>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🎯</div>
+            <div>
+              <h3>Arena FPS</h3>
+              <p>Mata-mata em primeira pessoa contra bots num galpão de contêineres. WASD + mouse no PC, joystick no celular — grátis, direto no navegador.</p>
+            </div>
+            <div class="feature-actions">
+              <button class="primary-btn" id="homeFpsButton">🎯 JOGAR ARENA FPS</button>
             </div>
           </article>
           <article class="feature-card">
@@ -457,6 +469,15 @@
             <button type="button" class="arcade-mode-card" data-arcade-game="xmvsfur1" data-arcade-mode="local1"><b>👤 1 PLAYER</b><small>Arcade solo</small></button>
             <button type="button" class="arcade-mode-card" data-arcade-game="xmvsfur1" data-arcade-mode="local2"><b>👥 2 PLAYERS</b><small>X1 local</small></button>
             <button type="button" class="arcade-mode-card online" data-arcade-game="xmvsfur1" data-arcade-mode="online"><b>🌐 ONLINE X1</b><small>Sala privada por código</small></button>
+          </div>
+        </article>
+        <article class="arcade-v2-card" aria-label="Arena FPS no navegador">
+          <div class="arcade-v2-card-head">
+            <div class="arcade-v2-icon">🎯</div>
+            <div><span class="arcade-v2-system">FPS • BOTS • NAVEGADOR</span><h3>Arena FPS</h3><p>Mata-mata contra bots, primeiro a 15 eliminações</p></div>
+          </div>
+          <div class="arcade-v2-modes">
+            <button class="arcade-mode-card online" id="fpsArcadeButton" type="button"><b>🎯 ENTRAR NA ARENA</b><small>PC: WASD + mouse • Celular: joystick</small></button>
           </div>
         </article>
         <!-- CS 1.6 pilot: só aparece quando CS16_ENABLED=true e o servidor HTTPS estiver configurado. -->
@@ -1211,5 +1232,6 @@
   </script>
   <script src="/cinema-v1.js?v=1.0.0" defer></script>
   <script src="/geoguess-v1.js?v=1.0.0" defer></script>
+  <script src="/fps-v1.js?v=1.0.0" defer></script>
 </body>
 </html>
