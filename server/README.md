@@ -1,7 +1,9 @@
-# BlocoFogo Competitivo 1x1 — Servidor (fase 2)
+# BlocoFogo Competitivo — Servidor (fases 2 e 3)
 
-Servidor autoritativo do duelo 1x1: salas por código, movimento e tiro
-validados no servidor, anti-wallhack por linha de visão e lag compensation.
+Servidor autoritativo do duelo 1x1 e do modo **Bomba 5x5**: salas por código,
+movimento e tiro validados no servidor, anti-wallhack por linha de visão e
+lag compensation. No site, o Bomba 5x5 joga contra bots; o multiplayer real
+deste servidor entra quando o deploy acontecer.
 
 **Node.js puro, zero dependências externas** — HTTP e WebSocket (RFC 6455)
 implementados à mão sobre os módulos nativos. Não precisa de `npm install`.
@@ -12,7 +14,8 @@ implementados à mão sobre os módulos nativos. Não precisa de `npm install`.
 |---|---|
 | `server.js` | O servidor inteiro (HTTP, WebSocket, simulação, salas) |
 | `bfcomp-shared-v1.js` | Cópia idêntica do módulo compartilhado do cliente (tabelas de armas, `MOVE`, `spread`, `damage`), carregada via `fs` + `vm`. Para atualizar as regras, substitua a cópia pela versão nova. |
-| `test.js` | Teste de integração com 2 clientes WebSocket crus (sem libs) |
+| `test.js` | Teste de integração do duelo com 2 clientes WebSocket crus (sem libs) |
+| `test-bomb.js` | Teste do modo Bomba com 4 clientes simulados (2x2): compra/economia, plant, defuse, tiro, explosão, troca de lados |
 | `Dockerfile` | Imagem mínima `node:20-alpine` |
 | `package.json` | Scripts `start`/`test`, sem dependências |
 
@@ -28,7 +31,8 @@ curl http://localhost:8080/health
 ## Testar
 
 ```bash
-node test.js            # ou: npm test
+node test.js            # duelo 1x1 (npm test)
+node test-bomb.js       # bomba 5x5 (npm run test:bomb)
 ```
 
 Sobe o servidor numa porta livre (com countdown acelerado via variáveis de
@@ -36,6 +40,44 @@ ambiente), conecta dois clientes WebSocket crus e verifica: health, criação
 de sala, reconexão por token, entrada por código, ping/pong, `enemy: null`
 sem linha de visão, movimento validado, tiro na cabeça, munição e placar.
 Saída `0` = passou.
+
+## Modo Bomba 5x5 (fase 3)
+
+Mesmo processo/porta do duelo; a sala nasce com `mode: "bomb"`:
+
+- `{t:"create", mode:"bomb", target:13, name}` — `target` = rounds p/ vencer
+  (13 padrão; 5 = versão curta). Criador entra de atacante (ou `team:"def"`).
+- `{t:"join", code, name, team?}` — até 10 jogadores, times balanceados
+  (5 atacantes / 5 defensores). Com 10, a partida começa sozinha; antes
+  disso, o criador manda `{t:"start"}` (mínimo 1x1, útil p/ testar).
+- Fases: `buy` (20 s, jogadores parados) → `live` (100 s) → `planted`
+  (fusível 35 s) → `roundEnd` (6 s) → próxima compra; troca de lados após
+  `target-1` rounds (economia zera em $800); `matchEnd` ao atingir o alvo.
+- `{t:"buy", item}` — arma da tabela compartilhada ou `escudo-leve` ($400/25)
+  / `escudo-pesado` ($1000/50), validado por saldo e fase. Resposta
+  `{t:"buyResult", ok, money, shield, primary, secondary}`.
+- `{t:"input", ..., interact:true}` parado planta (4 s, dentro do local
+  A/B, com a bomba) ou desarma (7 s, perto da bomba plantada).
+- `{t:"drop"}` dropa a arma da mão p/ aliado (pegar = passar por cima, slot
+  livre); bomba caída idem p/ atacantes. `{t:"shoot"/"reload"}` iguais ao
+  duelo, com posse da arma validada (só atira com o que comprou).
+- Economia (módulo compartilhado): vitória $3000, derrota $1900→$2400→$2900,
+  eliminação $200, plantar $300 (+$800 p/ equipe se plantar e perder),
+  desarmar $300, teto $9000. Quem morre perde arma/escudo; quem sobrevive
+  mantém. Resumo de ganhos por jogador no evento `roundEnd`.
+- Snapshot `state` com `mode:"bomb"`: `you` (dinheiro/escudo/armas/bomba),
+  `allies` sempre, `enemies` **só com linha de visão** (anti-wallhack),
+  `bomb` (estado/local; posição exata p/ atacantes ou com visão), `drops`,
+  placar/round/alvo. Eventos: `roundStart`, `roundLive`, `plant`, `defuse`,
+  `explosion`, `kill`, `shot`, `drop`, `pickup`, `bombDropped`, `bombPickup`,
+  `halftime`, `roundEnd`, `matchEnd`, `playerJoined`, `playerLeft`.
+- Mapa Porto de Blocos e regras vêm de `bfcomp-shared-v1.js` (`MAPS`,
+  `BOMB_RULES`, `ECONOMY`) — o mesmo arquivo do cliente contra bots.
+- Tempos ajustáveis p/ teste via ambiente: `BF_BOMB_BUY_MS`,
+  `BF_BOMB_ROUND_MS`, `BF_BOMB_FUSE_MS`, `BF_BOMB_PLANT_MS`,
+  `BF_BOMB_DEFUSE_MS`, `BF_BOMB_ROUND_END_MS` (padrões = regras do jogo).
+- Desconexão no meio do round: o jogador cai (dropa bomba/arma), a vaga fica
+  reservada por 2 min p/ reconexão por token; a partida não pausa.
 
 ## Deploy gratuito no Northflank
 
