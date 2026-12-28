@@ -27,51 +27,57 @@ function buildDom(){
   <div class="bfogo-box" id="bfogoTop"></div><div id="bfogoFeed"></div><div id="bfogoMsg"></div>
   <div id="bfogoBar" hidden><i></i></div>
   <div class="bfogo-box" id="bfogoStat"></div><div class="bfogo-box" id="bfogoAmmo"></div>
-  <button id="bfogoShopbtn" type="button">Loja (B)</button><div id="bfogoSlots"></div><div id="bfogoTouch"></div>
+  <div id="bfogoAbil"></div>
+  <div id="bfogoBuy" hidden><span id="bfogoBuyTxt"></span>
+    <button id="bfogoShopbtn" type="button">🛒 Loja</button>
+    <button id="bfogoReady" type="button">Pronto ▶</button></div>
+  <div id="bfogoSlots"></div><div id="bfogoTouch"></div>
   <div id="bfogoTopBtns">
-    <input id="bfogoVol" type="range" min="0" max="100" title="Volume">
-    <button id="bfogoMute" type="button" title="Mudo">🔊</button>
-    <button id="bfogoScoreBtn" type="button" title="Placar (Tab)">Placar</button>
-    <button id="bfogoPingBtn" type="button" title="Ping (Z)">Ping</button>
-    <button id="bfogoPauseBtn" type="button" title="Pausar">⏸️</button>
+    <button id="bfogoScoreBtn" type="button" title="Placar (Tab)">☰</button>
+    <button id="bfogoPauseBtn" type="button" title="Pausar">⏸</button>
     <button id="bfogoCloseBtn" type="button" title="Sair">✕</button>
   </div>
   <div id="bfogoLock"><div>🖱️ Clique para mirar<small>O mouse fica capturado; Esc pausa a partida</small></div></div>
   <div id="bfogoScorePanel"><div id="bfogoScoreCard"></div></div>
-  <div class="bfogo-panel" id="bfogoMenu"><div class="bfogo-wrap">
-   <h1>BlocoFogo <small style="font-size:20px">tático</small></h1>
-   <div>5 contra 5 contra bots. Plante ou desarme a bomba, compre armas e habilidades a cada rodada. Vence quem fizer <b>5 rodadas</b>; os lados trocam após a 4ª.</div>
+  <div class="bfogo-panel" id="bfogoMenu"><div class="bfogo-wrap bfogo-home">
+   <h1>BlocoFogo</h1>
+   <div class="bfogo-sub">Tático 5×5 contra bots · plante ou desarme a bomba</div>
    <div id="bfogoErr" hidden></div>
-   <h2>Agente</h2><div class="bfogo-grid" id="bfogoAgents"></div>
-   <h2>Mapa</h2><div class="bfogo-grid" id="bfogoMaps"></div>
-   <h2>Modo</h2><div class="bfogo-grid" id="bfogoModes"></div>
+   <button class="bfogo-go bfogo-play" id="bfogoPlay" type="button">▶ Jogar</button>
+   <div class="bfogo-pick"><span>Agente</span><div class="bfogo-grid bfogo-chips" id="bfogoAgents"></div></div>
+   <div class="bfogo-pick"><span>Mapa</span><div class="bfogo-grid bfogo-chips" id="bfogoMaps"></div></div>
+   <div class="bfogo-pick"><span>Modo</span><div class="bfogo-grid bfogo-chips" id="bfogoModes"></div></div>
    <div id="bfogoRank" class="bfogo-help"></div>
-   <h2>Dificuldade dos bots</h2><div class="bfogo-grid" id="bfogoDiffs"></div>
-   <h2>Skin das armas</h2><div class="bfogo-grid" id="bfogoSkins"></div>
-   <h2>Configurações</h2>
-   <div class="bfogo-row">
-     <label>Sensibilidade <input id="bfogoSens" type="range" min="40" max="220"></label>
-     <label>Volume <input id="bfogoVolMenu" type="range" min="0" max="100"></label>
-     <label>Campo de visão <input id="bfogoFov" type="range" min="65" max="95"></label>
-     <label>Mira <select id="bfogoCrossSel">
-       <option value="#ffffff">Branca</option><option value="#7CFC00">Verde</option>
-       <option value="#00e5ff">Ciano</option><option value="#ffcc4d">Amarela</option><option value="#ff5a4f">Vermelha</option>
-     </select></label>
-     <label>Abertura da mira <input id="bfogoCrossGap" type="range" min="5" max="16"></label>
-     <label>Gráficos <select id="bfogoQuality">
-       <option value="baixa">Baixa (celular fraco)</option><option value="media">Média</option><option value="alta">Alta</option>
-     </select></label>
-   </div>
-   <button class="bfogo-go" id="bfogoPlay" type="button">▶ Jogar</button>
+   <details class="bfogo-more"><summary>Mais opções</summary>
+     <div class="bfogo-pick"><span>Dificuldade</span><div class="bfogo-grid bfogo-chips" id="bfogoDiffs"></div></div>
+     <div class="bfogo-pick"><span>Skin das armas</span><div class="bfogo-grid bfogo-chips" id="bfogoSkins"></div></div>
+     <div class="bfogo-row">
+       <label>Sensibilidade <input id="bfogoSens" type="range" min="40" max="220"></label>
+       <label>Volume <input id="bfogoVolMenu" type="range" min="0" max="100"></label>
+       <label>Campo de visão <input id="bfogoFov" type="range" min="65" max="95"></label>
+       <label>Mira <select id="bfogoCrossSel">
+         <option value="#ffffff">Branca</option><option value="#7CFC00">Verde</option>
+         <option value="#00e5ff">Ciano</option><option value="#ffcc4d">Amarela</option><option value="#ff5a4f">Vermelha</option>
+       </select></label>
+       <label>Abertura da mira <input id="bfogoCrossGap" type="range" min="5" max="16"></label>
+       <label>Gráficos <select id="bfogoQuality">
+         <option value="baixa">Baixa (celular fraco)</option><option value="media">Média</option><option value="alta">Alta</option>
+       </select></label>
+     </div>
+   </details>
+   <details class="bfogo-more"><summary>Como jogar</summary>
+     <div class="bfogo-help">Cada rodada começa com <b>40 s de compra</b> na base: abra a <b>Loja</b>, compre armas, colete e habilidades e toque <b>Pronto</b> para começar antes. Vence quem fizer <b>5 rodadas</b>; os lados trocam após a 4ª.<br>
+     PC: WASD anda · Shift silencioso · Ctrl/C agacha · Espaço pula · mouse mira/atira · botão direito aproxima · R recarrega · 1–4 arma · Q/E habilidades · X suprema · F (segurar) planta/desarma · G larga/pega · Z ping · B loja · Tab placar · Esc pausa.<br>
+     Celular: joystick + arrastar para mirar + botões agrupados à direita; toque no minimapa para pingar. Vire a tela de lado.</div>
+   </details>
    <button id="bfogoExitMenu" type="button">Voltar ao Game Guess</button>
-   <div class="bfogo-help">PC: WASD anda · Shift anda devagar e em silêncio · Ctrl/C agacha · Espaço pula (suba nas caixas) · mouse mira e atira · botão direito aproxima · R recarrega · 1–4 troca de arma · Q/E habilidades · X suprema · F (segurar) planta/desarma · G larga/pega arma · Z ping no minimapa · B loja · Tab placar · Esc pausa.<br>Celular: joystick + arrastar para mirar + botões na tela. Vire a tela de lado.</div>
   </div></div>
   <div class="bfogo-panel" id="bfogoShop" hidden><div class="bfogo-wrap">
    <h2 id="bfogoMoney"></h2>
    <div class="bfogo-row"><button id="bfogoUndo" type="button">↩ Desfazer compra</button>
    <span class="bfogo-help">Desfazer só vale nesta fase de compra. Colete não rebaixa: o pesado cobra só a diferença.</span></div>
    <div id="bfogoList" class="bfogo-wrap"></div>
-   <button class="bfogo-go" id="bfogoCloseShop" type="button">Pronto — começar a rodada</button>
+   <div class="bfogo-row"><button id="bfogoCloseShop" type="button">Fechar loja</button><button class="bfogo-go" id="bfogoReadyShop" type="button">Pronto ▶ começar</button></div>
   </div></div>
   <div class="bfogo-panel" id="bfogoPause" hidden><div class="bfogo-wrap">
    <h2>⏸️ Pausado</h2>
@@ -89,28 +95,26 @@ function buildDom(){
   </div></div>
  </div>`;
  document.body.appendChild(overlay);
- choices('bfogoAgents','agent',Object.entries(AG).map(([n,a])=>[n,a.d+': Q '+a.q[0]+' · E '+a.e[0]+' · X '+a.ult[0]]));
- choices('bfogoMaps','map',[['Porto Antigo','Meio estreito, duas rotas longas, caixas e portas'],['Oásis','Praça central, rotas curvas, plataformas e portas']]);
- choices('bfogoModes','mode',[['Tático','5 rodadas, economia completa'],['Curto','3 rodadas, economia simplificada'],['Treino','Mata-mata com escalada de armas']]);
+ choices('bfogoAgents','agent',Object.entries(AG).map(([n,a])=>[n,a.icon+' '+a.d.split('·')[0].trim()]));
+ choices('bfogoMaps','map',[['Porto Antigo','Pontos A · B · C'],['Oásis','Teleportadores A ↔ B']]);
+ choices('bfogoModes','mode',[['Tático','5 rodadas'],['Curto','3 rodadas'],['Treino','Mata-mata']]);
  choices('bfogoDiffs','diff',Object.entries(DIFFS).map(([n,d])=>[d.label,d.desc]));
  choices('bfogoSkins','skin',Object.keys(SKINS).map(n=>[n,'Só visual']));
  const syncSettings=()=>{
   $('bfogoSens').value=settings.sens*100;$('bfogoSensPause').value=settings.sens*100;
-  $('bfogoVol').value=settings.volume*100;$('bfogoVolMenu').value=settings.volume*100;$('bfogoVolPause').value=settings.volume*100;
+  $('bfogoVolMenu').value=settings.volume*100;$('bfogoVolPause').value=settings.volume*100;
   $('bfogoFov').value=settings.fov;$('bfogoQuality').value=settings.quality;$('bfogoCrossSel').value=settings.cross;$('bfogoCrossGap').value=settings.crossGap;
-  $('bfogoMute').textContent=settings.muted?'🔇':'🔊';
   const c=$('bfogoCross');c.style.setProperty('--cc',settings.cross);c.style.setProperty('--cg',settings.crossGap+'px');
   applyVolume();
  };
  const onSens=e=>{settings.sens=e.target.value/100;saveSettings();syncSettings()};
  const onVol=e=>{settings.volume=e.target.value/100;settings.muted=settings.volume===0;saveSettings();syncSettings()};
  $('bfogoSens').oninput=onSens;$('bfogoSensPause').oninput=onSens;
- $('bfogoVol').oninput=onVol;$('bfogoVolMenu').oninput=onVol;$('bfogoVolPause').oninput=onVol;
+ $('bfogoVolMenu').oninput=onVol;$('bfogoVolPause').oninput=onVol;
  $('bfogoFov').oninput=e=>{settings.fov=+e.target.value;saveSettings();syncSettings()};
  $('bfogoCrossSel').onchange=e=>{settings.cross=e.target.value;saveSettings();syncSettings()};
  $('bfogoCrossGap').oninput=e=>{settings.crossGap=+e.target.value;saveSettings();syncSettings()};
  $('bfogoQuality').onchange=e=>{settings.quality=e.target.value;saveSettings();applyQuality();if(R&&scene)buildLevel()};
- $('bfogoMute').onclick=()=>{settings.muted=!settings.muted;saveSettings();syncSettings()};
  $('bfogoPlay').onclick=startFromMenu;
  $('bfogoAgain').onclick=()=>{$('bfogoEnd').hidden=true;startFromMenu()};
  $('bfogoEndMenu').onclick=()=>{$('bfogoEnd').hidden=true;showMenu()};
@@ -120,9 +124,10 @@ function buildDom(){
  $('bfogoRestart').onclick=()=>{paused=false;$('bfogoPause').hidden=true;newMatch()};
  $('bfogoQuitPause').onclick=()=>{paused=false;$('bfogoPause').hidden=true;showMenu()};
  $('bfogoScoreBtn').onclick=()=>toggleScore();
- $('bfogoPingBtn').onclick=()=>pingHere();
  $('bfogoShopbtn').onclick=()=>openShop(!shopOpen);
- $('bfogoCloseShop').onclick=()=>{openShop(false);if(phase==='buy')tm=Math.min(tm,3)};
+ $('bfogoReady').onclick=readyBuy;$('bfogoReadyShop').onclick=readyBuy;
+ $('bfogoMap').addEventListener('pointerdown',e=>{const r=e.target.getBoundingClientRect();pingAt((e.clientX-r.left)/r.width*GW*CS,(e.clientY-r.top)/r.height*GH*CS)});
+ $('bfogoCloseShop').onclick=()=>openShop(false);
  $('bfogoUndo').onclick=undoBuy;
  $('bfogoLock').addEventListener('mousedown',e=>{e.preventDefault();requestLock()});
  $('bfogoScorePanel').addEventListener('mousedown',()=>toggleScore(false));
@@ -180,10 +185,10 @@ const W={};
 ['Faca','Corpo a corpo',0,50,2,.5,0,0,0]
 ].forEach(a=>W[a[0]]={n:a[0],cat:a[1],price:a[2],dmg:a[3],hs:a[4],rate:a[5],mag:a[6],rel:a[7],spread:a[8],pel:a[9]||1,auto:!!a[10],zoom:a[11]||0});
 const AG={
- Brisa:{c:0x39c6e8,d:'Duelista · mobilidade e cura própria',q:['Investida','dash',2,150],e:['Salto alto','leap',2,200],ult:['Vendaval','Velocidade, cargas de movimento e cura própria',6]},
- Muralha:{c:0x8b6cf0,d:'Controlador · fumaça e parede',q:['Fumaça','smoke',2,200],e:['Barreira','wall',1,300],ult:['Fortaleza','Fumaça grande, barreira e escudo',6]},
- Farol:{c:0xf0b33c,d:'Iniciador · reconhecimento e clarão',q:['Sonar','sonar',2,150],e:['Clarão','blind',2,250],ult:['Varredura','Revela todos os inimigos por 6 s',5]},
- Brasa:{c:0xe8603c,d:'Sentinela · torre, armadilha e apoio',q:['Torre de brasas','turret',1,250],e:['Armadilha de brasas','trap',2,200],ult:['Chuva de brasas','Chamas no alvo e cura dos aliados próximos',7]}};
+ Brisa:{icon:'💨',c:0x39c6e8,d:'Duelista · mobilidade e cura própria',q:['Investida','dash',2,150],e:['Salto alto','leap',2,200],ult:['Vendaval','Velocidade, cargas de movimento e cura própria',6]},
+ Muralha:{icon:'🧱',c:0x8b6cf0,d:'Controlador · fumaça e parede',q:['Fumaça','smoke',2,200],e:['Barreira','wall',1,300],ult:['Fortaleza','Fumaça grande, barreira e escudo',6]},
+ Farol:{icon:'📡',c:0xf0b33c,d:'Iniciador · reconhecimento e clarão',q:['Sonar','sonar',2,150],e:['Clarão','blind',2,250],ult:['Varredura','Revela todos os inimigos por 6 s',5]},
+ Brasa:{icon:'🔥',c:0xe8603c,d:'Sentinela · torre, armadilha e apoio',q:['Torre de brasas','turret',1,250],e:['Armadilha de brasas','trap',2,200],ult:['Chuva de brasas','Chamas no alvo e cura dos aliados próximos',7]}};
 // retângulos abertos [x1,y1,x2,y2]; o resto é parede. caixas [x,y,altura]
 const MAPS={
  'Porto Antigo':{wall:'#9e3d2e',sky:['#7fa8c9','#c7d8e2','#e8e2d2'],ground:'#8a6a4a',
@@ -380,18 +385,56 @@ function buildLevel(){
  M.open.forEach((r,i)=>{if(i%2)return;const x=r[0]*CS+.12,z=(r[1]+.5)*CS;bx(.12,.5,.35,std(0x23262f),x,3.2,z,level);bx(.18,.26,.22,std(0xffdd99,{emissive:0xffaa44,emissiveIntensity:1.4}),x+.1,3.15,z,level)});
  R.shadowMap.needsUpdate=true}
 /* ---------- personagens ---------- */
-function makeBody(u){const g=new T.Group(),team=u.team===me.team?0x2bbfa8:0xd9434b,c=std(AG[u.agent].c),t=std(team),dk=std(0x232734),sk=std(0xd9a27e);
+function makeBody(u){
+ const g=new T.Group(),ally=u.team===me.team,team=ally?0x2bbfa8:0xd9434b;
+ const c=std(AG[u.agent].c),t=std(team),dk=std(0x232734),sk=std(0xd9a27e);
  const limb=(x,y,len,m,w)=>{const p=new T.Group();p.position.set(x,y,0);g.add(p);bx(w,len,w,m,0,-len/2,0,p);return p};
- u.legs=[limb(-.17,.82,.7,dk,.24),limb(.17,.82,.7,dk,.24)];u.legs.forEach(l=>bx(.27,.15,.38,std(0x111319),0,-.74,.06,l));
- bx(.66,.62,.36,c,0,1.13,0,g);bx(.54,.42,.46,t,0,1.15,0,g);bx(.62,.12,.4,dk,0,.82,0,g);
- bx(.4,.5,.16,dk,0,1.16,-.3,g);[-.14,.14].forEach(x=>{bx(.2,.16,.08,dk,x,1.02,.26,g);bx(.2,.1,.08,std(0xffcc4d),x,1.3,.26,g)});
- u.legs.forEach(l=>bx(.26,.2,.06,dk,0,-.42,.15,l));
- [-.42,.42].forEach(x=>{bx(.24,.18,.34,t,x,1.38,0,g);const a=limb(x,1.34,.55,c,.17);a.rotation.x=-1.25;a.rotation.z=x>0?-.25:.35});
- mesh(new T.SphereGeometry(.21,16,12),sk,0,1.66,0,g);const hm=mesh(new T.SphereGeometry(.25,16,10,0,Math.PI*2,0,Math.PI/1.8),t,0,1.69,0,g);hm.scale.y=.95;
- bx(.34,.09,.08,std(0x8ff6ff,{emissive:0x2aa6b8}),0,1.66,.2,g);bx(.3,.05,.24,t,0,1.8,.24,g);bx(.36,.16,.1,dk,0,1.52,.17,g);
- bx(.1,.14,.8,dk,.08,1.1,.55,g);bx(.07,.22,.1,dk,.08,.97,.5,g);
+ const body=new T.Group();g.add(body);u.body=body;
+ u.legs=[limb(-.17,.82,.7,dk,.24),limb(.17,.82,.7,dk,.24)];
+ u.legs.forEach(l=>{bx(.27,.15,.38,std(0x111319),0,-.74,.06,l);bx(.26,.2,.06,c,0,-.42,.15,l)});
+ // tronco: cor do agente + colete da equipe (aliado verde / inimigo vermelho)
+ bx(.66,.62,.36,c,0,1.13,0,body);bx(.54,.42,.46,t,0,1.15,0,body);bx(.62,.12,.4,dk,0,.82,0,body);
+ bx(.4,.5,.16,dk,0,1.16,-.3,body);
+ [-.14,.14].forEach(x=>{bx(.2,.16,.08,dk,x,1.02,.26,body);bx(.2,.1,.08,std(0xffcc4d),x,1.3,.26,body)});
+ // faixa da equipe no braço e nas costas: leitura rápida de longe
+ bx(.5,.14,.05,t,0,1.34,-.4,body);
+ u.arms=[-.42,.42].map(x=>{
+  bx(.26,.2,.36,t,x,1.38,0,body);
+  const a=limb(x,1.34,.55,c,.17);a.rotation.x=-1.25;a.rotation.z=x>0?-.25:.35;
+  bx(.18,.16,.2,dk,0,-.58,.02,a);return a});
+ // cabeça + visor
+ const head=new T.Group();head.position.set(0,1.66,0);body.add(head);u.head=head;
+ mesh(new T.SphereGeometry(.21,16,12),sk,0,0,0,head);
+ bx(.34,.09,.08,std(0x8ff6ff,{emissive:0x2aa6b8}),0,0,.2,head);
+ // acessórios únicos por agente
+ if(u.agent==='Brisa'){ // boné virado + lenço ciano + rabo de cavalo
+  const cap=mesh(new T.SphereGeometry(.25,16,10,0,Math.PI*2,0,Math.PI/1.8),c,0,.03,0,head);cap.scale.y=.95;
+  bx(.3,.05,.26,c,0,.14,-.26,head);bx(.12,.34,.12,std(0x3a2a20),0,-.12,-.24,head);
+  bx(.4,.12,.4,c,0,-.3,0,body);
+ }else if(u.agent==='Muralha'){ // capuz roxo + ombreiras grandes + mochila reforçada
+  const hood=mesh(new T.SphereGeometry(.3,16,12,0,Math.PI*2,0,Math.PI/1.55),c,0,.05,-.04,head);hood.scale.y=1.05;
+  [-.46,.46].forEach(x=>bx(.34,.26,.44,c,x,1.42,0,body));
+  bx(.52,.62,.24,c,0,1.14,-.42,body);bx(.54,.16,.26,dk,0,.86,-.42,body);
+ }else if(u.agent==='Farol'){ // antena com luz + viseira âmbar + colete de bolsos
+  const hm=mesh(new T.SphereGeometry(.25,16,10,0,Math.PI*2,0,Math.PI/1.8),t,0,.03,0,head);hm.scale.y=.95;
+  bx(.34,.05,.26,c,0,.14,.24,head);
+  const ant=mesh(new T.CylinderGeometry(.015,.015,.5,6),dk,.16,.42,-.05,head);
+  u.antenna=mesh(new T.SphereGeometry(.05,10,8),new T.MeshBasicMaterial({color:0xffcc4d}),.16,.7,-.05,head);
+  [-.16,0,.16].forEach(x=>bx(.13,.18,.07,c,x,1.0,.27,body));
+ }else{ // Brasa: máscara laranja + tanques nas costas + luvas
+  const hm=mesh(new T.SphereGeometry(.25,16,10,0,Math.PI*2,0,Math.PI/1.8),t,0,.03,0,head);hm.scale.y=.95;
+  bx(.36,.2,.1,c,0,-.12,.18,head);
+  [-.14,.14].forEach(x=>{const tk=mesh(new T.CylinderGeometry(.11,.11,.55,12),std(0xb8432f,{metalness:.4,roughness:.45}),x,1.18,-.44,body)});
+  u.arms.forEach(a=>bx(.2,.18,.22,c,0,-.6,.02,a));
+ }
+ // arma nas mãos (grupo animável: recarga/habilidade)
+ const gun=new T.Group();gun.position.set(.08,1.1,.55);body.add(gun);u.gun=gun;
+ bx(.1,.14,.8,dk,0,0,0,gun);bx(.07,.22,.1,dk,0,-.13,-.05,gun);
+ bx(.06,.06,.3,c,0,.09,-.2,gun);
  const sh=mesh(new T.CircleGeometry(.5,20),new T.MeshBasicMaterial({color:0,transparent:true,opacity:.35,depthWrite:false}),0,.02,0,g);sh.rotation.x=-Math.PI/2;
- const mk=mesh(new T.OctahedronGeometry(.16),new T.MeshBasicMaterial({color:u.team===me.team?0x43d9c0:0xff4040,depthTest:false,transparent:true}),0,2.35,0,g);mk.renderOrder=9;u.mark=mk;u.mesh=g;scene.add(g)}
+ const mk=mesh(new T.OctahedronGeometry(.16),new T.MeshBasicMaterial({color:ally?0x43d9c0:0xff4040,depthTest:false,transparent:true}),0,2.35,0,g);mk.renderOrder=9;u.mark=mk;
+ u.anim=Math.random()*6;u.castT=0;u.deathT=0;u.px=u.x;u.pz=u.z;
+ u.mesh=g;scene.add(g)}
 /* ---------- armas na mão ---------- */
 function hand(x,y,z,p,side){bx(.075,.085,.1,glove,x,y,z,p);const th=bx(.025,.07,.03,glove,x-side*.045,y+.01,z-.02,p);th.rotation.z=side*.5;bx(.08,.03,.105,std(0x171b24),x,y+.045,z,p);for(let i=0;i<3;i++)bx(.085,.022,.03,glove,x,y+.03-i*.028,z-.055,p);const a=bx(.095,.095,.36,sleeve,x+side*.07,y-.09,z+.2,p);a.rotation.set(.4,side*.35,0);bx(.085,.085,.05,skinC,x+side*.012,y-.015,z+.055,p)}
 function viewModel(name){vScene.remove(vm);vm=new T.Group();vScene.add(vm);const w=W[name]||{cat:'Bomba'},p=vm;
@@ -510,10 +553,9 @@ function newRound(){
   if(u!==me)botBuy(u);
  });
  py=0;vy=0;onGround=true;crouching=false;touchCrouch=false;spray=0;recoilPitch=recoilYaw=0;
- yaw=me.team===atk?0:Math.PI;pitch=0;phase='buy';tm=sel.mode==='Curto'?12:20;state='play';useT=0;
- equip(me.primary?1:2);openShop(true);
- say((me.team===atk?'Ataque: plante a bomba em A ou B':'Defesa: proteja A e B')+
-     (bomb.carrier===me?' · Você está com a bomba':''),3);
+ yaw=me.team===atk?0:Math.PI;pitch=0;phase='buy';tm=40;state='play';useT=0;
+ equip(me.primary?1:2);openShop(false);
+ say('Compra 40 s · '+(me.team===atk?'Ataque: plante em A ou B':'Defesa: proteja A e B')+(bomb.carrier===me?' · Você está com a bomba':''),4);
 }
 const ESCALATION=['Recruta','Toco','Rajada','Sombra','Trovão','Vespa','Marreta','Mastim','Lince','Corvo','Falcão','Águia'];
 function escWeapon(u){
@@ -553,6 +595,7 @@ function botBuy(u){
  u.magCount=W[u.primary||u.side].mag;
 }
 /* ---------- loja e inventário ---------- */
+function readyBuy(){if(phase!=='buy')return;openShop(false);tm=Math.min(tm,.01)}
 function openShop(v){
  v=!!(v&&phase==='buy'&&me.alive);shopOpen=v;$('bfogoShop').hidden=!v;
  if(v){firing=false;if(document.exitPointerLock)document.exitPointerLock();drawShop()}
@@ -654,7 +697,7 @@ function drawSlots(){
  const el=$('bfogoSlots');el.textContent='';
  [[1,me.primary||'Principal'],[2,me.side],[3,'Faca'],[4,'Bomba']].forEach(([n,label])=>{
   if(n===4&&bomb.carrier!==me)return;
-  const b=document.createElement('button');b.type='button';b.textContent=n+' '+label;
+  const b=document.createElement('button');b.type='button';b.textContent=(n===3?'🔪':n===4?'💣':n)+' '+label;b.title=label;
   b.setAttribute('aria-pressed',slot===n);b.onclick=()=>equip(n);el.append(b)});
 }
 function reload(){
@@ -705,7 +748,7 @@ function damage(v,d,by,head,allowEnd){
   if(!v.target){v.target=by;v.react=Math.min(v.react||.4,.4)}
  }
  if(v.hp<=0){
-  v.alive=false;v.hp=0;v.deaths++;
+  v.alive=false;v.hp=0;v.deaths++;v.deathT=0;
   if(by&&by.team!==v.team&&phase!=='end'){
    by.kills++;by.money=Math.min(9000,by.money+300);by.ultPts++;
    if(by===me){tone(660,990,.16,.22);if(me.ultPts>=AG[me.agent].ult[2])say('Suprema pronta! Tecla X',2)}
@@ -911,7 +954,7 @@ function ability(u,k){
  }else{
   throwAt(u,id,p); // fumaça, sonar e clarão voam em arco até o alvo
  }
- u[k]--;
+ u[k]--;u.castT=.55;
  if(k==='q'&&u.q<=0)u.sigT=25; // assinatura recarrega
  if(u===me)sound(.12,.2,700);
 }
@@ -919,7 +962,7 @@ function ultimate(u){
  if(!u.alive||phase!=='live')return;
  const a=AG[u.agent];
  if(u.ultPts<a.ult[2]){if(u===me)say('Suprema: '+u.ultPts+'/'+a.ult[2]+' pontos (eliminação, plantar, desarmar)',1.6);return}
- u.ultPts=0;
+ u.ultPts=0;u.castT=.8;
  const p=aimPoint(u);
  if(u.agent==='Brisa'){
   u.buffT=6;u.q=Math.max(u.q,1);u.e=Math.max(u.e,1);
@@ -958,9 +1001,10 @@ function altFire(){
  }
  zoomed=!zoomed; // mira aproximada genérica
 }
-function pingHere(){
+function pingHere(){if(!me.alive||phase!=='live')return;const p=aimPoint(me);pingAt(p.x,p.z)}
+function pingAt(px,pz){
  if(!me.alive||phase!=='live')return;
- const p=aimPoint(me);
+ const p={x:px,z:pz};
  pings.push({x:p.x,z:p.z,t:6});
  tone(990,990,.12,.2);
  say('Ping marcado — aliados vão olhar/rotacionar',1.4);
@@ -1350,7 +1394,7 @@ function update(dt){
  if(phase==='buy'){
   if(shopOpen)$('bfogoMoney').textContent='Loja: $'+me.money+' · '+Math.max(0,Math.ceil(tm))+' s';
   if(tm<=0){
-   phase='live';tm=100;openShop(false);say('Valendo!',1.5);tone(880,880,.25,.2);
+   phase='live';tm=100;shopOpen=false;$('bfogoShop').hidden=true;say('Valendo!',1.5);tone(880,880,.25,.2);
    if(me.alive&&!matchMedia('(pointer:coarse)').matches&&!locked)
     $('bfogoLock').style.display='flex';
   }
@@ -1377,6 +1421,7 @@ function update(dt){
  }
  input.x=(keys.KeyD?1:0)-(keys.KeyA?1:0)+joy.x;
  input.y=(keys.KeyS?1:0)-(keys.KeyW?1:0)+joy.y;
+ if(phase==='buy'){input.x=0;input.y=0;firing=false}
  cool-=dt;
  if(reloadT>0&&(reloadT-=dt)<=0&&reloadName){
   const am=ensureAmmo(me,reloadName),need=W[reloadName].mag-am.mag;
@@ -1465,17 +1510,45 @@ function update(dt){
  updateProjectiles(dt);
  updateEffects(dt);
  units.forEach(u=>{
-  u.seen-=dt;
-  const g=u.mesh;
+  u.seen-=dt;if(u.castT>0)u.castT-=dt;
+  const g=u.mesh,uy=u===me?py:(u.y||0);
   g.visible=!(u===me&&me.alive);
-  const uy=u===me?py:(u.y||0);
-  g.position.set(u.x,u.alive?uy:uy+.3,u.z);
+  // velocidade real a partir do deslocamento (vale p/ jogador e bots)
+  const spd=dt>0?Math.hypot(u.x-(u.px??u.x),u.z-(u.pz??u.z))/dt:0;u.px=u.x;u.pz=u.z;
+  const moving=u.alive&&spd>.6,air=u.alive&&uy>groundAt(u.x,u.z)+.25;
+  u.anim=(u.anim||0)+dt*(moving?spd*2.1:2);
+  const sw=moving?Math.sin(u.anim)*clamp(spd/5,.4,1)*.75:0;
+  const planting=bomb.actor===u,reloading=u===me?reloadT>0:(u.botReload||0)>0;
+  const aiming=u.alive&&(!!u.target||planting||u.castT>0||reloading);
+  // pernas: andar/correr, agachar, pular, plantar
+  if(!u.alive){u.legs[0].rotation.x=.25;u.legs[1].rotation.x=-.15}
+  else if(air){u.legs[0].rotation.x=.65;u.legs[1].rotation.x=-.45}
+  else if(u.crouch||planting){u.legs[0].rotation.x=-1.15;u.legs[1].rotation.x=.55}
+  else{u.legs[0].rotation.x=sw;u.legs[1].rotation.x=-sw}
+  // braços: segurando a arma; balanço ao correr sem mirar; gesto ao usar habilidade
+  const armSwing=aiming?0:sw*.55;
+  u.arms[0].rotation.x=-1.25+armSwing+(planting?.85:0)+(u.castT>0?-.7:0);
+  u.arms[1].rotation.x=-1.25-armSwing+(planting?.85:0)+(reloading?.5:0);
+  u.arms[0].rotation.z=.35;u.arms[1].rotation.z=-.25;
+  // corpo: respiração, balanço, agachar, inclinar ao correr
+  const bob=moving?Math.abs(Math.sin(u.anim))*.07:Math.sin(clock*2+u.anim)*.012;
+  u.body.position.y=(u.crouch||planting?-.34:0)+bob;
+  u.body.rotation.z=moving?Math.sin(u.anim)*.045:0;
+  u.body.rotation.x=planting?.5:(moving?.1:0);
+  u.head.rotation.y=aiming?0:Math.sin(clock*.7+u.anim)*.14;
+  if(u.antenna)u.antenna.material.color.setHex(Math.sin(clock*6)>0?0xffcc4d:0x8a6a1a);
+  // arma: recarga gira, habilidade levanta
+  u.gun.rotation.x=reloading?-.9:(u.castT>0?.45:0);
+  u.gun.position.y=1.1+(reloading?-.12:0)+(planting?-.35:0);
+  // morte: cai de costas com animação
+  if(!u.alive)u.deathT=Math.min(1,(u.deathT||0)+dt*2.6);
+  const fall=u.alive?0:(1-Math.pow(1-u.deathT,3));
+  g.position.set(u.x,uy+fall*.28,u.z);
   g.rotation.y=u===me?yaw+Math.PI:u.ry;
-  g.rotation.x=u.alive?0:-Math.PI/2;
-  g.scale.y=u.crouch?.74:1;
+  g.rotation.x=-fall*Math.PI/2;
+  g.scale.y=1;
   u.mark.visible=u.alive&&(u.team===me.team||u.seen>0);
-  const s=Math.sin(u.walk||0)*.6;
-  u.legs[0].rotation.x=s;u.legs[1].rotation.x=-s;
+  u.mark.position.y=2.35+Math.sin(clock*4+u.anim)*.07;
  });
  fx=fx.filter(f=>{
   f.t-=dt;
@@ -1551,22 +1624,26 @@ function hud(){
  const t=Math.max(0,Math.ceil(tm));
  const al=k=>units.filter(u=>u.team===k&&u.alive).length;
  $('bfogoTop').innerHTML=sel.mode==='Treino'
-  ?'Treino · suas eliminações <b>'+me.kills+'</b>/12 · '+t+'s'
-  :'<span style="color:var(--ally)">'+al(me.team)+' vivos<b>'+score[me.team]+'</b></span>'+
-   (bomb.state==='planted'?'💣 ':'')+(phase==='buy'?'compra ':'')+t+'s'+
-   '<span style="color:var(--hot)"><b>'+score[1-me.team]+'</b>'+al(1-me.team)+' vivos</span>';
- const a=AG[me.agent];
- const ultReady=me.ultPts>=a.ult[2];
- $('bfogoStat').innerHTML='<b>'+Math.max(0,Math.ceil(me.hp))+'</b> vida · '+
-  Math.ceil(me.armor)+' escudo'+(me.kit?' · kit':'')+'<br>'+me.agent+' ('+
-  a.d.split('·')[0].trim()+') · $'+me.money+'<br>Q '+a.q[0]+' ('+me.q+
-  (me.sigT>0?' · recarrega '+Math.ceil(me.sigT)+'s':'')+') · E '+a.e[0]+' ('+me.e+')<br>'+
-  '<span id="bfogoUlt">X '+a.ult[0]+' '+me.ultPts+'/'+a.ult[2]+(ultReady?' — PRONTA!':'')+'</span>';
+  ?'Treino <b>'+me.kills+'</b>/12 · '+t+'s'
+  :'<span class="bfogo-ally">'+al(me.team)+'●</span><b>'+score[me.team]+'</b>'+
+   '<span class="bfogo-clock">'+(bomb.state==='planted'?'💣':'')+t+'</span>'+
+   '<b>'+score[1-me.team]+'</b><span class="bfogo-foe">●'+al(1-me.team)+'</span>';
+ const a=AG[me.agent],hp=Math.max(0,Math.ceil(me.hp)),arm=Math.ceil(me.armor);
+ $('bfogoStat').innerHTML='<b>'+hp+'</b><span class="bfogo-hpbar"><i style="width:'+hp+'%"></i></span>'+
+  '<small>'+(arm?'🛡'+arm+' · ':'')+'$'+me.money+(me.kit?' · kit':'')+'</small>';
  const n=curName(),w=W[n];
  $('bfogoAmmo').innerHTML=w&&w.mag
-  ?'<b>'+(reloadT>0?'…':ammoOf(n))+'</b> / '+reserveOf(n)+' reserva<br>'+n
-  :'<b>'+(n==='Faca'?'🔪':'💣')+'</b><br>'+(n==='Bomba'?'Segure F no ponto A/B'+(M.C?'/C':''):n);
- $('bfogoShopbtn').hidden=phase!=='buy'||!me.alive;
+  ?'<b>'+(reloadT>0?'…':ammoOf(n))+'</b><small>/'+reserveOf(n)+' '+n+'</small>'
+  :'<b>'+(n==='Faca'?'🔪':'💣')+'</b><small>'+(n==='Bomba'?'segure F no ponto':n)+'</small>';
+ const ultReady=me.ultPts>=a.ult[2];
+ $('bfogoAbil').innerHTML=
+  '<span class="bfogo-ab'+(me.q>0?' on':'')+'" title="'+a.q[0]+'">'+a.icon+'<i>Q</i><em>'+me.q+(me.sigT>0?' · '+Math.ceil(me.sigT)+'s':'')+'</em></span>'+
+  '<span class="bfogo-ab'+(me.e>0?' on':'')+'" title="'+a.e[0]+'">✦<i>E</i><em>'+me.e+'</em></span>'+
+  '<span class="bfogo-ab bfogo-ult'+(ultReady?' on ready':'')+'" title="'+a.ult[0]+'">★<i>X</i><em>'+me.ultPts+'/'+a.ult[2]+'</em></span>';
+ // banner da fase de compra (40 s) com Loja + Pronto
+ const buy=phase==='buy'&&me.alive;
+ $('bfogoBuy').hidden=!buy||shopOpen;
+ if(buy)$('bfogoBuyTxt').textContent='🛒 Compra · '+t+'s';
  const nearDrop=dropped.find(d=>Math.hypot(d.x-me.x,d.z-me.z)<2.2);
  if(nearDrop&&me.alive&&phase==='live'&&msgT<=0)
   $('bfogoMsg').textContent='G para pegar '+nearDrop.name;
@@ -1629,7 +1706,7 @@ function bindInput(){
   if(e.code==='KeyG')dropOrPickup();
   if(e.code==='KeyZ')pingHere();
   if(e.code==='KeyF')useHeld=true;
-  if(e.code==='Space'&&me.alive&&onGround)vy=7.4;
+  if(e.code==='Space'&&me.alive&&onGround&&phase!=='buy')vy=7.4;
  });
  window.addEventListener('keyup',e=>{
   keys[e.code]=false;
@@ -1678,20 +1755,21 @@ function buildTouch(){
  const btn=(label,right,bottom,down,up)=>{const b=document.createElement('button');b.type='button';
   b.className='bfogo-tbtn';b.textContent=label;b.style.right=right+'px';b.style.bottom=bottom+'px';let last;
   b.onpointerdown=e=>{e.preventDefault();initAudio();b.setPointerCapture(e.pointerId);last={x:e.clientX,y:e.clientY};if(playing())down()};
-  b.onpointermove=e=>{if(last&&label==='Atirar'){look(e.clientX-last.x,e.clientY-last.y,.006);last={x:e.clientX,y:e.clientY}}};
+  b.onpointermove=e=>{if(last&&label==='◎'){look(e.clientX-last.x,e.clientY-last.y,.006);last={x:e.clientX,y:e.clientY}}};
   b.onpointerup=b.onpointercancel=()=>{last=null;if(up)up()};
   box.append(b);return b};
- btn('Atirar',14,150,()=>{firing=true},()=>{firing=false}).style.cssText+='width:72px;height:72px;background:rgba(255,90,79,.75)';
- btn('Pular',96,130,()=>{if(onGround)vy=7.4});
- btn('Mira/Alt',96,190,()=>altFire());
- btn('Recar.',20,232,reload);
- btn('Hab. Q',152,160,()=>ability(me,'q'));
- btn('Hab. E',152,220,()=>ability(me,'e'));
- btn('SUPREMA',152,280,()=>ultimate(me));
- btn('Usar',84,250,()=>{useHeld=true},()=>{useHeld=false});
- btn('Agachar',20,292,()=>{touchCrouch=!touchCrouch});
- btn('Ping',96,310,()=>pingHere());
- btn('Arma',168,340,()=>dropOrPickup());
+ const tb={};
+ tb.fire=btn('◎',16,86,()=>{firing=true},()=>{firing=false});
+ tb.fire.classList.add('bfogo-fire');tb.fire.setAttribute('aria-label','Atirar');
+ tb.jump=btn('⤒',106,74,()=>{if(onGround&&phase!=='buy')vy=7.4});tb.jump.setAttribute('aria-label','Pular');
+ tb.crouch=btn('⤓',106,134,()=>{touchCrouch=!touchCrouch});tb.crouch.setAttribute('aria-label','Agachar');
+ tb.reload=btn('↻',24,176,reload);tb.reload.setAttribute('aria-label','Recarregar');
+ tb.aim=btn('⌖',88,192,()=>altFire());tb.aim.setAttribute('aria-label','Mira');
+ tb.use=btn('F',164,92,()=>{useHeld=true},()=>{useHeld=false});tb.use.setAttribute('aria-label','Usar (plantar/desarmar)');
+ tb.q=btn('Q',168,152,()=>ability(me,'q'));
+ tb.e=btn('E',224,196,()=>ability(me,'e'));
+ tb.x=btn('★',228,132,()=>ultimate(me));tb.x.classList.add('bfogo-ultbtn');tb.x.setAttribute('aria-label','Suprema');
+ window.__bfogoTouchBtns=tb;
 }
 /* ---------- menu ---------- */
 function choices(id,key,list){
