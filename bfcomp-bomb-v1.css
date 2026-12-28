@@ -1,0 +1,107 @@
+/* BlocoFogo Competitivo — Fase 3: Bomba 5x5. HUD enxuta, centro livre,
+   botões só nas bordas. Prefixo bfb-. */
+#bfbombRoot{position:fixed;inset:0;z-index:10000;background:#0d1220;color:#eef2fb;
+  font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden;
+  -webkit-user-select:none;user-select:none}
+#bfbombRoot canvas{display:block}
+#bfbombRoot *{box-sizing:border-box}
+.bfb-hud{position:absolute;inset:0;pointer-events:none}
+.bfb-pill{position:absolute;background:rgba(10,15,28,.72);border:1px solid rgba(255,255,255,.18);
+  border-radius:10px;padding:5px 10px;white-space:nowrap}
+.bfb-minimap{position:absolute;top:10px;left:10px;border:1px solid rgba(255,255,255,.25);
+  border-radius:10px;background:#16233a}
+.bfb-score{top:10px;left:50%;transform:translateX(-50%);font-weight:800;font-size:17px;text-align:center}
+.bfb-score small{display:block;font-weight:600;font-size:12px;opacity:.88}
+.bfb-atk{color:#ffb37a}.bfb-def{color:#8fd0ff}
+.bfb-feed{position:absolute;top:10px;right:64px;display:flex;flex-direction:column;gap:4px;
+  align-items:flex-end;max-width:min(420px,72vw)}
+.bfb-feeditem{background:rgba(10,15,28,.78);border:1px solid rgba(255,255,255,.16);
+  border-radius:8px;padding:4px 9px;font-size:13px;text-align:right}
+.bfb-feeditem.ally{border-color:rgba(67,217,192,.55)}
+.bfb-feeditem.enemy{border-color:rgba(255,106,77,.55)}
+.bfb-feeditem.sys{border-color:rgba(255,210,77,.6)}
+.bfb-hp{left:12px;bottom:12px;min-width:132px}
+.bfb-hp b{font-size:24px;line-height:1}
+.bfb-hpbar{height:6px;border-radius:3px;background:rgba(255,255,255,.18);margin-top:5px;overflow:hidden}
+.bfb-hpbar i{display:block;height:100%;background:#43d9c0;border-radius:3px;transition:width .15s}
+.bfb-ammo{right:12px;bottom:12px;text-align:right}
+.bfb-ammo b{font-size:26px;line-height:1}
+.bfb-ammo small{display:block;opacity:.85}
+.bfb-cross{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.bfb-hitmark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(45deg);
+  width:18px;height:18px;opacity:0;transition:opacity .12s}
+.bfb-hitmark:before,.bfb-hitmark:after{content:"";position:absolute;background:#fff;box-shadow:0 0 3px #000}
+.bfb-hitmark:before{left:8px;top:0;width:2px;height:18px}
+.bfb-hitmark:after{left:0;top:8px;width:18px;height:2px}
+.bfb-dmg{position:absolute;left:50%;top:43%;transform:translate(-50%,-50%);color:#ffd24d;
+  font-size:26px;font-weight:900;text-shadow:0 1px 4px #000;opacity:0;transition:opacity .18s}
+.bfb-banner{position:absolute;left:50%;top:19%;transform:translate(-50%,-50%);text-align:center;
+  font-size:34px;font-weight:900;text-shadow:0 2px 8px #000;opacity:0;transition:opacity .2s;
+  pointer-events:none;width:94vw}
+.bfb-banner small{display:block;font-size:16px;font-weight:700;opacity:.92}
+.bfb-toast{position:absolute;left:50%;bottom:104px;transform:translateX(-50%);
+  background:rgba(10,15,28,.85);border:1px solid rgba(255,255,255,.2);border-radius:10px;
+  padding:6px 14px;font-weight:700;opacity:0;transition:opacity .2s;max-width:92vw;text-align:center}
+.bfb-progress{position:absolute;left:50%;bottom:150px;transform:translateX(-50%);
+  width:min(340px,80vw);height:22px;background:rgba(10,15,28,.8);
+  border:1px solid rgba(255,255,255,.3);border-radius:11px;overflow:hidden;opacity:0;transition:opacity .15s}
+.bfb-progress i{display:block;height:100%;width:0;background:#ffb347}
+.bfb-progress span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:13px;text-shadow:0 1px 3px #000}
+.bfb-hurt{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;
+  background:radial-gradient(ellipse at center,transparent 52%,rgba(220,40,30,.55) 100%)}
+.bfb-btn{pointer-events:auto;background:#1b2742;color:#eef2fb;border:1px solid rgba(255,255,255,.28);
+  border-radius:10px;padding:10px 16px;font-weight:800;cursor:pointer;font-size:15px}
+.bfb-btn:hover{background:#24335a}
+.bfb-btn:disabled{opacity:.45;cursor:default}
+.bfb-btn-primary{background:#0f766e;border-color:#43d9c0}
+.bfb-btn-primary:hover{background:#128579}
+.bfb-big{font-size:17px;padding:13px 26px}
+.bfb-close{position:absolute;top:10px;right:10px;padding:7px 12px;font-size:13px;z-index:6}
+.bfb-shopbtn{position:absolute;right:12px;bottom:92px;z-index:6}
+/* Painéis: lobby, loja, resumo, placar, pausa */
+.bfb-panel{position:absolute;inset:0;display:none;align-items:center;justify-content:center;
+  background:rgba(6,10,20,.62);pointer-events:auto;z-index:5;padding:12px}
+.bfb-wrap{background:rgba(13,20,38,.96);border:1px solid rgba(255,255,255,.2);border-radius:16px;
+  padding:20px 22px;max-width:860px;width:100%;max-height:94vh;overflow:auto}
+.bfb-wrap h2{margin:0 0 8px;font-size:24px}
+.bfb-wrap h3{margin:14px 0 6px;font-size:14px;text-transform:uppercase;letter-spacing:.06em;opacity:.85}
+.bfb-wrap label{display:block;margin:12px 0 5px;font-weight:800}
+.bfb-money{color:#ffd24d}
+.bfb-help{opacity:.82;font-size:13px}
+.bfb-lobbygrid{display:grid;grid-template-columns:1fr 340px;gap:20px;align-items:start}
+@media(max-width:760px){.bfb-lobbygrid{grid-template-columns:1fr}
+  .bfb-minimap{width:128px;height:100px}.bfb-banner{font-size:25px}
+  .bfb-feed{right:10px;top:118px}}
+.bfb-planta{border:1px solid rgba(255,255,255,.25);border-radius:12px;max-width:100%}
+.bfb-seg{display:flex;flex-wrap:wrap;gap:6px}
+.bfb-seg button{background:#1b2742;color:#eef2fb;border:1px solid rgba(255,255,255,.25);
+  border-radius:9px;padding:8px 13px;font-weight:700;cursor:pointer}
+.bfb-seg button.on{background:#0f766e;border-color:#43d9c0}
+.bfb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:7px}
+.bfb-card{background:#1b2742;color:#eef2fb;border:1px solid rgba(255,255,255,.22);border-radius:10px;
+  padding:9px 11px;text-align:left;cursor:pointer;font-size:14px}
+.bfb-card small{display:block;opacity:.82;margin-top:2px}
+.bfb-card:hover:not(:disabled){background:#24335a}
+.bfb-card:disabled{opacity:.45;cursor:default}
+.bfb-card.owned{border-color:#43d9c0;opacity:.85}
+.bfb-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.bfb-table{width:100%;border-collapse:collapse;margin:10px 0}
+.bfb-table th,.bfb-table td{padding:5px 8px;text-align:left;border-bottom:1px solid rgba(255,255,255,.12)}
+.bfb-table tr.me{background:rgba(67,217,192,.14);font-weight:800}
+/* Touch: botões mínimos nas bordas, centro livre */
+.bfb-touch{display:none}
+.bfb-touch.on{display:block}
+.bfb-joy{position:absolute;left:22px;bottom:96px;width:110px;height:110px;border-radius:50%;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.3);pointer-events:auto;touch-action:none}
+.bfb-joy i{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px;border-radius:50%;
+  background:rgba(255,255,255,.28)}
+.bfb-tbtn{position:absolute;width:58px;height:58px;border-radius:50%;pointer-events:auto;touch-action:none;
+  background:rgba(20,30,52,.72);color:#fff;border:1px solid rgba(255,255,255,.35);
+  font-size:20px;font-weight:900}
+.bfb-tfire{right:24px;bottom:110px;width:76px;height:76px;font-size:30px}
+.bfb-tjump{right:116px;bottom:96px}
+.bfb-tcrouch{right:116px;bottom:168px}
+.bfb-treload{right:30px;bottom:204px}
+.bfb-tuse{left:148px;bottom:110px;background:rgba(122,72,10,.8)}
+.bfb-tswap{left:148px;bottom:182px}
