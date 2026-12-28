@@ -535,10 +535,10 @@ function loadTactical(){
  if(tacticalReady)return tacticalReady;
  tacticalReady=new Promise((res,rej)=>{
   const css=document.createElement('link');
-  css.rel='stylesheet';css.href='/bloco-fogo-v1.css?v=1.4.0';
+  css.rel='stylesheet';css.href='/bloco-fogo-v1.css?v=1.5.0';
   document.head.appendChild(css);
   const s=document.createElement('script');
-  s.src='/bloco-fogo-v1.js?v=1.4.0';
+  s.src='/bloco-fogo-v1.js?v=1.5.0';
   s.onload=()=>window.BlocoFogo?res():rej(new Error('blocofogo'));
   s.onerror=()=>{tacticalReady=null;rej(new Error('blocofogo'))};
   document.head.appendChild(s);
