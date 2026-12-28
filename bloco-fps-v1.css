@@ -1,0 +1,56 @@
+/* Bloco FPS — arena voxel original do Game Guess */
+#bfpsOverlay{position:fixed;inset:0;z-index:99990;background:#87ceeb;display:none;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#10233f;overflow:hidden}
+#bfpsOverlay.open{display:block}
+#bfpsCanvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.bfps-hud{position:absolute;inset:0;pointer-events:none;z-index:5}
+#bfpsCross{position:absolute;left:50%;top:50%;width:22px;height:22px;transform:translate(-50%,-50%)}
+#bfpsCross:before,#bfpsCross:after{content:"";position:absolute;background:#fff;box-shadow:0 0 3px #0009}
+#bfpsCross:before{left:10px;top:0;width:2px;height:22px}
+#bfpsCross:after{left:0;top:10px;width:22px;height:2px}
+#bfpsHit{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(45deg);font-size:30px;font-weight:900;color:#ffd93b;text-shadow:0 2px 4px #0008;opacity:0;transition:opacity .12s}
+#bfpsScope{position:absolute;inset:0;display:none;background:radial-gradient(circle at center,transparent 0 31vmin,rgba(0,0,0,.92) 32vmin)}
+#bfpsBottom{position:absolute;left:16px;right:16px;bottom:14px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.bfps-box{background:rgba(10,25,47,.72);color:#fff;border:2px solid rgba(255,255,255,.35);border-radius:14px;padding:10px 14px;box-shadow:0 6px 20px #0005;backdrop-filter:blur(4px)}
+#bfpsHpBarWrap{width:min(240px,38vw);height:14px;background:#ffffff33;border-radius:99px;overflow:hidden;margin-top:5px}
+#bfpsHpBar{height:100%;width:100%;background:linear-gradient(90deg,#37e08b,#b6f34d);transition:width .15s}
+#bfpsAmmo{font-size:30px;font-weight:900;line-height:1;text-align:right}
+#bfpsClassName{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#ffe66d;text-align:right}
+#bfpsTop{position:absolute;top:12px;left:50%;transform:translateX(-50%);display:flex;gap:8px;align-items:center}
+#bfpsScore{font-size:20px;font-weight:900}
+#bfpsTimer{font-variant-numeric:tabular-nums;font-weight:800}
+#bfpsFeed{position:absolute;top:64px;right:14px;text-align:right;font-size:13px;font-weight:700;color:#fff;text-shadow:0 2px 4px #000a}
+#bfpsFeed div{background:rgba(10,25,47,.55);border-radius:8px;padding:4px 8px;margin-bottom:5px}
+#bfpsShield{position:absolute;top:64px;left:14px;display:none;background:#1d9bf0;color:#fff;font-weight:900;border-radius:99px;padding:6px 12px;box-shadow:0 4px 14px #0006}
+#bfpsCenterMsg{position:absolute;left:50%;top:34%;transform:translate(-50%,-50%);font-size:clamp(44px,10vw,96px);font-weight:1000;color:#fff;text-shadow:0 5px 0 #1463a5,0 10px 28px #0008;text-align:center;letter-spacing:.02em}
+#bfpsDamageVin{position:absolute;inset:0;box-shadow:inset 0 0 110px 45px rgba(255,30,30,.75);opacity:0;transition:opacity .25s}
+#bfpsMinimap{position:absolute;left:14px;top:108px;width:118px;height:118px;border-radius:12px;border:2px solid rgba(255,255,255,.5);background:rgba(10,25,47,.55)}
+.bfps-panel{position:absolute;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;padding:16px;background:linear-gradient(160deg,rgba(38,132,255,.88),rgba(112,66,255,.88) 55%,rgba(255,122,24,.88));overflow:auto}
+.bfps-card{width:min(860px,100%);background:rgba(255,255,255,.96);border-radius:24px;padding:24px;box-shadow:0 24px 70px #0007;text-align:center}
+.bfps-card h2{margin:0;font-size:clamp(34px,7vw,58px);letter-spacing:.01em}
+.bfps-card p{margin:8px auto 16px;max-width:640px;color:#40536e;font-weight:600}
+.bfps-classes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+.bfps-class{pointer-events:auto;cursor:pointer;border:3px solid #d7e3f2;background:#f4f9ff;border-radius:16px;padding:14px 8px;font:inherit;color:#10233f;transition:transform .1s,border-color .1s}
+.bfps-class:hover{transform:translateY(-2px)}
+.bfps-class.sel{border-color:#ffb703;background:#fff7d6;box-shadow:0 8px 20px #ffb70355}
+.bfps-class .ico{font-size:34px;display:block}
+.bfps-class b{display:block;font-size:17px;margin:4px 0}
+.bfps-class small{display:block;color:#5a6d86;font-weight:650;line-height:1.35}
+.bfps-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center;margin-top:12px}
+.bfps-btn{pointer-events:auto;cursor:pointer;border:0;border-radius:14px;padding:14px 22px;font:inherit;font-weight:950;font-size:17px;background:#22c55e;color:#fff;box-shadow:0 6px 0 #15803d}
+.bfps-btn:active{transform:translateY(3px);box-shadow:0 3px 0 #15803d}
+.bfps-btn.secondary{background:#334155;box-shadow:0 6px 0 #0f172a}
+.bfps-btn.warn{background:#f97316;box-shadow:0 6px 0 #c2410c}
+.bfps-select{pointer-events:auto;font:inherit;font-weight:800;border:2px solid #cbd5e1;border-radius:12px;padding:11px;background:#fff;color:#10233f}
+.bfps-controls-help{font-size:13px;color:#5a6d86;font-weight:650;margin-top:14px;line-height:1.6}
+#bfpsTopBtns{position:absolute;top:12px;right:12px;z-index:8;display:flex;gap:8px;align-items:center;pointer-events:auto}
+.bfps-iconbtn{cursor:pointer;border:2px solid rgba(255,255,255,.5);background:rgba(10,25,47,.72);color:#fff;border-radius:12px;padding:8px 11px;font:inherit;font-weight:900}
+#bfpsVol{width:82px;accent-color:#ffd93b}
+#bfpsTouch{position:absolute;inset:0;z-index:6;display:none;pointer-events:none}
+#bfpsJoy{position:absolute;left:22px;bottom:92px;width:124px;height:124px;border-radius:50%;background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.55);pointer-events:auto;touch-action:none}
+#bfpsJoyKnob{position:absolute;left:50%;top:50%;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.75);transform:translate(-50%,-50%)}
+.bfps-tbtn{position:absolute;pointer-events:auto;touch-action:none;border:2px solid rgba(255,255,255,.6);background:rgba(10,25,47,.55);color:#fff;border-radius:50%;font:inherit;font-weight:950}
+#bfpsBtnFire{right:24px;bottom:96px;width:92px;height:92px;background:rgba(220,38,38,.72);font-size:15px}
+#bfpsBtnJump{right:130px;bottom:78px;width:62px;height:62px}
+#bfpsBtnSlide{right:38px;bottom:202px;width:62px;height:62px}
+#bfpsBtnReload{right:126px;bottom:156px;width:56px;height:56px}
+@media(max-width:720px){.bfps-classes{grid-template-columns:repeat(2,1fr)}#bfpsMinimap{display:none}#bfpsAmmo{font-size:24px}.bfps-card{padding:18px}#bfpsVol{display:none}}
