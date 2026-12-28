@@ -14,6 +14,9 @@
   var obstacles = [], obstacleMeshes = [], bots = [], tracers = [], pickups = [];
   var keys = {}, yaw = 0, pitch = 0, velocityY = 0, onGround = true;
   var player, weapon, muzzle, flashLight, audioCtx = null, muted = false;
+  var masterGain = null, noiseBuf = null, activeVoices = 0;
+  var volume = 0.8;
+  try { var savedVol = parseFloat(localStorage.getItem('ggArenaFpsVolume')); if (!isNaN(savedVol)) volume = clamp(savedVol, 0, 1); } catch (e) {}
   var difficulty = 'veterano';
   var DIFF = {
     recruta:  { bots: 4, botHp: 80,  dmg: 6,  acc: 0.20, speed: 3.0, react: 0.85, label: 'Recruta' },
@@ -21,10 +24,14 @@
     elite:    { bots: 6, botHp: 120, dmg: 13, acc: 0.45, speed: 4.4, react: 0.35, label: 'Elite' }
   };
   var BOT_NAMES = ['Vetor', 'Sombra', 'Falcão', 'Trovão', 'Lince', 'Eco'];
+  // Pontos de nascimento nos cantos/bordas, atrás de pilares e contêineres.
   var SPAWNS = [
-    { x: -24, z: -24 }, { x: 24, z: -24 }, { x: -24, z: 24 }, { x: 24, z: 24 },
-    { x: 0, z: -26 }, { x: 0, z: 26 }, { x: -26, z: 0 }, { x: 26, z: 0 }
+    { x: -25, z: -25 }, { x: 25, z: -25 }, { x: -25, z: 25 }, { x: 25, z: 25 },
+    { x: -25, z: -11 }, { x: 25, z: 11 }, { x: -11, z: 25 }, { x: 11, z: -25 },
+    { x: -25, z: 17 }, { x: 25, z: -17 }, { x: 17, z: 25 }, { x: -17, z: -25 }
   ];
+  var SPAWN_PROTECT = 3;      // segundos de proteção ao nascer/renascer
+  var SPAWN_MIN_DIST = 18;    // distância mínima desejada de adversários
   var WAYPOINTS = SPAWNS.concat([
     { x: -14, z: -8 }, { x: 14, z: 8 }, { x: -8, z: 15 }, { x: 9, z: -15 },
     { x: 0, z: 0 }, { x: -18, z: 18 }, { x: 18, z: -18 }
@@ -55,6 +62,8 @@
         '<canvas class="fps-minimap" id="fpsMinimap" width="132" height="132"></canvas>' +
         '<div class="fps-feed" id="fpsFeed"></div>' +
         '<div class="fps-center-msg" id="fpsCenterMsg"></div>' +
+        '<div class="fps-countdown" id="fpsCountdown" hidden></div>' +
+        '<div class="fps-shield" id="fpsShield" hidden>🛡️ PROTEGIDO</div>' +
         '<div class="fps-bottom"><div class="fps-health"><div class="fps-health-label"><span>❤️ VIDA</span><span id="fpsHpText">100</span></div>' +
         '<div class="fps-bar" id="fpsHpBar"><i style="width:100%"></i></div></div>' +
         '<div class="fps-ammo"><span id="fpsAmmo">30</span><small id="fpsReserve">/ 120 • R RECARREGA</small></div></div>' +
@@ -67,7 +76,7 @@
       '</div>' +
       '<div class="fps-topbar"><button class="fps-btn" id="fpsBack" type="button">← Voltar</button>' +
       '<div class="fps-title">🎯 ARENA FPS<small>Mata-mata contra bots • direto no navegador</small></div>' +
-      '<div class="fps-spacer"></div><button class="fps-btn" id="fpsMute" type="button">🔊</button></div>' +
+      '<div class="fps-spacer"></div><label class="fps-vol" title="Volume">🔊<input id="fpsVolume" type="range" min="0" max="100" value="80" aria-label="Volume do jogo"></label><button class="fps-btn" id="fpsMute" type="button" aria-label="Silenciar">🔊</button></div>' +
       '<div class="fps-panel" id="fpsLobby">' +
         '<div style="font-size:2.4rem">🎯</div><h2>Arena FPS</h2>' +
         '<p>Galpão de contêineres, caixas e corredores. Vença os bots: <b>primeiro a 15 eliminações</b> ou maior placar em 3 minutos. Pegue kits médicos e munição pelo mapa.</p>' +
@@ -90,7 +99,7 @@
         '<button class="fps-btn" id="fpsLobbyBtn" type="button">Voltar ao lobby</button></div>';
     document.body.appendChild(screen);
     wrap = $('fpsWrap');
-    ['fpsHud','fpsKills','fpsBotScore','fpsTimer','fpsFeed','fpsCenterMsg','fpsHpText','fpsHpBar','fpsAmmo','fpsReserve','fpsHitmarker','fpsVignette','fpsMinimap','fpsCrosshair','fpsTouch'].forEach(function (id) { hud[id] = $(id); });
+    ['fpsHud','fpsKills','fpsBotScore','fpsTimer','fpsFeed','fpsCenterMsg','fpsCountdown','fpsShield','fpsHpText','fpsHpBar','fpsAmmo','fpsReserve','fpsHitmarker','fpsVignette','fpsMinimap','fpsCrosshair','fpsTouch'].forEach(function (id) { hud[id] = $(id); });
     bindDom();
     updateBestLabel();
   }
@@ -132,9 +141,19 @@
 
   function bindDom() {
     $('fpsBack').addEventListener('click', close);
+    var volSlider = $('fpsVolume');
+    volSlider.value = Math.round(volume * 100);
+    volSlider.addEventListener('input', function () {
+      volume = clamp(this.value / 100, 0, 1);
+      muted = volume === 0;
+      $('fpsMute').textContent = muted ? '🔇' : '🔊';
+      try { localStorage.setItem('ggArenaFpsVolume', String(volume)); } catch (e) {}
+      applyVolume();
+    });
     $('fpsMute').addEventListener('click', function () {
       muted = !muted;
       this.textContent = muted ? '🔇' : '🔊';
+      applyVolume();
     });
     $('fpsDiff').addEventListener('click', function (e) {
       var btn = e.target.closest('[data-diff]');
@@ -421,13 +440,56 @@
   }
 
   /* ---------- Partida ---------- */
+  // Escolhe nascimento justo: longe de adversários vivos e, sempre que
+  // possível, sem linha de visão direta deles (atrás de cobertura).
+  function chooseSpawn(avoid) {
+    var best = null, bestScore = -Infinity;
+    SPAWNS.forEach(function (sp) {
+      var minDist = Infinity, seen = 0;
+      avoid.forEach(function (a) {
+        var d = dist2d(sp, a);
+        if (d < minDist) minDist = d;
+        var eye = new THREE.Vector3(a.x, 1.55, a.z);
+        var chest = new THREE.Vector3(sp.x, 1.35, sp.z);
+        if (d < 46 && hasLineOfSight(eye, chest)) seen++;
+      });
+      var score = Math.min(minDist, 34) * 2 - seen * 26 + Math.random() * 4;
+      if (minDist < SPAWN_MIN_DIST) score -= (SPAWN_MIN_DIST - minDist) * 6;
+      if (score > bestScore) { bestScore = score; best = sp; }
+    });
+    return best;
+  }
   function resetPlayer(spawn) {
     player = {
       pos: new THREE.Vector3(spawn.x, 1.62, spawn.z), hp: 100, ammo: 30, reserve: 120,
-      firing: false, lastShot: 0, reloading: 0, dead: false, respawn: 0, recoil: 0, bob: 0
+      firing: false, lastShot: 0, reloading: 0, dead: false, respawn: 0, recoil: 0, bob: 0,
+      protect: SPAWN_PROTECT
     };
-    yaw = Math.atan2(spawn.x, spawn.z);
+    yaw = Math.atan2(spawn.x, spawn.z); // olhando para o centro, com cobertura atrás
     pitch = 0; velocityY = 0;
+  }
+  // Contagem 3-2-1 de nascimento: jogador pode se organizar (andar/olhar),
+  // bots não atiram e ninguém recebe dano nesse período.
+  function startCountdown() {
+    match.countdown = SPAWN_PROTECT;
+    match.countShown = 4;
+    bots.forEach(function (b) { b.shootCd = Math.max(b.shootCd, SPAWN_PROTECT + rand(0.8, 1.6)); b.burst = 0; });
+    updateCountdownHud();
+  }
+  function updateCountdownHud() {
+    var el = hud.fpsCountdown;
+    if (!el) return;
+    if (match && match.countdown > 0) {
+      el.hidden = false;
+      el.textContent = String(Math.ceil(match.countdown));
+    } else {
+      el.hidden = true;
+    }
+    if (hud.fpsShield) {
+      var prot = player && !player.dead && player.protect > 0;
+      hud.fpsShield.hidden = !prot;
+      if (prot) hud.fpsShield.textContent = '🛡️ PROTEGIDO ' + Math.ceil(player.protect) + 's';
+    }
   }
   function startMatch() {
     var cfg = DIFF[difficulty];
@@ -435,17 +497,19 @@
     pickups.forEach(function (p) { scene.remove(p.mesh); });
     tracers.forEach(function (t) { scene.remove(t.line); });
     bots = []; pickups = []; tracers = [];
-    match = { kills: 0, deaths: 0, botScore: 0, time: 180, over: false, startedAt: performance.now() };
-    resetPlayer(SPAWNS[0]);
+    match = { kills: 0, deaths: 0, botScore: 0, time: 180, over: false, startedAt: performance.now(), countdown: 0, countShown: 0 };
+    resetPlayer(SPAWNS[Math.floor(Math.random() * 4)]); // canto protegido
     for (var i = 0; i < cfg.bots; i++) {
-      var spawn = SPAWNS[(i + 2) % SPAWNS.length];
+      var avoid = [player.pos].concat(bots.map(function (b) { return b.pos; }));
+      var spawn = chooseSpawn(avoid);
       var bot = {
         name: BOT_NAMES[i], mesh: makeBotMesh(BOT_NAMES[i]),
         pos: new THREE.Vector3(spawn.x, 0, spawn.z), hp: cfg.botHp, maxHp: cfg.botHp,
-        alive: true, respawn: 0, target: null, think: rand(0, 0.4), shootCd: rand(0.6, 1.4),
+        alive: true, respawn: 0, target: null, think: rand(0, 0.4), shootCd: SPAWN_PROTECT + rand(1.0, 2.0), protect: SPAWN_PROTECT,
         burst: 0, strafeDir: Math.random() < 0.5 ? -1 : 1, strafeT: rand(1, 2.5), walkPhase: rand(0, 6)
       };
       bot.mesh.position.copy(bot.pos);
+      bot.mesh.rotation.y = Math.atan2(-spawn.x, -spawn.z) + Math.PI; // nasce de costas p/ o centro, sem mirar em ninguém
       bot.mesh.traverse(function (o) { o.userData.bot = bot; });
       scene.add(bot.mesh);
       bots.push(bot);
@@ -457,7 +521,9 @@
     hud.fpsHud.hidden = false;
     hud.fpsTouch.classList.add('playing');
     hud.fpsFeed.innerHTML = '';
-    centerMsg('🎯 Primeiro a 15!', 1600);
+    centerMsg('🎯 Primeiro a 15! Organize-se…', 1600);
+    ensureAudio();
+    startCountdown();
     running = true; paused = false;
     clock.getDelta();
     cancelAnimationFrame(raf);
@@ -489,7 +555,7 @@
     $('fpsEndBest').textContent = '🏅 Recorde: ' + b.kills + ' eliminações' + (b.wins ? ' • ' + b.wins + ' vitória(s)' : '') +
       (b.fastestWin ? ' • vitória mais rápida: ' + b.fastestWin + 's' : '');
     $('fpsEnd').hidden = false;
-    beep(won ? 880 : 220, 0.25, 'triangle', 0.12);
+    endSound(won);
   }
 
   /* ---------- Física simples / colisão ---------- */
@@ -516,32 +582,107 @@
     return ray.intersectObjects(obstacleMeshes, false).length === 0;
   }
 
-  /* ---------- Áudio sintetizado ---------- */
-  function beep(freq, dur, type, vol) {
-    if (muted) return;
+  /* ---------- Áudio sintetizado (v2: corpo, sem chiado, com limitador) ---------- */
+  function ensureAudio() {
+    if (audioCtx) { if (audioCtx.state === 'suspended') audioCtx.resume(); return audioCtx; }
     try {
-      audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
-      var o = audioCtx.createOscillator(), g = audioCtx.createGain();
-      o.type = type || 'square'; o.frequency.value = freq;
-      g.gain.setValueAtTime(vol || 0.06, audioCtx.currentTime);
-      g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
-      o.connect(g).connect(audioCtx.destination);
-      o.start(); o.stop(audioCtx.currentTime + dur);
-    } catch (e) {}
+      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      // Compressor/limitador: vários tiros juntos não estouram nem distorcem.
+      var comp = audioCtx.createDynamicsCompressor();
+      comp.threshold.value = -16; comp.knee.value = 18; comp.ratio.value = 12;
+      comp.attack.value = 0.002; comp.release.value = 0.18;
+      masterGain = audioCtx.createGain();
+      masterGain.gain.value = muted ? 0 : volume * 0.9;
+      masterGain.connect(comp); comp.connect(audioCtx.destination);
+      // Ruído "rosa" pré-gerado: bem menos áspero que ruído branco puro.
+      var len = audioCtx.sampleRate, buf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+      var data = buf.getChannelData(0), last = 0;
+      for (var i = 0; i < len; i++) {
+        var white = Math.random() * 2 - 1;
+        last = (last + 0.04 * white) / 1.04;
+        data[i] = last * 3.2;
+      }
+      noiseBuf = buf;
+    } catch (e) { audioCtx = null; }
+    return audioCtx;
   }
-  function shotSound() {
-    if (muted) return;
-    try {
-      audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
-      var len = audioCtx.sampleRate * 0.09;
-      var buf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
-      var data = buf.getChannelData(0);
-      for (var i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 2);
-      var src = audioCtx.createBufferSource(); src.buffer = buf;
-      var f = audioCtx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 1800;
-      var g = audioCtx.createGain(); g.gain.value = 0.16;
-      src.connect(f).connect(g).connect(audioCtx.destination); src.start();
-    } catch (e) {}
+  function applyVolume() {
+    if (masterGain && audioCtx) {
+      masterGain.gain.setTargetAtTime(muted ? 0 : volume * 0.9, audioCtx.currentTime, 0.03);
+    }
+  }
+  // Limite de vozes simultâneas: rajadas de vários bots não viram uma massa só.
+  function claimVoice(priority) {
+    if (!ensureAudio() || muted || volume === 0) return false;
+    if (activeVoices >= (priority ? 14 : 9)) return false;
+    activeVoices++;
+    return true;
+  }
+  function releaseVoice(node, dur) {
+    var done = false;
+    function dec() { if (!done) { done = true; activeVoices = Math.max(0, activeVoices - 1); } }
+    if (node) node.onended = dec;
+    setTimeout(dec, (dur + 0.1) * 1000);
+  }
+  function tone(freq, dur, type, vol, slideTo, delay) {
+    if (!claimVoice(false)) return;
+    var t = audioCtx.currentTime + (delay || 0);
+    var o = audioCtx.createOscillator(), g = audioCtx.createGain();
+    o.type = type || 'sine';
+    o.frequency.setValueAtTime(freq, t);
+    if (slideTo) o.frequency.exponentialRampToValueAtTime(Math.max(30, slideTo), t + dur);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(vol || 0.08, t + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g); g.connect(masterGain);
+    o.start(t); o.stop(t + dur + 0.02);
+    releaseVoice(o, dur + (delay || 0));
+  }
+  function beep(freq, dur, type, vol) { tone(freq, dur, type === 'square' || type === 'sawtooth' ? 'triangle' : (type || 'sine'), (vol || 0.06) * 0.8); }
+  function noiseHit(dur, filterType, freqFrom, freqTo, vol, delay) {
+    if (!claimVoice(false)) return;
+    var t = audioCtx.currentTime + (delay || 0);
+    var src = audioCtx.createBufferSource(); src.buffer = noiseBuf;
+    src.playbackRate.value = rand(0.92, 1.08);
+    var f = audioCtx.createBiquadFilter(); f.type = filterType; f.Q.value = 0.7;
+    f.frequency.setValueAtTime(freqFrom, t);
+    f.frequency.exponentialRampToValueAtTime(Math.max(60, freqTo), t + dur);
+    var g = audioCtx.createGain();
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(vol, t + 0.006);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    src.connect(f); f.connect(g); g.connect(masterGain);
+    src.start(t, rand(0, 0.5)); src.stop(t + dur + 0.02);
+    releaseVoice(src, dur + (delay || 0));
+  }
+  // Tiro com corpo: grave que cai + estalo filtrado + cauda curta.
+  // dist: distância do atirador (0 = você); longe = mais baixo e abafado.
+  function shotSound(dist) {
+    dist = dist || 0;
+    if (!claimVoice(dist === 0)) return;
+    activeVoices--; // as camadas abaixo contam as próprias vozes
+    var att = 1 / (1 + dist * 0.055);
+    var cutoff = clamp(3400 - dist * 55, 750, 3400);
+    tone(rand(150, 175), 0.16, 'sine', 0.5 * att, 52);                    // corpo/grave
+    noiseHit(0.13, 'lowpass', cutoff, 420, 0.34 * att);                  // estalo sem chiado
+    noiseHit(0.05, 'bandpass', 1500, 900, 0.10 * att);                   // ataque mecânico
+    if (dist === 0) noiseHit(0.2, 'lowpass', 900, 240, 0.10, 0.015);     // cauda do próprio tiro
+  }
+  function reloadSound() {
+    noiseHit(0.05, 'bandpass', 1100, 700, 0.12);
+    tone(210, 0.06, 'triangle', 0.05, 150, 0.45);
+    noiseHit(0.06, 'bandpass', 1500, 900, 0.14, 1.05);
+    tone(330, 0.07, 'triangle', 0.06, 240, 1.18);
+  }
+  function hitSound(head) { tone(head ? 1320 : 980, 0.055, 'sine', 0.09, head ? 1180 : 900); }
+  function killSound() { tone(587, 0.1, 'triangle', 0.1); tone(880, 0.16, 'triangle', 0.1, null, 0.09); }
+  function hurtSound() { tone(150, 0.14, 'sine', 0.22, 82); noiseHit(0.08, 'lowpass', 700, 300, 0.08); }
+  function pickupSound() { tone(659, 0.09, 'sine', 0.08); tone(988, 0.14, 'sine', 0.08, null, 0.08); }
+  function emptySound() { noiseHit(0.04, 'bandpass', 1800, 1200, 0.08); }
+  function countSound(go) { tone(go ? 880 : 440, go ? 0.28 : 0.14, 'sine', 0.11); }
+  function endSound(won) {
+    var notes = won ? [523, 659, 784, 1047] : [392, 330, 262];
+    notes.forEach(function (n, i) { tone(n, 0.22, 'triangle', 0.1, null, i * 0.14); });
   }
 
   /* ---------- Combate ---------- */
@@ -566,16 +707,17 @@
   function reload() {
     if (!player || player.dead || player.reloading > 0 || player.ammo >= 30 || player.reserve <= 0) return;
     player.reloading = 1.6;
-    beep(320, 0.08, 'square', 0.05);
-    setTimeout(function () { beep(520, 0.08, 'square', 0.05); }, 500);
+    reloadSound();
   }
   function jump() {
     if (player && !player.dead && onGround) { velocityY = 5.4; onGround = false; }
   }
   function shoot(now) {
-    if (player.ammo <= 0) { beep(180, 0.06, 'square', 0.05); reload(); player.lastShot = now; return; }
+    if (match.countdown > 0) { player.firing = false; return; }
+    if (player.protect > 0) { player.protect = 0; updateCountdownHud(); }
+    if (player.ammo <= 0) { emptySound(); reload(); player.lastShot = now; return; }
     player.ammo--; player.lastShot = now; player.recoil = 1;
-    shotSound();
+    shotSound(0);
     var flash = weapon.getObjectByName('flash');
     if (flash) { flash.material.opacity = 0.95; flash.rotation.z = Math.random() * Math.PI; }
     var muzzleWorld = new THREE.Vector3();
@@ -604,6 +746,7 @@
     updateHud();
   }
   function damageBot(bot, dmg, head) {
+    if (bot.protect > 0 || (match && match.countdown > 0)) return; // nascimento protegido
     bot.hp -= dmg;
     drawBotHp(bot);
     hud.fpsHitmarker.textContent = head ? '✕' : '+';
@@ -611,24 +754,24 @@
     hud.fpsHitmarker.classList.add('show');
     clearTimeout(damageBot._t);
     damageBot._t = setTimeout(function () { hud.fpsHitmarker.classList.remove('show'); }, 110);
-    beep(head ? 1250 : 950, 0.05, 'sine', 0.07);
+    hitSound(head);
     if (bot.hp <= 0 && bot.alive) {
       bot.alive = false; bot.respawn = 3;
       bot.mesh.rotation.x = -Math.PI / 2; bot.mesh.position.y = 0.35;
       match.kills++;
       feed('🎯 Você eliminou ' + bot.name + (head ? ' (headshot!)' : ''));
-      beep(660, 0.12, 'triangle', 0.1);
+      killSound();
       if (match.kills >= 15) endMatch(true, 'Você chegou a 15 eliminações!');
     }
     updateHud();
   }
   function damagePlayer(dmg, fromName) {
-    if (player.dead || match.over) return;
+    if (player.dead || match.over || player.protect > 0 || match.countdown > 0) return;
     player.hp -= dmg;
     hud.fpsVignette.style.opacity = 0.85;
     clearTimeout(damagePlayer._t);
     damagePlayer._t = setTimeout(function () { hud.fpsVignette.style.opacity = 0; }, 160);
-    beep(140, 0.09, 'sawtooth', 0.07);
+    hurtSound();
     if (player.hp <= 0) {
       player.hp = 0; player.dead = true; player.respawn = 2.2; player.firing = false;
       match.deaths++; match.botScore++;
@@ -645,9 +788,12 @@
     if (!bot.alive) {
       bot.respawn -= dt;
       if (bot.respawn <= 0) {
-        var s = SPAWNS[Math.floor(Math.random() * SPAWNS.length)];
+        var avoidB = [player.pos].concat(bots.filter(function (o) { return o !== bot && o.alive; }).map(function (o) { return o.pos; }));
+        var s = chooseSpawn(avoidB);
         bot.pos.set(s.x, 0, s.z); bot.hp = bot.maxHp; bot.alive = true;
-        bot.mesh.rotation.x = 0; bot.mesh.position.copy(bot.pos);
+        bot.protect = 2; bot.shootCd = rand(1.6, 2.6); bot.burst = 0; bot.target = null;
+        bot.mesh.rotation.set(0, Math.atan2(-s.x, -s.z) + Math.PI, 0);
+        bot.mesh.position.copy(bot.pos);
         drawBotHp(bot);
       }
       return;
@@ -655,7 +801,8 @@
     var eye = bot.pos.clone(); eye.y = 1.55;
     var playerEye = player.pos.clone();
     var d = dist2d(bot.pos, player.pos);
-    var sees = !player.dead && d < 42 && hasLineOfSight(eye, playerEye);
+    if (bot.protect > 0) bot.protect -= dt;
+    var sees = !player.dead && player.protect <= 0 && match.countdown <= 0 && d < 42 && hasLineOfSight(eye, playerEye);
     bot.think -= dt;
     if (bot.think <= 0) {
       bot.think = 0.35;
@@ -687,7 +834,7 @@
           aim.x += rand(-1, 1) * (1 - cfg.acc) * 2.2;
           aim.z += rand(-1, 1) * (1 - cfg.acc) * 2.2;
           tracer(from, aim, 0xfca5a5);
-          shotSound();
+          shotSound(d);
           var hitChance = cfg.acc * clamp(1.25 - d / 45, 0.35, 1.1);
           if (keys.ShiftLeft || keys.ShiftRight) hitChance *= 0.8;
           if (Math.random() < hitChance) damagePlayer(cfg.dmg, bot.name);
@@ -726,11 +873,14 @@
       camera.position.set(player.pos.x, 2.6, player.pos.z);
       camera.rotation.set(-0.7, yaw, 0, 'YXZ');
       if (player.respawn <= 0 && !match.over) {
-        var s = SPAWNS[Math.floor(Math.random() * SPAWNS.length)];
+        var avoidP = bots.filter(function (b) { return b.alive; }).map(function (b) { return b.pos; });
+        var s = chooseSpawn(avoidP);
         var kills = match.kills;
         resetPlayer(s);
         match.kills = kills;
-        centerMsg('▶ De volta à arena!', 900);
+        bots.forEach(function (b) { b.target = null; b.burst = 0; });
+        centerMsg('🛡️ Organize-se — protegido!', 1500);
+        startCountdown();
         updateHud();
       }
       return;
@@ -786,11 +936,11 @@
       if (dist2d(player.pos, p.pos) < 1.15) {
         if (p.type === 'hp' && player.hp < 100) {
           player.hp = Math.min(100, player.hp + 50);
-          feed('❤️ +50 de vida'); beep(740, 0.12, 'sine', 0.08);
+          feed('❤️ +50 de vida'); pickupSound();
           p.active = false; p.timer = 18; p.mesh.visible = false;
         } else if (p.type === 'ammo' && player.reserve < 240) {
           player.reserve += 60;
-          feed('🔫 +60 de munição'); beep(560, 0.12, 'sine', 0.08);
+          feed('🔫 +60 de munição'); pickupSound();
           p.active = false; p.timer = 18; p.mesh.visible = false;
         }
         updateHud();
@@ -844,7 +994,22 @@
     var dt = Math.min(clock.getDelta(), 0.05);
     var now = performance.now();
     if (!paused && match && !match.over) {
-      match.time -= dt;
+      if (match.countdown > 0) {
+        match.countdown -= dt;
+        var shown = Math.ceil(Math.max(0, match.countdown));
+        if (shown !== match.countShown && shown > 0) { match.countShown = shown; countSound(false); }
+        if (match.countdown <= 0) {
+          match.countdown = 0;
+          countSound(true);
+          centerMsg('▶ VALENDO!', 800);
+        }
+        updateCountdownHud();
+      }
+      if (player && player.protect > 0 && !player.dead) {
+        player.protect = Math.max(0, player.protect - dt);
+        updateCountdownHud();
+      }
+      if (match.countdown <= 0) match.time -= dt;
       var t = Math.max(0, Math.ceil(match.time));
       hud.fpsTimer.textContent = Math.floor(t / 60) + ':' + ('0' + t % 60).slice(-2);
       if (match.time <= 0) {
