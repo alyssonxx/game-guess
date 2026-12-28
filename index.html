@@ -184,6 +184,7 @@
         <button class="mini-pill" id="fpsNavButton" title="Bloco FPS: arena voxel rápida contra bots">🧱 <b>Bloco FPS</b></button>
         <button class="mini-pill" id="bfcompNavButton" title="BlocoFogo Competitivo: campo de treino (fase 1)">🎯 <b>Treino Tático</b></button>
         <button class="mini-pill" id="bfcompDuelButton" title="BlocoFogo Competitivo: duelo 1x1 online (fase 2)">⚔️ <b>Duelo 1x1</b></button>
+        <button class="mini-pill" id="bfcompBombButton" title="BlocoFogo Competitivo: bomba 5x5 contra bots (fase 3)">💣 <b>Bomba 5x5</b></button>
         <button class="mini-pill account-pill" id="accountButton" title="Conta"><span>👤</span> <b id="accountLabel">Entrar</b></button>
         <button class="icon-btn" id="achievementsButton" title="Conquistas">🏅</button>
         <button class="icon-btn" id="soundButton" title="Som">🔊</button>
@@ -1242,7 +1243,7 @@
       var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/bfcomp-v1.css?v=1.0.0';
       document.head.appendChild(css);
       var load = function (src, cb) { var s = document.createElement('script'); s.src = src; s.onload = cb; document.head.appendChild(s); };
-      load('/bfcomp-shared-v1.js?v=1.0.0', function () {
+      load('/bfcomp-shared-v1.js?v=1.1.0', function () {
         load('/bfcomp-v1.js?v=1.0.0', function () { window.openBFComp(); });
       });
     });
@@ -1254,8 +1255,20 @@
       var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/bfcomp-duel-v1.css?v=1.0.0';
       document.head.appendChild(css);
       var load = function (src, cb) { var s = document.createElement('script'); s.src = src; s.onload = cb; document.head.appendChild(s); };
-      load('/bfcomp-shared-v1.js?v=1.0.0', function () {
+      load('/bfcomp-shared-v1.js?v=1.1.0', function () {
         load('/bfcomp-duel-v1.js?v=1.0.0', function () { window.openBFCompDuel(); });
+      });
+    });
+  </script>
+  <script>
+    // BlocoFogo Competitivo (fase 3): bomba 5x5 contra bots, carrega só ao clicar.
+    document.getElementById('bfcompBombButton').addEventListener('click', function () {
+      if (window.openBFCompBomb) return window.openBFCompBomb();
+      var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/bfcomp-bomb-v1.css?v=1.0.0';
+      document.head.appendChild(css);
+      var load = function (src, cb) { var s = document.createElement('script'); s.src = src; s.onload = cb; document.head.appendChild(s); };
+      load('/bfcomp-shared-v1.js?v=1.1.0', function () {
+        load('/bfcomp-bomb-v1.js?v=1.0.0', function () { window.openBFCompBomb(); });
       });
     });
   </script>
