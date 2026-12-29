@@ -1,6 +1,7 @@
 'use strict';
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+async function main() {
 const { competitiveTransfer, isVerifiedFightResult } = await import('../api-handlers/arcade-authority.js');
 
 const room = (patch = {}) => ({
@@ -61,3 +62,5 @@ assert.ok(authority.includes('async function claimChallengeReward'));
 assert.ok(authority.includes('async function claimSeasonReward'));
 
 console.log('Arcade authority V1: server-only ranking/rewards, verified results and disconnect protection passed.');
+}
+main().catch(error => { console.error(error); process.exitCode = 1; });
