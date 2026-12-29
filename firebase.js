@@ -922,37 +922,8 @@ async function transactArcadeRewards(){
   throw new Error('As recompensas agora são processadas exclusivamente pelo servidor.');
 }
 
-async function applyArcadeRankedRewards(settlement,rankState,entry){
-  if(!currentUser||!settlement?.code||!entry)return {awarded:false};
-  const seasonId=String(settlement.seasonId||currentSeasonId()).toUpperCase(),code=String(settlement.code).toUpperCase(),claimKey=`${seasonId}_${code}`,won=entry.result==='win';
-  const result=await transactArcadeRewards(state=>{
-    if(state.matchClaims[claimKey])return;
-    const now=serverNow(),unlocked=[],rankUps=[],milestones=[],upsets=[];let bonusCoins=0;
-    const baseCoins=won?10:3;
-    const grantUnlock=id=>{if(rewardCatalogItem(id)&&!state.unlocks[id]){rewardUnlock(state,id,now);unlocked.push(id);}};
-    for(const rank of ARCADE_REWARD_RANKS){
-      if(rank.min<=0||rankState.rp<rank.min)continue;
-      const key=`${seasonId}_${rank.key}`;if(state.rankClaims[key])continue;
-      state.rankClaims[key]={at:now,rank:rank.key,rp:rankState.rp,coins:rank.coins};bonusCoins+=rank.coins;rankUps.push(rank.key);for(const id of rank.unlocks)grantUnlock(id);
-    }
-    for(const m of ARCADE_REWARD_MILESTONES){
-      const key=`${seasonId}_${m.key}`;if(state.milestoneClaims[key]||!m.test(rankState))continue;
-      state.milestoneClaims[key]={at:now,key:m.key,coins:m.coins};bonusCoins+=m.coins;milestones.push(m.key);for(const id of m.unlocks)grantUnlock(id);
-    }
-    const league=arcadeCompetitiveLeague(rankState.rp,rankState.played),oldBadge=state.seasonBadges[seasonId],oldMin=arcadeRewardRankByKey(oldBadge?.rankKey).min;
-    if(!oldBadge||league.min>=oldMin)state.seasonBadges[seasonId]={seasonId,rankKey:league.key,label:league.label,icon:league.icon,rp:Math.max(clampInt(oldBadge?.rp),rankState.rp),updatedAt:now};
-    const gameState=normalizeArcadeCompetitiveGame(rankState.games?.[settlement.game]),gameLeague=arcadeCompetitiveLeague(gameState.rp,gameState.played);
-    for(const gameRank of ARCADE_REWARD_RANKS){if(gameRank.min<=0||gameState.rp<gameRank.min)continue;grantUnlock(`badge_${safeKey(settlement.game)}_${gameRank.key}`);}
-    const opponentUid=Object.keys(settlement.players||{}).find(uid=>uid!==currentUser.uid),opponent=opponentUid?settlement.players?.[opponentUid]:null,upsetGap=won&&opponent?Math.max(0,clampInt(opponent.beforeRp)-clampInt(entry.beforeRp)):0;
-    for(const u of ARCADE_UPSET_REWARDS){const key=`${seasonId}_${u.key}`;if(upsetGap<u.gap||state.milestoneClaims[key])continue;state.milestoneClaims[key]={at:now,key:u.key,coins:u.coins,gap:upsetGap};bonusCoins+=u.coins;upsets.push(u.key);for(const id of u.unlocks)grantUnlock(id);}
-    const pass=applyBattlePassProgress(state,won?35:20,now,grantUnlock,seasonId);bonusCoins+=pass.coins;
-    const totalCoins=baseCoins+bonusCoins;state.coins+=totalCoins;state.earned+=totalCoins;
-    state.matchClaims[claimKey]={at:now,code,seasonId,result:won?'win':'loss',baseCoins,bonusCoins,totalCoins,rankUps,milestones,upsets,passXp:won?35:20,passRewards:pass.rewards,unlocked};
-    return state;
-  });
-  const claim=result.state.matchClaims?.[claimKey];
-  return {awarded:Boolean(result.committed),...(claim||{}),coins:result.state.coins,state:result.state};
-}
+
+
 async function claimArcadeTournamentReward(code){
   if(!currentUser||!db||!code)return {awarded:false};
   const result=await arcadeAuthorityRequest('claimTournament',{code:String(code).toUpperCase()});
@@ -974,7 +945,7 @@ async function equipArcadeRewardItem(itemId){
 function getArcadeRewards(){return normalizeArcadeRewards(arcadeRewardCache||localProfile()?.arcadeRewards||{});}
 function watchArcadeRewards(cb=()=>{}){
   if(!currentUser||!db){const state=normalizeArcadeRewards(localProfile()?.arcadeRewards||{});arcadeRewardCache=state;cb(state);return()=>{};}
-  return onValue(arcadeRewardProfileRef(),snap=>{const state=normalizeArcadeRewards(snap.val()||{});arcadeRewardCache=state;mirrorArcadeRewards(state).catch(()=>{});cb(state);},e=>console.warn('Arcade rewards listener:',e));
+  return onValue(arcadeRewardProfileRef(),snap=>{const state=normalizeArcadeRewards(snap.val()||{});arcadeRewardCache=state;mirrorArcadeRewards(state,{flush:false}).catch(()=>{});cb(state);},e=>console.warn('Arcade rewards listener:',e));
 }
 async function applyArcadeSettlementForCurrentUser(result){
   if(!currentUser||!result?.settlement?.code||!result?.rank)return {recorded:false,reason:'invalid'};
@@ -1132,23 +1103,11 @@ async function saveArcadeAvatar3D(config={}){if(!currentUser||!db)throw new Erro
 async function getArcadeAvatar3D(uid=currentUser?.uid){if(!uid||!db)return normalizeArcadeAvatar3D({});const snap=await get(arcadeAvatarRef(uid));return {...normalizeArcadeAvatar3D(snap.val()||{}),uid,name:cleanName(snap.val()?.name||'Jogador')};}
 function watchArcadeAvatar3D(uid,cb=()=>{}){uid=uid||currentUser?.uid;if(!uid||!db){cb(normalizeArcadeAvatar3D({}));return()=>{};}return onValue(arcadeAvatarRef(uid),snap=>cb({...normalizeArcadeAvatar3D(snap.val()||{}),uid,name:cleanName(snap.val()?.name||'Jogador')}),e=>console.warn('Avatar 3D:',e));}
 async function saveArcadeSeasonHistory(state,seasonId=currentSeasonId()){
-  if(!currentUser||!db)return null;state=normalizeArcadeCompetitive(state);seasonId=String(seasonId||currentSeasonId()).toUpperCase();const league=arcadeCompetitiveLeague(state.rp,state.played),hr=ref(db,`arcadeSeasonHistory/${currentUser.uid}/${seasonId}`);
-  const tx=await runTransaction(hr,current=>{const c=current||{},peak=Math.max(clampInt(c.peakRp),state.rp);return {seasonId,label:seasonId,currentRp:state.rp,peakRp:peak,played:state.played,wins:state.wins,losses:state.losses,bestStreak:state.bestStreak,division:league.label,divisionIcon:league.icon,games:state.games||{},updatedAt:serverNow()};},{applyLocally:false});return tx.snapshot?.val()||null;
+  if(!currentUser||!db||!seasonId)return null;
+  return arcadeAuthorityRequest('archiveSeason',{seasonId:String(seasonId).toUpperCase()});
 }
-async function getArcadeSeasonHistory(uid=currentUser?.uid){if(!uid||!db)return{};return (await get(ref(db,`arcadeSeasonHistory/${uid}`))).val()||{};}
-async function getArcadeMatchHistory(uid=currentUser?.uid,seasonId=currentSeasonId(),take=30){if(!uid||!db)return[];seasonId=String(seasonId||currentSeasonId()).toUpperCase();const snap=await get(ref(db,`arcadeRankedMatches/${seasonId}`));return Object.values(snap.val()||{}).filter(m=>m?.players?.[uid]).sort((a,b)=>Number(b.finishedAt||b.createdAt||0)-Number(a.finishedAt||a.createdAt||0)).slice(0,Math.max(1,Math.min(100,Number(take)||30)));}
-async function getArcadeRivalries(uid=currentUser?.uid,seasonId=currentSeasonId()){
-  if(!uid)return[];const matches=await getArcadeMatchHistory(uid,seasonId,100),map={};for(const m of matches){const opp=Object.keys(m.players||{}).find(x=>x!==uid);if(!opp)continue;const r=map[opp]||(map[opp]={uid:opp,played:0,wins:0,losses:0,lastAt:0});r.played++;if(m.winnerUid===uid)r.wins++;else r.losses++;r.lastAt=Math.max(r.lastAt,Number(m.finishedAt||0));}
-  const names=(await get(ref(db,'publicProfiles'))).val()||{};return Object.values(map).map(r=>({...r,name:cleanName(names[r.uid]?.name||'Rival')})).sort((a,b)=>b.played-a.played||b.lastAt-a.lastAt);
-}
-async function getArcadeIdentity(uid=currentUser?.uid){
-  if(!uid||!db)return null;const seasonId=currentSeasonId(),self=uid===currentUser?.uid;const [rowSnap,avatar,publicSnap]=await Promise.all([get(ref(db,`rankedSeasons/${seasonId}/leaderboard/${uid}`)),getArcadeAvatar3D(uid),get(ref(db,`publicProfiles/${uid}`))]);let rewards=null;if(self)rewards=await ensureArcadeRewardProfile().catch(()=>getArcadeRewards());return {uid,season:{...currentSeason},row:rowSnap.val()||{},avatar,publicProfile:publicSnap.val()||{},rewards};
-}
-async function getArcadeCompetitiveProfile(uid=currentUser?.uid){
-  if(!uid||!db)return null;const seasonId=currentSeasonId(),self=uid===currentUser?.uid;const [rowSnap,avatar,history,matches,rivals,publicSnap,finalRankSnap,tournaments]=await Promise.all([
-    get(ref(db,`rankedSeasons/${seasonId}/leaderboard/${uid}`)),getArcadeAvatar3D(uid),getArcadeSeasonHistory(uid),getCompetitiveMatchHistory(uid,seasonId,30),getArcadeRivalries(uid,seasonId),get(ref(db,`publicProfiles/${uid}`)),get(ref(db,`rankedSeasons/${seasonId}/finalRanks/${uid}`)).catch(()=>null),getArcadeTournamentHistory(uid,seasonId,30)
-  ]);let rewards=null;if(self)rewards=await ensureArcadeRewardProfile().catch(()=>getArcadeRewards());return {uid,season:{...currentSeason},row:rowSnap.val()||{},avatar,history,matches,rivals,publicProfile:publicSnap.val()||{},rewards,finalRank:finalRankSnap?.val?.()||null,tournaments};
-}
+
+
 async function claimArcadeSeasonPlacementReward(seasonId=currentSeasonId()){
   const result=await arcadeAuthorityRequest('claimSeason',{seasonId:String(seasonId||currentSeasonId()).toUpperCase()});
   if(result.state)await applyArcadeAuthoritySnapshot({season:{id:String(seasonId||currentSeasonId()).toUpperCase(),label:currentSeasonLabel()},rank:await readArcadeRankState(seasonId,currentUser.uid),rewards:result.state});
@@ -1663,24 +1622,27 @@ function listenToArcadeRanking(limit=10,cb=()=>{}){
 const COMPETITIVE_CORE_VERSION=1;
 const ARCADE_DISCONNECT_GRACE_MS=45000;
 function competitiveMatchRef(seasonId,code){return ref(db,`competitiveMatches/${String(seasonId||currentSeasonId()).toUpperCase()}/${String(code||'').toUpperCase()}`);}
-async function ensureCompetitiveMatchRecord(settlement,room=null){
-  if(!db||!settlement?.code)return null;const seasonId=String(settlement.seasonId||currentSeasonId()).toUpperCase(),code=String(settlement.code).toUpperCase();
-  room=room||(await get(ref(db,`fightRooms/${code}`))).val()||{};
-  const players={};for(const [uid,e] of Object.entries(settlement.players||{}))players[uid]={uid,name:cleanName(room.players?.[uid]?.name||'Jogador'),result:e.result,beforeRp:clampInt(e.beforeRp),delta:Math.round(finite(e.delta,0)),expectedAfterRp:clampInt(e.afterRp),beforeGameRp:clampInt(e.beforeGameRp),gameDelta:Math.round(finite(e.gameDelta,0)),expectedAfterGameRp:clampInt(e.afterGameRp)};
-  const candidate={version:COMPETITIVE_CORE_VERSION,matchId:settlement.matchId||`${seasonId}_${code}`,code,seasonId,game:String(settlement.game||room.arcadeGame||'kf2k2mp2'),status:'finished',ranked:true,sourceType:room.tournamentCode?'tournament':'ranked',tournamentCode:String(room.tournamentCode||settlement.tournamentCode||''),tournamentMatchId:String(room.tournamentMatchId||settlement.tournamentMatchId||''),createdAt:Number(room.createdAt||settlement.createdAt||serverNow()),startedAt:Number(room.launchAt||room.startedAt||0),finishedAt:Number(room.finishedAt||settlement.finishedAt||serverNow()),finishReason:String(room.finishReason||settlement.finishReason||'confirmed'),winnerUid:String(settlement.winnerUid||room.winnerUid||''),loserUid:String(settlement.loserUid||''),resultVotes:{...(room.resultVotes||settlement.resultVotes||{})},players,replays:{},receipts:{},rematchOf:String(room.rematchOf||''),rematchCode:'',updatedAt:serverNow()};
-  const rr=competitiveMatchRef(seasonId,code),tx=await runTransaction(rr,current=>current?{...current,updatedAt:serverNow()}:candidate,{applyLocally:false});return tx.snapshot?.val()||candidate;
-}
-async function writeCompetitiveMatchReceipt(settlement,state,reward={}){
-  if(!currentUser||!db||!settlement?.code)return false;const uid=currentUser.uid,entry=settlement.players?.[uid];if(!entry)return false;const seasonId=String(settlement.seasonId||currentSeasonId()).toUpperCase(),code=String(settlement.code).toUpperCase();
-  await ensureCompetitiveMatchRecord(settlement).catch(()=>{});
-  const receipt={uid,result:entry.result,rp:clampInt(state?.rp),gameRp:clampInt(state?.games?.[settlement.game]?.rp),rpDelta:Math.round(finite(entry.delta,0)),gameRpDelta:Math.round(finite(entry.gameDelta,0)),coins:clampInt(reward?.totalCoins||0),passXp:clampInt(reward?.passXp||0),streak:clampInt(state?.currentStreak),division:arcadeCompetitiveLeague(state?.rp,state?.played).label,appliedAt:serverNow()};
-  await set(ref(db,`competitiveMatches/${seasonId}/${code}/receipts/${uid}`),receipt);await update(ref(db,`competitiveMatches/${seasonId}/${code}`),{updatedAt:serverNow()});return true;
-}
+
+
 async function getCompetitiveMatch(code,seasonId=currentSeasonId()){if(!db||!code)return null;return (await get(competitiveMatchRef(seasonId,code))).val()||null;}
 async function getCompetitiveMatchHistory(uid=currentUser?.uid,seasonId=currentSeasonId(),take=40){if(!uid||!db)return[];const snap=await get(ref(db,`competitiveMatches/${String(seasonId||currentSeasonId()).toUpperCase()}`));return Object.values(snap.val()||{}).filter(m=>m?.players?.[uid]).sort((a,b)=>Number(b.finishedAt||0)-Number(a.finishedAt||0)).slice(0,Math.max(1,Math.min(100,Number(take)||40)));}
 async function createArcadeRematch(code){
-  if(!currentUser||!db)throw new Error('Faça login.');code=String(code||'').toUpperCase();const old=(await get(ref(db,`fightRooms/${code}`))).val();if(!old||old.status!=='finished'||!old.players?.[currentUser.uid])throw new Error('Partida anterior inválida.');const opponent=Object.keys(old.players||{}).find(uid=>uid!==currentUser.uid);if(!opponent)throw new Error('Rival não encontrado.');const game=old.arcadeGame||'kf2k2mp2',newCode=await createFightRoom({arcadeGame:game,ranked:old.ranked!==false,tournamentCode:'',tournamentMatchId:''});const now=serverNow();await update(ref(db,`fightRooms/${newCode}`),{rematchOf:code,challengeFromUid:currentUser.uid,challengeToUid:opponent});await update(ref(db,`competitiveMatches/${String(old.rankedSeasonId||currentSeasonId()).toUpperCase()}/${code}`),{rematchCode:newCode,updatedAt:now}).catch(()=>{});await set(ref(db,`gameInvites/${opponent}/${currentUser.uid}`),{type:'arcade-rematch',challengeId:`rematch_${newCode}`,fromUid:currentUser.uid,fromName:publicName(),game,roomCode:newCode,ranked:old.ranked!==false,rematchOf:code,createdAt:now,expiresAt:now+15*60*1000});return {roomCode:newCode,game,opponentUid:opponent};
+  if(!currentUser||!db)throw new Error('Faça login.');
+  code=String(code||'').toUpperCase();
+  const old=(await get(ref(db,`fightRooms/${code}`))).val();
+  if(!old||old.status!=='finished'||!old.players?.[currentUser.uid])throw new Error('Partida anterior inválida.');
+  const opponent=Object.keys(old.players||{}).find(uid=>uid!==currentUser.uid);
+  if(!opponent)throw new Error('Rival não encontrado.');
+  const game=old.arcadeGame||'kf2k2mp2';
+  const newCode=await createFightRoom({arcadeGame:game,ranked:old.ranked!==false,tournamentCode:'',tournamentMatchId:''});
+  const now=serverNow();
+  await update(ref(db,`fightRooms/${newCode}`),{rematchOf:code,challengeFromUid:currentUser.uid,challengeToUid:opponent});
+  await arcadeAuthorityRequest('linkRematch',{code,rematchCode:newCode}).catch(e=>console.warn('Rematch history link:',e));
+  await set(ref(db,`gameInvites/${opponent}/${currentUser.uid}`),{type:'arcade-rematch',challengeId:`rematch_${newCode}`,fromUid:currentUser.uid,fromName:publicName(),game,roomCode:newCode,ranked:old.ranked!==false,rematchOf:code,createdAt:now,expiresAt:now+15*60*1000});
+  return {roomCode:newCode,game,opponentUid:opponent};
 }
+
+
 async function concedeFight(code){
   if(!currentUser||!db)throw new Error('Faça login.');code=String(code||'').toUpperCase();const rr=ref(db,`fightRooms/${code}`),room=(await get(rr)).val();if(!room||room.status!=='playing'||!room.players?.[currentUser.uid])throw new Error('Não há uma luta ativa para abandonar.');const opponent=Object.keys(room.players||{}).find(uid=>uid!==currentUser.uid);if(!opponent)throw new Error('Rival não encontrado.');
   await update(rr,{winnerUid:opponent,status:'finished',finishReason:'forfeit',forfeitUid:currentUser.uid,finishedAt:serverNow(),updatedAt:serverNow(),expiresAt:serverNow()+FINISHED_TTL_MS});await ensureArcadeRankedSettlement(code).catch(()=>{});return opponent;
@@ -1691,7 +1653,21 @@ async function claimDisconnectWin(code){
   if(!currentUser||!db)throw new Error('Faça login.');code=String(code||'').toUpperCase();const rr=ref(db,`fightRooms/${code}`),room=(await get(rr)).val();if(!room||room.status!=='playing'||!room.players?.[currentUser.uid])throw new Error('Sala não está em disputa.');const opponent=Object.keys(room.players||{}).find(uid=>uid!==currentUser.uid),p=room.players?.[opponent]||{};if(!opponent)throw new Error('Rival não encontrado.');if(fightPlayerOnline(room,opponent))throw new Error('O rival está online.');const since=Number(p.disconnectedAt||p.lastSeen||0);if(!since||serverNow()-since<ARCADE_DISCONNECT_GRACE_MS)throw new Error('Aguarde 45 segundos de reconexão antes de solicitar vitória por queda.');
   await update(rr,{winnerUid:currentUser.uid,status:'finished',finishReason:'disconnect',disconnectLoserUid:opponent,finishedAt:serverNow(),updatedAt:serverNow(),expiresAt:serverNow()+FINISHED_TTL_MS});await ensureArcadeRankedSettlement(code).catch(()=>{});return true;
 }
-async function linkReplayToCompetitiveMatch(meta={}){const code=String(meta.room||'').toUpperCase();if(!code||!db)return false;const room=(await get(ref(db,`fightRooms/${code}`))).val();const seasonId=String(room?.rankedSeasonId||meta.seasonId||currentSeasonId()).toUpperCase();const rr=competitiveMatchRef(seasonId,code),snap=await get(rr);if(!snap.exists())return false;await update(rr,{[`replays/${meta.id}`]:{id:meta.id,visibility:meta.visibility||'participants',inputReplay:Boolean(meta.inputReplay),audio:Boolean(meta.audio),uploadedAt:Number(meta.uploadedAt||serverNow()),uploaderUid:String(meta.uploaderUid||'')},updatedAt:serverNow()});if(room?.tournamentCode){const tid=String(room.tournamentCode).toUpperCase(),mid=String(room.tournamentMatchId||'');const patch={};patch[`arcadeTournamentHistory/${seasonId}/${tid}/replays/${meta.id}`]={id:meta.id,room:code,matchId:mid,at:serverNow()};if(mid&&room?.tournamentMatchId&&String(mid).startsWith('r')&&room?.tournamentMatchId===mid){const t=(await get(arcadeTournamentRef(tid))).val();const rounds=Math.log2(Number(t?.maxPlayers||4));if(mid===`r${rounds}m1`)patch[`arcadeTournamentHistory/${seasonId}/${tid}/finalReplayId`]=meta.id;}await update(ref(db),patch).catch(()=>{});}return true;}
+async function linkReplayToCompetitiveMatch(meta={}){
+  const code=String(meta.room||'').toUpperCase();
+  if(!code||!db||!currentUser)return false;
+  const result=await arcadeAuthorityRequest('linkReplay',{replayId:meta.id});
+  const room=(await get(ref(db,`fightRooms/${code}`))).val();
+  if(room?.tournamentCode){
+    const seasonId=String(room.rankedSeasonId||currentSeasonId()).toUpperCase();
+    const tid=String(room.tournamentCode).toUpperCase(),mid=String(room.tournamentMatchId||'');
+    const patch={};
+    patch[`arcadeTournamentHistory/${seasonId}/${tid}/replays/${meta.id}`]={id:meta.id,room:code,matchId:mid,at:serverNow()};
+    await update(ref(db),patch).catch(()=>{});
+  }
+  return Boolean(result?.linked);
+}
+
 
 function tournamentSummary(t={}){return {code:String(t.code||''),seasonId:currentSeasonId(),name:String(t.name||'Torneio Arcade'),game:String(t.game||''),maxPlayers:Number(t.maxPlayers||4),bestOf:Number(t.bestOf||3),visibility:String(t.visibility||'public'),championUid:String(t.championUid||''),runnerUpUid:String(t.runnerUpUid||''),thirdPlaceUid:String(t.thirdPlaceUid||''),participants:t.participants||{},createdAt:Number(t.createdAt||0),startedAt:Number(t.startedAt||0),finishedAt:Number(t.finishedAt||serverNow()),finalReplayId:String(t.finalReplayId||''),replays:{}};}
 async function archiveArcadeTournament(t){if(!db||!t?.code||t.status!=='finished')return null;const seasonId=String(t.seasonId||currentSeasonId()).toUpperCase(),rr=ref(db,`arcadeTournamentHistory/${seasonId}/${String(t.code).toUpperCase()}`),candidate=tournamentSummary(t);try{const rounds=Math.log2(Number(t.maxPlayers||4)),final=t.matches?.[`r${rounds}m1`],rooms=new Set(Object.keys(final?.completedFightRooms||{}));if(rooms.size){const reps=Object.values((await get(ref(db,'arcadeReplays'))).val()||{}).filter(r=>rooms.has(String(r.room||'').toUpperCase())).sort((a,b)=>Number(b.createdAt||0)-Number(a.createdAt||0));if(reps[0])candidate.finalReplayId=reps[0].id;}}catch{}const tx=await runTransaction(rr,current=>current?{...candidate,...current,finalReplayId:current.finalReplayId||candidate.finalReplayId||''}:candidate,{applyLocally:false});return tx.snapshot?.val()||candidate;}
