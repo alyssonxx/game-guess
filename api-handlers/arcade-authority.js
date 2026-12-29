@@ -254,8 +254,8 @@ function publicRewardFields(state) {
   }
   return out;
 }
-function publicArcadeFields(rank, rewards) {
-  const r = normalizeRank(rank), l = league(r.rp), rw = normalizeRewards(rewards, 'S1'), decorated = publicRewardFields(rw);
+function publicArcadeFields(rank, rewards, seasonId = 'S1') {
+  const r = normalizeRank(rank), l = league(r.rp), rw = normalizeRewards(rewards, seasonId), decorated = publicRewardFields(rw);
   const best = Object.entries(r.games).sort((a, b) => b[1].rp - a[1].rp || b[1].wins - a[1].wins)[0]?.[0] || '';
   return {
     arcadeWins: r.wins, arcadeLosses: r.losses, arcadePlayed: r.played, arcadeBestStreak: r.bestStreak,
@@ -392,7 +392,7 @@ async function settleArcadeMatch(db, uid, code) {
       const rankState = normalizeRank((await rankRef(db, seasonId, playerUid).get()).val());
       const rewards = await addRankRewards(db, playerUid, seasonId, settlement, rankState, entry);
       await updateSeasonHistory(db, seasonId, playerUid, rankState);
-      const publicFields = publicArcadeFields(rankState, rewards);
+      const publicFields = publicArcadeFields(rankState, rewards, seasonId);
       await db.ref('leaderboard/' + playerUid).update(publicFields);
       await db.ref('rankedSeasons/' + seasonId + '/leaderboard/' + playerUid).update(publicFields);
     }
@@ -589,7 +589,7 @@ function sanitizePublicRow(input) {
 }
 async function updatePublicArcade(db, uid, seasonId) {
   const [rankSnap, rewardSnap] = await Promise.all([rankRef(db, seasonId, uid).get(), rewardRef(db, uid).get()]);
-  const fields = publicArcadeFields(rankSnap.val(), rewardSnap.val());
+  const fields = publicArcadeFields(rankSnap.val(), rewardSnap.val(), seasonId);
   await Promise.all([
     db.ref('leaderboard/' + uid).update(fields),
     db.ref('rankedSeasons/' + seasonId + '/leaderboard/' + uid).update(fields)
