@@ -637,16 +637,19 @@ async function linkReplayToMatch(db, uid, replayId) {
 async function linkRematchToMatch(db, uid, code, rematchCode) {
   code = cleanCode(code); rematchCode = cleanCode(rematchCode);
   if (!validCode(code) || !validCode(rematchCode)) throw new Error('Código de revanche inválido.');
-  const [oldRoom, nextRoom, match] = await Promise.all([
+  const [oldRoom, nextRoom] = await Promise.all([
     db.ref('fightRooms/' + code).get().then(x => x.val()),
-    db.ref('fightRooms/' + rematchCode).get().then(x => x.val()),
-    db.ref('competitiveMatches/' + String((await getCurrentSeason(db)).id) + '/' + code).get().then(x => x.val()).catch(() => null)
+    db.ref('fightRooms/' + rematchCode).get().then(x => x.val())
   ]);
-  if (!oldRoom?.players?.[uid] || !nextRoom?.players?.[uid] || nextRoom.rematchOf !== code) throw new Error('A revanche não pertence a esta conta ou partida.');
-  if (!match || Number(match.authorityVersion) !== 1 || !match.players?.[uid]) return { linked: false };
+  if (!oldRoom?.players?.[uid] || !nextRoom?.players?.[uid] || nextRoom.rematchOf !== code) {
+    throw new Error('A revanche não pertence a esta conta ou partida.');
+  }
   const seasonId = String(oldRoom.rankedSeasonId || 'S1').toUpperCase();
-  await db.ref('competitiveMatches/' + seasonId + '/' + code + '/rematchCode').set(rematchCode);
-  await db.ref('competitiveMatches/' + seasonId + '/' + code + '/updatedAt').set(Date.now());
+  const matchRef = db.ref('competitiveMatches/' + seasonId + '/' + code);
+  const match = (await matchRef.get()).val();
+  if (!match || Number(match.authorityVersion) !== 1 || !match.players?.[uid]) return { linked: false };
+  await matchRef.child('rematchCode').set(rematchCode);
+  await matchRef.child('updatedAt').set(Date.now());
   return { linked: true };
 }
 async function runAction(db, uid, body) {
