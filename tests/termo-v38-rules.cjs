@@ -9,7 +9,7 @@ const readFirst = (...names) => {
 };
 const here = name => path.join(__dirname, name);
 const context = { window: {} };
-vm.runInNewContext(readFirst(here('termo-dictionary.js'), here('../main/termo-dictionary.js')), context);
+vm.runInNewContext(readFirst(here('../termo-dictionary.js'), here('termo-dictionary.js'), here('../main/termo-dictionary.js')), context);
 vm.runInNewContext(fs.readFileSync(here('termo-core.js'), 'utf8'), context);
 const core = context.window.GameGuessTermoCore;
 assert.ok(core, 'núcleo do Termo deve inicializar');
@@ -43,7 +43,7 @@ assert.ok(app.includes('TERMO_CORE?.isValid?.(word)'), 'UI checks the expanded l
 assert.ok(app.includes('statuses=evaluate(state.guesses[r],target)'), 'submitted guesses render position-aware green/yellow/gray feedback');
 assert.ok(app.includes('TERMO_CORE?.placeLetter?.(state.cells,state.cursor,l)'), 'UI deve usar o helper testado para posicionar letras');
 assert.ok(app.includes('TERMO_CORE?.backspace?.(state.cells,state.cursor)'), 'UI deve usar o helper testado para apagar letras');
-const html=readFirst(here('index.html'), here('../main/index.html'));
+const html=readFirst(here('../index.html'), here('index.html'), here('../main/index.html'));
 assert.ok(html.indexOf('/termo-dictionary.js?v=1.0.0')<html.indexOf('/termo-core.js?v=38.0.0'), 'dictionary must load before the Termo core');
 assert.ok(html.indexOf('/termo-core.js?v=38.0.0')<html.indexOf('/termo.js?v=38.0.0'), 'Termo core must load before the game UI');
 console.log('Termo V39: 6k+ local guesses, feedback colors, win path, keyboard and script order passed.');
