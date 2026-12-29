@@ -596,15 +596,23 @@ async function updatePublicArcade(db, uid, seasonId) {
   ]);
 }
 async function profileSync(db, uid, body) {
-  const season = await getCurrentSeason(db), row = sanitizePublicRow(body.row), seasonRow = sanitizePublicRow(body.seasonRow || body.row);
-  const seasonLabel = String(body.seasonLabel || season.label).slice(0, 50);
-  const [rankSnap, rewardSnap] = await Promise.all([rankRef(db, season.id, uid).get(), rewardRef(db, uid).get()]);
-  const fields = publicArcadeFields(rankSnap.val(), rewardSnap.val());
-  await Promise.all([
-    db.ref('leaderboard/' + uid).update({ ...row, ...fields }),
-    db.ref('rankedSeasons/' + season.id + '/leaderboard/' + uid).update({ ...seasonRow, ...fields, seasonId: season.id, seasonLabel })
+  // Never accept score, rating, RP, win/loss or reward values from the browser.
+  // The client may update only its display name; competitive fields are re-derived below.
+  const displayName = String(body.displayName || 'Jogador').replace(/[<>]/g, '').trim().slice(0, 20) || 'Jogador';
+  const season = await getCurrentSeason(db);
+  const [rankSnap, rewardSnap] = await Promise.all([
+    rankRef(db, season.id, uid).get(),
+    rewardRef(db, uid).get()
   ]);
-  return { updatedAt: Date.now(), seasonId: season.id };
+  const fields = publicArcadeFields(rankSnap.val(), rewardSnap.val(), season.id);
+  const updatedAt = Date.now();
+  await Promise.all([
+    db.ref('leaderboard/' + uid).update({ displayName, ...fields, updatedAt }),
+    db.ref('rankedSeasons/' + season.id + '/leaderboard/' + uid).update({
+      displayName, ...fields, seasonId: season.id, seasonLabel: season.label, updatedAt
+    })
+  ]);
+  return { updatedAt, seasonId: season.id };
 }
 async function archiveSeason(db, uid, seasonId) {
   if (!safeSeason(seasonId)) throw new Error('Temporada inválida.');
