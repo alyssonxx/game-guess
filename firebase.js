@@ -350,19 +350,55 @@ function mergeProfiles(local={},remote={}){
 function ratingOf(p={}){
   const mv=Object.values(p.multiverseWins||{}).reduce((a,b)=>a+num(b),0);
   return Math.max(0,Math.round(
-    num(p.highScore) + num(p.gamesWon)*18 + num(p.bestStreak)*30 + num(p.termWins)*15 + mv*8 + num(p.duelWins)*350 + Math.max(num(p.arcadeWins),num(p.kofWins))*260 + num(p.geoWins)*120
+    num(p.highScore) + num(p.gamesWon)*18 + num(p.bestStreak)*30 + num(p.termWins)*15 + mv*8 + num(p.duelWins)*350 + num(p.geoWins)*120
   ));
 }
 
 function leaderboardRow(profile, user=currentUser){
   const p=compactProfile(profile),rs=normalizeRankedStats(p.rankedStats),best=rs.bestMatch||{};
-  const legacyArcadePlayed=Math.max(num(p.arcadePlayed),num(p.kofPlayed)),legacyArcadeWins=Math.max(num(p.arcadeWins),num(p.kofWins)),legacyArcadeLosses=Math.max(num(p.arcadeLosses),num(p.kofLosses));
-  const ac=normalizeArcadeCompetitive(p.arcadeCompetitive),league=arcadeCompetitiveLeague(ac.rp,ac.played),rewardState=normalizeArcadeRewards(p.arcadeRewards),rewardDecor=rewardEquipPublic(rewardState);
-  const played=num(p.gamesPlayed)+num(p.termPlayed)+num(p.duelPlayed)+ac.played+num(p.geoPlayed),wins=num(p.gamesWon)+num(p.termWins)+num(p.duelWins)+ac.wins+num(p.geoWins);
-  const bestArcadeGame=bestCompetitiveGameKey(ac.games);
-  return {displayName:cleanName(p.nickname || user?.displayName || user?.email?.split('@')[0] || 'Jogador'),rating:ratingOf(p),wins:p.gamesWon,played:p.gamesPlayed,totalPlayed:played,totalWins:wins,bestStreak:p.bestStreak,duelWins:p.duelWins,duelLosses:p.duelLosses,bestScore:num(best.score)||p.highScore,bestMode:String(best.mode||bestStatKey(rs.modes)||bestNumericKey(p.modeRecords)||bestNumericKey(p.modeWins)||''),bestUniverse:String(best.universe||bestStatKey(rs.universes)||bestNumericKey(p.multiverseWins)||''),bestChallenge:String(best.challenge||bestStatKey(rs.challenges)||''),bestDifficulty:String(best.difficulty||bestStatKey(rs.difficulties)||''),arenaBestScore:num(rs.arena.bestScore)||p.duelBestScore,arenaMaxPlayers:num(rs.arena.maxPlayers),arenaPlayed:num(rs.arena.played)||p.duelPlayed,termBestMode:bestStatKey(rs.termo?.modes||{})||bestNumericKey(p.termModeWins),kofWins:p.kofWins,kofLosses:p.kofLosses,kofPlayed:p.kofPlayed,kofBestStreak:p.kofBestStreak,kofRating:p.kofRating,arcadeWins:ac.wins,arcadeLosses:ac.losses,arcadePlayed:ac.played,arcadeBestStreak:ac.bestStreak,arcadeCurrentStreak:ac.currentStreak,arcadeRp:ac.rp,arcadeRating:ac.rp,arcadeRankVersion:ARCADE_RANK_VERSION,arcadeDivision:league.label,arcadeDivisionIcon:league.icon,arcadePlacement:Math.min(ARCADE_PLACEMENT_MATCHES,ac.played),arcadePlacementTotal:ARCADE_PLACEMENT_MATCHES,arcadeGames:ac.games,bestArcadeGame,arcadeRewardTitle:rewardDecor.titleLabel,arcadeRewardTitleIcon:rewardDecor.titleIcon,arcadeRewardFrame:rewardDecor.frame,arcadeRewardBanner:rewardDecor.banner,arcadeRewardEffect:rewardDecor.effect,arcadeTournamentTrophies:rewardState.trophies.tournaments,legacyArcadePlayed,legacyArcadeWins,legacyArcadeLosses,geoWins:p.geoWins,geoPlayed:p.geoPlayed,geoBestScore:p.geoBestScore,accuracy:played?Math.round(wins/played*100):0,updatedAt:serverNow()};
+  const played=num(p.gamesPlayed)+num(p.termPlayed)+num(p.duelPlayed)+num(p.geoPlayed);
+  const wins=num(p.gamesWon)+num(p.termWins)+num(p.duelWins)+num(p.geoWins);
+  return {
+    displayName:cleanName(p.nickname || user?.displayName || user?.email?.split('@')[0] || 'Jogador'),
+    rating:ratingOf(p),wins:p.gamesWon,played:p.gamesPlayed,totalPlayed:played,totalWins:wins,
+    bestStreak:p.bestStreak,duelWins:p.duelWins,duelLosses:p.duelLosses,bestScore:num(best.score)||p.highScore,
+    bestMode:String(best.mode||bestStatKey(rs.modes)||bestNumericKey(p.modeRecords)||bestNumericKey(p.modeWins)||''),
+    bestUniverse:String(best.universe||bestStatKey(rs.universes)||bestNumericKey(p.multiverseWins)||''),
+    bestChallenge:String(best.challenge||bestStatKey(rs.challenges)||''),
+    bestDifficulty:String(best.difficulty||bestStatKey(rs.difficulties)||''),
+    arenaBestScore:num(rs.arena.bestScore)||p.duelBestScore,arenaMaxPlayers:num(rs.arena.maxPlayers),
+    arenaPlayed:num(rs.arena.played)||p.duelPlayed,
+    termBestMode:bestStatKey(rs.termo?.modes||{})||bestNumericKey(p.termModeWins),
+    geoWins:p.geoWins,geoPlayed:p.geoPlayed,geoBestScore:p.geoBestScore,
+    accuracy:played?Math.round(wins/played*100):0,updatedAt:serverNow()
+  };
 }
 
+async function arcadeAuthorityRequest(action,payload={}){
+  if(!currentUser)throw new Error('Faça login para acessar o serviço competitivo.');
+  const token=await currentUser.getIdToken();
+  const response=await fetch('/api/arcade-authority',{
+    method:'POST',headers:{'Content-Type':'application/json','Authorization':`Bearer ${token}`},
+    body:JSON.stringify({action,...(payload||{})})
+  });
+  const data=await response.json().catch(()=>({}));
+  if(!response.ok||!data.ok)throw new Error(data.error||'O serviço competitivo não respondeu corretamente.');
+  return data.result||{};
+}
+async function applyArcadeAuthoritySnapshot(snapshot,{flush=true}={}){
+  const seasonId=String(snapshot?.season?.id||snapshot?.seasonId||currentSeasonId()).toUpperCase();
+  const rank=normalizeArcadeCompetitive(snapshot?.rank||{});
+  const rewards=normalizeArcadeRewards(snapshot?.rewards||{});
+  arcadeRewardCache=rewards;
+  const local=localProfile();
+  const existingSeason=(local?.seasonProfile&&String(local.seasonProfile.seasonId||'').toUpperCase()===seasonId)?local.seasonProfile:{};
+  const next={...local,arcadeCompetitive:rank,arcadeRewards:rewards,
+    seasonProfile:{...existingSeason,seasonId,seasonLabel:String(snapshot?.season?.label||currentSeasonLabel()),arcadeCompetitive:rank}};
+  CORE()?.replaceProfile?.(next);
+  window.dispatchEvent(new CustomEvent('gameguess:arcade-rewards',{detail:{state:rewards}}));
+  if(flush)await flushProfile(next);
+  return {rank,rewards,profile:next,seasonId};
+}
 async function flushProfile(profile){
   if(!configured || !currentUser || !db)return;
   const source=profile||localProfile();
@@ -378,10 +414,10 @@ async function flushProfile(profile){
     const payload=tx.snapshot?.val()||{};
     const merged=compactProfile(mergeProfiles(local,payload.profile||{}));
     const mergedSeason=mergeSeasonProfiles(localSeason,payload.seasonProfile||{});
-    await Promise.all([
-      set(ref(db,`leaderboard/${currentUser.uid}`),leaderboardRow(merged,currentUser)),
-      set(ref(db,`rankedSeasons/${currentSeasonId()}/leaderboard/${currentUser.uid}`),{...leaderboardRow(mergedSeason,currentUser),seasonId:currentSeasonId(),seasonLabel:currentSeasonLabel()})
-    ]);
+    await arcadeAuthorityRequest('profileSync',{
+      displayName,
+      seasonLabel:currentSeasonLabel()
+    });
   }catch(e){console.warn('Firebase sync:',e);}
 }
 
@@ -854,32 +890,10 @@ function arcadeSettlementPlayer(state,gameState,won,transfer,gameTransfer){
   return {result:won?'win':'loss',beforeRp:state.rp,delta:globalDelta,afterRp:Math.max(0,state.rp+globalDelta),beforePlayed:state.played,beforeGameRp:gameState.rp,gameDelta,afterGameRp:Math.max(0,gameState.rp+gameDelta),beforeGamePlayed:gameState.played};
 }
 async function ensureArcadeRankedSettlement(code){
-  if(!db||!code)return null;code=String(code).trim().toUpperCase();
-  const room=(await get(ref(db,`fightRooms/${code}`))).val();
-  if(!room||room.status!=='finished'||!room.winnerUid||room.ranked===false)return null;
-  const ids=Object.keys(room.players||{});if(ids.length!==2||!ids.includes(room.winnerUid))throw new Error('A luta não possui dois jogadores válidos.');
-  const loserUid=ids.find(uid=>uid!==room.winnerUid);if(!loserUid)throw new Error('Não foi possível identificar o perdedor.');
-  const seasonId=String(room.rankedSeasonId||currentSeasonId()).toUpperCase(),game=safeKey(room.arcadeGame||'kf2k2mp2');
-  const mr=ref(db,`arcadeRankedMatches/${seasonId}/${code}`),existing=await get(mr);
-  let settlement=existing.val();
-  if(!settlement){
-    const [winnerState,loserState]=await Promise.all([readArcadeRankState(seasonId,room.winnerUid),readArcadeRankState(seasonId,loserUid)]);
-    const wg=normalizeArcadeCompetitiveGame(winnerState.games?.[game]),lg=normalizeArcadeCompetitiveGame(loserState.games?.[game]);
-    const transfer=arcadeCompetitiveTransfer(winnerState.rp,loserState.rp,winnerState.played,loserState.played);
-    const gameTransfer=arcadeCompetitiveTransfer(wg.rp,lg.rp,wg.played,lg.played);
-    const now=serverNow();
-    const matchId=`${seasonId}_${code}`;
-    const candidate={version:ARCADE_RANK_VERSION,matchId,code,seasonId,game,winnerUid:room.winnerUid,loserUid,createdAt:now,finishedAt:Number(room.finishedAt||now),sourceRoomCode:code,sourceType:room.tournamentCode?'tournament':'ranked',tournamentCode:String(room.tournamentCode||''),tournamentMatchId:String(room.tournamentMatchId||''),finishReason:String(room.finishReason||'confirmed'),resultVotes:{...(room.resultVotes||{})},players:{
-      [room.winnerUid]:{uid:room.winnerUid,...arcadeSettlementPlayer(winnerState,wg,true,transfer,gameTransfer)},
-      [loserUid]:{uid:loserUid,...arcadeSettlementPlayer(loserState,lg,false,transfer,gameTransfer)}
-    }};
-    const tx=await runTransaction(mr,current=>current||candidate,{applyLocally:false});settlement=tx.snapshot?.val()||candidate;
-  }
-  const inboxPatch={};for(const uid of ids)inboxPatch[`arcadeRankedInbox/${uid}/${code}`]={seasonId,code,createdAt:Number(settlement.createdAt||serverNow())};
-  await update(ref(db),inboxPatch).catch(e=>console.warn('Arcade ranked inbox:',e));
-  await ensureCompetitiveMatchRecord(settlement,room).catch(e=>console.warn('Competitive match core:',e));
-  return settlement;
+  if(!currentUser||!db||!code)return null;
+  return arcadeAuthorityRequest('settle',{code:String(code).trim().toUpperCase()});
 }
+
 function applyArcadeSettlementToState(current={},settlement={},uid=''){
   const state=normalizeArcadeCompetitive(current),entry=settlement?.players?.[uid];if(!entry)return state;
   const code=String(settlement.code||'').toUpperCase();if(state.appliedMatches?.[code])return state;
@@ -900,22 +914,14 @@ async function mirrorArcadeRewards(state,{flush=true}={}){
 }
 async function ensureArcadeRewardProfile(){
   if(!currentUser||!db)return normalizeArcadeRewards(localProfile()?.arcadeRewards||{});
-  const rr=arcadeRewardProfileRef();
-  const tx=await runTransaction(rr,current=>current?normalizeArcadeRewards(current):normalizeArcadeRewards(localProfile()?.arcadeRewards||{}),{applyLocally:false});
-  return mirrorArcadeRewards(tx.snapshot?.val()||blankArcadeRewards());
+  const snapshot=await arcadeAuthorityRequest('state');
+  const applied=await applyArcadeAuthoritySnapshot(snapshot,{flush:false});
+  return applied.rewards;
 }
-async function transactArcadeRewards(mutator){
-  if(!currentUser||!db)throw new Error('Faça login para usar as recompensas Arcade.');
-  const rr=arcadeRewardProfileRef();
-  const tx=await runTransaction(rr,current=>{
-    const state=normalizeArcadeRewards(current||localProfile()?.arcadeRewards||{}),next=mutator(state);
-    if(!next)return;
-    next.version=ARCADE_REWARD_VERSION;next.revision=clampInt(state.revision)+1;next.updatedAt=serverNow();return normalizeArcadeRewards(next);
-  },{applyLocally:false});
-  const state=normalizeArcadeRewards(tx.snapshot?.val()||{});arcadeRewardCache=state;
-  if(tx.committed)await mirrorArcadeRewards(state);else await mirrorArcadeRewards(state,{flush:false});
-  return {committed:tx.committed,state};
+async function transactArcadeRewards(){
+  throw new Error('As recompensas agora são processadas exclusivamente pelo servidor.');
 }
+
 async function applyArcadeRankedRewards(settlement,rankState,entry){
   if(!currentUser||!settlement?.code||!entry)return {awarded:false};
   const seasonId=String(settlement.seasonId||currentSeasonId()).toUpperCase(),code=String(settlement.code).toUpperCase(),claimKey=`${seasonId}_${code}`,won=entry.result==='win';
@@ -948,65 +954,66 @@ async function applyArcadeRankedRewards(settlement,rankState,entry){
   return {awarded:Boolean(result.committed),...(claim||{}),coins:result.state.coins,state:result.state};
 }
 async function claimArcadeTournamentReward(code){
-  if(!currentUser||!db||!code)return {awarded:false};code=String(code).toUpperCase();
-  const t=(await get(arcadeTournamentRef(code))).val();if(!t||t.status!=='finished')return {awarded:false,reason:'not-finished'};
-  let placement=0;if(t.championUid===currentUser.uid)placement=1;else if(t.runnerUpUid===currentUser.uid)placement=2;else if(t.thirdPlaceUid===currentUser.uid)placement=3;else return {awarded:false,reason:'outside-podium'};
-  const base=placement===1?{coins:300,xp:150,label:'Campeão'}:placement===2?{coins:150,xp:80,label:'Vice-campeão'}:{coins:80,xp:50,label:'3º lugar'};
-  const result=await transactArcadeRewards(state=>{
-    if(state.tournamentClaims[code])return;
-    const now=serverNow(),unlocked=[];const grant=id=>{if(rewardCatalogItem(id)&&!state.unlocks[id]){rewardUnlock(state,id,now);unlocked.push(id);}};
-    if(placement===1){state.trophies.tournaments=clampInt(state.trophies.tournaments)+1;for(const id of ['title_campeao',...(state.trophies.tournaments>=3?['frame_champion']:[])])grant(id);}
-    const pass=applyBattlePassProgress(state,base.xp,now,grant),coins=base.coins+pass.coins;state.coins+=coins;state.earned+=coins;
-    state.tournamentClaims[code]={at:now,placement,label:base.label,coins,trophies:state.trophies.tournaments,passXp:base.xp,passRewards:pass.rewards,unlocked};return state;
-  });
-  return {awarded:Boolean(result.committed),placement,claim:result.state.tournamentClaims?.[code],coins:result.state.coins,state:result.state};
+  if(!currentUser||!db||!code)return {awarded:false};
+  const result=await arcadeAuthorityRequest('claimTournament',{code:String(code).toUpperCase()});
+  if(result.state)await applyArcadeAuthoritySnapshot({season:{id:currentSeasonId(),label:currentSeasonLabel()},rank:await readArcadeRankState(currentSeasonId(),currentUser.uid),rewards:result.state});
+  return result;
 }
 async function buyArcadeRewardItem(itemId){
-  itemId=String(itemId||'');const item=rewardCatalogItem(itemId);if(!item||item.source!=='shop'||!item.price)throw new Error('Item inválido.');
-  const before=await ensureArcadeRewardProfile();if(before.unlocks[itemId])return {bought:false,reason:'owned',state:before};if(before.coins<item.price)return {bought:false,reason:'coins',need:item.price-before.coins,state:before};
-  const result=await transactArcadeRewards(state=>{if(state.unlocks[itemId]||state.coins<item.price)return;const now=serverNow();state.coins-=item.price;state.spent+=item.price;state.purchases[itemId]={at:now,price:item.price};rewardUnlock(state,itemId,now);return state;});
-  return {bought:Boolean(result.committed),item,state:result.state};
+  const result=await arcadeAuthorityRequest('buyItem',{itemId:String(itemId||'')});
+  if(result.state)await applyArcadeAuthoritySnapshot({season:{id:currentSeasonId(),label:currentSeasonLabel()},rank:await readArcadeRankState(currentSeasonId(),currentUser.uid),rewards:result.state});
+  return result;
 }
 async function equipArcadeRewardItem(itemId){
-  itemId=String(itemId||'');const item=rewardCatalogItem(itemId);if(!item)throw new Error('Cosmético inválido.');if(!['title','frame','banner','effect'].includes(item.type))throw new Error('Este item é usado no editor de Avatar 3D.');
-  const result=await transactArcadeRewards(state=>{if(!state.unlocks[itemId])return;state.equipped[item.type]=itemId;return state;});
-  return {equipped:Boolean(result.committed),item,state:result.state};
+  const result=await arcadeAuthorityRequest('equipItem',{itemId:String(itemId||'')});
+  if(result.state)await applyArcadeAuthoritySnapshot({season:{id:currentSeasonId(),label:currentSeasonLabel()},rank:await readArcadeRankState(currentSeasonId(),currentUser.uid),rewards:result.state});
+  return result;
 }
+
+
 function getArcadeRewards(){return normalizeArcadeRewards(arcadeRewardCache||localProfile()?.arcadeRewards||{});}
 function watchArcadeRewards(cb=()=>{}){
   if(!currentUser||!db){const state=normalizeArcadeRewards(localProfile()?.arcadeRewards||{});arcadeRewardCache=state;cb(state);return()=>{};}
   return onValue(arcadeRewardProfileRef(),snap=>{const state=normalizeArcadeRewards(snap.val()||{});arcadeRewardCache=state;mirrorArcadeRewards(state).catch(()=>{});cb(state);},e=>console.warn('Arcade rewards listener:',e));
 }
-async function applyArcadeSettlementForCurrentUser(settlement){
-  if(!currentUser||!settlement?.code)return {recorded:false,reason:'invalid'};
-  const uid=currentUser.uid,entry=settlement.players?.[uid];if(!entry)return {recorded:false,reason:'not-player'};
-  const seasonId=String(settlement.seasonId||currentSeasonId()).toUpperCase(),sr=arcadeRankStateRef(seasonId,uid);
-  const tx=await runTransaction(sr,current=>{const cur=normalizeArcadeCompetitive(current||{});if(cur.appliedMatches?.[settlement.code])return;return applyArcadeSettlementToState(cur,settlement,uid);},{applyLocally:false});
-  let state=normalizeArcadeCompetitive(tx.snapshot?.val()||{});
-  if(!tx.committed){state=await readArcadeRankState(seasonId,uid);await saveArcadeSeasonHistory(state,seasonId).catch(()=>{});
-  const reward=await applyArcadeRankedRewards(settlement,state,entry).catch(e=>{console.warn('Arcade rewards backfill:',e);return {awarded:false};});await remove(ref(db,`arcadeRankedInbox/${uid}/${settlement.code}`)).catch(()=>{});await writeCompetitiveMatchReceipt(settlement,state,reward).catch(()=>{});return {recorded:false,reason:'already-recorded',reward,state};}
-  const local=localProfile(),seasonLocal=(local?.seasonProfile&&String(local.seasonProfile.seasonId||'').toUpperCase()===seasonId)?local.seasonProfile:{};
-  const next={...local,arcadeCompetitive:state,seasonProfile:{...seasonLocal,seasonId,seasonLabel:currentSeasonLabel(),arcadeCompetitive:state}};
-  CORE()?.replaceProfile?.(next);await flushProfile(next);
-  await remove(ref(db,`arcadeRankedInbox/${uid}/${settlement.code}`)).catch(()=>{});
-  await saveArcadeSeasonHistory(state,seasonId).catch(()=>{});
-  const league=arcadeCompetitiveLeague(state.rp,state.played),gameState=normalizeArcadeCompetitiveGame(state.games?.[settlement.game]);
-  const reward=await applyArcadeRankedRewards(settlement,state,entry).catch(e=>{console.warn('Arcade rewards:',e);return {awarded:false,error:String(e?.message||e)};});
-  await writeCompetitiveMatchReceipt(settlement,state,reward).catch(e=>console.warn('Competitive receipt:',e));
-  return {recorded:true,matchId:settlement.matchId||`${seasonId}_${settlement.code}`,won:entry.result==='win',game:settlement.game,delta:Math.round(finite(entry.delta,0)),gameDelta:Math.round(finite(entry.gameDelta,0)),rp:state.rp,gameRp:gameState.rp,division:league.label,divisionIcon:league.icon,placement:Math.min(ARCADE_PLACEMENT_MATCHES,state.played),placementTotal:ARCADE_PLACEMENT_MATCHES,reward,state};
+async function applyArcadeSettlementForCurrentUser(result){
+  if(!currentUser||!result?.settlement?.code||!result?.rank)return {recorded:false,reason:'invalid'};
+  const entry=result.settlement.players?.[currentUser.uid];
+  if(!entry)return {recorded:false,reason:'not-player'};
+  const applied=await applyArcadeAuthoritySnapshot({
+    season:{id:result.settlement.seasonId,label:currentSeasonLabel()},
+    rank:result.rank,rewards:result.rewards
+  });
+  const state=applied.rank,gameState=normalizeArcadeCompetitiveGame(state.games?.[result.settlement.game]);
+  const league=arcadeCompetitiveLeague(state.rp,state.played);
+  return {recorded:Boolean(result.recorded),matchId:result.settlement.matchId||`${result.settlement.seasonId}_${result.settlement.code}`,
+    won:entry.result==='win',game:result.settlement.game,delta:Math.round(finite(entry.delta,0)),
+    gameDelta:Math.round(finite(entry.gameDelta,0)),rp:state.rp,gameRp:gameState.rp,
+    division:league.label,divisionIcon:league.icon,placement:Math.min(ARCADE_PLACEMENT_MATCHES,state.played),
+    placementTotal:ARCADE_PLACEMENT_MATCHES,reward:result.rewards,state};
 }
+
 async function recordArcadeMatchResult(code,gameKey=''){
-  if(!currentUser||!db||!code)throw new Error('Faça login para registrar a partida ranqueada.');code=String(code).toUpperCase();
-  const room=(await get(ref(db,`fightRooms/${code}`))).val();if(!room?.players?.[currentUser.uid]||room.status!=='finished'||!room.winnerUid)throw new Error('A partida ainda não possui resultado confirmado.');
-  if(room.ranked===false)return {recorded:false,reason:'casual'};
-  const settlement=await ensureArcadeRankedSettlement(code);if(!settlement)throw new Error('Não foi possível gerar o resultado competitivo.');
-  return applyArcadeSettlementForCurrentUser(settlement);
+  if(!currentUser||!db||!code)throw new Error('Faça login para registrar a partida ranqueada.');
+  const result=await arcadeAuthorityRequest('settle',{code:String(code).toUpperCase()});
+  return applyArcadeSettlementForCurrentUser(result);
 }
 async function syncPendingArcadeRanked(){
-  if(!currentUser||!db)return 0;const uid=currentUser.uid,snap=await get(ref(db,`arcadeRankedInbox/${uid}`)).catch(()=>null),items=Object.values(snap?.val?.()||{}).sort((a,b)=>Number(a.createdAt||0)-Number(b.createdAt||0)).slice(0,25);let done=0;
-  for(const item of items){try{const seasonId=String(item.seasonId||currentSeasonId()).toUpperCase(),code=String(item.code||'').toUpperCase();if(!code)continue;const settlement=(await get(ref(db,`arcadeRankedMatches/${seasonId}/${code}`))).val()||await ensureArcadeRankedSettlement(code);if(settlement){await applyArcadeSettlementForCurrentUser(settlement);done++;}}catch(e){console.warn('Arcade ranked pending:',item,e);}}
+  if(!currentUser||!db)return 0;
+  const snap=await get(ref(db,`arcadeRankedInbox/${currentUser.uid}`)).catch(()=>null);
+  const items=Object.values(snap?.val?.()||{}).sort((a,b)=>Number(a.createdAt||0)-Number(b.createdAt||0)).slice(0,25);
+  let done=0;
+  for(const item of items){
+    try{
+      const code=String(item.code||'').toUpperCase();if(!code)continue;
+      const result=await arcadeAuthorityRequest('settle',{code});
+      await applyArcadeSettlementForCurrentUser(result);done++;
+    }catch(e){console.warn('Arcade ranked pending:',item,e);}
+  }
   return done;
 }
+
+
 
 async function createArcadeTournament(options={}){
   if(!currentUser)throw new Error('Faça login para criar um torneio.');
@@ -1143,9 +1150,12 @@ async function getArcadeCompetitiveProfile(uid=currentUser?.uid){
   ]);let rewards=null;if(self)rewards=await ensureArcadeRewardProfile().catch(()=>getArcadeRewards());return {uid,season:{...currentSeason},row:rowSnap.val()||{},avatar,history,matches,rivals,publicProfile:publicSnap.val()||{},rewards,finalRank:finalRankSnap?.val?.()||null,tournaments};
 }
 async function claimArcadeSeasonPlacementReward(seasonId=currentSeasonId()){
-  if(!currentUser||!db)throw new Error('Faça login.');seasonId=String(seasonId||currentSeasonId()).toUpperCase();const [metaSnap,rankSnap]=await Promise.all([get(ref(db,`rankedSeasons/${seasonId}/meta`)),get(ref(db,`rankedSeasons/${seasonId}/finalRanks/${currentUser.uid}`))]);const meta=metaSnap.val()||{},rank=Number(rankSnap.val()?.rank||rankSnap.val()||0);if(!meta.finalized||!rank)throw new Error('A classificação final desta temporada ainda não foi publicada.');const reward=ARCADE_SEASON_PLACEMENT_REWARDS.find(x=>rank<=x.max);if(!reward)return {awarded:false,reason:'outside-top100'};
-  const result=await transactArcadeRewards(state=>{if(state.seasonPlacementClaims[seasonId])return;const now=serverNow(),unlocked=[];const grant=id=>{if(rewardCatalogItem(id)&&!state.unlocks[id]){rewardUnlock(state,id,now);unlocked.push(id);}};for(const id of reward.unlocks)grant(id);state.coins+=reward.coins;state.earned+=reward.coins;state.seasonPlacementClaims[seasonId]={at:now,rank,coins:reward.coins,label:reward.label,unlocked};return state;});return {awarded:Boolean(result.committed),rank,reward,claim:result.state.seasonPlacementClaims?.[seasonId],state:result.state};
+  const result=await arcadeAuthorityRequest('claimSeason',{seasonId:String(seasonId||currentSeasonId()).toUpperCase()});
+  if(result.state)await applyArcadeAuthoritySnapshot({season:{id:String(seasonId||currentSeasonId()).toUpperCase(),label:currentSeasonLabel()},rank:await readArcadeRankState(seasonId,currentUser.uid),rewards:result.state});
+  return result;
 }
+
+
 function listenArcadeGameRanking(gameKey,limit=20,cb=()=>{}){if(!configured||!currentUser||!db){cb([]);return()=>{};}gameKey=safeKey(gameKey);const take=Math.max(1,Math.min(100,Number(limit)||20)),q=query(ref(db,`rankedSeasons/${currentSeasonId()}/leaderboard`),orderByChild(`arcadeGames/${gameKey}/rp`),limitToLast(Math.max(take,40)));return onValue(q,snap=>{const rows=Object.entries(snap.val()||{}).map(([uid,v])=>({uid,...v,gameRp:clampInt(v?.arcadeGames?.[gameKey]?.rp),gamePlayed:clampInt(v?.arcadeGames?.[gameKey]?.played),gameWins:clampInt(v?.arcadeGames?.[gameKey]?.wins),gameLosses:clampInt(v?.arcadeGames?.[gameKey]?.losses)})).filter(x=>x.gamePlayed>0||x.gameRp>0).sort((a,b)=>b.gameRp-a.gameRp||b.gameWins-a.gameWins).slice(0,take);cb(rows);},e=>{console.warn('Game ranking:',e);cb([]);});}
 async function listArcadePublicTournaments(){if(!currentUser||!db)return[];const snap=await get(ref(db,'arcadeTournaments')),now=serverNow();return Object.values(snap.val()||{}).filter(t=>t?.visibility!=='private'&&['waiting','playing'].includes(t?.status)&&Number(t.expiresAt||0)>now).sort((a,b)=>Number(b.createdAt||0)-Number(a.createdAt||0)).slice(0,30);}
 
@@ -1695,9 +1705,18 @@ async function getArcadeChallengeBoard(uid=currentUser?.uid){
   const weekly=[{id:`weekly_${week}_play8`,period:'weekly',key:week,label:'Jogue 8 partidas Ranked',goal:8,value:thisWeek.length,coins:120,xp:150},{id:`weekly_${week}_win4`,period:'weekly',key:week,label:'Vença 4 partidas Ranked',goal:4,value:wins(thisWeek),coins:160,xp:200},{id:`weekly_${week}_games4`,period:'weekly',key:week,label:'Jogue todos os 4 jogos competitivos',goal:4,value:uniqueGames(thisWeek),coins:180,xp:220}];
   const state=uid===currentUser?.uid?await ensureArcadeRewardProfile().catch(()=>getArcadeRewards()):null;for(const c of [...daily,...weekly]){c.done=c.value>=c.goal;c.claimed=Boolean(state?.challengeClaims?.[c.id]);}return {daily,weekly,day,week};
 }
-async function claimArcadeChallenge(challengeId){if(!currentUser)throw new Error('Faça login.');const board=await getArcadeChallengeBoard(currentUser.uid),c=[...board.daily,...board.weekly].find(x=>x.id===challengeId);if(!c||!c.done)throw new Error('Este desafio ainda não foi concluído.');const result=await transactArcadeRewards(state=>{state.challengeClaims=state.challengeClaims||{};if(state.challengeClaims[c.id])return;const now=serverNow(),unlocked=[];const grant=id=>{if(rewardCatalogItem(id)&&!state.unlocks[id]){rewardUnlock(state,id,now);unlocked.push(id);}};const pass=applyBattlePassProgress(state,c.xp,now,grant);const coins=c.coins+pass.coins;state.coins+=coins;state.earned+=coins;state.challengeClaims[c.id]={at:now,coins:c.coins,xp:c.xp,passRewards:pass.rewards};return state;});return {claimed:Boolean(result.committed),challenge:c,state:result.state};}
+async function claimArcadeChallenge(challengeId){
+  const result=await arcadeAuthorityRequest('claimChallenge',{challengeId:String(challengeId||'')});
+  if(result.state)await applyArcadeAuthoritySnapshot({season:{id:currentSeasonId(),label:currentSeasonLabel()},rank:await readArcadeRankState(currentSeasonId(),currentUser.uid),rewards:result.state});
+  return result;
+}
 
-async function archiveSeasonForCurrentUser(seasonId,stateOverride=null){if(!currentUser||!db||!seasonId)return null;const state=normalizeArcadeCompetitive(stateOverride||localProfile()?.seasonProfile?.arcadeCompetitive||{}),league=arcadeCompetitiveLeague(state.rp,state.played),payload={seasonId:String(seasonId).toUpperCase(),finalRp:state.rp,peakRp:Math.max(state.rp,clampInt(localProfile()?.seasonProfile?.peakRp||0)),division:league.label,divisionIcon:league.icon,played:state.played,wins:state.wins,losses:state.losses,bestStreak:state.bestStreak,games:state.games,archivedAt:serverNow()};await update(ref(db,`arcadeSeasonHistory/${currentUser.uid}/${String(seasonId).toUpperCase()}`),payload);return payload;}
+
+async function archiveSeasonForCurrentUser(seasonId,stateOverride=null){
+  if(!currentUser||!db||!seasonId)return null;
+  return arcadeAuthorityRequest('archiveSeason',{seasonId:String(seasonId).toUpperCase()});
+}
+
 
 async function createArcadeFriendChallenge(targetUid,{game='kf2k2mp2',ranked=true}={}){if(!currentUser)throw new Error('Faça login.');targetUid=String(targetUid||'');if(!targetUid||targetUid===currentUser.uid)throw new Error('Jogador inválido.');if(!validArcadeTournamentGame(game))throw new Error('Jogo competitivo inválido.');const roomCode=await createFightRoom({arcadeGame:game,ranked});const now=serverNow(),challengeId=`${currentUser.uid.slice(0,8)}_${roomCode}`;await set(ref(db,`gameInvites/${targetUid}/${currentUser.uid}`),{type:'arcade-challenge',challengeId,fromUid:currentUser.uid,fromName:publicName(),game,roomCode,ranked:Boolean(ranked),createdAt:now,expiresAt:now+15*60*1000});await update(ref(db,`fightRooms/${roomCode}`),{challengeFromUid:currentUser.uid,challengeToUid:targetUid,challengeId});return {roomCode,game,challengeId};}
 async function acceptArcadeFriendChallenge(fromUid){if(!currentUser||!db)throw new Error('Faça login.');fromUid=String(fromUid||'');const rr=ref(db,`gameInvites/${currentUser.uid}/${fromUid}`),invite=(await get(rr)).val();if(!invite||!['arcade-challenge','arcade-rematch'].includes(invite.type)||Number(invite.expiresAt||0)<=serverNow())throw new Error('Desafio expirado ou inválido.');await joinFightRoom(invite.roomCode,invite.game);await remove(rr);return {roomCode:String(invite.roomCode).toUpperCase(),game:String(invite.game),fromUid};}
