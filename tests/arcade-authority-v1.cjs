@@ -43,7 +43,7 @@ assert.equal(rules.arcadeRewardProfiles.$uid['.write'], false);
 assert.equal(rules.arcadeRankedInbox.$uid.$code['.write'], false);
 assert.equal(rules.competitiveMatches.$seasonId.$code['.write'], false);
 assert.equal(rules.arcadeRankedLocks['.write'], false);
-assert.ok(rules.fightRooms.$code.forfeitUid['.validate'].includes('auth.uid === newData.val()'));
+assert.ok(rules.fightRooms.$code.forfeitUid['.validate'].includes('newData.val() === auth.uid'));
 assert.ok(rules.fightRooms.$code.disconnectLoserUid['.validate'].includes('45000'));
 
 const firebase = fs.readFileSync('firebase.js', 'utf8');
