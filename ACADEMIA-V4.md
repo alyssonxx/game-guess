@@ -1,4 +1,4 @@
-# Game Guess V37.0.0 — Academia V4 e rankings por modalidade
+# Game Guess V49.0.0 — Academia V4 e rankings por modalidade
 
 ## Academia
 - Caderno de erros persistente no navegador, com revisão espaçada: duas revisões corretas consecutivas retiram a questão do caderno.
