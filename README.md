@@ -1,9 +1,8 @@
-# Game Guess V22.0.1 — Stop & Room Isolation Hotfix
+# Game Guess V49.0.0
 
-Correção do encerramento e apuração do Stop, validação semântica por categoria, prevenção de respostas após o prazo, limpeza do tabuleiro ao entrar em uma nova sala e identificação automática do jogo pelo código.
+Base do projeto Game Guess: jogos clássicos, Quiz, Termo, Arcade competitivo, salas multiplayer, jogos de mesa e Academia para concursos.
 
-
-Atualização V22 sobre a base V21.1.0. Mantém os jogos, o Arcade, o Quiz, o sistema competitivo existente e as integrações já presentes. A atualização amplia a área de mesas e desafios com novos jogos online, visual premium e uma infraestrutura compartilhada de salas.
+A V49 transfere RP e a economia Arcade para o servidor, bloqueia alterações diretas dos registros competitivos pelo navegador e adiciona testes de regressão para o fluxo de liquidação.
 
 ## Jogos
 
@@ -28,11 +27,11 @@ Atualização V22 sobre a base V21.1.0. Mantém os jogos, o Arcade, o Quiz, o si
 
 ## Instalação e publicação
 
-Leia `DEPLOY-V22.md`. Esta versão altera as regras do Realtime Database: publique o arquivo completo `database.rules.json` em Firebase Console → Realtime Database → Rules. Não cole esse arquivo em Storage Rules.
+Leia `DEPLOY-V49.md` e `SECURITY-ARCADE.md` para a segurança e publicação desta versão. Esta versão altera as regras do Realtime Database: publique o arquivo completo `database.rules.json` em Firebase Console → Realtime Database → Rules. Não cole esse arquivo em Storage Rules.
 
 ## Testes locais
 
-Execute `npm test`. O comando roda a lógica das mesas V22, verificações das regras Firebase, testes de Paciência/Blackjack/Dominó, regras das salas de cartas e regras GeoGuess. Também valide JavaScript e JSON antes do deploy.
+Execute `npm test`. O fluxo inclui verificações de sintaxe, testes de segurança do serviço Arcade, regressões da Academia, ranking, Termo, Stop, Quiz, jogos de mesa, salas, GeoGuess e responsividade. A suíte não substitui testes de partidas reais com duas contas no Firebase.
 
 ## Limitações conhecidas da primeira V22
 
@@ -48,3 +47,12 @@ Execute `npm test`. O comando roda a lógica das mesas V22, verificações das r
 - **V22.0.0:** Premium Table Games, Truco Paulista, Buraco Aberto, Stop, desenho/adivinhação, Batalha Naval, Damas; Dominó tradicional/duplas/Burrinho; salas públicas/privadas, chat, histórico, espectadores, reconexão e privacidade de mãos/frotas; drag-and-drop de Paciência e Dominó.
 - **V21.1.0:** mesas visuais para Paciência, Blackjack e Dominó; correção do renderizador de cartas de Paciência.
 - **V21.0.0:** Paciência, Blackjack e Dominó; primeira infraestrutura de mesas; correção da criação de salas KOF.
+
+
+## Segurança competitiva — V49
+
+RP, vitórias/derrotas do Arcade, moedas, desbloqueios, loja e recompensas agora são calculados pelo endpoint autenticado `/api/arcade-authority`, atendido pelo dispatcher único `api/[...path].js`. O navegador não pode gravar diretamente os registros de ranking, liquidação, recompensas ou histórico competitivo canônico.
+
+**Antes de publicar:** configure na Vercel as variáveis de servidor `FIREBASE_SERVICE_ACCOUNT_JSON` e `FIREBASE_DATABASE_URL` com a conta de serviço do mesmo projeto Firebase; publique o `database.rules.json` desta versão em Realtime Database → Rules. A conta de serviço nunca deve ser exposta em variáveis `NEXT_PUBLIC_*` nem enviada ao navegador. Veja [SECURITY-ARCADE.md](SECURITY-ARCADE.md).
+
+O histórico geral legado de jogos que ainda calculam resultados no navegador permanece somente leitura no ranking público. Esses jogos precisam de validação server-side própria antes de voltar a atualizar pontuação pública com garantia de integridade.

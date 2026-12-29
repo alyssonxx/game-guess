@@ -11,9 +11,9 @@ const readFirst = (...names) => {
   for (const name of names) { try { return fs.readFileSync(name, 'utf8'); } catch {} }
   throw new Error(`arquivo não encontrado: ${names.join(', ')}`);
 };
-const dictionarySrc = readFirst(here('termo-dictionary.js'), here('../main/termo-dictionary.js'));
-const coreSrc = fs.readFileSync(here('termo-core.js'), 'utf8');
-const appSrc = fs.readFileSync(here('termo.js'), 'utf8');
+const dictionarySrc = readFirst(here('../termo-dictionary.js'), here('termo-dictionary.js'), here('../main/termo-dictionary.js'));
+const coreSrc = readFirst(here('../termo-core.js'), here('termo-core.js'), here('../main/termo-core.js'));
+const appSrc = readFirst(here('../termo.js'), here('termo.js'), here('../main/termo.js'));
 
 function makeStorage() {
   const map = new Map();
