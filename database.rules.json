@@ -25,7 +25,7 @@
         "arcadeRp"
       ],
       "$uid": {
-        ".write": "auth != null && auth.uid === $uid",
+        ".write": false,
         ".validate": "newData.hasChildren(['displayName','rating','wins','played','bestStreak','duelWins','duelLosses','updatedAt']) && newData.child('rating').isNumber() && newData.child('rating').val() >= 0 && newData.child('wins').isNumber() && newData.child('played').isNumber() && newData.child('duelWins').isNumber() && newData.child('duelLosses').isNumber() && (!newData.child('bestScore').exists() || newData.child('bestScore').isNumber()) && (!newData.child('arenaBestScore').exists() || newData.child('arenaBestScore').isNumber()) && (!newData.child('arenaMaxPlayers').exists() || newData.child('arenaMaxPlayers').isNumber())"
       }
     },
@@ -156,7 +156,7 @@
             "arcadeGames/xmvsfur1/rp"
           ],
           "$uid": {
-            ".write": "auth != null && auth.uid === $uid",
+            ".write": false,
             ".validate": "newData.hasChildren(['displayName','rating','wins','played','bestStreak','duelWins','duelLosses','updatedAt']) && newData.child('rating').isNumber() && newData.child('rating').val() >= 0 && newData.child('wins').isNumber() && newData.child('played').isNumber() && newData.child('duelWins').isNumber() && newData.child('duelLosses').isNumber() && (!newData.child('bestScore').exists() || newData.child('bestScore').isNumber()) && (!newData.child('arenaBestScore').exists() || newData.child('arenaBestScore').isNumber()) && (!newData.child('arenaMaxPlayers').exists() || newData.child('arenaMaxPlayers').isNumber())"
           }
         },
@@ -202,6 +202,15 @@
         },
         "rankedSystemVersion": {
           ".validate": "!newData.exists() || newData.val() === 2"
+        },
+        "finishReason": {
+          ".validate": "!newData.exists() || (newData.isString() && (newData.val() === 'confirmed' || newData.val() === 'forfeit' || newData.val() === 'disconnect'))"
+        },
+        "forfeitUid": {
+          ".validate": "!newData.exists() || (auth != null && newData.isString() && newData.val() === auth.uid && newData.parent().child('players').child(auth.uid).exists() && newData.parent().child('winnerUid').val() !== auth.uid)"
+        },
+        "disconnectLoserUid": {
+          ".validate": "!newData.exists() || (auth != null && newData.isString() && newData.val() !== auth.uid && newData.parent().child('winnerUid').val() === auth.uid && newData.parent().child('players').child(newData.val()).exists() && newData.parent().child('players').child(newData.val()).child('connectionState').val() === 'disconnected' && newData.parent().child('players').child(newData.val()).child('disconnectedAt').isNumber() && now >= newData.parent().child('players').child(newData.val()).child('disconnectedAt').val() + 45000)"
         }
       }
     },
@@ -286,7 +295,7 @@
       "$seasonId": {
         ".read": "auth != null",
         "$uid": {
-          ".write": "auth != null && auth.uid === $uid",
+          ".write": false,
           ".validate": "!newData.exists() || (newData.child('version').val() === 2 && newData.child('rp').isNumber() && newData.child('rp').val() >= 0 && newData.child('rp').val() <= 999999 && newData.child('played').isNumber() && newData.child('wins').isNumber() && newData.child('losses').isNumber() && newData.child('played').val() === newData.child('wins').val() + newData.child('losses').val() && newData.child('currentStreak').isNumber() && newData.child('bestStreak').isNumber() && newData.child('revision').isNumber() && newData.child('updatedAt').isNumber() && newData.child('games').exists() && newData.child('appliedMatches').exists())"
         }
       }
@@ -295,7 +304,7 @@
       "$seasonId": {
         ".read": "auth != null",
         "$code": {
-          ".write": "auth != null && !data.exists() && root.child('fightRooms').child($code).child('status').val() === 'finished' && root.child('fightRooms').child($code).child('ranked').val() !== false && root.child('fightRooms').child($code).child('players').child(auth.uid).exists()",
+          ".write": false,
           ".validate": "newData.child('version').val() === 2 && newData.child('code').val() === $code && newData.child('seasonId').val() === $seasonId && newData.child('game').isString() && newData.child('winnerUid').val() === root.child('fightRooms').child($code).child('winnerUid').val() && newData.child('loserUid').isString() && newData.child('players').child(newData.child('winnerUid').val()).child('result').val() === 'win' && newData.child('players').child(newData.child('loserUid').val()).child('result').val() === 'loss' && newData.child('players').child(newData.child('winnerUid').val()).child('delta').isNumber() && newData.child('players').child(newData.child('winnerUid').val()).child('delta').val() >= 0 && newData.child('players').child(newData.child('winnerUid').val()).child('delta').val() <= 56 && newData.child('players').child(newData.child('loserUid').val()).child('delta').isNumber() && newData.child('players').child(newData.child('loserUid').val()).child('delta').val() <= 0 && newData.child('players').child(newData.child('loserUid').val()).child('delta').val() >= -56"
         }
       }
@@ -304,7 +313,7 @@
       "$uid": {
         ".read": "auth != null && auth.uid === $uid",
         "$code": {
-          ".write": "auth != null && ((!newData.exists() && auth.uid === $uid) || (!data.exists() && newData.child('code').val() === $code && root.child('arcadeRankedMatches').child(newData.child('seasonId').val()).child($code).child('players').child($uid).exists() && root.child('arcadeRankedMatches').child(newData.child('seasonId').val()).child($code).child('players').child(auth.uid).exists()))",
+          ".write": false,
           ".validate": "!newData.exists() || (newData.child('seasonId').isString() && newData.child('code').val() === $code && newData.child('createdAt').isNumber())"
         }
       }
@@ -312,7 +321,7 @@
     "arcadeRewardProfiles": {
       "$uid": {
         ".read": "auth != null && auth.uid === $uid",
-        ".write": "auth != null && auth.uid === $uid",
+        ".write": false,
         ".validate": "!newData.exists() || (newData.child('version').val() === 1 && newData.child('coins').isNumber() && newData.child('coins').val() >= 0 && newData.child('coins').val() <= 9999999 && newData.child('earned').isNumber() && newData.child('earned').val() >= 0 && newData.child('spent').isNumber() && newData.child('spent').val() >= 0 && newData.child('earned').val() >= newData.child('spent').val() && newData.child('coins').val() === newData.child('earned').val() - newData.child('spent').val() && newData.child('revision').isNumber() && newData.child('revision').val() >= 0 && newData.child('updatedAt').isNumber() && newData.child('unlocks').exists() && newData.child('equipped').exists() && newData.child('trophies').child('tournaments').isNumber() && newData.child('trophies').child('tournaments').val() >= 0 && (!newData.child('seasonPass').exists() || (newData.child('seasonPass').child('seasonId').isString() && newData.child('seasonPass').child('xp').isNumber() && newData.child('seasonPass').child('level').isNumber())) && (!newData.child('seasonPlacementClaims').exists() || newData.child('seasonPlacementClaims').hasChildren()))"
       }
     },
@@ -326,7 +335,7 @@
     "arcadeSeasonHistory": {
       "$uid": {
         ".read": "auth != null",
-        ".write": "auth != null && auth.uid === $uid",
+        ".write": false,
         "$seasonId": {
           ".validate": "!newData.exists() || (newData.child('seasonId').val() === $seasonId && newData.child('currentRp').isNumber() && newData.child('peakRp').isNumber() && newData.child('played').isNumber() && newData.child('wins').isNumber() && newData.child('losses').isNumber() && newData.child('updatedAt').isNumber())"
         }
@@ -343,7 +352,7 @@
       "$seasonId": {
         ".read": "auth != null",
         "$code": {
-          ".write": "auth != null && root.child('fightRooms').child($code).child('players').child(auth.uid).exists() && root.child('fightRooms').child($code).child('status').val() === 'finished'",
+          ".write": false,
           ".validate": "!newData.exists() || (newData.child('version').val() === 1 && newData.child('code').val() === $code && newData.child('seasonId').val() === $seasonId && newData.child('game').isString() && newData.child('winnerUid').val() === root.child('fightRooms').child($code).child('winnerUid').val() && newData.child('players').child(newData.child('winnerUid').val()).exists())"
         }
       }
@@ -507,6 +516,10 @@
         ".write": "auth != null && auth.uid === $uid",
         ".validate": "!newData.exists() || (newData.child('schemaVersion').val() === 1 && newData.child('updatedAt').isNumber() && newData.child('payload').exists())"
       }
+    },
+    "arcadeRankedLocks": {
+      ".read": false,
+      ".write": false
     }
   }
 }
