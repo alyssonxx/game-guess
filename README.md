@@ -1,9 +1,8 @@
-# Game Guess V49.0.0 — Segurança competitiva e economia Arcade
+# Game Guess V49.0.0
 
-Correção do encerramento e apuração do Stop, validação semântica por categoria, prevenção de respostas após o prazo, limpeza do tabuleiro ao entrar em uma nova sala e identificação automática do jogo pelo código.
+Base do projeto Game Guess: jogos clássicos, Quiz, Termo, Arcade competitivo, salas multiplayer, jogos de mesa e Academia para concursos.
 
-
-Atualização V22 sobre a base V21.1.0. Mantém os jogos, o Arcade, o Quiz, o sistema competitivo existente e as integrações já presentes. A atualização amplia a área de mesas e desafios com novos jogos online, visual premium e uma infraestrutura compartilhada de salas.
+A V49 transfere RP e a economia Arcade para o servidor, bloqueia alterações diretas dos registros competitivos pelo navegador e adiciona testes de regressão para o fluxo de liquidação.
 
 ## Jogos
 
@@ -28,7 +27,7 @@ Atualização V22 sobre a base V21.1.0. Mantém os jogos, o Arcade, o Quiz, o si
 
 ## Instalação e publicação
 
-Leia `DEPLOY-V22.md`. Esta versão altera as regras do Realtime Database: publique o arquivo completo `database.rules.json` em Firebase Console → Realtime Database → Rules. Não cole esse arquivo em Storage Rules.
+Leia `DEPLOY-V49.md` e `SECURITY-ARCADE.md` para a segurança e publicação desta versão. Esta versão altera as regras do Realtime Database: publique o arquivo completo `database.rules.json` em Firebase Console → Realtime Database → Rules. Não cole esse arquivo em Storage Rules.
 
 ## Testes locais
 
