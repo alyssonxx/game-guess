@@ -211,6 +211,16 @@
         },
         "disconnectLoserUid": {
           ".validate": "!newData.exists() || (auth != null && newData.isString() && newData.val() !== auth.uid && newData.parent().child('winnerUid').val() === auth.uid && newData.parent().child('players').child(newData.val()).exists() && newData.parent().child('players').child(newData.val()).child('connectionState').val() === 'disconnected' && newData.parent().child('players').child(newData.val()).child('disconnectedAt').isNumber() && now >= newData.parent().child('players').child(newData.val()).child('disconnectedAt').val() + 45000)"
+        },
+        "players": {
+          "$uid": {
+            "disconnectedAt": {
+              ".validate": "!newData.exists() || (auth != null && auth.uid === $uid && newData.isNumber() && newData.val() >= 0 && newData.val() <= now)"
+            },
+            "connectionState": {
+              ".validate": "!newData.exists() || (auth != null && auth.uid === $uid && newData.isString() && (newData.val() === 'online' || newData.val() === 'disconnected'))"
+            }
+          }
         }
       }
     },
