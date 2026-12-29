@@ -1,5 +1,6 @@
 import asset from '../api-handlers/asset.js';
 import academy from '../api-handlers/academy.js';
+import arcadeAuthority from '../api-handlers/arcade-authority.js';
 import cs16Config from '../api-handlers/cs16-config.js';
 import geoguessConfig from '../api-handlers/geoguess-config.js';
 import geoguessMap from '../api-handlers/geoguess-map.js';
@@ -18,6 +19,7 @@ import word from '../api-handlers/word.js';
 const HANDLERS = Object.freeze({
   asset,
   academy,
+  'arcade-authority': arcadeAuthority,
   'cs16-config': cs16Config,
   'geoguess-config': geoguessConfig,
   'geoguess-map': geoguessMap,
