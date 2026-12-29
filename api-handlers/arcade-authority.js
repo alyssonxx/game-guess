@@ -421,3 +421,250 @@ async function settleArcadeMatch(db, uid, code) {
     await lockRef.transaction(current => current?.token === lockToken ? null : current, { applyLocally: false }).catch(() => {});
   }
 }
+
+async function transactReward(db, uid, seasonId, mutator) {
+  const ref = rewardRef(db, uid);
+  let changed = false;
+  await ref.transaction(current => {
+    const state = normalizeRewards(current, seasonId);
+    const next = mutator(state);
+    if (!next) return;
+    next.revision = clamp(state.revision + 1, 0, 99999999);
+    next.updatedAt = Date.now();
+    changed = true;
+    return next;
+  }, { applyLocally: false });
+  return { state: normalizeRewards((await ref.get()).val(), seasonId), changed };
+}
+async function updateSeasonHistory(db, seasonId, uid, rank) {
+  const r = normalizeRank(rank), l = league(r.rp), ref = db.ref('arcadeSeasonHistory/' + uid + '/' + seasonId);
+  await ref.transaction(current => {
+    const prior = safeObject(current);
+    return {
+      ...prior, seasonId, label: seasonId, currentRp: r.rp,
+      peakRp: Math.max(clamp(prior.peakRp, 0, 999999), r.rp),
+      played: r.played, wins: r.wins, losses: r.losses, bestStreak: r.bestStreak,
+      division: l.label, divisionIcon: l.icon, games: r.games, updatedAt: Date.now()
+    };
+  }, { applyLocally: false });
+}
+async function claimTournamentReward(db, uid, code, seasonId) {
+  code = cleanCode(code);
+  if (!validCode(code)) throw new Error('Código de torneio inválido.');
+  const tournament = (await db.ref('arcadeTournaments/' + code).get()).val();
+  const placement = await verifyTournament(tournament, code, db);
+  const position = placement.championUid === uid ? 1 : placement.runnerUpUid === uid ? 2 : placement.thirdPlaceUid === uid ? 3 : 0;
+  if (!position) return { awarded: false, reason: 'outside-podium' };
+  const base = position === 1 ? { coins: 300, xp: 150, label: 'Campeão' } : position === 2 ? { coins: 150, xp: 80, label: 'Vice-campeão' } : { coins: 80, xp: 50, label: '3º lugar' };
+  const result = await transactReward(db, uid, seasonId, state => {
+    if (state.tournamentClaims[code]) return;
+    const now = Date.now(), unlocked = [];
+    const grant = id => { const before = Boolean(state.unlocks[id]); rewardUnlock(state, id, now); if (!before && state.unlocks[id]) unlocked.push(id); };
+    if (position === 1) {
+      state.trophies.tournaments = clamp(state.trophies.tournaments + 1, 0, 999999);
+      grant('title_campeao');
+      if (state.trophies.tournaments >= 3) grant('frame_champion');
+    }
+    const pass = applyPass(state, base.xp, now, grant, seasonId);
+    const coins = base.coins + pass.coins;
+    state.coins += coins; state.earned += coins;
+    state.tournamentClaims[code] = { at: now, placement: position, label: base.label, coins, trophies: state.trophies.tournaments, passXp: base.xp, passRewards: pass.rewards, unlocked };
+    return state;
+  });
+  await updatePublicArcade(db, uid, seasonId);
+  return { awarded: result.changed, placement: position, claim: result.state.tournamentClaims[code], coins: result.state.coins, state: result.state };
+}
+async function claimSeasonReward(db, uid, seasonId) {
+  const [metaSnap, rankSnap] = await Promise.all([
+    db.ref('rankedSeasons/' + seasonId + '/meta').get(),
+    db.ref('rankedSeasons/' + seasonId + '/finalRanks/' + uid).get()
+  ]);
+  const meta = metaSnap.val() || {}, raw = rankSnap.val();
+  const rank = Number(raw?.rank ?? raw ?? 0);
+  if (!meta.finalized || !Number.isInteger(rank) || rank < 1) throw new Error('A classificação final desta temporada ainda não foi publicada.');
+  const reward = SEASON_REWARDS.find(x => rank <= x.max);
+  if (!reward) return { awarded: false, reason: 'outside-top100', rank };
+  const result = await transactReward(db, uid, seasonId, state => {
+    if (state.seasonPlacementClaims[seasonId]) return;
+    const now = Date.now(), unlocked = [];
+    for (const id of reward.unlocks) {
+      const was = Boolean(state.unlocks[id]); rewardUnlock(state, id, now);
+      if (!was && state.unlocks[id]) unlocked.push(id);
+    }
+    state.coins += reward.coins; state.earned += reward.coins;
+    state.seasonPlacementClaims[seasonId] = { at: now, rank, coins: reward.coins, label: reward.label, unlocked };
+    return state;
+  });
+  await updatePublicArcade(db, uid, seasonId);
+  return { awarded: result.changed, rank, reward, claim: result.state.seasonPlacementClaims[seasonId], state: result.state };
+}
+async function challengeForUser(db, uid, seasonId, now) {
+  const day = dailyKey(now), week = weeklyKey(now);
+  const matchesRaw = (await db.ref('competitiveMatches/' + seasonId).get()).val() || {};
+  const matches = Object.values(matchesRaw).filter(m => m?.authorityVersion === 1 && m?.players?.[uid] && Number(m.finishedAt || 0) > 0);
+  const startDay = Date.parse(day + 'T00:00:00Z');
+  const d = new Date(now), dow = d.getUTCDay() || 7;
+  const startWeek = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - dow + 1);
+  const today = matches.filter(m => Number(m.finishedAt) >= startDay);
+  const thisWeek = matches.filter(m => Number(m.finishedAt) >= startWeek);
+  const wins = list => list.filter(m => m.winnerUid === uid).length;
+  const uniqueGames = list => new Set(list.map(m => m.game)).size;
+  return [
+    { id: 'daily_' + day + '_play2', coins: 25, xp: 30, goal: 2, value: today.length },
+    { id: 'daily_' + day + '_win1', coins: 35, xp: 40, goal: 1, value: wins(today) },
+    { id: 'daily_' + day + '_games2', coins: 30, xp: 35, goal: 2, value: uniqueGames(today) },
+    { id: 'weekly_' + week + '_play8', coins: 120, xp: 150, goal: 8, value: thisWeek.length },
+    { id: 'weekly_' + week + '_win4', coins: 160, xp: 200, goal: 4, value: wins(thisWeek) },
+    { id: 'weekly_' + week + '_games4', coins: 180, xp: 220, goal: 4, value: uniqueGames(thisWeek) }
+  ].find(c => c.id === String(arguments[4] || '')) || { day, week };
+}
+async function claimChallengeReward(db, uid, seasonId, challengeId) {
+  const now = Date.now(), day = dailyKey(now), week = weeklyKey(now);
+  const data = await db.ref('competitiveMatches/' + seasonId).get();
+  const matches = Object.values(data.val() || {}).filter(m => m?.authorityVersion === 1 && m?.players?.[uid] && Number(m.finishedAt || 0) > 0);
+  const startDay = Date.parse(day + 'T00:00:00Z');
+  const d = new Date(now), dow = d.getUTCDay() || 7;
+  const startWeek = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - dow + 1);
+  const today = matches.filter(m => Number(m.finishedAt) >= startDay);
+  const thisWeek = matches.filter(m => Number(m.finishedAt) >= startWeek);
+  const countWins = list => list.filter(m => m.winnerUid === uid).length;
+  const countGames = list => new Set(list.map(m => m.game)).size;
+  const challenges = [
+    { id: 'daily_' + day + '_play2', coins: 25, xp: 30, goal: 2, value: today.length },
+    { id: 'daily_' + day + '_win1', coins: 35, xp: 40, goal: 1, value: countWins(today) },
+    { id: 'daily_' + day + '_games2', coins: 30, xp: 35, goal: 2, value: countGames(today) },
+    { id: 'weekly_' + week + '_play8', coins: 120, xp: 150, goal: 8, value: thisWeek.length },
+    { id: 'weekly_' + week + '_win4', coins: 160, xp: 200, goal: 4, value: countWins(thisWeek) },
+    { id: 'weekly_' + week + '_games4', coins: 180, xp: 220, goal: 4, value: countGames(thisWeek) }
+  ];
+  const challenge = challenges.find(x => x.id === challengeId);
+  if (!challenge || challenge.value < challenge.goal) throw new Error('Este desafio ainda não foi concluído.');
+  const result = await transactReward(db, uid, seasonId, state => {
+    if (state.challengeClaims[challenge.id]) return;
+    const grant = id => rewardUnlock(state, id, now);
+    const pass = applyPass(state, challenge.xp, now, grant, seasonId);
+    const total = challenge.coins + pass.coins;
+    state.coins += total; state.earned += total;
+    state.challengeClaims[challenge.id] = { at: now, coins: challenge.coins, xp: challenge.xp, passRewards: pass.rewards };
+    return state;
+  });
+  await updatePublicArcade(db, uid, seasonId);
+  return { claimed: result.changed, challenge, state: result.state };
+}
+async function buyReward(db, uid, seasonId, itemId) {
+  const item = SHOP[String(itemId || '')];
+  if (!item) throw new Error('Item da loja inválido.');
+  const result = await transactReward(db, uid, seasonId, state => {
+    if (state.unlocks[itemId]) return;
+    if (state.coins < item.price) throw new Error('Moedas insuficientes.');
+    const now = Date.now();
+    state.coins -= item.price; state.spent += item.price;
+    state.purchases[itemId] = { at: now, price: item.price };
+    state.unlocks[itemId] = now;
+    return state;
+  });
+  await updatePublicArcade(db, uid, seasonId);
+  return { bought: result.changed, item: { id: itemId, type: item.type, price: item.price }, state: result.state };
+}
+async function equipReward(db, uid, seasonId, itemId) {
+  const type = ITEM_TYPES[String(itemId || '')];
+  if (!type || !['title', 'frame', 'banner', 'effect'].includes(type)) throw new Error('Cosmético inválido para equipar.');
+  const result = await transactReward(db, uid, seasonId, state => {
+    if (!state.unlocks[itemId]) throw new Error('Você ainda não desbloqueou este cosmético.');
+    state.equipped[type] = itemId;
+    return state;
+  });
+  await updatePublicArcade(db, uid, seasonId);
+  return { equipped: result.changed, item: { id: itemId, type }, state: result.state };
+}
+function sanitizePublicRow(input) {
+  const src = safeObject(input), out = {};
+  const numeric = ['rating', 'wins', 'played', 'totalPlayed', 'totalWins', 'bestStreak', 'duelWins', 'duelLosses', 'bestScore', 'arenaBestScore', 'arenaMaxPlayers', 'arenaPlayed', 'geoWins', 'geoPlayed', 'geoBestScore', 'accuracy'];
+  for (const key of numeric) if (src[key] !== undefined) out[key] = clamp(src[key], 0, key === 'rating' || key === 'bestScore' || key === 'geoBestScore' ? 1000000000 : 10000000);
+  const strings = ['displayName', 'bestMode', 'bestUniverse', 'bestChallenge', 'bestDifficulty', 'termBestMode'];
+  for (const key of strings) if (src[key] !== undefined) out[key] = String(src[key] || '').slice(0, key === 'displayName' ? 20 : 80);
+  out.displayName = out.displayName || 'Jogador';
+  out.updatedAt = Date.now();
+  return out;
+}
+async function updatePublicArcade(db, uid, seasonId) {
+  const [rankSnap, rewardSnap] = await Promise.all([rankRef(db, seasonId, uid).get(), rewardRef(db, uid).get()]);
+  const fields = publicArcadeFields(rankSnap.val(), rewardSnap.val());
+  await Promise.all([
+    db.ref('leaderboard/' + uid).update(fields),
+    db.ref('rankedSeasons/' + seasonId + '/leaderboard/' + uid).update(fields)
+  ]);
+}
+async function profileSync(db, uid, body) {
+  const season = await getCurrentSeason(db), row = sanitizePublicRow(body.row), seasonRow = sanitizePublicRow(body.seasonRow || body.row);
+  const seasonLabel = String(body.seasonLabel || season.label).slice(0, 50);
+  const [rankSnap, rewardSnap] = await Promise.all([rankRef(db, season.id, uid).get(), rewardRef(db, uid).get()]);
+  const fields = publicArcadeFields(rankSnap.val(), rewardSnap.val());
+  await Promise.all([
+    db.ref('leaderboard/' + uid).update({ ...row, ...fields }),
+    db.ref('rankedSeasons/' + season.id + '/leaderboard/' + uid).update({ ...seasonRow, ...fields, seasonId: season.id, seasonLabel })
+  ]);
+  return { updatedAt: Date.now(), seasonId: season.id };
+}
+async function archiveSeason(db, uid, seasonId) {
+  if (!safeSeason(seasonId)) throw new Error('Temporada inválida.');
+  const snap = await rankRef(db, seasonId, uid).get(), rank = normalizeRank(snap.val()), l = league(rank.rp);
+  const ref = db.ref('arcadeSeasonHistory/' + uid + '/' + seasonId);
+  await ref.transaction(current => {
+    const old = safeObject(current);
+    return { ...old, seasonId, label: seasonId, finalRp: rank.rp, currentRp: rank.rp, peakRp: Math.max(clamp(old.peakRp, 0, 999999), rank.rp), division: l.label, divisionIcon: l.icon, played: rank.played, wins: rank.wins, losses: rank.losses, bestStreak: rank.bestStreak, games: rank.games, archivedAt: Date.now() };
+  }, { applyLocally: false });
+  return (await ref.get()).val();
+}
+async function runAction(db, uid, body) {
+  const action = String(body.action || '');
+  const season = await getCurrentSeason(db);
+  if (action === 'state') {
+    const [rankSnap, rewardSnap] = await Promise.all([rankRef(db, season.id, uid).get(), rewardRef(db, uid).get()]);
+    return { season, rank: normalizeRank(rankSnap.val()), rewards: normalizeRewards(rewardSnap.val(), season.id) };
+  }
+  if (action === 'profileSync') return profileSync(db, uid, body);
+  if (action === 'settle') return settleArcadeMatch(db, uid, body.code);
+  if (action === 'claimTournament') return claimTournamentReward(db, uid, body.code, season.id);
+  if (action === 'claimSeason') return claimSeasonReward(db, uid, String(body.seasonId || season.id).toUpperCase());
+  if (action === 'claimChallenge') return claimChallengeReward(db, uid, season.id, String(body.challengeId || ''));
+  if (action === 'buyItem') return buyReward(db, uid, season.id, String(body.itemId || ''));
+  if (action === 'equipItem') return equipReward(db, uid, season.id, String(body.itemId || ''));
+  if (action === 'archiveSeason') return archiveSeason(db, uid, String(body.seasonId || ''));
+  throw new Error('Ação de economia Arcade inválida.');
+}
+const rateWindows = new Map();
+function allowRequest(uid) {
+  const now = Date.now(), current = rateWindows.get(uid);
+  if (!current || now - current.start > 60000) { rateWindows.set(uid, { start: now, count: 1 }); return true; }
+  current.count += 1;
+  return current.count <= 40;
+}
+function respond(res, status, payload) {
+  res.statusCode = status;
+  res.setHeader('Content-Type', 'application/json; charset=utf-8');
+  res.setHeader('Cache-Control', 'no-store');
+  res.end(JSON.stringify(payload));
+}
+export default async function handler(req, res) {
+  if (req.method !== 'POST') return respond(res, 405, { error: 'Método não permitido.' });
+  try {
+    const header = String(req.headers?.authorization || req.headers?.Authorization || '');
+    const token = header.startsWith('Bearer ') ? header.slice(7) : '';
+    if (!token) return respond(res, 401, { error: 'Autenticação necessária.' });
+    const { auth, db } = await quotaServices();
+    const decoded = await auth.verifyIdToken(token, true);
+    const uid = String(decoded.uid || '');
+    if (!uid || !allowRequest(uid)) return respond(res, 429, { error: 'Muitas solicitações. Aguarde um minuto.' });
+    let body = req.body || {};
+    if (typeof body === 'string') { try { body = JSON.parse(body); } catch { body = {}; } }
+    if (!body || typeof body !== 'object' || JSON.stringify(body).length > 32768) return respond(res, 400, { error: 'Solicitação inválida.' });
+    const result = await runAction(db, uid, body);
+    return respond(res, 200, { ok: true, result });
+  } catch (error) {
+    const message = String(error?.message || 'Falha ao processar a solicitação.');
+    const status = message.includes('não validado') || message.includes('não foi concluído') || message.includes('não confere') || message.includes('não corresponde') || message.includes('inválido') || message.includes('incompleta') ? 400 : message.includes('Outra partida') ? 409 : 500;
+    if (status === 500) console.error('[arcade-authority]', error);
+    return respond(res, status, { error: status === 500 ? 'Serviço competitivo indisponível.' : message });
+  }
+}
