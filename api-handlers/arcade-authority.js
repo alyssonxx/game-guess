@@ -71,7 +71,12 @@ const ITEM_TYPES = {
   banner_gold: 'banner', banner_platinum: 'banner', banner_master: 'banner', banner_grandmaster: 'banner', banner_veteran: 'banner',
   banner_retrowave: 'banner', banner_cosmic: 'banner', banner_top100: 'banner', banner_top50: 'banner', banner_top10: 'banner',
   effect_diamond: 'effect', effect_flame: 'effect', effect_crown: 'effect', effect_streak: 'effect', effect_pulse: 'effect',
-  effect_sparks: 'effect', effect_champion: 'effect'
+  effect_sparks: 'effect', effect_champion: 'effect',
+  avatar_gloves_bronze: 'avatar', avatar_jacket_competitor: 'avatar', avatar_shoes_gold: 'avatar',
+  avatar_outfit_neon: 'avatar', avatar_aura_diamond: 'avatar', avatar_pose_master: 'avatar', avatar_crown_grandmaster: 'avatar',
+  avatar_hair_pixel: 'avatar', avatar_mask_shadow: 'avatar', avatar_jacket_cyber: 'avatar', avatar_aura_neon: 'avatar',
+  avatar_pose_victory: 'avatar', avatar_outfit_retrowave: 'avatar', avatar_dragon_aura: 'avatar',
+  avatar_hair_season: 'avatar', avatar_jacket_season: 'avatar', avatar_mask_arcade: 'avatar', avatar_aura_season: 'avatar'
 };
 
 const clamp = (value, min, max) => Math.max(min, Math.min(max, Math.round(Number(value) || 0)));
@@ -269,13 +274,6 @@ function publicArcadeFields(rank, rewards, seasonId = 'S1') {
 }
 function rankRef(db, seasonId, uid) { return db.ref('arcadeRankedPlayers/' + seasonId + '/' + uid); }
 function rewardRef(db, uid) { return db.ref('arcadeRewardProfiles/' + uid); }
-async function updateSeasonHistory(db, seasonId, uid, rank) {
-  const r = normalizeRank(rank), l = league(r.rp);
-  await db.ref('arcadeSeasonHistory/' + uid + '/' + seasonId).update({
-    seasonId, label: seasonId, currentRp: r.rp, peakRp: r.rp, played: r.played, wins: r.wins,
-    losses: r.losses, bestStreak: r.bestStreak, division: l.label, divisionIcon: l.icon, games: r.games, updatedAt: Date.now()
-  });
-}
 async function addRankRewards(db, uid, seasonId, settlement, rankState, entry) {
   const ref = rewardRef(db, uid), claimKey = seasonId + '_' + settlement.code, won = entry.result === 'win';
   let result;
@@ -345,7 +343,17 @@ async function settleArcadeMatch(db, uid, code) {
   try {
     const matchRef = db.ref('arcadeRankedMatches/' + seasonId + '/' + code);
     let settlement = (await matchRef.get()).val();
-    if (!settlement || Number(settlement.authorityVersion) !== 1) {
+    const expectedPlayers = [winnerUid, loserUid].sort();
+    const savedPlayers = Object.keys(safeObject(settlement?.players)).sort();
+    const savedIsValid = settlement && Number(settlement.authorityVersion) === 1 &&
+      settlement.code === code && settlement.seasonId === seasonId &&
+      settlement.winnerUid === winnerUid && settlement.loserUid === loserUid &&
+      settlement.game === String(room.arcadeGame || 'kf2k2mp2') &&
+      savedPlayers.length === 2 && savedPlayers.every((id, index) => id === expectedPlayers[index]) &&
+      settlement.players?.[winnerUid]?.result === 'win' && settlement.players?.[loserUid]?.result === 'loss' &&
+      Number.isFinite(Number(settlement.players?.[winnerUid]?.delta)) &&
+      Number.isFinite(Number(settlement.players?.[loserUid]?.delta));
+    if (!savedIsValid) {
       const [winnerSnap, loserSnap] = await Promise.all([rankRef(db, seasonId, winnerUid).get(), rankRef(db, seasonId, loserUid).get()]);
       const winner = normalizeRank(winnerSnap.val()), loser = normalizeRank(loserSnap.val());
       const game = String(room.arcadeGame || 'kf2k2mp2');
@@ -498,26 +506,6 @@ async function claimSeasonReward(db, uid, seasonId) {
   await updatePublicArcade(db, uid, seasonId);
   return { awarded: result.changed, rank, reward, claim: result.state.seasonPlacementClaims[seasonId], state: result.state };
 }
-async function challengeForUser(db, uid, seasonId, now) {
-  const day = dailyKey(now), week = weeklyKey(now);
-  const matchesRaw = (await db.ref('competitiveMatches/' + seasonId).get()).val() || {};
-  const matches = Object.values(matchesRaw).filter(m => m?.authorityVersion === 1 && m?.players?.[uid] && Number(m.finishedAt || 0) > 0);
-  const startDay = Date.parse(day + 'T00:00:00Z');
-  const d = new Date(now), dow = d.getUTCDay() || 7;
-  const startWeek = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - dow + 1);
-  const today = matches.filter(m => Number(m.finishedAt) >= startDay);
-  const thisWeek = matches.filter(m => Number(m.finishedAt) >= startWeek);
-  const wins = list => list.filter(m => m.winnerUid === uid).length;
-  const uniqueGames = list => new Set(list.map(m => m.game)).size;
-  return [
-    { id: 'daily_' + day + '_play2', coins: 25, xp: 30, goal: 2, value: today.length },
-    { id: 'daily_' + day + '_win1', coins: 35, xp: 40, goal: 1, value: wins(today) },
-    { id: 'daily_' + day + '_games2', coins: 30, xp: 35, goal: 2, value: uniqueGames(today) },
-    { id: 'weekly_' + week + '_play8', coins: 120, xp: 150, goal: 8, value: thisWeek.length },
-    { id: 'weekly_' + week + '_win4', coins: 160, xp: 200, goal: 4, value: wins(thisWeek) },
-    { id: 'weekly_' + week + '_games4', coins: 180, xp: 220, goal: 4, value: uniqueGames(thisWeek) }
-  ].find(c => c.id === String(arguments[4] || '')) || { day, week };
-}
 async function claimChallengeReward(db, uid, seasonId, challengeId) {
   const now = Date.now(), day = dailyKey(now), week = weeklyKey(now);
   const data = await db.ref('competitiveMatches/' + seasonId).get();
@@ -624,6 +612,43 @@ async function archiveSeason(db, uid, seasonId) {
   }, { applyLocally: false });
   return (await ref.get()).val();
 }
+async function linkReplayToMatch(db, uid, replayId) {
+  replayId = String(replayId || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 120);
+  if (!replayId) throw new Error('Replay inválido.');
+  const replay = (await db.ref('arcadeReplays/' + replayId).get()).val();
+  if (!replay || replay.uploaderUid !== uid) throw new Error('Replay não pertence a esta conta.');
+  const code = cleanCode(replay.room);
+  if (!validCode(code)) return { linked: false, reason: 'not-ranked-room' };
+  const room = (await db.ref('fightRooms/' + code).get()).val();
+  if (!room || room.status !== 'finished' || !room.players?.[uid]) throw new Error('A partida do replay não foi validada.');
+  const seasonId = String(room.rankedSeasonId || 'S1').toUpperCase();
+  const matchRef = db.ref('competitiveMatches/' + seasonId + '/' + code);
+  const match = (await matchRef.get()).val();
+  if (!match || Number(match.authorityVersion) !== 1 || !match.players?.[uid]) throw new Error('A partida ainda não possui registro competitivo validado.');
+  const replayMeta = {
+    id: replayId, visibility: String(replay.visibility || 'participants'),
+    inputReplay: Boolean(replay.inputReplay), audio: Boolean(replay.audio),
+    uploadedAt: clamp(replay.uploadedAt, 0, 9999999999999), uploaderUid: uid
+  };
+  await matchRef.child('replays/' + replayId).set(replayMeta);
+  await matchRef.child('updatedAt').set(Date.now());
+  return { linked: true, code, seasonId };
+}
+async function linkRematchToMatch(db, uid, code, rematchCode) {
+  code = cleanCode(code); rematchCode = cleanCode(rematchCode);
+  if (!validCode(code) || !validCode(rematchCode)) throw new Error('Código de revanche inválido.');
+  const [oldRoom, nextRoom, match] = await Promise.all([
+    db.ref('fightRooms/' + code).get().then(x => x.val()),
+    db.ref('fightRooms/' + rematchCode).get().then(x => x.val()),
+    db.ref('competitiveMatches/' + String((await getCurrentSeason(db)).id) + '/' + code).get().then(x => x.val()).catch(() => null)
+  ]);
+  if (!oldRoom?.players?.[uid] || !nextRoom?.players?.[uid] || nextRoom.rematchOf !== code) throw new Error('A revanche não pertence a esta conta ou partida.');
+  if (!match || Number(match.authorityVersion) !== 1 || !match.players?.[uid]) return { linked: false };
+  const seasonId = String(oldRoom.rankedSeasonId || 'S1').toUpperCase();
+  await db.ref('competitiveMatches/' + seasonId + '/' + code + '/rematchCode').set(rematchCode);
+  await db.ref('competitiveMatches/' + seasonId + '/' + code + '/updatedAt').set(Date.now());
+  return { linked: true };
+}
 async function runAction(db, uid, body) {
   const action = String(body.action || '');
   const season = await getCurrentSeason(db);
@@ -632,6 +657,8 @@ async function runAction(db, uid, body) {
     return { season, rank: normalizeRank(rankSnap.val()), rewards: normalizeRewards(rewardSnap.val(), season.id) };
   }
   if (action === 'profileSync') return profileSync(db, uid, body);
+  if (action === 'linkReplay') return linkReplayToMatch(db, uid, body.replayId);
+  if (action === 'linkRematch') return linkRematchToMatch(db, uid, body.code, body.rematchCode);
   if (action === 'settle') return settleArcadeMatch(db, uid, body.code);
   if (action === 'claimTournament') return claimTournamentReward(db, uid, body.code, season.id);
   if (action === 'claimSeason') return claimSeasonReward(db, uid, String(body.seasonId || season.id).toUpperCase());
