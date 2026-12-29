@@ -43,6 +43,7 @@ let syncTimer = null;
 let pendingProfile = null;
 const DEFAULT_SEASON = Object.freeze({id:'S1',label:'Temporada 1',description:'Temporada competitiva atual',startsAt:0,endsAt:0});
 let currentSeason={...DEFAULT_SEASON};
+let lastArcadePublicSyncAt=0;
 
 function showScreen(id) { CORE()?.showScreen?.(id); }
 function toast(a,b,t='') { CORE()?.toast?.(a,b,t); }
@@ -403,7 +404,7 @@ async function flushProfile(profile){
   if(!configured || !currentUser || !db)return;
   const source=profile||localProfile();
   const local=compactProfile(source),localSeason=sameSeasonProfile(source?.seasonProfile)?compactSeasonProfile(source.seasonProfile):freshSeasonProfile();
-  const displayName=cleanName(currentUser.displayName || currentUser.email?.split('@')[0] || 'Jogador');
+  const displayName=cleanName(local?.nickname || currentUser.displayName || currentUser.email?.split('@')[0] || 'Jogador');
   try{
     const pref=ref(db,`profiles/${currentUser.uid}`);
     const tx=await runTransaction(pref,current=>{
@@ -414,10 +415,10 @@ async function flushProfile(profile){
     const payload=tx.snapshot?.val()||{};
     const merged=compactProfile(mergeProfiles(local,payload.profile||{}));
     const mergedSeason=mergeSeasonProfiles(localSeason,payload.seasonProfile||{});
-    await arcadeAuthorityRequest('profileSync',{
-      displayName,
-      seasonLabel:currentSeasonLabel()
-    });
+    if(Date.now()-lastArcadePublicSyncAt>=30000){
+      lastArcadePublicSyncAt=Date.now();
+      await arcadeAuthorityRequest('profileSync',{displayName,seasonLabel:currentSeasonLabel()});
+    }
   }catch(e){console.warn('Firebase sync:',e);}
 }
 
